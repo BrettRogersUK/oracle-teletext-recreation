@@ -1,0 +1,139 @@
+PN,40901
+SC,0001
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F409A1795035205
+OL,1,]DBRITISH AIRWAYS  G]A London Heathrow
+OL,2,         ]AIntercontinental  G\1/5
+OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
+OL,4,D``````````````````````````````````````
+OL,5,G]A FLIGHT ARRIVALS FOR WEDNESDAY 18NOV
+OL,6,BA395 FBrussels    C2040B  landed 2025
+OL,7,BA319 FParis CDG   C2045B  landed 2034
+OL,8,BA989 FBerlin      C2055B  landed 2038
+OL,9,BA5960FDublin      C2105B  landed 2044
+OL,10,BA939 FDusseldorf  C2105B  expected 2100
+OL,12,BA817 FCopenhagen  C2110B  landed 2043
+OL,13,BA907 FFrankfurt   C2120B  expected 2114
+OL,14,BA849 FWarsaw      C2125B  expected 2127
+OL,15,BA763 FBasle       C2125B  expected 2130
+OL,16,BA5942FShannon     C2125B
+OL,17,BA447 FAmsterdam   C2130B  expected 2109
+OL,19,BA589 FMilan       C2145B  expected 2141
+OL,20,BA823 FBLL         C2150B  expected 2131
+OL,21,BA955 FMunich      C2155B  expected 2146
+OL,22,BA991 FBerlin      C2155B  expected 2137
+OL,23,BA723 FZurich      C2155B  expected 2200
+OL,24,AEuropean BGatwick CWorld Clock FAdverts
+FL,408,410,230,210,8ff,8ff
+PN,40902
+SC,0002
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F409A1795035205
+OL,1,]DBRITISH AIRWAYS  G]A London Heathrow
+OL,2,         ]AIntercontinental  G\2/5
+OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
+OL,4,D``````````````````````````````````````
+OL,5,G]A FLIGHT ARRIVALS FOR WEDNESDAY 18NOV
+OL,6,BA495 FBarcelona   C2200B  expected 2204
+OL,7,BA839 FDublin      C2200B  expected 2149
+OL,8,BA427 FLuxembourg  C2210B
+OL,9,BA561 FRome        C2215B  expected 2217
+OL,10,BA469 FMadrid      C2215B  expected 2214
+OL,12,BA351 FNice        C2215B  expected 2202
+OL,13,BA893 FSofia       C2230B  expected 2248
+OL,14,BA863 FPrague      C2240B  expected 2210
+OL,15,G]A FLIGHT ARRIVALS FOR THURSDAY 19NOV
+OL,16,BA74  FLagos       C0450B  expected 0418
+OL,17,BA78  FAccra       C0450B  expected 0429
+OL,19,BA92  FToronto     C0550B  expected 0531
+OL,20,BA180 FNew York    C0550B  expected 0540
+OL,21,BA64  FNairobi     C0555B  expected 0519
+OL,22,BA216 FWashington  C0615B  expected 0612
+OL,23,BA112 FNew York    C0615B  expected 0600
+OL,24,AEuropean BGatwick CWorld Clock FAdverts
+FL,408,410,230,210,8ff,8ff
+PN,40903
+SC,0003
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F409A1795035205
+OL,1,]DBRITISH AIRWAYS  G]A London Heathrow
+OL,2,         ]AIntercontinental  G\3/5
+OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
+OL,4,D``````````````````````````````````````
+OL,5,G]A FLIGHT ARRIVALS FOR THURSDAY 19NOV
+OL,6,BA212 FBoston      C0615B  expected 0602
+OL,7,BA1511FNew York    C0620B
+OL,8,BA2364FDoha        C0625B
+OL,9,BA246 FGRU         C0630B  expected 0601
+OL,10,BA184 FNewark      C0630B  expected 0613
+OL,12,BA66  FPhiladelphiaC0635B  expected 0639
+OL,13,BA174 FNew York    C0640B  expected 0629
+OL,14,BA54  FJohannesburgC0645B  expected 0616
+OL,15,BA206 FMiami       C0645B  expected 0624
+OL,16,BA1505FDallas      C0650B  expected 0644
+OL,17,BA194 FHouston     C0650B  expected 0654
+OL,19,BA294 FChicago     C0655B  expected 0644
+OL,20,BA1540FBoston      C0700B
+OL,21,BA138 FMumbai      C0705B
+OL,22,BA228 FBaltimore   C0705B  expected 0656
+OL,23,BA176 FNew York    C0705B  expected 0651
+OL,24,AEuropean BGatwick CWorld Clock FAdverts
+FL,408,410,230,210,8ff,8ff
+PN,40904
+SC,0004
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F409A1795035205
+OL,1,]DBRITISH AIRWAYS  G]A London Heathrow
+OL,2,         ]AIntercontinental  G\4/5
+OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
+OL,4,D``````````````````````````````````````
+OL,5,G]A FLIGHT ARRIVALS FOR THURSDAY 19NOV
+OL,6,BA158 FBDA         C0715B  expected 0654
+OL,7,BA1595FCharlotte   C0720B
+OL,8,BA6170FDoha        C0720B
+OL,9,BA126 FDoha        C0725A  cancelled
+OL,10,BA142 FDelhi       C0740B  expected 0732
+OL,12,BA1587FPhiladelphiaC0750B
+OL,13,BA2290FDoha        C0800B
+OL,14,BA116 FNew York    C0810B
+OL,15,BA1589FDallas      C0815B
+OL,16,BA248 FGIG         C0820B  expected 0758
+OL,17,BA130 FBLR         C0830B  expected 0947
+OL,19,BA154 FBGI         C0830B  expected 0755
+OL,20,BA1543FChicago     C0835B
+OL,21,BA172 FNew York    C0835B
+OL,22,BA222 FBNA         C0850B  expected 0835
+OL,23,BA94  FMontreal    C0905B  expected 0833
+OL,24,AEuropean BGatwick CWorld Clock FAdverts
+FL,408,410,230,210,8ff,8ff
+PN,40905
+SC,0005
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F409A1795035205
+OL,1,]DBRITISH AIRWAYS  G]A London Heathrow
+OL,2,         ]AIntercontinental  G\5/5
+OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
+OL,4,D``````````````````````````````````````
+OL,5,G]A FLIGHT ARRIVALS FOR THURSDAY 19NOV
+OL,6,BA218 FDenver      C0910B  expected 0838
+OL,7,BA1515FNew York    C0915B
+OL,8,BA202 FBoston      C0915B  expected 0855
+OL,9,BA1551FRaleigh     C0920B
+OL,10,BA210 FTPA         C0930B  expected 0914
+OL,12,BA120 FCVG         C0930B  expected 0925
+OL,13,BA188 FNewark      C0930B  expected 0919
+OL,14,BA1597FCharlotte   C0940B
+OL,15,BA170 FPIT         C0940B  expected 0915
+OL,16,BA114 FNew York    C0945B  expected 0932
+OL,17,BA282 FLos Angeles C1000B  expected 0933
+OL,19,BA1531FDallas      C1000B
+OL,20,BA190 FAUS         C1005B  expected 0954
+OL,21,BA1541FChicago     C1025B
+OL,22,BA232 FSJO         C1050B  expected 1021
+OL,24,AEuropean BGatwick CWorld Clock FAdverts
+FL,408,410,230,210,8ff,8ff

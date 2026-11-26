@@ -1,0 +1,28 @@
+PN,10000
+SC,0000
+PS,c008
+OL,0,        ECIMSBORACLE     F100A1795035465
+OL,1,Q|<l,,<l<lR||<,|,,|<,|<,|,|,l|Q<l,,<l<l|
+OL,2,Q5j5j5j5jR 5j %z %j uz  oQ5j5j5j5j
+OL,3,Q5j5ju*%zR 5j 5j 5j 7k  Q5j5ju*%z
+OL,4,Q/-.-./-./R//-,/,-.,-.-,/,.,./Q-.-./-.//
+OL,5,QZ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,6,  M    Welcome to ORACLE Teletext
+OL,8,QZ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,9,A
+OL,10,FGNEWS ........B101 GTV PLUS ......B---
+OL,11,DGSPORT .......B130 GADVERTISING ..B---
+OL,12,DGTV GUIDE ....B210 GRECRUITMENT ..B---
+OL,13, GABOUT .......B220 GWEATHER/TRAVELB400
+OL,14,AGHISTORY .....B221 GHOLIDAY NEWS .B---
+OL,15,  LOTTERY .....B299 GHOLIDAYS .....B---
+OL,16, GUSER GUIDE ..B--- GA-Z INDEX ....B---
+OL,17,                    G
+OL,18,QZ,,,,,,,,,,,BON CHANNEL 4:Q,,,,,,,,,,,
+OL,19,   B City   Racing  Reviews     Rock
+OL,20,    BMoney  Buzz    Diversions  Kids
+OL,21,QZ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,22,D]CM     DISCORD: gg/JfytfS3xmg
+OL,23,A] DWhat's On 230       Jazz/Folk 232
+OL,24,ATV Guide B  About  C  News   F  Sport
+FL,210,220,101,130,8ff,8ff

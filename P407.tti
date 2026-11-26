@@ -1,0 +1,18 @@
+PN,40700
+SC,0000
+PS,c008
+OL,0,        ECIMSBORACLE     F407A1795035205
+OL,1,]DBRITISH AIRWAYS  G]A London Heathrow
+OL,2,         ]ADomestic arrivals G\
+OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
+OL,4,D``````````````````````````````````````
+OL,5,G]A FLIGHT ARRIVALS FOR WEDNESDAY 18NOV
+OL,6,BA1457FEdinburgh   C2025B  landed 2011
+OL,7,BA1489FGlasgow     C2035B  landed 2012
+OL,8,BA1315FAberdeen    C2040B  landed 2017
+OL,9,BA1337FNewcastle   C2045B  expected 2051
+OL,10,BA1491FGlasgow     C2135B  expected 2147
+OL,12,BA1459FEdinburgh   C2135B  expected 2219
+OL,13,BA1321FAberdeen    C2225B  expected 2217
+OL,24,AEuropean BGatwick CWorld Clock FAdverts
+FL,408,410,230,210,8ff,8ff
