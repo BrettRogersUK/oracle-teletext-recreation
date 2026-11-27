@@ -2,24 +2,25 @@ PN,21201
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F212A1795035229
+OL,0,        ECIMSBORACLE     F212A1795735581
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DWEDNESDAYQA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DTHURSDAY QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F00.00 GA Course Called   B    X18.11.G
+OL,5,F00.00 GA Course Called   B    X26.11.G
 OL,6,       GIreland
-OL,7,F00.30 GSee Hear: Deaf Parenting
-OL,8,F01.00 GThis City Is Ours
-OL,9,F02.00 GMasterChef: The Professionals
-OL,10,F03.00 GThis is BBC Two
-OL,11,F06.45 GEscape to the Country
-OL,12,F07.30 GMasterChef: The Professionals
-OL,13,F08.30 GSee Hear: Finding Wellness
-OL,14,F09.00 GBBC News
-OL,15,F11.15 GPolitics Live
+OL,7,F00.30 GThe Witch Farm
+OL,8,F01.30 GThe Witch Farm
+OL,9,F02.30 GCunk on Cinema
+OL,10,F03.00 GEva Longoria: Searching for
+OL,11,       GFrance
+OL,12,F03.40 GThis is BBC Two
+OL,13,F06.30 GEscape to the Country
+OL,14,F07.15 GThe Finish Line
+OL,15,F08.00 GGardeners' World
+OL,16,F09.00 GBBC News
 OL,19,G
-OL,20,X13.00G   FAfternoon programmes followH>
+OL,20,X12.15G   FAfternoon programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DCOMPUTING & ENGINEERING VACANCIES -
 OL,23,C]DPERM AND CONTRACTASEE PAGES 284/285
@@ -29,7 +30,7 @@ PN,21202
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F212A1795035229
+OL,0,        ECIMSBORACLE     F212A1795735581
 OL,1,B]DADVERTISEMENT    D  BBC2  FOLLOWSH>>>
 OL,2,G] T `p Q`ppppppppppppppppppppppppppppp
 OL,3,G] Tx?#mQ ${ %j!4k!4k n7(" !4k!$k!4k5
@@ -59,18 +60,19 @@ PN,21203
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F212A1795035229
+OL,0,        ECIMSBORACLE     F212A1795735581
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DWEDNESDAYQA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DTHURSDAY QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F13.00 GImpossible        B    X18.11.G
-OL,6,F13.45 GBridge of Lies
-OL,7,F14.30 GCoast to Coast Food Festival
-OL,8,F15.00 GGreat Coastal Railway Journeys
-OL,9,F15.30 GTrawlermen: Hunting the Catch
-OL,10,F16.30 GVintage Antiques Roadshow
-OL,11,F17.15 GFlog It!
+OL,5,F12.15 GPolitics Live     B    X26.11.G
+OL,6,F13.00 GImpossible
+OL,7,F13.45 GBridge of Lies
+OL,8,F14.30 GCoast to Coast Food Festival
+OL,9,F15.00 GGreat Coastal Railway Journeys
+OL,10,F15.30 GLiz Bonnin's Wild Caribbean
+OL,11,F16.30 GVintage Antiques Roadshow
+OL,12,F17.15 GFlog It!
 OL,19,G
 OL,20,X18.00G   FEvening programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
@@ -82,24 +84,20 @@ PN,21204
 SC,0004
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F212A1795035229
+OL,0,        ECIMSBORACLE     F212A1795735581
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DWEDNESDAYQA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DTHURSDAY QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F18.00 GNew: House of     B    X18.11.G
+OL,5,F18.00 GNew: House of     B    X26.11.G
 OL,6,       GGames
 OL,7,F18.30 GStrictly - It Takes Two
-OL,8,F19.00 GMortimer and Whitehouse: Gone
-OL,9,       GFishing
-OL,10,F19.30 GThe Future with Hannah Fry
-OL,11,F19.55 GThe Secret Genius of Modern
-OL,12,       GLife: The Best Bits
-OL,13,F20.00 GThe Repair Shop
-OL,14,F21.00 GMurder Case: Fire in the
-OL,15,       GSuburbs
-OL,16,F22.00 GQI
-OL,17,F22.30 GNewsnight
+OL,8,F19.00 GEscape to the Country
+OL,9,F20.00 GMonty Don's British Gardens
+OL,10,F21.00 GWhy Sinkholes Collapse
+OL,11,F22.00 GCunk on Cinema
+OL,12,F22.30 GNewsnight
+OL,13,F23.00 GCabaret Ffilm
 OL,18,G
 OL,19,G
 OL,20,X00.00G   FMorning programmes followH>

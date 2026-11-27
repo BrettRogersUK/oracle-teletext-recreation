@@ -1,26 +1,53 @@
-PN,13500
-SC,0000
+PN,13501
+SC,0001
+CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F135A1795035002
-OL,1,Q{$~k4oz%h7}h7q######################k
-OL,2,Q/.!+.!/*%/*%/"-'     CPRICE FIGHTING Qj
-OL,3,Q5CTO BE WALES' FIRST UNDISPUTED WORLDQj
+OL,0,        ECIMSBORACLE     F135A1795735384
+OL,1,Q{$j5~c1{$z5###################G1/2
+OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
+OL,3,Q5CRUGBY LEAGUE NEWS  W/$/$/*%+.!+.!/$Qj
 OL,4,Q#######################################
-OL,5,CCHAMPION
-OL,7,FLauren Price has a shot at becoming
-OL,8,FWales' first undisputed world champion
-OL,9,Fagainst Michaela Kotaskova on Friday
-OL,10,Fafter the vacant WBO welterweight
-OL,11,Ftitle was added to the fight.
-OL,13,FThe 32-year-old will go up against
-OL,14,FCzech Republic's Kotaskova in Cardiff
-OL,15,Fin a fight that will be shown live on
-OL,16,FBBC Two and BBC iPlayer.
-OL,18,FPrice will defending her IBF, WBA and
-OL,19,FWBC belts at Utilita Arena and will
-OL,20,Fnow have the chance to add a fourth.
-OL,21,CSource: BBC Sport
-OL,22,C]D   UPmTO-THE-MINUTEALIVE BETTING
-OL,23,C]AWilliam HILLDPAGES 601,602 & ITV 123
-OL,24,AIn Brief  BFootball   CDiary  FTV Guide
-FL,351,353,360,340,8ff,351
+OL,5,CTwo-point drop-goals & other Super
+OL,6,CLeague changes announced
+OL,8,FA number of rule changes will come in
+OL,9,Ffor the 2027 Super League season,
+OL,10,Fincluding two-point drop-goals.
+OL,12,FWith the proposed partnership between
+OL,13,FSuper League and Australia's National
+OL,14,FRugby League (NRL) being ironed out in
+OL,15,Fits final stages, the Rugby Football
+OL,16,FLeague has approved a series of
+OL,17,Famendments which will bring it closer
+OL,18,Fto the Australian game.
+OL,20,CSource: BBC Sport
+OL,21,A]G Rugby headlines 160   Sport 130
+OL,22,D
+OL,23,D
+OL,24,A Rugby   BIn Brief  CFootball  FCricket
+FL,184,145,140,170,8ff,8ff
+PN,13502
+SC,0002
+CT,20,T
+PS,c008
+OL,0,        ECIMSBORACLE     F135A1795735384
+OL,1,Q{$j5~c1{$z5###################G2/2
+OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
+OL,3,Q5CRUGBY LEAGUE NEWS  W/$/$/*%+.!+.!/$Qj
+OL,4,Q#######################################
+OL,5,CSt Helens do not need reset - new
+OL,6,Ccoach Walters
+OL,8,FSt Helens coach Kevin Walters believes
+OL,9,Fhis new side do not need a reset
+OL,10,Ffollowing their worst season in the
+OL,11,FSuper League era.
+OL,13,FWalters, 59, signed a three-year deal
+OL,14,Fwith Saints in August and will juggle
+OL,15,Fhis responsibilities with the Red Vee
+OL,16,Fwhile remaining in charge of Australia
+OL,17,Funtil next year.
+OL,20,CSource: BBC Sport
+OL,21,A]G Rugby headlines 160   Sport 130
+OL,22,D
+OL,23,D
+OL,24,A Rugby   BIn Brief  CFootball  FCricket
+FL,184,145,140,170,8ff,8ff

@@ -2,47 +2,107 @@ PN,13301
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F133A1795035002
-OL,1,Q{$j5~c1{$z5###################G1/2
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
+OL,0,        ECIMSBORACLE     F133A1795735384
+OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G1/4
+OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
+OL,3,Q5CFERRARI FACING 'VERY CHALLENGING   Qj
 OL,4,Q#######################################
-OL,5,CAll Blacks nightmare was making of me
-OL,6,C- Van Poortvliet
-OL,8,FA mocking pat on the back from Codie
-OL,9,FTaylor. A close-up of his own face on
-OL,10,Fthe Twickenham big screen. A painful
-OL,11,Finquest under the sticks.
-OL,13,FJack van Poortvliet's first meeting
-OL,14,Fwith New Zealand was only four minutes
-OL,15,Fold when it curdled sour.
-OL,17,FIn November 2022 Van Poortvliet, then
-OL,18,F21, was winning only his sixth cap.
-OL,22,CSource: BBC Sport
-OL,23,C
-OL,24,A Rugby   BIn Brief  CFootball  FCricket
-FL,184,145,140,170,8FF,8FF
+OL,5,CTIMES' - HAMILTON
+OL,7,FLewis Hamilton says Ferrari are facing
+OL,8,F"very, very challenging times" as a
+OL,9,Fresult of the series of on-track
+OL,10,Fincidents between himself and team-
+OL,11,Fmate Charles Leclerc.
+OL,13,FThe two drivers had talks on Thursday
+OL,14,Fafter arriving at the Qatar Grand Prix
+OL,15,Fto discuss the fall-out from their
+OL,16,Fcollision in the race in Las Vegas
+OL,17,Flast weekend, which team boss Frederic
+OL,18,FVasseur said was "completely
+OL,19,Funacceptable".
+OL,21,CSource: BBC Sport
+OL,22,D]MGWIN RUGBY WORLD CUP TICKETSHITV 123
+OL,23,D]GR.UNION WORLD CUP FINAL ]HAITV P123
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,275,210,270,199,8ff,280
 PN,13302
 SC,0002
-CT,20,T
+CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F133A1795035002
-OL,1,Q{$j5~c1{$z5###################G2/2
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
+OL,0,        ECIMSBORACLE     F133A1795735384
+OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G2/4
+OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
+OL,3,Q5CF1 DRIVERS' STANDINGS              Qj
 OL,4,Q#######################################
-OL,5,CPrem opens registration for expansion
-OL,6,Cto 12 teams
-OL,8,FPrem Rugby has opened a registration
-OL,9,Fprocess for teams to apply with the
-OL,10,Faim of expanding the league to 12
-OL,11,Fclubs for the 2029-30 season.
-OL,13,FPlans to grow the league from the
-OL,14,Fcurrent 10 clubs were confirmed in
-OL,15,FFebruary, with a request for
-OL,16,Finformation stage now open until 1
-OL,17,FFebruary 2027.
-OL,22,CSource: BBC Sport
-OL,23,C
-OL,24,A Rugby   BIn Brief  CFootball  FCricket
-FL,184,145,140,170,8FF,8FF
+OL,5,G  FDriver        BTeam        WinG  Pts
+OL,6,G 1FK. Antonelli  BMercedes      9G  402
+OL,7,G 2FM. Verstappen BRed Bull      4G  304
+OL,8,G 3FL. Hamilton   BFerrari       1G  267
+OL,9,G 4FG. Russell    BMercedes      3G  264
+OL,10,G 5FL. Norris     BMcLaren       3G  264
+OL,11,G 6FC. Leclerc    BFerrari       1G  250
+OL,12,G 7FO. Piastri    BMcLaren       0G  167
+OL,13,G 8FI. Hadjar     BRed Bull      0G  122
+OL,14,G 9FL. Lawson     BRacing Bulls  0G   89
+OL,15,G10FP. Gasly      BAlpine        0G   52
+OL,16,G11FA. Lindblad   BRacing Bulls  0G   38
+OL,17,G12FF. Colapinto  BAlpine        0G   35
+OL,18,G13FO. Bearman    BHaas          0G   23
+OL,21,CSource: BBC Sport, updated 22.11
+OL,22,D]MGWIN RUGBY WORLD CUP TICKETSHITV 123
+OL,23,D]GR.UNION WORLD CUP FINAL ]HAITV P123
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,275,210,270,199,8ff,280
+PN,13303
+SC,0003
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F133A1795735384
+OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G3/4
+OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
+OL,3,Q5CF1 DRIVERS' STANDINGS              Qj
+OL,4,Q#######################################
+OL,5,G  FDriver        BTeam        WinG  Pts
+OL,6,G14FG. Bortoleto  BAudi          0G   14
+OL,7,G15FN. Hulkenberg BAudi          0G   14
+OL,8,G16FC. Sainz Jnr  BWilliams      0G   11
+OL,9,G17FE. Ocon       BHaas          0G    7
+OL,10,G18FF. Alonso     BAston Martin  0G    7
+OL,11,G19FA. Albon      BWilliams      0G    5
+OL,12,G20FY. Tsunoda    BRacing Bulls  0G    1
+OL,13,G21FR. Hirakawa   BHaas          0G    1
+OL,14,G22FL. Stroll     BAston Martin  0G    0
+OL,15,G23FV. Bottas     BCadillac      0G    0
+OL,16,G24FS. Perez      BCadillac      0G    0
+OL,17,G25FR. Camara     BHaas          0G    0
+OL,21,CSource: BBC Sport, updated 22.11
+OL,22,D]MGWIN RUGBY WORLD CUP TICKETSHITV 123
+OL,23,D]GR.UNION WORLD CUP FINAL ]HAITV P123
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,275,210,270,199,8ff,280
+PN,13304
+SC,0004
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F133A1795735384
+OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G4/4
+OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
+OL,3,Q5CF1 CONSTRUCTORS' STANDINGS         Qj
+OL,4,Q#######################################
+OL,5,G  FTeam            B Win PodG   Pts
+OL,6,G 1FMercedes        B  12  24G   666
+OL,7,G 2FFerrari         B   2  13G   517
+OL,8,G 3FRed Bull        B   4  16G   440
+OL,9,G 4FMcLaren         B   3  10G   431
+OL,10,G 5FRacing Bulls    B   0   0G   114
+OL,11,G 6FAlpine          B   0   0G    87
+OL,12,G 7FHaas            B   0   0G    31
+OL,13,G 8FAudi            B   0   0G    28
+OL,14,G 9FWilliams        B   0   0G    16
+OL,15,G10FAston Martin    B   0   0G     7
+OL,16,G11FCadillac        B   0   0G     0
+OL,21,CSource: BBC Sport, updated 22.11
+OL,22,D]MGWIN RUGBY WORLD CUP TICKETSHITV 123
+OL,23,D]GR.UNION WORLD CUP FINAL ]HAITV P123
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,275,210,270,199,8ff,280

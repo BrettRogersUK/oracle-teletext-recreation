@@ -2,27 +2,27 @@ PN,21401
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F214A1795035229
+OL,0,        ECIMSBORACLE     F214A1795735582
 OL,1,Qws#s{pssk'3o?#k]]##############k
-OL,2,TQj 5*!x'z ?op1b] G]DWEDNESDAYQA]j
+OL,2,TQj 5*!x'z ?op1b] G]DTHURSDAY QA]j
 OL,3,TQ*,-,.!./////-,//-./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F00.05 GRamsay's 24 Hours B    X18.11.G
-OL,6,       Gto Hell and Back
-OL,7,F00.55 GThe Last Leg
-OL,8,F01.45 GAI: Probably Nothing to
-OL,9,       GWorry...
-OL,10,F03.55 GCouples Come Dine with Me
-OL,11,F04.45 GKirstie and Phil's Love It
-OL,12,       Gor...
-OL,13,F05.40 GCheers
-OL,14,F06.05 GCheers
-OL,15,F06.35 GThe King of Queens
-OL,16,F07.00 GThe King of Queens
-OL,17,F07.25 GThe King of Queens
-OL,18,F07.45 GEverybody Loves Raymond
+OL,5,F00.20 GRamsay's Hotel    B    X26.11.G
+OL,6,       GHell
+OL,7,F01.10 GNew: A Friend of the Family
+OL,8,F02.10 GNew: A Friend of the Family
+OL,9,F03.10 GGrand Designs
+OL,10,F04.10 GKirstie and Phil's Love It
+OL,11,       Gor...
+OL,12,F05.05 GA Place in the Sun
+OL,13,F05.35 GFind It, Fix It, Flog It
+OL,14,F05.40 GCheers
+OL,15,F06.05 GCheers
+OL,16,F06.35 GThe King of Queens
+OL,17,F07.00 GThe King of Queens
+OL,18,F07.25 GThe King of Queens
 OL,19,G
-OL,20,X08.10G   FMore programmes followH>
+OL,20,X07.45G   FMore programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DMUNSECURED LOANSAH48hr PAYOUTDIp191
 OL,23,F]A           ON PAGE 193
@@ -32,19 +32,21 @@ PN,21402
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F214A1795035229
+OL,0,        ECIMSBORACLE     F214A1795735582
 OL,1,Qws#s{pssk'3o?#k]]##############k
-OL,2,TQj 5*!x'z ?op1b] G]DWEDNESDAYQA]j
+OL,2,TQj 5*!x'z ?op1b] G]DTHURSDAY QA]j
 OL,3,TQ*,-,.!./////-,//-./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F08.10 GEverybody Loves   B    X18.11.G
+OL,5,F07.45 GEverybody Loves   B    X26.11.G
 OL,6,       GRaymond
-OL,7,F08.40 GEverybody Loves Raymond
-OL,8,F09.10 GFrasier
-OL,9,F09.40 GFrasier
-OL,10,F10.40 GFrasier
-OL,11,F11.10 GRamsay's 24 Hours to Hell and
-OL,12,       GBack
+OL,7,F08.10 GEverybody Loves Raymond
+OL,8,F08.40 GEverybody Loves Raymond
+OL,9,F09.10 GFrasier
+OL,10,F09.40 GFrasier
+OL,11,F10.10 GFrasier
+OL,12,F10.40 GFrasier
+OL,13,F11.10 GRamsay's 24 Hours to Hell and
+OL,14,       GBack
 OL,19,G
 OL,20,X12.05G   FAfternoon programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
@@ -56,12 +58,12 @@ PN,21403
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F214A1795035229
+OL,0,        ECIMSBORACLE     F214A1795735582
 OL,1,Qws#s{pssk'3o?#k]]##############k
-OL,2,TQj 5*!x'z ?op1b] G]DWEDNESDAYQA]j
+OL,2,TQj 5*!x'z ?op1b] G]DTHURSDAY QA]j
 OL,3,TQ*,-,.!./////-,//-./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.05 GChannel 4 News    B    X18.11.G
+OL,5,F12.05 GChannel 4 News    B    X26.11.G
 OL,6,       GSummary
 OL,7,F12.10 GRenovation Nation
 OL,8,F13.10 GEscape to Florida
@@ -81,23 +83,21 @@ PN,21404
 SC,0004
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F214A1795035229
+OL,0,        ECIMSBORACLE     F214A1795735582
 OL,1,Qws#s{pssk'3o?#k]]##############k
-OL,2,TQj 5*!x'z ?op1b] G]DWEDNESDAYQA]j
+OL,2,TQj 5*!x'z ?op1b] G]DTHURSDAY QA]j
 OL,3,TQ*,-,.!./////-,//-./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F18.00 GNew: A Place in   B    X18.11.G
-OL,6,       Gthe Sun
-OL,7,F19.00 GChannel 4 News
-OL,8,F19.55 GNew: Rory Peck Awards
-OL,9,F20.00 GNew: Location, Location,
-OL,10,       GLocation
-OL,11,F21.00 GNew: Hunting Alice Bell
-OL,12,F22.00 GNew: First Dates
-OL,13,F23.05 GThe Great British Bake Off
+OL,5,F18.00 GA Place in the SunB    X26.11.G
+OL,6,F19.00 GChannel 4 News
+OL,7,F19.55 GThe Political Slot
+OL,8,F20.00 GNew: Aldi: The Next Big Seller
+OL,9,F21.00 GNew: Hunting Alice Bell
+OL,10,F22.00 GGogglebox Festive Special
+OL,11,F23.35 GGogglebox
 OL,18,G
 OL,19,G
-OL,20,X00.05G   FMorning programmes followH>
+OL,20,X00.20G   FMorning programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DMUNSECURED LOANSAH48hr PAYOUTDIp191
 OL,23,F]A           ON PAGE 193

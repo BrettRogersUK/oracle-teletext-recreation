@@ -2,42 +2,42 @@ PN,41001
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F410A1795035205
+OL,0,        ECIMSBORACLE     F410A1795735557
 OL,1,]DBRITISH AIRWAYS  G]AGatwick/Birmingham
 OL,2,         ]AGatwick arrivals  G\1/2
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR WEDNESDAY 18NOV
-OL,6,BA2663FFaro        C2135B  expected 2120
-OL,7,G]A FLIGHT ARRIVALS FOR THURSDAY 19NOV
-OL,8,BA2066FAccra       C0355B  expected 0340
-OL,9,BA2156FANU         C0515B  expected 0456
-OL,10,BA2230FBangkok     C0525A  cancelled
-OL,12,BA2064FMRU         C0545B  expected 0517
-OL,13,BA2305FDoha        C0555B  expected 0612
-OL,14,BA2036FOrlando     C0730B  expected 0710
-OL,15,BA2158FUVF         C0735B  expected 0712
-OL,16,BA1481FGlasgow     C0755B
-OL,17,BA8056FBarcelona   C0820B
-OL,19,BA8086FBIO         C0840B
-OL,20,BA2238FPOS         C0845B  expected 0809
-OL,21,BA8053FSeville     C0850B
-OL,22,BA2202FCUN         C0900B  expected 0846
-OL,23,BA2152FBGI         C0905B  expected 0836
+OL,5,G]A FLIGHT ARRIVALS FOR FRIDAY 27NOV
+OL,6,BA2066FAccra       C0355B  expected 0356
+OL,7,BA2156FANU         C0515B  expected 0454
+OL,8,BA2305FDoha        C0555B
+OL,9,BA2036FOrlando     C0730B  expected 0727
+OL,10,BA2158FUVF         C0735B  expected 0725
+OL,12,BA1481FGlasgow     C0755B  expected 0753
+OL,13,BA2241FRIX         C0815B
+OL,14,BA8056FBarcelona   C0820B
+OL,15,BA2204FPUJ         C0840B  expected 0835
+OL,16,BA8086FBIO         C0840B
+OL,17,BA8053FSeville     C0850B
+OL,19,BA2202FCUN         C0900B  expected 0906
+OL,20,BA2262FKIN         C1015B  expected 1001
+OL,21,BA2152FBGI         C1025B  expected 1011
+OL,22,BA4225FMadrid      C1050B  expected 1039
 OL,24,AEuropean BGatwick CWorld Clock FAdverts
 FL,408,410,230,210,8ff,8ff
 PN,41002
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F410A1795035205
+OL,0,        ECIMSBORACLE     F410A1795735557
 OL,1,]DBRITISH AIRWAYS  G]AGatwick/Birmingham
 OL,2,         ]ABirmingham arrivalsG\2/2
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR THURSDAY 19NOV
-OL,6,BA4483FDoha        C0635B
-OL,7,BA2102FDublin      C0750B
-OL,8,BA8892FBelfast     C0805B
+OL,5,G]A FLIGHT ARRIVALS FOR FRIDAY 27NOV
+OL,6,BA2102FDublin      C0750B
+OL,7,BA8892FBelfast     C0805B
+OL,8,BA8930FDublin      C0840B
+OL,9,BA4482FDoha        C1240B
 OL,24,AEuropean BGatwick CWorld Clock FAdverts
 FL,408,410,230,210,8ff,8ff

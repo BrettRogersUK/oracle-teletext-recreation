@@ -2,17 +2,17 @@ PN,29901
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F299A1795036587
+OL,0,        ECIMSBORACLE     F299A1795735598
 OL,1,Q ~k4k7"!1{$z5###############G1/4Qk
 OL,2,Q/$+.!*% / /$/*%,.!  CNATIONAL LOTTERYQj
 OL,3,Q5                       CRESULTS     Qj
 OL,4,Q#######################################
 OL,5,                MCLOTTO
-OL,7,       GSATURDAY 14 NOVEMBER 2026
-OL,9,        MF03  32  43  48  51  54
-OL,11,           MCBONUS BALL: G26
-OL,14,       BNEXT JACKPOT: G12,000,000
-OL,16,     FDraw _3224 - Lotto6 - Set L9
+OL,7,      GWEDNESDAY 25 NOVEMBER 2026
+OL,9,        MF03  11  28  44  52  54
+OL,11,           MCBONUS BALL: G09
+OL,14,       BNEXT JACKPOT: G3,420,800
+OL,16,     FDraw _3227 - Lotto4 - Set L1
 OL,18,    BJACKPOT WINNERS: G0 (Rollover)
 OL,22,C]D     National Lottery Results
 OL,23,C]A    www.national-lottery.co.uk
@@ -22,17 +22,17 @@ PN,29902
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F299A1795036587
+OL,0,        ECIMSBORACLE     F299A1795735598
 OL,1,Q ~k4k7"!1{$z5###############G2/4Qk
 OL,2,Q/$+.!*% / /$/*%,.!  CNATIONAL LOTTERYQj
 OL,3,Q5                       CRESULTS     Qj
 OL,4,Q#######################################
 OL,5,             MCEUROMILLIONS
-OL,7,       GTUESDAY 17 NOVEMBER 2026
-OL,9,          MF35  37  38  46  48
-OL,11,         MCLUCKY STARS: G01  02
-OL,14,       BNEXT JACKPOT: G31,000,000
-OL,16,     CMILLIONAIRE MAKER: GMZKL80687
+OL,7,       GTUESDAY 24 NOVEMBER 2026
+OL,9,          MF03  05  37  44  49
+OL,11,         MCLUCKY STARS: G05  06
+OL,14,       BNEXT JACKPOT: G49,000,000
+OL,16,     CMILLIONAIRE MAKER: GZCVP34153
 OL,18,    BJACKPOT WINNERS: G0 (Rollover)
 OL,22,C]D     National Lottery Results
 OL,23,C]A    www.national-lottery.co.uk
@@ -42,17 +42,17 @@ PN,29903
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F299A1795036587
+OL,0,        ECIMSBORACLE     F299A1795735598
 OL,1,Q ~k4k7"!1{$z5###############G3/4Qk
 OL,2,Q/$+.!*% / /$/*%,.!  CNATIONAL LOTTERYQj
 OL,3,Q5                       CRESULTS     Qj
 OL,4,Q#######################################
 OL,5,             MCTHUNDERBALL
-OL,7,      GWEDNESDAY 18 NOVEMBER 2026
-OL,9,          MF06  18  25  27  38
-OL,11,           MCTHUNDERBALL: G13
+OL,7,      GWEDNESDAY 25 NOVEMBER 2026
+OL,9,          MF05  07  10  12  19
+OL,11,           MCTHUNDERBALL: G03
 OL,14,        BNEXT JACKPOT: G500,000
-OL,16,   FDraw _4011 - Excalibur6 - Set T5
+OL,16,   FDraw _4015 - Excalibur4 - Set T7
 OL,18,    BJACKPOT WINNERS: G0 (Rollover)
 OL,22,C]D     National Lottery Results
 OL,23,C]A    www.national-lottery.co.uk
@@ -62,18 +62,18 @@ PN,29904
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F299A1795036587
+OL,0,        ECIMSBORACLE     F299A1795735598
 OL,1,Q ~k4k7"!1{$z5###############G4/4Qk
 OL,2,Q/$+.!*% / /$/*%,.!  CNATIONAL LOTTERYQj
 OL,3,Q5                       CRESULTS     Qj
 OL,4,Q#######################################
 OL,5,             MCSET FOR LIFE
-OL,7,        GMONDAY 16 NOVEMBER 2026
-OL,9,          MF07  11  12  32  42
-OL,11,            MCLIFE BALL: G09
+OL,7,       GTHURSDAY 26 NOVEMBER 2026
+OL,9,          MF02  21  28  42  46
+OL,11,            MCLIFE BALL: G10
 OL,14,   G#10,000 every month for 30 years
-OL,16,   FDraw _801 - Excalibur4 - Set SFL4
-OL,18,B1 JACKPOT WINNER: G#10,000 every month
+OL,16,   FDraw _804 - Excalibur5 - Set SFL4
+OL,18,    BJACKPOT WINNERS: G0 (Rollover)
 OL,22,C]D     National Lottery Results
 OL,23,C]A    www.national-lottery.co.uk
 OL,24,AMain Index  B  Sport  C News  FTV Guide
