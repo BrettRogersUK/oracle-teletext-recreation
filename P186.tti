@@ -2,8 +2,8 @@ PN,18601
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F186A1795735467
-OL,1,Q{$j5~c1{$z5###################G1/5
+OL,0,        ECIMSBORACLE     F186A1795824062
+OL,1,Q{$j5~c1{$z5###################G1/2
 OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
 OL,3,Q5CRUGBY LEAGUE NEWS  W/$/$/*%+.!+.!/$Qj
 OL,4,Q#######################################
@@ -29,8 +29,8 @@ PN,18602
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F186A1795735467
-OL,1,Q{$j5~c1{$z5###################G2/5
+OL,0,        ECIMSBORACLE     F186A1795824062
+OL,1,Q{$j5~c1{$z5###################G2/2
 OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
 OL,3,Q5CRUGBY LEAGUE NEWS  W/$/$/*%+.!+.!/$Qj
 OL,4,Q#######################################
@@ -45,81 +45,6 @@ OL,14,Fwith Saints in August and will juggle
 OL,15,Fhis responsibilities with the Red Vee
 OL,16,Fwhile remaining in charge of Australia
 OL,17,Funtil next year.
-OL,20,CSource: BBC Sport
-OL,21,A]G Rugby headlines 160   Sport 130
-OL,22,D
-OL,23,D
-OL,24,A Rugby   BIn Brief  CFootball  FCricket
-FL,184,145,140,170,8ff,8ff
-PN,18603
-SC,0003
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F186A1795735467
-OL,1,Q{$j5~c1{$z5###################G3/5
-OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
-OL,3,Q5CRUGBY LEAGUE NEWS  W/$/$/*%+.!+.!/$Qj
-OL,4,Q#######################################
-OL,5,CLegend Radlinski named Wigan
-OL,6,Cvice-chairman
-OL,8,FWigan legend Kris Radlinski has been
-OL,9,Fnamed as the club's new vice-chairman
-OL,10,Fwhile Mark Bitcon will also return to
-OL,11,FWarriors as their new chief executive
-OL,12,Fofficer.
-OL,14,FRadlinski, 50, has had long standing
-OL,15,Fties with the Cherry and Whites
-OL,16,Fspanning over three decades, having
-OL,17,Fmade his first-team debut for the club
-OL,18,Fback in 1993.
-OL,20,CSource: BBC Sport
-OL,21,A]G Rugby headlines 160   Sport 130
-OL,22,D
-OL,23,D
-OL,24,A Rugby   BIn Brief  CFootball  FCricket
-FL,184,145,140,170,8ff,8ff
-PN,18604
-SC,0004
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F186A1795735467
-OL,1,Q{$j5~c1{$z5###################G4/5
-OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
-OL,3,Q5CRUGBY LEAGUE NEWS  W/$/$/*%+.!+.!/$Qj
-OL,4,Q#######################################
-OL,5,CLondon Broncos to return to Super
-OL,6,CLeague for 2027
-OL,8,FLondon Broncos will return to Super
-OL,9,FLeague in 2027 after being confirmed
-OL,10,Fas the competition's 15th team.
-OL,12,FThe club will return to the top flight
-OL,13,Ffor the first time since 2024 after
-OL,14,Fbeing selected following a decision to
-OL,15,Fexpand the competition from 14 to 15
-OL,16,Fteams.
-OL,20,CSource: BBC Sport
-OL,21,A]G Rugby headlines 160   Sport 130
-OL,22,D
-OL,23,D
-OL,24,A Rugby   BIn Brief  CFootball  FCricket
-FL,184,145,140,170,8ff,8ff
-PN,18605
-SC,0005
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F186A1795735467
-OL,1,Q{$j5~c1{$z5###################G5/5
-OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
-OL,3,Q5CRUGBY LEAGUE NEWS  W/$/$/*%+.!+.!/$Qj
-OL,4,Q#######################################
-OL,5,CBrindle stands down as Wales women's
-OL,6,Ccoach
-OL,8,FTom Brindle has stood down as head
-OL,9,Fcoach of Wales women's rugby league
-OL,10,Fteam.
-OL,12,FHe had been in the role for five years
-OL,13,Fand took charge of Wales' first ever
-OL,14,FTest match against England in 2021.
 OL,20,CSource: BBC Sport
 OL,21,A]G Rugby headlines 160   Sport 130
 OL,22,D

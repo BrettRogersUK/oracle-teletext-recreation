@@ -1,124 +1,131 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1795735429
+OL,0,        ECIMSBORACLE     F173A1795824241
 OL,1,Q~+${$h7-ju?jw"!################G1/5
 OL,2,Q+.!/*%/"-'*%/*- / CNEW ZEALAND-INDIA Qj
 OL,3,Q5G2nd Test NZL 1st     BChristchurch Qj
 OL,4,Q#######################################
-OL,5,CNEW ZEALAND 45-0
+OL,5,CNEW ZEALAND 330-8
 OL,6,CINDIA yet to bat
-OL,7,BLatham   Fnot out                 G 31*
-OL,8,BConway   Fnot out                 G 13*
-OL,18,CExs 1  TOTAL (0 wkts, 17.3 ov)   G   45
-OL,19,FBumrah    G6-0-15-0FKamboj    G6-2-19-0
-OL,20,FDeep      G5-1-10-0FBrar     G0.3-0-0-0
-OL,22,ENew Zealand are 45 for 0
+OL,7,BLatham   Fc Pant b Deep           G  59
+OL,8,BConway   Flbw b Brar              G  31
+OL,9,BNicholls Fc Deep b Kamboj         G  16
+OL,10,BRavindra Fc Pant b Deep           G   0
+OL,11,BMitchell Fc Jurel b Washington    G  31
+OL,12,BBlundell Fnot out                 G 80*
+OL,13,BPhillips Fc Pant b Kamboj         G  36
+OL,14,BSmith    Fc & b Deep              G  26
+OL,15,BJamieson Fc Jaiswal b Deep        G  19
+OL,16,BHenry    Fnot out                 G  5*
+OL,18,CExs 27  TOTAL (8 wkts, 108.5 ov) G  330
+OL,19,FBumrah   G24-6-44-0FKamboj   G22-5-79-2
+OL,20,FDeep   G27.5-8-84-4FBrar     G26-4-72-1
+OL,21,FSundar    G9-1-36-1
+OL,22,ENew Zealand are 330 for 8
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17302
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1795735429
+OL,0,        ECIMSBORACLE     F173A1795824241
 OL,1,Q~+${$h7-ju?jw"!################G2/5
-OL,2,Q+.!/*%/"-'*%/*- / CADKR-MIEMI        Qj
-OL,3,Q5GMIEmi                BAbu Dhabi    Qj
+OL,2,Q+.!/*%/"-'*%/*- / CAUSTRALIA-ENGLAND Qj
+OL,3,Q5G3rd T20I AUS         BBrisbane     Qj
 OL,4,Q#######################################
-OL,5,CABU DHABI KNIGHT RIDERS 171-7
-OL,6,CMI EMIRATES 207-4
-OL,7,BPerera   Fc Fletcher b Narine     G  33
-OL,8,BWaseem   Fc Fletcher b Tarakhail  G  41
-OL,9,BPooran   Fnot out                 G 42*
-OL,10,BSingh    Fc Holder b Tarakhail    G  10
-OL,11,BRutherforFc Gulbadin b Holder     G  51
-OL,12,BPollard  Fnot out                 G 12*
-OL,18,CExs 18  TOTAL (4 wkts, 20.0 ov)  G  207
-OL,19,FHolder    G4-0-62-1FKhan      G2-0-18-0
-OL,20,FNarine    G4-1-11-1FAli       G1-0-15-0
-OL,21,FTariq     G2-0-20-0FRussell   G3-0-31-0
-OL,22,EMI Emirates win by 36 runs
+OL,5,CAUSTRALIA 108
+OL,6,CENGLAND 93-3
+OL,7,BMarsh    Fc Overton b Dawson      G  11
+OL,8,BFraser-McFc Banton b Overton      G  22
+OL,9,BHarper   Fc Overton b Dawson      G  26
+OL,10,BChaudharyFc Banton b Overton      G  19
+OL,11,BDavid    Fc Crocombe b Overton    G   6
+OL,12,BDavies   Fc Curran b Overton      G   3
+OL,13,BOwen     Frun out (Salt)          G  17
+OL,14,BDwarshuisFc Cox b Overton         G   0
+OL,15,BZampa    Fc Cox b Dawson          G   3
+OL,16,BMeredith Fnot out                 G  0*
+OL,17,BStanlake Fb Curran                G   0
+OL,18,CExs 1  TOTAL (all out, 16.5 ov)  G  108
+OL,19,FColes     G2-0-23-0FDawson    G3-1-16-3
+OL,20,FCrocombe  G2-0-22-0FCurran  G1.5-0-17-1
+OL,21,FOverton   G4-1-12-5FRashid    G4-0-17-0
+OL,22,EEngland win by 7 wkts (DLS Method)
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17303
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1795735429
+OL,0,        ECIMSBORACLE     F173A1795824241
 OL,1,Q~+${$h7-ju?jw"!################G3/5
-OL,2,Q+.!/*%/"-'*%/*- / CADKR-MIEMI        Qj
-OL,3,Q5GADKR                 BAbu Dhabi    Qj
+OL,2,Q+.!/*%/"-'*%/*- / CAUSTRALIA-ENGLAND Qj
+OL,3,Q5G3rd T20I ENG         BBrisbane     Qj
 OL,4,Q#######################################
-OL,5,CABU DHABI KNIGHT RIDERS 171-7
-OL,6,CMI EMIRATES 207-4
-OL,7,BFletcher Fb Fazalhaq              G  16
-OL,8,BAllen    Fc Mayers b Zahoor       G  26
-OL,9,BNaib     Fc Rashid b Fazalhaq     G   5
-OL,10,BSharafu  Fb Rashid                G  36
-OL,11,BAli      Fc Rutherford b Zahoor   G  36
-OL,12,BNarine   Fretired out             G   4
-OL,13,BRussell  Fb Jordan                G   6
-OL,14,BTarakhailFnot out                 G 11*
-OL,15,BHolder   Fnot out                 G 14*
-OL,18,CExs 17  TOTAL (7 wkts, 20.0 ov)  G  171
-OL,19,FFarooqi   G4-0-43-2FGhazanfar G4-0-34-0
-OL,20,FKhan      G4-1-13-1FKhan      G4-0-38-2
-OL,21,FJordan    G4-0-42-1
-OL,22,EMI Emirates win by 36 runs
+OL,5,CAUSTRALIA 108
+OL,6,CENGLAND 93-3
+OL,7,BSalt     Fc Owen b Meredith       G   5
+OL,8,BDonald   Fc Chaudhary b Meredith  G  32
+OL,9,BBrook    Fc Marsh b Meredith      G   9
+OL,10,BBanton   Fnot out                 G 10*
+OL,11,BCox      Fnot out                 G 33*
+OL,18,CExs 4  TOTAL (3 wkts, 8.5 ov)    G   93
+OL,19,FMeredith  G4-0-30-3FStanlake  G4-0-46-0
+OL,20,FDwarshuiG0.5-0-15-0
+OL,22,EEngland win by 7 wkts (DLS Method)
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17304
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1795735429
+OL,0,        ECIMSBORACLE     F173A1795824241
 OL,1,Q~+${$h7-ju?jw"!################G4/5
-OL,2,Q+.!/*%/"-'*%/*- / CIND-ENG           Qj
-OL,3,Q5G1st T20I IND         BVadodara     Qj
+OL,2,Q+.!/*%/"-'*%/*- / CSW-DUC            Qj
+OL,3,Q5GDuC                  BSharjah      Qj
 OL,4,Q#######################################
-OL,5,CINDIA UNDER-19S WOMEN 197-5
-OL,6,CENGLAND UNDER-19S WOMEN 161
-OL,7,BAwasare  Fc Thomas b Thaker       G   2
-OL,8,BYadav    Flbw b Gillgrass         G  29
-OL,9,BJadhav   Frun out (Brett)         G  20
-OL,10,BAhire    Fnot out                 G 63*
-OL,11,BMahto    Fc Brett b Gillgrass     G  10
-OL,12,BParmar   Frun out (Gillgrass)     G  52
-OL,13,BKashvi   Fnot out                 G  7*
-OL,18,CExs 14  TOTAL (5 wkts, 20.0 ov)  G  197
-OL,19,FThaker    G4-0-39-1FBrett     G3-0-22-0
-OL,20,FGarton    G4-0-44-0FJeer      G3-0-39-0
-OL,21,FGillgrass G4-0-22-2FBishop    G2-0-27-0
-OL,22,EIndia Under-19s Women win by 36 runs
+OL,5,CSHARJAH WARRIORZ 130-3
+OL,6,CDUBAI CAPITALS 126
+OL,7,BPlessis  Fc Naseer b Raza         G  15
+OL,8,BGurbaz   Fc Nabi b Siddique       G  17
+OL,9,BHolden   Fc Siddique b Walter     G   1
+OL,10,BStoinis  Fc Walter b Sharafuddin  G  23
+OL,11,BBillings Fc Seifert b Siddique    G  12
+OL,12,BPowell   Fc Gleeson b Siddique    G   2
+OL,13,BKhan     Fc Naseer b Milne        G  18
+OL,14,BJanat    Fc Milne b Gleeson       G  30
+OL,15,BAhmad    Fc Naseer b Milne        G   2
+OL,16,BArfan    Fnot out                 G  1*
+OL,17,BChameera Fb Gleeson               G   0
+OL,18,CExs 5  TOTAL (all out, 19.4 ov)  G  126
+OL,19,FMilne     G4-0-19-2FGleeson G3.4-1-23-2
+OL,20,FWalter     G2-0-7-1FSiddique  G4-0-25-3
+OL,21,FRaza      G3-0-22-1FNaseer    G2-0-19-0
+OL,22,ESharjah Warriorz win by 7 wkts
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17305
 SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1795735429
+OL,0,        ECIMSBORACLE     F173A1795824241
 OL,1,Q~+${$h7-ju?jw"!################G5/5
-OL,2,Q+.!/*%/"-'*%/*- / CIND-ENG           Qj
-OL,3,Q5G1st T20I ENG         BVadodara     Qj
+OL,2,Q+.!/*%/"-'*%/*- / CSW-DUC            Qj
+OL,3,Q5GSW                   BSharjah      Qj
 OL,4,Q#######################################
-OL,5,CINDIA UNDER-19S WOMEN 197-5
-OL,6,CENGLAND UNDER-19S WOMEN 161
-OL,7,BGillgrassFc Ahire b Tagde         G   4
-OL,8,BTeekasingFc Mahto b Singh         G   5
-OL,9,BPatil    Frun out (Palak)         G  45
-OL,10,BOliver   Frun out (Jadhav)        G   1
-OL,11,BDavies   Fst Ahire b Maniar       G   6
-OL,12,BThomas   Fst Ahire b Kashvi       G  26
-OL,13,BJeer     Fnot out                 G 43*
-OL,14,BBishop   Fc Awasare b Kashvi      G   0
-OL,15,BThaker   Fc Jadhav b Mahto        G  14
-OL,16,BBrett    Fst Ahire b Kashvi       G   3
-OL,17,BGarton   Fc Palak b Maniar        G   8
-OL,18,CExs 6  TOTAL (all out, 19.0 ov)  G  161
-OL,19,FTagde     G3-0-21-1FSingh     G3-0-31-1
-OL,20,FManiar    G4-0-29-2FKashvi    G3-0-24-3
-OL,21,FPalak     G2-0-20-0FMahto     G2-0-16-1
-OL,22,EIndia Under-19s Women win by 36 runs
+OL,5,CSHARJAH WARRIORZ 130-3
+OL,6,CDUBAI CAPITALS 126
+OL,7,BSeifert  Fc Billings b Arfan      G  41
+OL,8,BWalter   Fb Noor                  G  42
+OL,9,BRew      Fc Gurbaz b Noor         G  10
+OL,10,BMcMullen Fnot out                 G 26*
+OL,11,BRaza     Fnot out                 G  4*
+OL,18,CExs 7  TOTAL (3 wkts, 13.0 ov)   G  130
+OL,19,FMills     G4-0-36-0FChameera  G1-0-18-0
+OL,20,FStoinis   G1-0-20-0FAhmad     G4-0-33-2
+OL,21,FArfan      G1-0-4-1FJanat     G2-0-19-0
+OL,22,ESharjah Warriorz win by 7 wkts
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380

@@ -2,8 +2,52 @@ PN,18501
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F185A1795735445
-OL,1,Q{$j5~c1{$z5###################G1/4
+OL,0,        ECIMSBORACLE     F185A1795824045
+OL,1,Q{$j5~c1{$z5###################G1/5
+OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
+OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
+OL,4,Q#######################################
+OL,5,CScotland make 11 changes for Argentina
+OL,6,Cgame
+OL,8,FScotland head coach Gregor Townsend
+OL,9,Fhas made 11 changes to his starting XV
+OL,10,Ffor Sunday's Nations Championship
+OL,11,Fcloser against Argentina at Twickenham
+OL,12,F(13:10 GMT).
+OL,22,CSource: BBC Sport
+OL,23,C
+OL,24,A Rugby   BIn Brief  CFootball  FCricket
+FL,184,145,140,170,8FF,8FF
+PN,18502
+SC,0002
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F185A1795824045
+OL,1,Q{$j5~c1{$z5###################G2/5
+OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
+OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
+OL,4,Q#######################################
+OL,5,CTwickenham set to be half empty for
+OL,6,CNations Championship finals opening...
+OL,8,FThe start of the Nations Championship
+OL,9,Ffinals weekend will play out in front
+OL,10,Fof thousands of empty seats on Friday
+OL,11,Fwith Twickenham's Allianz Stadium set
+OL,12,Fto be filled to about half its 82,000-
+OL,13,Fseater capacity.
+OL,15,FThe uppermost tier of the stadium is
+OL,16,Fentirely closed, while just over half
+OL,17,Fof the middle tier is open.
+OL,22,CSource: BBC Sport
+OL,23,C
+OL,24,A Rugby   BIn Brief  CFootball  FCricket
+FL,184,145,140,170,8FF,8FF
+PN,18503
+SC,0003
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F185A1795824045
+OL,1,Q{$j5~c1{$z5###################G3/5
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -23,12 +67,12 @@ OL,22,CSource: BBC Sport
 OL,23,C
 OL,24,A Rugby   BIn Brief  CFootball  FCricket
 FL,184,145,140,170,8FF,8FF
-PN,18502
-SC,0002
+PN,18504
+SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F185A1795735445
-OL,1,Q{$j5~c1{$z5###################G2/4
+OL,0,        ECIMSBORACLE     F185A1795824045
+OL,1,Q{$j5~c1{$z5###################G4/5
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -47,12 +91,12 @@ OL,22,CSource: BBC Sport
 OL,23,C
 OL,24,A Rugby   BIn Brief  CFootball  FCricket
 FL,184,145,140,170,8FF,8FF
-PN,18503
-SC,0003
+PN,18505
+SC,0005
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F185A1795735445
-OL,1,Q{$j5~c1{$z5###################G3/4
+OL,0,        ECIMSBORACLE     F185A1795824045
+OL,1,Q{$j5~c1{$z5###################G5/5
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -65,27 +109,6 @@ OL,12,FBishop was promoted to lead the Chiefs
 OL,13,Fover the summer after Steve Salvin
 OL,14,Fleft to become forwards coach with
 OL,15,FWales.
-OL,22,CSource: BBC Sport
-OL,23,C
-OL,24,A Rugby   BIn Brief  CFootball  FCricket
-FL,184,145,140,170,8FF,8FF
-PN,18504
-SC,0004
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F185A1795735445
-OL,1,Q{$j5~c1{$z5###################G4/4
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CCiting hearing was 'extra stress' for
-OL,6,CPrendergast
-OL,8,FIreland's Sam Prendergast has said
-OL,9,Fhead coach Andy Farrell was
-OL,10,F"unbelievably supportive" while the
-OL,11,Ffly-half waited to find out whether he
-OL,12,Fwould be available to face South
-OL,13,FAfrica last weekend.
 OL,22,CSource: BBC Sport
 OL,23,C
 OL,24,A Rugby   BIn Brief  CFootball  FCricket

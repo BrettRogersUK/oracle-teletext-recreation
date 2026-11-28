@@ -1,18 +1,18 @@
 PN,16201
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F162A1795735487
+OL,0,        ECIMSBORACLE     F162A1795824083
 OL,1,Q1~k4~k4k7jw=hw}j5j5##############G1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  CCHAMPIONSHIP  Qj
-OL,3,Q5G  TO NOVEMBER 26                   Qj
+OL,3,Q5G  TO NOVEMBER 28                   Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
-OL,7,G 1FMiddlesbroughB17 10  5  2 34 20G 35
+OL,7,G 1FMiddlesbroughB18 10  5  3 34 22G 35
 OL,8,G 2FStoke City   B17 11  2  4 27 19G 35
 OL,9,G 3FWolves       B17 10  4  3 31 19G 34
 OL,10,G 4FBirmingham   B17  9  5  3 30 15G 32
 OL,11,G 5FWest Brom    B17  9  5  3 28 18G 32
-OL,12,G 6FSouthampton  B17  9  5  3 32 16G 28
+OL,12,G 6FSouthampton  B18 10  5  3 34 16G 31
 OL,13,G 7FQPR          B17  7  7  3 26 19G 28
 OL,14,G 8FSwansea City B17  8  3  6 25 22G 27
 OL,15,G 9FSheff Utd    B17  7  5  5 26 20G 26
@@ -27,10 +27,10 @@ FL,213,219,250,269,8ff,100
 PN,16202
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F162A1795735487
+OL,0,        ECIMSBORACLE     F162A1795824083
 OL,1,Q1~k4~k4k7jw=hw}j5j5##############G2/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  CCHAMPIONSHIP  Qj
-OL,3,Q5G  TO NOVEMBER 26                   Qj
+OL,3,Q5G  TO NOVEMBER 28                   Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
 OL,7,G13FWest Ham     B17  6  6  5 38 25G 24

@@ -2,27 +2,28 @@ PN,18701
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1795735460
+OL,0,        ECIMSBORACLE     F187A1795824059
 OL,1,Q{$j5~c1{$z5##################G1/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
 OL,5,CSATURDAY 28 NOVEMBER          BResults
-OL,6,EWRU Premiership
-OL,7,FNarberth       C  0-0  FMerthyr RFC
-OL,8,EWRU Division One - East Central
-OL,9,FCaerphilly     C  0-0  FPenarth
-OL,10,FLlanishen      C  0-0  FCymry Caerdydd
-OL,11,FSt Albans      C  0-0  FWattstown
-OL,12,EWRU Division One - West
-OL,13,FCarmarthen AthlC  0-0  FHendy
-OL,14,FSwansea UplandsC  0-0  FFelinfoel
-OL,15,EWRU Division One - West Central
-OL,16,FSkewen         C  0-0  FAberavon Green
-OL,17,FYstalyfera     C  0-0  FNantyffyllon
-OL,19,CTHURSDAY 26 NOVEMBER          BResults
-OL,20,ESuper Rygbi Cymru Trophy
-OL,21,FPontypool      G 13-35 FCardiff RFC
+OL,6,EWRU Championship - East
+OL,7,FLlanharan      C  0-0  FMountain Ash
+OL,8,FSt Peters      C  0-0  FTreorchy
+OL,9,EWRU Premiership
+OL,10,FNarberth       C  0-0  FMerthyr RFC
+OL,11,EWRU Division One - East
+OL,12,FBedlinog       C  0-0  FYnysddu
+OL,13,EWRU Division One - East Central
+OL,14,FCaerphilly     C  0-0  FPenarth
+OL,15,FLlanishen      C  0-0  FCymry Caerdydd
+OL,16,FSt Albans      C  0-0  FWattstown
+OL,17,EWRU Division One - West
+OL,18,FCarmarthen AthlC  0-0  FHendy
+OL,19,FSwansea UplandsC  0-0  FFelinfoel
+OL,20,EWRU Division One - West Central
+OL,21,FSkewen         C  0-0  FAberavon Green
 OL,22,CSource: BBC Sport
 OL,23,C
 OL,24,A Rugby   BIn Brief  CFootball  FCricket
@@ -31,27 +32,25 @@ PN,18702
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1795735460
+OL,0,        ECIMSBORACLE     F187A1795824059
 OL,1,Q{$j5~c1{$z5##################G2/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
-OL,5,CSUNDAY 22 NOVEMBER            BResults
-OL,6,EPremiership Women's Rugby
-OL,7,FSaracens Women G 100-14FLeicester Tiger
-OL,8,FHarlequins WomeG 21-48 FBristol Bears W
-OL,9,EEnglish Champ Rugby
-OL,10,FNottingham     G 33-38 FCornish Pirates
-OL,12,CSATURDAY 21 NOVEMBER          BResults
-OL,13,ENations Championship
-OL,14,FEngland        G 37-12 FNew Zealand
-OL,15,FScotland       G  67-5 FJapan
-OL,16,FIreland        G 20-17 FSouth Africa
-OL,17,FItaly          G 16-21 FFiji
-OL,18,FFrance         G 45-17 FArgentina
-OL,19,FWales          G 26-29 FAustralia
-OL,20,EWorld Rugby Nations Cup
-OL,21,FHong Kong      G 19-55 FTonga
+OL,5,CSATURDAY 28 NOVEMBER          BResults
+OL,6,FYstalyfera     C  0-0  FNantyffyllon
+OL,8,CFRIDAY 27 NOVEMBER            BResults
+OL,9,ENations Championship - 11/12 Place Play
+OL,10,FFiji           G 21-23 FItaly
+OL,11,ENations Championship - 5/6 Place Play-o
+OL,12,FIreland        G 38-14 FAustralia
+OL,13,EWRU Championship - West
+OL,14,FAmmanford      G  24-8 FAberystwyth
+OL,15,ESuper Rygbi Cymru Trophy
+OL,16,FSwansea        G 24-26 FCarmarthen
+OL,18,CTHURSDAY 26 NOVEMBER          BResults
+OL,19,ESuper Rygbi Cymru Trophy
+OL,20,FPontypool      G 13-35 FCardiff RFC
 OL,22,CSource: BBC Sport
 OL,23,C
 OL,24,A Rugby   BIn Brief  CFootball  FCricket
@@ -60,215 +59,8 @@ PN,18703
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1795735460
+OL,0,        ECIMSBORACLE     F187A1795824059
 OL,1,Q{$j5~c1{$z5##################G3/10
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CSATURDAY 21 NOVEMBER          BResults
-OL,6,FGeorgia        G 38-10 FUnited States
-OL,7,FPortugal       C  0-0  FUruguay
-OL,8,FSpain          G 22-90 FSamoa
-OL,9,FZimbabwe       G 29-34 FChile
-OL,10,EPremiership Women's Rugby
-OL,11,FSale Sharks WomG 31-17 FGloucester-Hart
-OL,12,EWRU Championship - East
-OL,13,FGlamorgan WandeG 45-14 FPenallta
-OL,14,FMountain Ash   G  24-5 FRumney
-OL,15,FSt. Joseph's   G 13-19 FLlanharan
-OL,16,FTalywain       G 21-28 FSt Peters
-OL,17,FTreorchy       G 38-20 FBridgend Athlet
-OL,18,EWRU Championship - West
-OL,19,FAberystwyth    G 17-17 FKenfig Hill
-OL,20,FBurry Port     G 19-13 FGowerton
-OL,21,FDunvant        G 20-12 FTondu
-OL,22,CSource: BBC Sport
-OL,23,C
-OL,24,A Rugby   BIn Brief  CFootball  FCricket
-FL,184,145,140,170,8FF,8FF
-PN,18704
-SC,0004
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F187A1795735460
-OL,1,Q{$j5~c1{$z5##################G4/10
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CSATURDAY 21 NOVEMBER          BResults
-OL,6,FGlynneath      G 19-24 FAbercrave
-OL,7,FNewcastle EmlynG 19-34 FAmmanford
-OL,8,FTrebanos       C  0-0  FTata Steel
-OL,9,EWRU Premiership
-OL,10,FBargoed RFC    G 33-12 FLlangennech
-OL,11,FBonymaen       G 14-49 FBeddau
-OL,12,FLlanelli WanderG  5-46 FCross Keys
-OL,13,FMerthyr RFC    G 34-28 FNeath
-OL,14,FNewbridge      G 19-25 FNarberth
-OL,15,FYstrad Rhondda G 27-31 FBedwas
-OL,16,EEnglish Champ Rugby
-OL,17,FAmpthill       G 31-59 FBedford Blues
-OL,18,FCaldy          G 25-31 FEaling Trailfin
-OL,19,FBlackheath     G 14-34 FRotherham
-OL,20,FCoventry       G 57-42 FWorcester
-OL,21,FHartpury RFC   G 48-21 FRichmond
-OL,22,CSource: BBC Sport
-OL,23,C
-OL,24,A Rugby   BIn Brief  CFootball  FCricket
-FL,184,145,140,170,8FF,8FF
-PN,18705
-SC,0005
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F187A1795735460
-OL,1,Q{$j5~c1{$z5##################G5/10
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CSATURDAY 21 NOVEMBER          BResults
-OL,6,FDoncaster      G 36-12 FChinnor
-OL,7,EEnglish National League 1
-OL,8,FCamborne       G 39-26 FBirmingham Mose
-OL,9,FCambridge      G 46-36 FDings Crusaders
-OL,10,FLeeds Tykes    G 38-47 FTonbridge Juddi
-OL,11,FLondon ScottishG 41-38 FBishop's Stortf
-OL,12,FPlymouth AlbionG  38-5 FBury St Edmunds
-OL,13,FSheffield RUFC G 24-40 FRams
-OL,14,FRosslyn Park   G 38-46 FSale FC
-OL,15,EEnglish National League 2 - East
-OL,16,FGuernsey       G 20-10 FBarnes
-OL,17,FLeicester LionsG 17-56 FDorking
-OL,18,FLondon Welsh   G 34-31 FWestcombe Park
-OL,19,FColchester     G 38-43 FOundle
-OL,20,FHenley Hawks   G 27-27 FHavant
-OL,21,FOld Albanian   G 33-54 FEsher
-OL,22,CSource: BBC Sport
-OL,23,C
-OL,24,A Rugby   BIn Brief  CFootball  FCricket
-FL,184,145,140,170,8FF,8FF
-PN,18706
-SC,0006
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F187A1795735460
-OL,1,Q{$j5~c1{$z5##################G6/10
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CSATURDAY 21 NOVEMBER          BResults
-OL,6,FJersey RFC     G 12-20 FCanterbury
-OL,7,EEnglish National League 2 - North
-OL,8,FSheffield TigerG 19-14 FHull Ionians
-OL,9,FTynedale       G 26-22 FBillingham
-OL,10,FHuddersfield   G 36-26 FOtley
-OL,11,FHeath          G 28-43 FChester
-OL,12,FSedgley Park   G 52-31 FHarrogate RUFC
-OL,13,FDarlington MowdG 52-26 FPreston Grassho
-OL,14,FFylde          G 33-53 FWharfedale
-OL,15,EEnglish National League 2 - West
-OL,16,FOld RedcliffianG  52-0 FLymm
-OL,17,FLuctonians     G 33-26 FTaunton Titans
-OL,18,FBournville RFC G 35-36 FBarnstaple RFC
-OL,19,FCinderford     G 24-31 FHinckley
-OL,20,FClifton        G 26-24 FRedruth
-OL,21,FHornets        G 57-32 FDevonport Servi
-OL,22,CSource: BBC Sport
-OL,23,C
-OL,24,A Rugby   BIn Brief  CFootball  FCricket
-FL,184,145,140,170,8FF,8FF
-PN,18707
-SC,0007
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F187A1795735460
-OL,1,Q{$j5~c1{$z5##################G7/10
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CSATURDAY 21 NOVEMBER          BResults
-OL,6,EEnglish Prem Rugby Cup
-OL,7,FSaracens       G 43-26 FHarlequins
-OL,8,FExeter         G 59-12 FGloucester
-OL,9,FNewcastle      G 49-10 FNorthampton
-OL,10,ESuper Rygbi Cymru Trophy
-OL,11,FBridgend       G 38-39 FRGC
-OL,12,FEbbw Vale      G 12-31 FCarmarthen
-OL,13,FNewport        G 42-14 FSwansea
-OL,14,FPontypool      G 19-35 FAberavon
-OL,15,EWRU Division One - East
-OL,16,FAbertillery    C  0-0  FNewport HSOB
-OL,17,FBlackwood      G 18-26 FBedlinog
-OL,18,FRhymney        C  0-0  FNelson
-OL,19,FYnysddu        G  21-6 FMonmouth
-OL,20,EWRU Division One - East Central
-OL,21,FAbercynon      C  0-0  FLlanishen
-OL,22,CSource: BBC Sport
-OL,23,C
-OL,24,A Rugby   BIn Brief  CFootball  FCricket
-FL,184,145,140,170,8FF,8FF
-PN,18708
-SC,0008
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F187A1795735460
-OL,1,Q{$j5~c1{$z5##################G8/10
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CSATURDAY 21 NOVEMBER          BResults
-OL,6,FCymry Caerdydd G  43-5 FSt Albans
-OL,7,FPenarth        G 17-22 FDowlais
-OL,8,EWRU Division One - North
-OL,9,FBethesda       G 13-64 FNant Conwy
-OL,10,FCaernarfon     G 33-21 FRuthin
-OL,11,FMold           G 22-41 FBala
-OL,12,FNewtown        G  24-5 FLlandudno
-OL,13,FPwllheli       C  0-0  FCOBRA
-OL,14,FWrexham        G 38-19 FLlangefni
-OL,15,EWRU Division One - West
-OL,16,FAberaeron      C  0-0  FSt. Clears
-OL,17,FCrymych        G 24-21 FSwansea Uplands
-OL,18,FGorseinon      G 39-22 FCarmarthen Athl
-OL,19,FHendy          G 27-12 FLampeter Town
-OL,20,EWRU Division One - West Central
-OL,21,FAberavon Green G 27-41 FNeath Athletic
-OL,22,CSource: BBC Sport
-OL,23,C
-OL,24,A Rugby   BIn Brief  CFootball  FCricket
-FL,184,145,140,170,8FF,8FF
-PN,18709
-SC,0009
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F187A1795735460
-OL,1,Q{$j5~c1{$z5##################G9/10
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CSATURDAY 21 NOVEMBER          BResults
-OL,6,FBuilth Wells   G 43-17 FYstalyfera
-OL,7,FNantyffyllon   G 24-12 FSkewen
-OL,8,FWaunarlwydd    C  0-0  FAberavon Quins
-OL,9,FYstradgynlais  C  0-0  FHeol y Cyw
-OL,11,CFRIDAY 27 NOVEMBER            BFixtures
-OL,12,ENations Championship - 11/12 Place Play
-OL,13,B16.40FFiji          G v FItaly
-OL,14,ENations Championship - 5/6 Place Play-o
-OL,15,B20.10FIreland       G v FAustralia
-OL,16,EWRU Championship - West
-OL,17,B19.45FAmmanford     G v FAberystwyth
-OL,18,ESuper Rygbi Cymru Trophy
-OL,19,B19.30FSwansea       G v FCarmarthen
-OL,22,CSource: BBC Sport
-OL,23,C
-OL,24,A Rugby   BIn Brief  CFootball  FCricket
-FL,184,145,140,170,8FF,8FF
-PN,18710
-SC,0010
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F187A1795735460
-OL,1,Q{$j5~c1{$z5#################G10/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -294,3 +86,195 @@ OL,23,C
 OL,24,A Rugby   BIn Brief  CFootball  FCricket
 FL,184,145,140,170,8FF,8FF
 OL,26,@rD@Qsp}D@Qt`
+PN,18704
+SC,0004
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F187A1795824059
+OL,1,Q{$j5~c1{$z5##################G4/10
+OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
+OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
+OL,4,Q#######################################
+OL,5,CSATURDAY 28 NOVEMBER          BFixtures
+OL,6,B15.35FBayonne       G v FCastres
+OL,7,B15.35FLa Rochelle   G v FPerpignan
+OL,8,B15.35FRacing 92     G v FPau
+OL,9,B15.35FStade FrancaisG v FRC Vannes
+OL,10,B20.00FLyon          G v FToulouse
+OL,11,EWRU Championship - East
+OL,12,B14.30FAberdare      G v FGlamorgan Wand
+OL,13,B14.30FBridgend AthleG v FBlaina
+OL,14,B14.30FCardiff Met   G v FSt. Joseph's
+OL,15,B14.30FRumney        G v FTalywain
+OL,16,EWRU Championship - West
+OL,17,B14.30FAbercrave     G v FTrebanos
+OL,18,B14.30FBrecon        G v FDunvant
+OL,19,B14.30FGowerton      G v FGlynneath
+OL,20,B14.30FKenfig Hill   G v FBurry Port
+OL,21,B14.30FTondu         G v FNewcastle Emly
+OL,22,CSource: BBC Sport
+OL,23,C
+OL,24,A Rugby   BIn Brief  CFootball  FCricket
+FL,184,145,140,170,8FF,8FF
+PN,18705
+SC,0005
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F187A1795824059
+OL,1,Q{$j5~c1{$z5##################G5/10
+OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
+OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
+OL,4,Q#######################################
+OL,5,CSATURDAY 28 NOVEMBER          BFixtures
+OL,6,EWRU Premiership
+OL,7,B14.30FBeddau        G v FLlanelli Wande
+OL,8,B14.30FCross Keys    G v FNewbridge
+OL,9,B14.30FLlangennech   G v FYstrad Rhondda
+OL,10,B15.30FPontypridd RFCG v FBonymaen
+OL,11,EArnold Clark Men's National League 3
+OL,12,B14.00FAberdeen GrammG v FOrkney
+OL,13,B14.00FBerwick       G v FAllan Glen's R
+OL,14,B14.00FHillhead JordaG v FCartha Queens
+OL,15,B14.00FStrathmore    G v FLasswade
+OL,16,B14.00FWest of ScotlaG v FDumfries Saint
+OL,17,EArnold Clark Menas National League 1
+OL,18,B14.00FGlasgow AcademG v FStirling Count
+OL,19,B14.00FMarr          G v FMusselburgh
+OL,20,B15.00FBoroughmuir   G v FBiggar
+OL,21,B15.00FGlasgow High KG v FGala
+OL,22,CSource: BBC Sport
+OL,23,C
+OL,24,A Rugby   BIn Brief  CFootball  FCricket
+FL,184,145,140,170,8FF,8FF
+OL,26,@yD@Qsp
+PN,18706
+SC,0006
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F187A1795824059
+OL,1,Q{$j5~c1{$z5##################G6/10
+OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
+OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
+OL,4,Q#######################################
+OL,5,CSATURDAY 28 NOVEMBER          BFixtures
+OL,6,B15.00FJed-Forest    G v FSelkirk
+OL,7,EArnold Clark Menas National League 2
+OL,8,B14.00FDundee Rugby CG v FStewart's Melv
+OL,9,B14.00FGordonians    G v FKirkcaldy
+OL,10,B14.00FNewton StewartG v FPreston Lodge
+OL,11,B15.00FHighland      G v FFalkirk
+OL,12,B15.00FPeebles       G v FHowe of Fife
+OL,13,EEnglish National League 2 - North
+OL,14,B14.00FHull Ionians  G v FOtley
+OL,15,ESuper Rygbi Cymru Trophy
+OL,16,B14.30FLlandovery    G v FRGC
+OL,17,B15.00FBridgend      G v FEbbw Vale
+OL,18,B15.15FAberavon      G v FNewport
+OL,19,EWRU Division One - East
+OL,20,B14.30FBrynmawr      G v FBlackwood
+OL,21,B14.30FNelson        G v FAbercarn
+OL,22,CSource: BBC Sport
+OL,23,C
+OL,24,A Rugby   BIn Brief  CFootball  FCricket
+FL,184,145,140,170,8FF,8FF
+OL,26,@oD@Qsp
+PN,18707
+SC,0007
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F187A1795824059
+OL,1,Q{$j5~c1{$z5##################G7/10
+OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
+OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
+OL,4,Q#######################################
+OL,5,CSATURDAY 28 NOVEMBER          BFixtures
+OL,6,B14.30FNewport HSOB  G v FRhymney
+OL,7,EWRU Division One - East Central
+OL,8,B14.30FAbercwmboi    G v FAbercynon
+OL,9,B14.30FCaerphilly    G v FWattstown
+OL,10,EWRU Division One - North
+OL,11,B14.30FBala          G v FCaernarfon
+OL,12,B14.30FCOBRA         G v FNant Conwy
+OL,13,B14.30FLlandudno     G v FMold
+OL,14,B14.30FLlangefni     G v FNewtown
+OL,15,B14.30FPwllheli      G v FWrexham
+OL,16,B14.30FRuthin        G v FBethesda
+OL,17,EWRU Division One - West
+OL,18,B14.30FLampeter Town G v FCrymych
+OL,19,B14.30FSt. Clears    G v FGorseinon
+OL,20,B14.30FTenby United  G v FAberaeron
+OL,22,CSource: BBC Sport
+OL,23,C
+OL,24,A Rugby   BIn Brief  CFootball  FCricket
+FL,184,145,140,170,8FF,8FF
+PN,18708
+SC,0008
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F187A1795824059
+OL,1,Q{$j5~c1{$z5##################G8/10
+OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
+OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
+OL,4,Q#######################################
+OL,5,CSATURDAY 28 NOVEMBER          BFixtures
+OL,6,EWRU Division One - West Central
+OL,7,B14.30FAberavon QuinsG v FBuilth Wells
+OL,8,B14.30FHeol y Cyw    G v FWaunarlwydd
+OL,10,CSUNDAY 29 NOVEMBER            BFixtures
+OL,11,ENations Championship - 7/8 Place Play-o
+OL,12,B13.10FScotland      G v FArgentina
+OL,13,ENations Championship - Final
+OL,14,B16.40FSouth Africa  G v FFrance
+OL,15,EPremiership Women's Rugby
+OL,16,B13.00FLeicester TigeG v FSale Sharks Wo
+OL,17,ETop 14
+OL,18,B20.05FASM Clermont AG v FToulon
+OL,22,CSource: BBC Sport
+OL,23,C
+OL,24,A Rugby   BIn Brief  CFootball  FCricket
+FL,184,145,140,170,8FF,8FF
+PN,18709
+SC,0009
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F187A1795824059
+OL,1,Q{$j5~c1{$z5##################G9/10
+OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
+OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
+OL,4,Q#######################################
+OL,5,CTHURSDAY 3 DECEMBER           BFixtures
+OL,6,ESuper Rygbi Cymru Trophy
+OL,7,B19.15FCarmarthen    G v FBridgend
+OL,9,CFRIDAY 4 DECEMBER             BFixtures
+OL,10,EUnited Rugby Championship
+OL,11,B19.45FEdinburgh     G v FDragons
+OL,12,B19.45FOspreys       G v FLeinster
+OL,13,EArnold Clark Menas Premiership
+OL,14,B19.30FKelso         G v FHawick
+OL,15,EPremiership Women's Rugby
+OL,16,B19.30FTrailfinders WG v FBristol Bears
+OL,17,EEnglish Champ Rugby
+OL,18,B19.45FNottingham    G v FCaldy
+OL,19,EEnglish Gallagher Prem
+OL,20,B19.45FBath          G v FBristol
+OL,22,CSource: BBC Sport
+OL,23,C
+OL,24,A Rugby   BIn Brief  CFootball  FCricket
+FL,184,145,140,170,8FF,8FF
+OL,26,@uD@Qsp
+PN,18710
+SC,0010
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F187A1795824059
+OL,1,Q{$j5~c1{$z5#################G10/10
+OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
+OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
+OL,4,Q#######################################
+OL,5,CFRIDAY 4 DECEMBER             BFixtures
+OL,6,EEnglish National League 1
+OL,7,B19.45FRams          G v FLondon Scottis
+OL,22,CSource: BBC Sport
+OL,23,C
+OL,24,A Rugby   BIn Brief  CFootball  FCricket
+FL,184,145,140,170,8FF,8FF

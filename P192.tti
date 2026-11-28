@@ -1,18 +1,22 @@
 PN,19200
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F192A1795035147
-OL,1,Qk4~{4{$k7hw1"#######################k
-OL,2,Q/.!/*%/*%*%(.!  CGRAND SLAM OF DARTS Qj
-OL,3,Q5CSCHEDULE                           Qj
+OL,0,        ECIMSBORACLE     F192A1795824095
+OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!########k
+OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
+OL,3,Q5CQATAR GRAND PRIX SCHEDULE          Qj
 OL,4,Q#######################################
-OL,5,GAldersley Leisure Village
-OL,7,CGROUP STAGE             B     13-17 Nov
-OL,8,FFri 13 Nov GGroups I-P
-OL,9,FSat 14 Nov GGroups A-H
-OL,11,CFINAL STAGE             B     18-22 Nov
-OL,12,F18-22 Nov
-OL,22,CSource: BBC Sport
-OL,23,Q]G Sport headlines 130  Racing Ch4 470
-OL,24,ANext ReportBIn Brief CFootballFTV Guide
-FL,213,214,250,230,8ff,210
+OL,5,FLusail International Circuit
+OL,7,CFRIDAY 27 NOVEMBER
+OL,8,B13.30F First Practice
+OL,9,B17.00F Second Practice
+OL,11,CSATURDAY 28 NOVEMBER
+OL,12,B14.30F 3rd Practice
+OL,13,B18.00F Qualification
+OL,15,CSUNDAY 29 NOVEMBER
+OL,16,B16.00F Race
+OL,21,CSource: BBC Sport, times UK
+OL,22,D]MGWIN RUGBY WORLD CUP TICKETSHITV 123
+OL,23,D]GR.UNION WORLD CUP FINAL ]HAITV P123
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,275,210,270,199,8ff,280
