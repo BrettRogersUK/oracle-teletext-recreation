@@ -1,8 +1,35 @@
 PN,17101
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F171A1795824228
-OL,1,Q~+${$h7-ju?jw"!################G1/3
+OL,0,        ECIMSBORACLE     F171A1795909812
+OL,1,Q~+${$h7-ju?jw"!#################G1/4
+OL,2,Q+.!/*%/"-'*%/*- / CCRICKET NEWS      Qj
+OL,3,Q5GTO NOVEMBER 28                     Qj
+OL,4,Q#######################################
+OL,5,CPorterfield and Ali leave Lancashire
+OL,6,Cas exodus continues
+OL,8,FLancashire have confirmed Will
+OL,9,FPorterfield and Kabir Ali, their lead
+OL,10,Fbatting and bowling coaches, have left
+OL,11,Fthe club as the exodus of staff under
+OL,12,Fnew director of cricket Paul Farbrace
+OL,13,Fcontinues.
+OL,15,FPorterfield, a former Ireland
+OL,16,Finternational, joined the Red Rose
+OL,17,Fcounty from Gloucestershire before the
+OL,18,Fstart of the 2024 season but was
+OL,19,Funable to help turn the club's red
+OL,20,Fball fortunes around during his three-
+OL,21,Fyear spell at Emirates Old Trafford.
+OL,22,CSource: BBC Sport
+OL,23,A]
+OL,24,ALatest NewsB FixturesCScoresFSport Ind
+FL,171,172,173,130,8ff,8ff
+PN,17102
+SC,0002
+PS,8000
+OL,0,        ECIMSBORACLE     F171A1795909812
+OL,1,Q~+${$h7-ju?jw"!#################G2/4
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET NEWS      Qj
 OL,3,Q5GTO NOVEMBER 28                     Qj
 OL,4,Q#######################################
@@ -18,13 +45,14 @@ OL,15,FAfrica, with then-captain Steve Smith
 OL,16,Fconfessing that he knew of the plan in
 OL,17,Fadvance.
 OL,22,CSource: BBC Sport
-OL,23,A]G Sport headlines 130  Racing Ch4 570
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-PN,17102
-SC,0002
+OL,23,A]
+OL,24,ALatest NewsB FixturesCScoresFSport Ind
+FL,171,172,173,130,8ff,8ff
+PN,17103
+SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F171A1795824228
-OL,1,Q~+${$h7-ju?jw"!################G2/3
+OL,0,        ECIMSBORACLE     F171A1795909812
+OL,1,Q~+${$h7-ju?jw"!#################G3/4
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET NEWS      Qj
 OL,3,Q5GTO NOVEMBER 28                     Qj
 OL,4,Q#######################################
@@ -41,13 +69,14 @@ OL,16,Fin 2018 following weeks of speculation
 OL,17,Fover which players and coaches were
 OL,18,Finvolved.
 OL,22,CSource: BBC Sport
-OL,23,A]G Sport headlines 130  Racing Ch4 570
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-PN,17103
-SC,0003
+OL,23,A]
+OL,24,ALatest NewsB FixturesCScoresFSport Ind
+FL,171,172,173,130,8ff,8ff
+PN,17104
+SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F171A1795824228
-OL,1,Q~+${$h7-ju?jw"!################G3/3
+OL,0,        ECIMSBORACLE     F171A1795909812
+OL,1,Q~+${$h7-ju?jw"!#################G4/4
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET NEWS      Qj
 OL,3,Q5GTO NOVEMBER 28                     Qj
 OL,4,Q#######################################
@@ -65,5 +94,6 @@ OL,17,Fmen's team during the 2017`18 season",
 OL,18,Fwhich includes the Ashes series
 OL,19,FAustralia won 4-0.
 OL,22,CSource: BBC Sport
-OL,23,A]G Sport headlines 130  Racing Ch4 570
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+OL,23,A]
+OL,24,ALatest NewsB FixturesCScoresFSport Ind
+FL,171,172,173,130,8ff,8ff

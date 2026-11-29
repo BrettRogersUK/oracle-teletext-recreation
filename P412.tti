@@ -2,68 +2,69 @@ PN,41201
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F412A1795824176
+OL,0,        ECIMSBORACLE     F412A1795909976
 OL,1,]DBRITISH AIRWAYS  G]A Irish Airports
 OL,2,         ]ADublin arrivals   G\1/4
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR SATURDAY 28NOV
+OL,5,G]A FLIGHT ARRIVALS FOR SUNDAY 29NOV
 OL,6,BA6138FBoston      C0415B
 OL,7,BA6124FNew York    C0430B
 OL,8,BA6140FWashington  C0505B
-OL,9,BA6156FToronto     C0510B
-OL,10,BA6142FChicago     C0515B
-OL,12,BA6150FPhiladelphiaC0515B
-OL,13,BA6132FNewark      C0515B
-OL,14,BA2070FNew York    C0700B
-OL,15,BA1570FDallas      C0710B  expected 0654
-OL,16,BA824 FHeathrow    C0750B
-OL,17,BA5980FMiami       C0820B
-OL,19,BA6136FBoston      C0820B
+OL,9,BA6162FBDL         C0505B
+OL,10,BA6156FToronto     C0510B
+OL,12,BA6142FChicago     C0515B
+OL,13,BA6150FPhiladelphiaC0515B
+OL,14,BA6132FNewark      C0515B
+OL,15,BA2070FNew York    C0700B
+OL,16,BA1570FDallas      C0710B  expected 0652
+OL,17,BA6136FBoston      C0820B
+OL,19,BA2085FBNA         C0840B
 OL,20,BA1579FPhiladelphiaC0840B
-OL,21,BA6126FCleveland   C0845B
-OL,22,BA6158FWashington  C0845B
-OL,23,BA6128FNew York    C0845B
+OL,21,BA6128FNew York    C0845B
+OL,22,BA2087FPIT         C0850B
+OL,23,BA2081FIndianapolisC0855B
 OL,24,AEuropean BGatwick CWorld Clock FAdverts
 FL,408,410,230,210,8ff,8ff
 PN,41202
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F412A1795824176
+OL,0,        ECIMSBORACLE     F412A1795909976
 OL,1,]DBRITISH AIRWAYS  G]A Irish Airports
 OL,2,         ]ADublin arrivals   G\2/4
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR SATURDAY 28NOV
-OL,6,BA2081FIndianapolisC0900B
+OL,5,G]A FLIGHT ARRIVALS FOR SUNDAY 29NOV
+OL,6,BA6120FOrlando     C0905B
 OL,7,BA6144FChicago     C0930B
 OL,8,BA6146FSan Fran    C1130B
+OL,9,BA5900FLas Vegas   C1325B
 OL,24,AEuropean BGatwick CWorld Clock FAdverts
 FL,408,410,230,210,8ff,8ff
 PN,41203
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F412A1795824176
+OL,0,        ECIMSBORACLE     F412A1795909976
 OL,1,]DBRITISH AIRWAYS  G]A Irish Airports
 OL,2,         ]ACork arrivals     G\3/4
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR FRIDAY 27NOV
-OL,6,BA5925FHeathrow    C2325B
+OL,5,G]A FLIGHT ARRIVALS FOR SATURDAY 28NOV
+OL,8,FNo scheduled BA arrivals in window.
 OL,24,AEuropean BGatwick CWorld Clock FAdverts
 FL,408,410,230,210,8ff,8ff
 PN,41204
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F412A1795824176
+OL,0,        ECIMSBORACLE     F412A1795909976
 OL,1,]DBRITISH AIRWAYS  G]A Irish Airports
 OL,2,         ]AShannon arrivals  G\4/4
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR SATURDAY 28NOV
+OL,5,G]A FLIGHT ARRIVALS FOR SUNDAY 29NOV
 OL,6,BA6134FBoston      C0550B
 OL,7,BA6130FNew York    C0610B
 OL,24,AEuropean BGatwick CWorld Clock FAdverts

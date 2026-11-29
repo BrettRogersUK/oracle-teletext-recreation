@@ -1,7 +1,7 @@
 PN,18400
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F184A1795824082
+OL,0,        ECIMSBORACLE     F184A1795909878
 OL,1,Q~s1{$~k4{$k7Q#######################k
 OL,2,Q,.!/  +.!/*%*%    W{$j5~c1{$z5   Qj
 OL,3,Q5Ffrom ITN        W/*%+.!+.!/.!,.!   Qj
@@ -20,5 +20,5 @@ OL,20, ]D     WEEKEND RUGBY LEAGUE NEWS
 OL,21, ]        ACALL 0898 12 11 77
 OL,22,D]AClubCall,1-9 Downham Rd,London N1 5AA
 OL,23,D]ACharges per min: 36p cheap/48p other
-OL,24,A1st Rjport  BIn Brief  CDiary FTV Guide
-FL,382,383,385,351,8ff,380
+OL,24,A  Football  B Cricket  C Tables FIndex
+FL,140,170,189,130,8ff,8ff

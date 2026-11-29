@@ -1,21 +1,24 @@
 PN,10200
 SC,0000
 PS,8000
-OL,0,        ECIMSBORACLE     F102A1795822511
+OL,0,        ECIMSBORACLE     F102A1795910031
 OL,1,V7w3s7s35E
-OL,2,V55555555CMillions lose access to
-OL,3,Vu5u5u5u5Cbenefits and pensions...
+OL,2,V55555555CDWP confirms cyber attack
+OL,3,Vu5u5u5u5Cforced it to take pension...
 OL,4,G
-OL,5,GMillions of people have been left
-OL,6,Gwithout access to online benefits and
-OL,7,Gpensions services after the government
-OL,8,Gsaid its system had been hit by a
-OL,9,G"cyber incident".
-OL,11,GDowning Street has not ruled out an
-OL,12,Gattempted hack but said there was
-OL,13,G"currently no evidence" personal data
-OL,14,Ghad been lost, adding an investigation
-OL,15,Gwas ongoing.
+OL,5,GThe Department for Work and Pensions
+OL,6,G(DWP) has confirmed the cyber incident
+OL,7,Gaffecting pension and benefit systems
+OL,8,Gwas an attack and not accidental.
+OL,10,GWork and Pensions Secretary Pat
+OL,11,GMcFadden said there had been an
+OL,12,G"unauthorised attempt to gain access
+OL,13,Gto DWP systems".
+OL,14,C
+OL,15,GOnline benefits and pensions services
+OL,16,Gwere still down on Saturday after the
+OL,17,Gincident forced the government to take
+OL,18,Gthem offline.
 OL,19,C
 OL,20,C
 OL,21,FSource: BBC News

@@ -1,15 +1,19 @@
 PN,19700
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F197A1795824108
+OL,0,        ECIMSBORACLE     F197A1795909912
 OL,1,Q~sh7}h7}h7}ju?jwjw= ##############C
 OL,2,Q,'*%/"-'"-'*%/*-*%/CUK CHAMPIONSHIP  Qj
 OL,3,Q5CRESULTS                            Qj
 OL,4,Q#######################################
-OL,5,CSATURDAY 28 NOVEMBER          BFixtures
+OL,5,CSATURDAY 28 NOVEMBER          BResults
 OL,6,EUK Championship
-OL,7,B13.00FMark Selby    G v FMatthew Selt
-OL,8,B13.00FMark Williams G v FStephen Maguir
-OL,9,B19.00FChang Bingyu  G v FZhou Yuelong
-OL,10,B19.00FKyren Wilson  G v FFan Zhengyi
+OL,7,FMark Selby     G  6-2  FMatthew Selt
+OL,8,FMark Williams  G  6-5  FStephen Maguire
+OL,10,CSATURDAY 28 NOVEMBER          BFixtures
+OL,11,EUK Championship
+OL,12,B19.00FChang Bingyu  G v FZhou Yuelong
+OL,13,B19.00FKyren Wilson  G v FFan Zhengyi
 OL,22,CSource: BBC Sport
+OL,24,ALatest  BSchedule  CResults FIndex
+FL,195,196,197,130,8ff,230

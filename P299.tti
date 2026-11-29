@@ -2,17 +2,17 @@ PN,29901
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F299A1795824217
+OL,0,        ECIMSBORACLE     F299A1795910017
 OL,1,Q ~k4k7"!1{$z5###############G1/4Qk
 OL,2,Q/$+.!*% / /$/*%,.!  CNATIONAL LOTTERYQj
 OL,3,Q5                       CRESULTS     Qj
 OL,4,Q#######################################
 OL,5,                MCLOTTO
-OL,7,      GWEDNESDAY 25 NOVEMBER 2026
-OL,9,        MF03  11  28  44  52  54
-OL,11,           MCBONUS BALL: G09
-OL,14,       BNEXT JACKPOT: G3,420,800
-OL,16,     FDraw _3227 - Lotto4 - Set L1
+OL,7,       GSATURDAY 28 NOVEMBER 2026
+OL,9,        MF02  09  24  29  34  55
+OL,11,           MCBONUS BALL: G36
+OL,14,       BNEXT JACKPOT: G2,000,000
+OL,16,     FDraw _3228 - Lotto4 - Set L1
 OL,18,    BJACKPOT WINNERS: G0 (Rollover)
 OL,22,C]D     National Lottery Results
 OL,23,C]A    www.national-lottery.co.uk
@@ -22,7 +22,7 @@ PN,29902
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F299A1795824217
+OL,0,        ECIMSBORACLE     F299A1795910017
 OL,1,Q ~k4k7"!1{$z5###############G2/4Qk
 OL,2,Q/$+.!*% / /$/*%,.!  CNATIONAL LOTTERYQj
 OL,3,Q5                       CRESULTS     Qj
@@ -42,18 +42,18 @@ PN,29903
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F299A1795824217
+OL,0,        ECIMSBORACLE     F299A1795910017
 OL,1,Q ~k4k7"!1{$z5###############G3/4Qk
 OL,2,Q/$+.!*% / /$/*%,.!  CNATIONAL LOTTERYQj
 OL,3,Q5                       CRESULTS     Qj
 OL,4,Q#######################################
 OL,5,             MCTHUNDERBALL
-OL,7,        GFRIDAY 27 NOVEMBER 2026
-OL,9,          MF01  06  16  17  39
-OL,11,           MCTHUNDERBALL: G07
+OL,7,       GSATURDAY 28 NOVEMBER 2026
+OL,9,          MF03  11  19  23  36
+OL,11,           MCTHUNDERBALL: G12
 OL,14,        BNEXT JACKPOT: G500,000
-OL,16,   FDraw _4016 - Excalibur4 - Set T7
-OL,18,      B1 JACKPOT WINNER: G#500,000
+OL,16,   FDraw _4017 - Excalibur4 - Set T7
+OL,18,    BJACKPOT WINNERS: G0 (Rollover)
 OL,22,C]D     National Lottery Results
 OL,23,C]A    www.national-lottery.co.uk
 OL,24,AMain Index  B  Sport  C News  FTV Guide
@@ -62,7 +62,7 @@ PN,29904
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F299A1795824217
+OL,0,        ECIMSBORACLE     F299A1795910017
 OL,1,Q ~k4k7"!1{$z5###############G4/4Qk
 OL,2,Q/$+.!*% / /$/*%,.!  CNATIONAL LOTTERYQj
 OL,3,Q5                       CRESULTS     Qj

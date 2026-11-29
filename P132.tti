@@ -1,128 +1,26 @@
-PN,13201
-SC,0001
-CT,20,T
+PN,13200
+SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F132A1795824197
-OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G1/5
-OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
-OL,3,Q5CMERCEDES SET PACE IN EVENTFUL QATARQj
+OL,0,        ECIMSBORACLE     F132A1795909774
+OL,1,Q{$j5~c1{$z5#######################k
+OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
+OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
-OL,5,CSECOND PRACTICE
-OL,7,FWorld champion Kimi Antonelli set the
-OL,8,Fpace ahead of Mercedes team-mate
-OL,9,FGeorge Russell in a disrupted second
-OL,10,Fpractice at the Qatar Grand Prix.
-OL,12,FItalian Antonelli was 0.127 seconds
-OL,13,Fquicker than Russell on the medium
-OL,14,Ftyre, as neither driver set a time on
-OL,15,Fthe soft compound because of two red
-OL,16,Fflags that punctuated the session.
-OL,21,CSource: BBC Sport
-OL,22,D]MGWIN RUGBY WORLD CUP TICKETSHITV 123
-OL,23,D]GR.UNION WORLD CUP FINAL ]HAITV P123
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,275,210,270,199,8ff,280
-PN,13202
-SC,0002
-CT,20,T
-PS,c008
-OL,0,        ECIMSBORACLE     F132A1795824197
-OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G2/5
-OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
-OL,3,Q5CHOW TO FOLLOW QATAR GRAND PRIX ON  Qj
-OL,4,Q#######################################
-OL,5,CTHE BBC
-OL,7,FRound 22 of the 2026 Formula 1 season
-OL,8,Fheads to the Lusail International
-OL,9,FCircuit for the Qatar Grand Prix, from
-OL,10,F27-29 November.
-OL,12,FWorld champion Kimi Antonelli topped
-OL,13,FFriday practice head of Mercedes team-
-OL,14,Fmate George Russell, as the second
-OL,15,Fhour was interrupted by two red flags.
-OL,21,CSource: BBC Sport
-OL,22,D]MGWIN RUGBY WORLD CUP TICKETSHITV 123
-OL,23,D]GR.UNION WORLD CUP FINAL ]HAITV P123
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,275,210,270,199,8ff,280
-PN,13203
-SC,0003
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F132A1795824197
-OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G3/5
-OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
-OL,3,Q5CF1 DRIVERS' STANDINGS              Qj
-OL,4,Q#######################################
-OL,5,G  FDriver        BTeam        WinG  Pts
-OL,6,G 1FK. Antonelli  BMercedes      9G  402
-OL,7,G 2FM. Verstappen BRed Bull      4G  304
-OL,8,G 3FL. Hamilton   BFerrari       1G  267
-OL,9,G 4FG. Russell    BMercedes      3G  264
-OL,10,G 5FL. Norris     BMcLaren       3G  264
-OL,11,G 6FC. Leclerc    BFerrari       1G  250
-OL,12,G 7FO. Piastri    BMcLaren       0G  167
-OL,13,G 8FI. Hadjar     BRed Bull      0G  122
-OL,14,G 9FL. Lawson     BRacing Bulls  0G   89
-OL,15,G10FP. Gasly      BAlpine        0G   52
-OL,16,G11FA. Lindblad   BRacing Bulls  0G   38
-OL,17,G12FF. Colapinto  BAlpine        0G   35
-OL,18,G13FO. Bearman    BHaas          0G   23
-OL,21,CSource: BBC Sport, updated 22.11
-OL,22,D]MGWIN RUGBY WORLD CUP TICKETSHITV 123
-OL,23,D]GR.UNION WORLD CUP FINAL ]HAITV P123
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,275,210,270,199,8ff,280
-PN,13204
-SC,0004
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F132A1795824197
-OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G4/5
-OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
-OL,3,Q5CF1 DRIVERS' STANDINGS              Qj
-OL,4,Q#######################################
-OL,5,G  FDriver        BTeam        WinG  Pts
-OL,6,G14FG. Bortoleto  BAudi          0G   14
-OL,7,G15FN. Hulkenberg BAudi          0G   14
-OL,8,G16FC. Sainz Jnr  BWilliams      0G   11
-OL,9,G17FE. Ocon       BHaas          0G    7
-OL,10,G18FF. Alonso     BAston Martin  0G    7
-OL,11,G19FA. Albon      BWilliams      0G    5
-OL,12,G20FY. Tsunoda    BRacing Bulls  0G    1
-OL,13,G21FR. Hirakawa   BHaas          0G    1
-OL,14,G22FL. Stroll     BAston Martin  0G    0
-OL,15,G23FV. Bottas     BCadillac      0G    0
-OL,16,G24FS. Perez      BCadillac      0G    0
-OL,17,G25FR. Camara     BHaas          0G    0
-OL,21,CSource: BBC Sport, updated 22.11
-OL,22,D]MGWIN RUGBY WORLD CUP TICKETSHITV 123
-OL,23,D]GR.UNION WORLD CUP FINAL ]HAITV P123
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,275,210,270,199,8ff,280
-PN,13205
-SC,0005
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F132A1795824197
-OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G5/5
-OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
-OL,3,Q5CF1 CONSTRUCTORS' STANDINGS         Qj
-OL,4,Q#######################################
-OL,5,G  FTeam            B Win PodG   Pts
-OL,6,G 1FMercedes        B  12  24G   666
-OL,7,G 2FFerrari         B   2  13G   517
-OL,8,G 3FRed Bull        B   4  16G   440
-OL,9,G 4FMcLaren         B   3  10G   431
-OL,10,G 5FRacing Bulls    B   0   0G   114
-OL,11,G 6FAlpine          B   0   0G    87
-OL,12,G 7FHaas            B   0   0G    31
-OL,13,G 8FAudi            B   0   0G    28
-OL,14,G 9FWilliams        B   0   0G    16
-OL,15,G10FAston Martin    B   0   0G     7
-OL,16,G11FCadillac        B   0   0G     0
-OL,21,CSource: BBC Sport, updated 22.11
-OL,22,D]MGWIN RUGBY WORLD CUP TICKETSHITV 123
-OL,23,D]GR.UNION WORLD CUP FINAL ]HAITV P123
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,275,210,270,199,8ff,280
+OL,5,CGloucester-Hartpury bounce back for
+OL,6,Cfirst PWR win
+OL,8,FThree-time champions Gloucester-
+OL,9,FHartpury bounced back from their
+OL,10,Fdefeat on the opening weekend to edge
+OL,11,Fpast Loughborough Lightning in
+OL,12,FPremiership Women's Rugby.
+OL,14,FAfter last week's defeat by Sale
+OL,15,FSharks, Gloucester-Hartpury took an
+OL,16,Fearly lead through full-back Emma Sing
+OL,17,Fwho converted her own try.
+OL,19,FThey took a seven-point lead at the
+OL,20,Fbreak after Maud Muir added a try on
+OL,21,Fher 50th appearance for the club.
+OL,22,CSource: BBC Sport
+OL,23,A]
+OL,24,A Latest  B Fixtures C  Tables  F Index
+FL,185,187,189,130,8ff,8ff

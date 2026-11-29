@@ -1,7 +1,7 @@
 PN,17000
 SC,0000
 PS,8000
-OL,0,        ECIMSBORACLE     F170A1795824241
+OL,0,        ECIMSBORACLE     F170A1795909826
 OL,1,Q~+${$h7-ju?jw"!################G
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET           Qj
 OL,3,Q5GTO NOVEMBER 28       B             Qj
@@ -10,13 +10,15 @@ OL,5,CNewsG latest cricket stories       B171
 OL,6,CFixturesG the next 7 days          B172
 OL,7,CScorecardsG latest matches         B173
 OL,9,CLATEST SCORES
-OL,10,GNew Zealand 329-8 v India
+OL,10,GNew Zealand 356 v India 203-8
 OL,11,GAustralia 108 v England 93-3
 OL,12,GSharjah Warri 130-3 v Dubai Capital 126
 OL,14,CLATEST NEWS
-OL,15,FBall-tampering: Five cricketing coB171
-OL,16,FCricket Australia may not like sanB171
-OL,17,FAustralia's sandpapergate probe toB171
+OL,15,FPorterfield and Ali leave LancashiB171
+OL,16,FBall-tampering: Five cricketing coB171
+OL,17,FCricket Australia may not like sanB171
+OL,18,FAustralia's sandpapergate probe toB171
 OL,22,CSource: BBC Sport
-OL,23,A]G Sport headlines 130  Racing Ch4 570
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+OL,23,A]
+OL,24,ALatest NewsB FixturesCScoresFSport Ind
+FL,171,172,173,130,8ff,8ff

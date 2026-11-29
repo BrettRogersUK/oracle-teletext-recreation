@@ -2,7 +2,7 @@ PN,18901
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F189A1795824082
+OL,0,        ECIMSBORACLE     F189A1795909878
 OL,1,Q{$j5~c1{$z5###################G1/4
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CPREMIERSHIP TABLE    W+.!/*%/"-'*%/Qj
@@ -19,14 +19,14 @@ OL,13,G 8FSale       B 5  2  0  3  -24  2G 10
 OL,14,G 9FExeter     B 5  1  0  4  -37  6G 10
 OL,15,G10FNewcastle  B 5  1  0  4  -38  5G  9
 OL,22,CSource: BBC Sport, updated 31.10
-OL,23,C
-OL,24,A Rugby   BIn Brief  CFootball  FCricket
-FL,184,145,140,170,8FF,8FF
+OL,23,A]
+OL,24,A Latest  B Fixtures C  Tables  F Index
+FL,185,187,189,130,8ff,8ff
 PN,18902
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F189A1795824082
+OL,0,        ECIMSBORACLE     F189A1795909878
 OL,1,Q{$j5~c1{$z5###################G2/4
 OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
 OL,3,Q5CSUPER LEAGUE TABLE W/$/$/*%+.!+.!/$Qj
@@ -46,17 +46,15 @@ OL,16,G11FHull FC      B27  8  0 19 -109G 16
 OL,17,G12FHuddersfield B27  8  0 19 -256G 16
 OL,18,G13FCastleford   B27  8  0 19 -402G 16
 OL,19,G14FBradford     B27  7  0 20 -384G 14
-OL,20,CSource: BBC Sport, updated 12.09
-OL,21,A]G Rugby headlines 160   Sport 130
-OL,22,D
-OL,23,D
-OL,24,A Rugby   BIn Brief  CFootball  FCricket
-FL,184,145,140,170,8ff,8ff
+OL,22,CSource: BBC Sport, updated 12.09
+OL,23,A]
+OL,24,A Latest  B Fixtures C  Tables  F Index
+FL,186,188,189,130,8ff,8ff
 PN,18903
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F189A1795824082
+OL,0,        ECIMSBORACLE     F189A1795909878
 OL,1,Q{$j5~c1{$z5###################G3/4
 OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
 OL,3,Q5CWORLD CUP POOL A   W/$/$/*%+.!+.!/$Qj
@@ -66,17 +64,15 @@ OL,6,G 1FAustralia    B 3  3  0  0  +76G  6
 OL,7,G 2FNew Zealand  B 3  2  0  1 +142G  4
 OL,8,G 3FFiji         B 3  1  0  2  -64G  2
 OL,9,G 4FCook Islands B 3  0  0  3 -154G  0
-OL,20,CSource: BBC Sport, updated 31.10
-OL,21,A]G Rugby headlines 160   Sport 130
-OL,22,D
-OL,23,D
-OL,24,A Rugby   BIn Brief  CFootball  FCricket
-FL,184,145,140,170,8ff,8ff
+OL,22,CSource: BBC Sport, updated 31.10
+OL,23,A]
+OL,24,A Latest  B Fixtures C  Tables  F Index
+FL,186,188,189,130,8ff,8ff
 PN,18904
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F189A1795824082
+OL,0,        ECIMSBORACLE     F189A1795909878
 OL,1,Q{$j5~c1{$z5###################G4/4
 OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
 OL,3,Q5CWORLD CUP POOL B+C W/$/$/*%+.!+.!/$Qj
@@ -88,9 +84,7 @@ OL,8,G 3FEngland      B 3  2  0  1  +86G  4
 OL,9,G 4FPapua New GuiB 3  1  0  2  -56G  2
 OL,10,G 5FLebanon      B 3  1  0  2  -56G  2
 OL,11,G 6FFrance       B 3  0  0  3 -160G  0
-OL,20,CSource: BBC Sport, updated 01.11
-OL,21,A]G Rugby headlines 160   Sport 130
-OL,22,D
-OL,23,D
-OL,24,A Rugby   BIn Brief  CFootball  FCricket
-FL,184,145,140,170,8ff,8ff
+OL,22,CSource: BBC Sport, updated 01.11
+OL,23,A]
+OL,24,A Latest  B Fixtures C  Tables  F Index
+FL,186,188,189,130,8ff,8ff

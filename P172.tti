@@ -1,82 +1,103 @@
 PN,17201
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1795824237
-OL,1,Q~+${$h7-ju?jw"!################G1/9
+OL,0,        ECIMSBORACLE     F172A1795909822
+OL,1,Q~+${$h7-ju?jw"!################G1/10
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSATURDAY 28 NOVEMBER B             Qj
 OL,4,Q#######################################
 OL,5,CDP World International League T20
-OL,6,F10.00 GMI Emirates v Desert Vipers
-OL,7,F14.30 GGulf Giants v Dubai Capitals
-OL,8,CMen's International Test Match Series
-OL,9,FDay 2 GNew Zealand v India
-OL,10,B      New Zealand are 329 for 8
-OL,11,CWomen's Youth Twenty20 International Ma
-OL,12,F07.30 GIndia Under-19s Women
-OL,13,G       v England Under-19s Women
-OL,14,CCSA 1st Class Series - Group A
-OL,15,FDay 3 GBoland v Knights
-OL,16,B      Boland trail Knights by 452 runs
-OL,17,B      with 9 wickets remaining
-OL,18,FDay 3 GLions v North West Dragons
-OL,19,B      Lions trail North West Dragons by
-OL,20,B      9 runs with 8 wickets remaining
+OL,6,FRes   GMI Emirates v Desert Vipers
+OL,7,B      Match Tied (MI Emirates win the
+OL,8,B      super over)
+OL,9,FRes   GGulf Giants v Dubai Capitals
+OL,10,B      win by 6 wickets
+OL,11,CMen's International Test Match Series
+OL,12,FDay 3 GNew Zealand v India
+OL,13,B      India trail New Zealand by 153
+OL,14,B      runs with 2 wickets remaining
+OL,15,CWomen's Youth Twenty20 International Ma
+OL,16,FRes   GIndia Under-19s Women
+OL,17,G       v England Under-19s Women
+OL,18,B      win by 106 runs
 OL,22,CSource: BBC Sport
-OL,23,A]G Sport headlines 130  Racing Ch4 570
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+OL,23,A]
+OL,24,ALatest NewsB FixturesCScoresFSport Ind
+FL,171,172,173,130,8ff,8ff
 PN,17202
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1795824237
-OL,1,Q~+${$h7-ju?jw"!################G2/9
+OL,0,        ECIMSBORACLE     F172A1795909822
+OL,1,Q~+${$h7-ju?jw"!################G2/10
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSATURDAY 28 NOVEMBER B             Qj
 OL,4,Q#######################################
-OL,5,CCSA 1st Class Series - Group B
-OL,6,FDay 3 GWarriors v Dolphins
-OL,7,B      Dolphins trail Warriors by 143
-OL,8,B      runs with 5 wickets remaining
-OL,9,CMen's First Class Match
-OL,10,FDay 3 GEastern Storm
-OL,11,G       v Northern Cape Heat
-OL,12,B      Eastern Storm lead Northern Cape
-OL,13,B      Heat by 49 runs with 5 wickets
-OL,14,CNew Zealand Plunket Shield
-OL,15,FDay 2 GNorthern Districts
-OL,16,G       v Central Stags
-OL,17,B      Ground Delay - Northern Districts
-OL,18,B      trail Central Stags by 121 runs
-OL,19,FDay 2 GOtago v Wellington Firebirds
-OL,20,B      Otago trail Wellington Firebirds
-OL,21,B      by 168 runs with 6 wickets
+OL,5,CCSA 1st Class Series - Group A
+OL,6,FDay 3 GBoland v Knights
+OL,7,B      Boland trail Knights by 245 runs
+OL,8,B      with 9 wickets remaining
+OL,9,FRes   GLions v North West Dragons
+OL,10,B      win by 9 wickets
+OL,11,CCSA 1st Class Series - Group B
+OL,12,FDay 3 GWarriors v Dolphins
+OL,13,B      Dolphins require 203 runs to win
+OL,14,B      with 10 wickets remaining
+OL,15,CMen's First Class Match
+OL,16,FRes   GEastern Storm
+OL,17,G       v Northern Cape Heat
+OL,18,B      win by 10 wickets
 OL,22,CSource: BBC Sport
-OL,23,A]G Sport headlines 130  Racing Ch4 570
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+OL,23,A]
+OL,24,ALatest NewsB FixturesCScoresFSport Ind
+FL,171,172,173,130,8ff,8ff
 PN,17203
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1795824237
-OL,1,Q~+${$h7-ju?jw"!################G3/9
+OL,0,        ECIMSBORACLE     F172A1795909822
+OL,1,Q~+${$h7-ju?jw"!################G3/10
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSATURDAY 28 NOVEMBER B             Qj
 OL,4,Q#######################################
 OL,5,CNew Zealand Plunket Shield
-OL,6,FDay 1 GAuckland Aces v Canterbury
-OL,7,B      Canterbury are 101 for 6
-OL,8,CWeber Women's Big Bash League
-OL,9,F04.40 GMelbourne Renegades Women
-OL,10,G       v Melbourne Stars Women
-OL,11,F08.10 GSydney Thunder Women
-OL,12,G       v Sydney Sixers Women
+OL,6,FDay 3 GNorthern Districts
+OL,7,G       v Central Stags
+OL,8,B      Northern Districts require 135
+OL,9,B      runs to win with 8 wickets
+OL,10,FDay 3 GOtago v Wellington Firebirds
+OL,11,B      Wellington Firebirds lead Otago
+OL,12,B      by 150 runs with 6 wickets
+OL,13,FDay 2 GAuckland Aces v Canterbury
+OL,14,B      Auckland Aces trail Canterbury by
+OL,15,B      174 runs with 2 wickets remaining
+OL,16,CWeber Women's Big Bash League
+OL,17,FRes   GMelbourne Renegades Women
+OL,18,G       v Melbourne Stars Women
+OL,19,B      win by 5 wickets (DLS Method)
 OL,22,CSource: BBC Sport
-OL,23,A]G Sport headlines 130  Racing Ch4 570
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+OL,23,A]
+OL,24,ALatest NewsB FixturesCScoresFSport Ind
+FL,171,172,173,130,8ff,8ff
 PN,17204
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1795824237
-OL,1,Q~+${$h7-ju?jw"!################G4/9
+OL,0,        ECIMSBORACLE     F172A1795909822
+OL,1,Q~+${$h7-ju?jw"!################G4/10
+OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
+OL,3,Q5GSATURDAY 28 NOVEMBER B             Qj
+OL,4,Q#######################################
+OL,5,CWeber Women's Big Bash League
+OL,6,FRes   GSydney Thunder Women
+OL,7,G       v Sydney Sixers Women
+OL,8,B      win by 2 runs
+OL,22,CSource: BBC Sport
+OL,23,A]
+OL,24,ALatest NewsB FixturesCScoresFSport Ind
+FL,171,172,173,130,8ff,8ff
+PN,17205
+SC,0005
+PS,8000
+OL,0,        ECIMSBORACLE     F172A1795909822
+OL,1,Q~+${$h7-ju?jw"!################G5/10
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSUNDAY 29 NOVEMBER   B             Qj
 OL,4,Q#######################################
@@ -92,13 +113,14 @@ OL,13,G       v Perth Scorchers Women
 OL,14,F04.30 GAdelaide Strikers Women
 OL,15,G       v Hobart Hurricanes Women
 OL,22,CSource: BBC Sport
-OL,23,A]G Sport headlines 130  Racing Ch4 570
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-PN,17205
-SC,0005
+OL,23,A]
+OL,24,ALatest NewsB FixturesCScoresFSport Ind
+FL,171,172,173,130,8ff,8ff
+PN,17206
+SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1795824237
-OL,1,Q~+${$h7-ju?jw"!################G5/9
+OL,0,        ECIMSBORACLE     F172A1795909822
+OL,1,Q~+${$h7-ju?jw"!################G6/10
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GMONDAY 30 NOVEMBER   B             Qj
 OL,4,Q#######################################
@@ -108,13 +130,14 @@ OL,7,G       v Abu Dhabi Knight Riders
 OL,8,CWomen's Twenty20 Tour Match
 OL,9,F07.30 GIndia A Women v England A Women
 OL,22,CSource: BBC Sport
-OL,23,A]G Sport headlines 130  Racing Ch4 570
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-PN,17206
-SC,0006
+OL,23,A]
+OL,24,ALatest NewsB FixturesCScoresFSport Ind
+FL,171,172,173,130,8ff,8ff
+PN,17207
+SC,0007
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1795824237
-OL,1,Q~+${$h7-ju?jw"!################G6/9
+OL,0,        ECIMSBORACLE     F172A1795909822
+OL,1,Q~+${$h7-ju?jw"!################G7/10
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTUESDAY 1 DECEMBER   B             Qj
 OL,4,Q#######################################
@@ -128,13 +151,14 @@ OL,11,G       v England Under-19s Women
 OL,12,CMen's One Day Match
 OL,13,F08.00 GSouth Africa A v England Lions
 OL,22,CSource: BBC Sport
-OL,23,A]G Sport headlines 130  Racing Ch4 570
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-PN,17207
-SC,0007
+OL,23,A]
+OL,24,ALatest NewsB FixturesCScoresFSport Ind
+FL,171,172,173,130,8ff,8ff
+PN,17208
+SC,0008
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1795824237
-OL,1,Q~+${$h7-ju?jw"!################G7/9
+OL,0,        ECIMSBORACLE     F172A1795909822
+OL,1,Q~+${$h7-ju?jw"!################G8/10
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GWEDNESDAY 2 DECEMBER B             Qj
 OL,4,Q#######################################
@@ -149,13 +173,14 @@ OL,12,F23.30 GNew South Wales
 OL,13,G       v Western Australia
 OL,14,F23.30 GVictoria v Queensland Bulls
 OL,22,CSource: BBC Sport
-OL,23,A]G Sport headlines 130  Racing Ch4 570
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-PN,17208
-SC,0008
+OL,23,A]
+OL,24,ALatest NewsB FixturesCScoresFSport Ind
+FL,171,172,173,130,8ff,8ff
+PN,17209
+SC,0009
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1795824237
-OL,1,Q~+${$h7-ju?jw"!################G8/9
+OL,0,        ECIMSBORACLE     F172A1795909822
+OL,1,Q~+${$h7-ju?jw"!################G9/10
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTHURSDAY 3 DECEMBER  B             Qj
 OL,4,Q#######################################
@@ -175,13 +200,14 @@ OL,17,G       v Tasmanian Tigers
 OL,18,CWomen's Twenty20 Tour Match
 OL,19,F12.30 GIndia A Women v England A Women
 OL,22,CSource: BBC Sport
-OL,23,A]G Sport headlines 130  Racing Ch4 570
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-PN,17209
-SC,0009
+OL,23,A]
+OL,24,ALatest NewsB FixturesCScoresFSport Ind
+FL,171,172,173,130,8ff,8ff
+PN,17210
+SC,0010
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1795824237
-OL,1,Q~+${$h7-ju?jw"!################G9/9
+OL,0,        ECIMSBORACLE     F172A1795909822
+OL,1,Q~+${$h7-ju?jw"!###############G10/10
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GFRIDAY 4 DECEMBER    B             Qj
 OL,4,Q#######################################
@@ -192,5 +218,6 @@ OL,8,F11.30 GSouth Africa v Bangladesh
 OL,9,CMen's One Day Match
 OL,10,F08.00 GSouth Africa A v England Lions
 OL,22,CSource: BBC Sport
-OL,23,A]G Sport headlines 130  Racing Ch4 570
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+OL,23,A]
+OL,24,ALatest NewsB FixturesCScoresFSport Ind
+FL,171,172,173,130,8ff,8ff

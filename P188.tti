@@ -1,16 +1,14 @@
 PN,18800
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F188A1795824078
+OL,0,        ECIMSBORACLE     F188A1795909874
 OL,1,Q{$j5~c1{$z5#######################k
 OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
 OL,3,Q5CFIXTURES & SCORES  W/$/$/*%+.!+.!/$Qj
 OL,4,Q#######################################
 OL,5,CNo fixtures or results found
 OL,6,Ffor the next 7 days.
-OL,20,CSource: BBC Sport
-OL,21,A]G Rugby headlines 160   Sport 130
-OL,22,D
-OL,23,D
-OL,24,A Rugby   BIn Brief  CFootball  FCricket
-FL,184,145,140,170,8ff,8ff
+OL,22,CSource: BBC Sport
+OL,23,A]
+OL,24,A Latest  B Fixtures C  Tables  F Index
+FL,186,188,189,130,8ff,8ff
