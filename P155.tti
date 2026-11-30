@@ -2,49 +2,51 @@ PN,15501
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F155A1795909894
-OL,1,Q1~k4~k4k7jw=hw}j5j5###############G1/2
-OL,2,Q/ +.!+.!*%*-'*%/*-*-  CNATIONAL      Qj
-OL,3,Q5GTO NOVEMBER 28       CLEAGUE       Qj
+OL,0,        ECIMSBORACLE     F155A1795996041
+OL,1,Q1~k4~k4k7jw=hw}j5j5#############GG1/2
+OL,2,Q/ +.!+.!*%*-'*%/*-*-  C   NATIONAL   Qj
+OL,3,Q5CFIXTURES & RESULTS   C   LEAGUE    Qj
 OL,4,Q#######################################
-OL,5,CSATURDAY 28 NOVEMBER
-OL,6,FFT   G         FyldeC 0-1 GAldershot
-OL,7,FFT   G        WokingC 1-2 GBarrow
-OL,8,FFT   G    AltrinchamC 2-2 GWorthing
-OL,9,FFT   G  Boreham WoodC 3-1 GGateshead
-OL,10,FFT   G        BostonC 0-2 GKidderminste
-OL,11,FFT   G      CarlisleC 3-0 GSutton
-OL,12,FFT   G     EastleighC 3-1 GHalifax
-OL,13,FFT   G  Forest GreenC 3-1 GTamworth
-OL,14,FP-P  G     HarrogateC  v  GYeovil
-OL,15,FFT   G    HornchurchC 1-0 GSolihull
-OL,16,FFT   G    HartlepoolC 1-2 GSouthend
-OL,18,CFRIDAY 4 DECEMBER
-OL,19,F19.45G    WealdstoneC  v  GWoking
-OL,21,CSATURDAY 5 DECEMBER
+OL,5,CFRIDAY 4 DECEMBER
+OL,6,F19.45G    WealdstoneC  v  GWoking
+OL,8,CSATURDAY 5 DECEMBER
+OL,9,F12.30G     GatesheadC  v  GHornchurch
+OL,10,F15.00G     AldershotC  v  GForest Green
+OL,11,FP-P  G KidderminsterC  v  GScunthorpe
+OL,12,F15.00G      SolihullC  v  GEastleigh
+OL,13,F15.00G      SouthendC  v  GHarrogate
+OL,14,F15.00G      TamworthC  v  GAltrincham
+OL,15,F15.00G      WorthingC  v  GBoston
+OL,16,F15.00G        YeovilC  v  GHartlepool
+OL,18,CSATURDAY 28 NOVEMBER
+OL,19,FFT   G         FyldeC 0-1 GAldershot
+OL,20,FFT   G        WokingC 1-2 GBarrow
+OL,21,FFT   G    AltrinchamC 2-2 GWorthing
 OL,22,CSource: BBC Sport
-OL,23,A] GSport headlines 130  Football 140
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,213,219,250,269,8ff,100
+OL,23,A] G Use 'HOLD' button if required
+OL,24,ANext League B Tables C News FSport Ind
+FL,156,160,140,130,8ff,100
 PN,15502
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F155A1795909894
-OL,1,Q1~k4~k4k7jw=hw}j5j5###############G2/2
-OL,2,Q/ +.!+.!*%*-'*%/*-*-  CNATIONAL      Qj
-OL,3,Q5GTO NOVEMBER 28       CLEAGUE       Qj
+OL,0,        ECIMSBORACLE     F155A1795996041
+OL,1,Q1~k4~k4k7jw=hw}j5j5#############GG2/2
+OL,2,Q/ +.!+.!*%*-'*%/*-*-  C   NATIONAL   Qj
+OL,3,Q5CFIXTURES & RESULTS   C   LEAGUE    Qj
 OL,4,Q#######################################
-OL,5,CSATURDAY 5 DECEMBER
-OL,6,F12.30G     GatesheadC  v  GHornchurch
-OL,7,F15.00G     AldershotC  v  GForest Green
-OL,8,FP-P  G KidderminsterC  v  GScunthorpe
-OL,9,F15.00G      SolihullC  v  GEastleigh
-OL,10,F15.00G      SouthendC  v  GHarrogate
-OL,11,F15.00G      TamworthC  v  GAltrincham
-OL,12,F15.00G      WorthingC  v  GBoston
-OL,13,F15.00G        YeovilC  v  GHartlepool
+OL,5,CSATURDAY 28 NOVEMBER
+OL,6,FFT   G  Boreham WoodC 3-1 GGateshead
+OL,7,FFT   G        BostonC 0-2 GKidderminste
+OL,8,FFT   G      CarlisleC 3-0 GSutton
+OL,9,FFT   G     EastleighC 3-1 GHalifax
+OL,10,FFT   G  Forest GreenC 3-1 GTamworth
+OL,11,FP-P  G     HarrogateC  v  GYeovil
+OL,12,FFT   G    HornchurchC 1-0 GSolihull
+OL,13,FFT   G    HartlepoolC 1-2 GSouthend
+OL,15,CFRIDAY 27 NOVEMBER
+OL,16,FFT   G    ScunthorpeC 4-1 GWealdstone
 OL,22,CSource: BBC Sport
-OL,23,A] GSport headlines 130  Football 140
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,213,219,250,269,8ff,100
+OL,23,A] G Use 'HOLD' button if required
+OL,24,ANext League B Tables C News FSport Ind
+FL,156,160,140,130,8ff,100

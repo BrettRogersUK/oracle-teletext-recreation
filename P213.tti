@@ -2,27 +2,24 @@ PN,21301
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F213A1795910000
+OL,0,        ECIMSBORACLE     F213A1795996147
 OL,1,Qws#s{pssk#w#{#7k]]##############k
-OL,2,TQj 5*!x'z  0%z]G]DSATURDAY QA]j
+OL,2,TQj 5*!x'z  0%z]G]DSUNDAY   QA]j
 OL,3,TQ*,-,.!./////,/,//./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F00.05 GMillionaire Hot   B    X28.11.G
-OL,6,       GSeat
-OL,7,F00.35 GShop on TV
-OL,8,F03.00 GHow to Clean Up for Cash
-OL,9,F03.25 GHow to Clean Up for Cash
-OL,10,F03.50 GBarry Humphries: The Last
-OL,11,       GLaugh
-OL,12,F04.40 GUnwind with ITV
-OL,13,F06.00 GJames Martin's Great British
-OL,14,       GAdventure
-OL,15,F06.55 GDie Another Day
-OL,16,F09.25 GITV News
-OL,17,F09.30 GNew: James Martin's Saturday
-OL,18,       GMorning
+OL,5,F00.35 GShop on TV        B    X29.11.G
+OL,6,F03.00 GGrantchester
+OL,7,F03.50 GUnwind with ITV
+OL,8,F05.00 GDeal or No Deal
+OL,9,F06.00 GJames Martin's French
+OL,10,       GAdventure
+OL,11,F06.25 GWicked
+OL,12,F09.25 GITV News
+OL,13,F09.30 GNew: Love Your Weekend with
+OL,14,       GAlan Titchmarsh
+OL,15,F11.30 GCooking with the Stars
 OL,19,
-OL,20,X12.15G   FAfternoon programmes followH>
+OL,20,X12.00G   FAfternoon programmes followH>
 OL,21,A]D TV Guide   210      TV Plus   250
 OL,22,G]AHave you talked toDTELEVOXAyet?Dp182
 OL,23,G]DVoice ControlAthis TV?HTry it!!Dp182
@@ -32,19 +29,19 @@ PN,21302
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F213A1795910000
+OL,0,        ECIMSBORACLE     F213A1795996147
 OL,1,Qws#s{pssk#w#{#7k]]##############k
-OL,2,TQj 5*!x'z  0%z]G]DSATURDAY QA]j
+OL,2,TQj 5*!x'z  0%z]G]DSUNDAY   QA]j
 OL,3,TQ*,-,.!./////,/,//./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.15 GITV News          B    X28.11.G
-OL,6,F12.30 GWales v Japan: Nations
+OL,5,F12.00 GITV News          B    X29.11.G
+OL,6,F12.15 GScotland v Argentina: Nations
 OL,7,       GChampionship
-OL,8,F15.35 GITV Evening News
-OL,9,F15.45 GEngland v New Zealand: Nations
+OL,8,F15.30 GITV Evening News
+OL,9,F15.45 GFrance v South Africa: Nations
 OL,10,       GChampionship
 OL,19,
-OL,20,X19.00G   FEvening programmes followH>
+OL,20,X19.10G   FEvening programmes followH>
 OL,21,A]D TV Guide   210      TV Plus   250
 OL,22,G]AHave you talked toDTELEVOXAyet?Dp182
 OL,23,G]DVoice ControlAthis TV?HTry it!!Dp182
@@ -54,23 +51,23 @@ PN,21303
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F213A1795910000
+OL,0,        ECIMSBORACLE     F213A1795996147
 OL,1,Qws#s{pssk#w#{#7k]]##############k
-OL,2,TQj 5*!x'z  0%z]G]DSATURDAY QA]j
+OL,2,TQj 5*!x'z  0%z]G]DSUNDAY   QA]j
 OL,3,TQ*,-,.!./////,/,//./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F19.00 GIt'll Be Alright  B    X28.11.G
-OL,6,       Gon the Night
-OL,7,F19.25 GCelebrity Catchphrase
-OL,8,F20.20 GThe 1% Club
-OL,9,F21.20 GNew: I'm a Celebrity... Get Me
-OL,10,F22.25 GNew: Sorry, I Didn't Know
-OL,11,F22.55 GITV News
-OL,12,F23.10 GEnglish Football League
-OL,13,       GHighlights
+OL,5,F19.10 GWho Wants to Be   B    X29.11.G
+OL,6,       Ga...
+OL,7,F20.00 GEmmerdale
+OL,8,F20.30 GCoronation Street
+OL,9,F21.00 GNew: I'm a Celebrity... Get Me
+OL,10,F22.30 GNew: Sorry, I Didn't Know
+OL,11,F23.00 GITV News
+OL,12,F23.15 GNew: Prison to Prem: The Jamie
+OL,13,       GLawrence Story
 OL,18,
 OL,19,
-OL,20,X00.05G   FMorning programmes followH>
+OL,20,X00.35G   FMorning programmes followH>
 OL,21,A]D TV Guide   210      TV Plus   250
 OL,22,G]AHave you talked toDTELEVOXAyet?Dp182
 OL,23,G]DVoice ControlAthis TV?HTry it!!Dp182

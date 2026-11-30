@@ -2,21 +2,19 @@ PN,21501
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F215A1795910000
+OL,0,        ECIMSBORACLE     F215A1795996147
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSUNDAY   QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DMONDAY   QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,G                   G
-OL,5,F01.10 GWeather for the       BX29.11.G
-OL,6,       GWeek Ahead
-OL,7,F01.15 GBBC News
-OL,8,F06.00 GBBC News
-OL,9,F07.55 GMatch of the Day
-OL,10,F09.00 GSunday with Laura Kuenssberg
-OL,11,F10.00 GPolitics North (Yorkshire and
-OL,12,       GLincolnshire)
-OL,13,F10.30 GHomes Under the Hammer
-OL,14,F11.30 GBargain Hunt
+OL,5,F00.00 GThe Graham Norton     BX30.11.G
+OL,6,       GShow
+OL,7,F00.50 GWeather for the Week Ahead
+OL,8,F00.55 GBBC News
+OL,9,F06.00 GBreakfast
+OL,10,F09.30 GMorning Live at Christmas
+OL,11,F10.45 GFarm 999
+OL,12,F11.15 GHomes Under the Hammer
 OL,19,
 OL,20,X12.15G   FAfternoon programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
@@ -28,7 +26,7 @@ PN,21502
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F215A1795910000
+OL,0,        ECIMSBORACLE     F215A1795996147
 OL,1,B]ADADVERTISEMENT     BBC1 FOLLOWSH>>>>
 OL,2,D]Sx|t  `<<th4xl0|h4l<h<$
 OL,3,D]S/S  j55j5j5j5j5j= H G]A PRESS  D]
@@ -50,26 +48,22 @@ PN,21503
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F215A1795910000
+OL,0,        ECIMSBORACLE     F215A1795996147
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSUNDAY   QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DMONDAY   QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,                    G
-OL,5,F12.15 GBBC News          B    X29.11.G
-OL,6,F12.25 GWeather for the Week Ahead
-OL,7,F12.30 GSongs of Praise: St Andrew's
-OL,8,       GDay
-OL,9,F13.05 GShaun the Sheep: The Flight
-OL,10,       GBefore Christmas Ffilm
-OL,11,F13.35 GNativity 3: Dude, Where's My
-OL,12,       GDonkey?! Ffilm
-OL,13,F15.20 GBlue Planet III
-OL,14,F16.20 GBBC News
-OL,15,F16.35 GLook North (Yorkshire)
-OL,16,F16.40 GCountryfile
-OL,17,F17.40 GAntiques Roadshow
+OL,5,F12.15 GBargain Hunt      B    X30.11.G
+OL,6,F13.00 GBBC News at One including Look
+OL,7,       GNorth (Yorkshire)
+OL,8,F14.00 GScam Interceptors
+OL,9,F14.30 GDoorbell Detectives
+OL,10,F15.00 GEscape to the Country
+OL,11,F15.45 GThe Repair Shop on the Road
+OL,12,F16.30 GThe Finish Line
+OL,13,F17.15 GPointless
 OL,19,
-OL,20,X18.40G   FEvening programmes followH>
+OL,20,X18.00G   FEvening programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DMUNSECURED LOANSAH48hr PAYOUTDIp191
 OL,23,C] APLAY WINNING COMBINATIONSDONAp193
@@ -79,22 +73,24 @@ PN,21504
 SC,0004
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F215A1795910000
+OL,0,        ECIMSBORACLE     F215A1795996147
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSUNDAY   QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DMONDAY   QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,                    G
-OL,5,F18.40 GHeal with the     B    X29.11.G
-OL,6,       GPrincess of Wales
-OL,7,F19.15 GStrictly Come Dancing: The
-OL,8,       GResults
-OL,9,F20.00 GBlue Planet III
-OL,10,F21.00 GThe Witch Farm
-OL,11,F22.00 GBBC News and Weather
-OL,12,F22.25 GLook North (Yorkshire)
-OL,13,F22.30 GMatch of the Day
+OL,5,F18.00 GBBC News          B    X30.11.G
+OL,6,F18.30 GLook North (Yorkshire)
+OL,7,F19.00 GThe One Show
+OL,8,F19.30 GEastEnders
+OL,9,F20.00 GAmanda & Alan's Spanish
+OL,10,       GChristmas
+OL,11,F21.00 GThe Witch Farm
+OL,12,F22.00 GBBC News and Weather
+OL,13,F22.30 GLook North (Yorkshire)
+OL,14,F22.40 GHave I Got News for You
+OL,15,F23.15 GThe Traitors Ireland
 OL,19,
-OL,20,X01.10G   FMorning programmes followH>
+OL,20,X00.00G   FMorning programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]AMCHERISHED NUMBER PLATES DPAGE 293
 OL,23,C] APLAY WINNING COMBINATIONSDONAp193

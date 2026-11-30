@@ -2,24 +2,22 @@ PN,21701
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1795910000
+OL,0,        ECIMSBORACLE     F217A1795996147
 OL,1,Qws#s{pssk#w#{#7k]]##############k
-OL,2,TQj 5*!x'z  0%z]G]DSUNDAY   QA]j
+OL,2,TQj 5*!x'z  0%z]G]DMONDAY   QA]j
 OL,3,TQ*,-,.!./////,/,//./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F00.35 GShop on TV        B    X29.11.G
-OL,6,F03.00 GGrantchester
-OL,7,F03.50 GUnwind with ITV
-OL,8,F05.00 GDeal or No Deal
-OL,9,F06.00 GJames Martin's French
-OL,10,       GAdventure
-OL,11,F06.25 GWicked
-OL,12,F09.25 GITV News
-OL,13,F09.30 GNew: Love Your Weekend with
-OL,14,       GAlan Titchmarsh
-OL,15,F11.30 GCooking with the Stars
+OL,5,F00.00 GThe Debrief with  B    X30.11.G
+OL,6,       GDan and ROG
+OL,7,F01.05 GShop on TV
+OL,8,F02.50 GMotorsport UK
+OL,9,F03.45 GUnwind with ITV
+OL,10,F05.00 GAinsley's Taste of the Bahamas
+OL,11,F05.30 GClodagh: Cooking at Home
+OL,12,F06.00 GGood Morning Britain
+OL,13,F10.00 GThis Morning
 OL,19,
-OL,20,X12.00G   FAfternoon programmes followH>
+OL,20,X12.30G   FAfternoon programmes followH>
 OL,21,A]D TV Guide   210      TV Plus   250
 OL,22,G]AHave you talked toDTELEVOXAyet?Dp182
 OL,23,G]DVoice ControlAthis TV?HTry it!!Dp182
@@ -29,19 +27,20 @@ PN,21702
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1795910000
+OL,0,        ECIMSBORACLE     F217A1795996147
 OL,1,Qws#s{pssk#w#{#7k]]##############k
-OL,2,TQj 5*!x'z  0%z]G]DSUNDAY   QA]j
+OL,2,TQj 5*!x'z  0%z]G]DMONDAY   QA]j
 OL,3,TQ*,-,.!./////,/,//./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.00 GITV News          B    X29.11.G
-OL,6,F12.15 GScotland v Argentina: Nations
-OL,7,       GChampionship
-OL,8,F15.30 GITV Evening News
-OL,9,F15.45 GFrance v South Africa: Nations
-OL,10,       GChampionship
+OL,5,F12.30 GLoose Women       B    X30.11.G
+OL,6,F13.30 GITV Lunchtime News
+OL,7,F13.55 GITV News Calendar
+OL,8,F14.00 GDickinson's Real Deal
+OL,9,F15.00 GNew: Deal or No Deal
+OL,10,F16.00 GNew: Deal or No Deal
+OL,11,F17.00 GNew: The Chase
 OL,19,
-OL,20,X19.10G   FEvening programmes followH>
+OL,20,X18.00G   FEvening programmes followH>
 OL,21,A]D TV Guide   210      TV Plus   250
 OL,22,G]AHave you talked toDTELEVOXAyet?Dp182
 OL,23,G]DVoice ControlAthis TV?HTry it!!Dp182
@@ -51,23 +50,23 @@ PN,21703
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1795910000
+OL,0,        ECIMSBORACLE     F217A1795996147
 OL,1,Qws#s{pssk#w#{#7k]]##############k
-OL,2,TQj 5*!x'z  0%z]G]DSUNDAY   QA]j
+OL,2,TQj 5*!x'z  0%z]G]DMONDAY   QA]j
 OL,3,TQ*,-,.!./////,/,//./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F19.10 GWho Wants to Be   B    X29.11.G
-OL,6,       Ga...
-OL,7,F20.00 GEmmerdale
-OL,8,F20.30 GCoronation Street
-OL,9,F21.00 GNew: I'm a Celebrity... Get Me
-OL,10,F22.30 GNew: Sorry, I Didn't Know
-OL,11,F23.00 GITV News
-OL,12,F23.15 GNew: Prison to Prem: The Jamie
-OL,13,       GLawrence Story
+OL,5,F18.00 GITV News Calendar B    X30.11.G
+OL,6,F18.30 GITV Evening News
+OL,7,F19.30 GNew: Cooking with the Stars
+OL,8,F20.00 GEmmerdale
+OL,9,F20.30 GCoronation Street
+OL,10,F21.00 GNew: I'm a Celebrity... Get Me
+OL,11,F22.30 GITV News at Ten
+OL,12,F23.05 GITV News Calendar
+OL,13,F23.20 GA Good Day to Die Hard
 OL,18,
 OL,19,
-OL,20,X00.35G   FMorning programmes followH>
+OL,20,X00.00G   FMorning programmes followH>
 OL,21,A]D TV Guide   210      TV Plus   250
 OL,22,G]AHave you talked toDTELEVOXAyet?Dp182
 OL,23,G]DVoice ControlAthis TV?HTry it!!Dp182

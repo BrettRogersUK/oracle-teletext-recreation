@@ -1,92 +1,74 @@
-PN,21101
-SC,0001
-CT,20,T
-PS,c008
-OL,0,        ECIMSBORACLE     F211A1795910000
-OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSATURDAY QA]j
-OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
-OL,4,G                   G
-OL,5,F01.30 GWeather for the   B    X28.11.G
-OL,6,       GWeek Ahead
-OL,7,F01.35 GBBC News
-OL,8,F06.00 GBreakfast
-OL,9,F10.00 GSaturday Kitchen Live
-OL,10,F11.30 GSimply Nigella
-OL,19,
-OL,20,X12.00G   FAfternoon programmes followH>
-OL,21,A]D TV Guide  210       TV Plus  250
-OL,22,G]AHave you talked toDTELEVOXAyet?Dp182
-OL,23,G]DVoice ControlAthis TV?HTry it!!Dp182
-OL,24,AToday - BBC2    BITV    CC4    FTV Plus
-FL,212,213,214,250,8ff,100
-PN,21102
-SC,0002
-CT,20,T
-PS,c008
-OL,0,        ECIMSBORACLE     F211A1795910000
-OL,1,B]ADADVERTISEMENT     BBC1 FOLLOWSH>>>>
-OL,2,D]Sx|t  `<<th4xl0|h4l<h<$
-OL,3,D]S/S  j55j5j5j5j5j= H G]A PRESS  D]
-OL,4,D]S`~'  *%%/*%/*%+.!*%*-$  G]Q44<44 <tD]
-OL,5,D]S!  l$<4hhhhhl  <lhhh(l4G]Q75u5u0u>D]
-OL,6,D]S|| j 7kj*>jjk  -?jzjhw0W###########
-OL,7,D]Q                S!   S
-OL,8,D]  GTHAT'S ALL IT TAKES .... AND YOU
-OL,9,D] G COULDHWINITHESEHFABULOUS PRIZES
-OL,10,A]MC CASIO POCKET   B]A  DSEGA GAME
-OL,12,A]M GCCOLOUR TV     B]A  D  GEAR
-OL,14,A]MG0839 07 07 51   B]AA0839 07 07 52
-OL,16,C]MA   NIKE AIR     E]G    NEW KIDS
-OL,18,C]AM  JORDAN VIs    E]  G  TICKETS
-OL,20,C]MD0839 07 07 53   E] F0839 07 07 54
-OL,22,   Charge per min: 36p cheap/48p ojher
-OL,23,  Questel, PO Box 3000, London N20 9RB
-PN,21103
-SC,0003
-CT,20,T
-PS,c008
-OL,0,        ECIMSBORACLE     F211A1795910000
-OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSATURDAY QA]j
-OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
-OL,4,                    G
-OL,5,F12.00 GBargain Hunt      B    X28.11.G
-OL,6,F12.45 GPascal Gross: The Football
-OL,7,       GInterview
-OL,8,F13.00 GBBC News
-OL,9,F13.15 GSnooker: UK Championship
-OL,10,F16.30 GFinal Score
-OL,11,F17.25 GBBC News
-OL,12,F17.35 GLook North (Yorkshire)
-OL,13,F17.45 GThe Famous Finish Line
-OL,19,
-OL,20,X18.30G   FEvening programmes followH>
-OL,21,A]D TV Guide  210       TV Plus  250
-OL,22,C]DMUNSECURED LOANSAH48hr PAYOUTDIp191
-OL,23,C] APLAY WINNING COMBINATIONSDONAp193
-OL,24,AToday - BBC2    BITV    CC4    FTV Plus
-FL,212,213,214,250,8ff,100
 PN,21104
 SC,0004
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F211A1795910000
+OL,0,        ECIMSBORACLE     F211A1795996147
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSATURDAY QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSUNDAY   QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
-OL,4,                    G
-OL,5,F18.30 GStrictly Come     B    X28.11.G
-OL,6,       GDancing
-OL,7,F20.25 GMichael McIntyre's The Wheel
-OL,8,F21.20 GHoney
-OL,9,F22.10 GBBC News
-OL,10,F22.30 GMatch of the Day
-OL,11,F23.30 GThe Lady in the Van Ffilm
-OL,19,
-OL,20,X01.30G   FMorning programmes followH>
-OL,21,A]D TV Guide  210       TV Plus  250
-OL,22,C]AMCHERISHED NUMBER PLATES DPAGE 293
-OL,23,C] APLAY WINNING COMBINATIONSDONAp193
-OL,24,AToday - BBC2    BITV    CC4    FTV Plus
-FL,212,213,214,250,8ff,100
+OL,4,G
+OL,5,F01.10 GWeather for the   B    X29.11.G
+OL,6,       GWeek Ahead
+OL,7,F01.15 GBBC News
+OL,8,F06.00 GBBC News
+OL,9,F07.55 GMatch of the Day
+OL,10,F09.00 GSunday with Laura Kuenssberg
+OL,11,F10.00 GPolitics North (Yorkshire and
+OL,12,       GLincolnshire)
+OL,13,F10.30 GHomes Under the Hammer
+OL,14,F11.30 GBargain Hunt
+OL,20,X12.15G   FAfternoon programmes followH>
+OL,22,
+OL,23,A]
+OL,24,AToday - BBC2  BITV    CCH4 FTmrw - BBC1
+FL,212,213,214,215,8ff,8ff
+PN,21102
+SC,0002
+CT,20,T
+PS,c008
+OL,0,        ECIMSBORACLE     F211A1795996147
+OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSUNDAY   QA]j
+OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
+OL,4,G
+OL,5,F12.15 GBBC News          B    X29.11.G
+OL,6,F12.25 GWeather for the Week Ahead
+OL,7,F12.30 GSongs of Praise: St Andrew's
+OL,8,       GDay
+OL,9,F13.05 GShaun the Sheep: The Flight
+OL,10,       GBefore Christmas Ffilm
+OL,11,F13.35 GNativity 3: Dude, Where's My
+OL,12,       GDonkey?! Ffilm
+OL,13,F15.20 GBlue Planet III
+OL,14,F16.20 GBBC News
+OL,15,F16.35 GLook North (Yorkshire)
+OL,16,F16.40 GCountryfile
+OL,17,F17.40 GAntiques Roadshow
+OL,20,X18.40G   FEvening programmes followH>
+OL,22,
+OL,23,A]
+OL,24,AToday - BBC2  BITV    CCH4 FTmrw - BBC1
+FL,212,213,214,215,8ff,8ff
+PN,21103
+SC,0003
+CT,20,T
+PS,c008
+OL,0,        ECIMSBORACLE     F211A1795996147
+OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSUNDAY   QA]j
+OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
+OL,4,G
+OL,5,F18.40 GHeal with the     B    X29.11.G
+OL,6,       GPrincess of Wales
+OL,7,F19.15 GStrictly Come Dancing: The
+OL,8,       GResults
+OL,9,F20.00 GBlue Planet III
+OL,10,F21.00 GThe Witch Farm
+OL,11,F22.00 GBBC News and Weather
+OL,12,F22.25 GLook North (Yorkshire)
+OL,13,F22.30 GMatch of the Day
+OL,20,X01.10G   FMorning programmes followH>
+OL,22,
+OL,23,A]
+OL,24,AToday - BBC2  BITV    CCH4 FTmrw - BBC1
+FL,212,213,214,215,8ff,8ff

@@ -1,26 +1,103 @@
-PN,13200
-SC,0000
+PN,13201
+SC,0001
+CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F132A1795909774
-OL,1,Q{$j5~c1{$z5#######################k
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
+OL,0,        ECIMSBORACLE     F132A1795995929
+OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G1/4
+OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
+OL,3,Q5CMOTORSPORT NEWS                    Qj
 OL,4,Q#######################################
-OL,5,CGloucester-Hartpury bounce back for
-OL,6,Cfirst PWR win
-OL,8,FThree-time champions Gloucester-
-OL,9,FHartpury bounced back from their
-OL,10,Fdefeat on the opening weekend to edge
-OL,11,Fpast Loughborough Lightning in
-OL,12,FPremiership Women's Rugby.
-OL,14,FAfter last week's defeat by Sale
-OL,15,FSharks, Gloucester-Hartpury took an
-OL,16,Fearly lead through full-back Emma Sing
-OL,17,Fwho converted her own try.
-OL,19,FThey took a seven-point lead at the
-OL,20,Fbreak after Maud Muir added a try on
-OL,21,Fher 50th appearance for the club.
+OL,5,CRussell's bad luck continues as Ferrari
+OL,6,Csuffer 'painful' end to season
+OL,8,FFate, destiny - whatever you want to
+OL,9,Fcall it - intervened again for George
+OL,10,FRussell just when it looked like
+OL,11,Fthings might finally go this way at a
+OL,12,Fgrand prix.
+OL,14,FThe Mercedes driver, who went into the
+OL,15,Frace in Qatar on Sunday aiming to put
+OL,16,Fan end to what he himself had
+OL,17,Fdescribed as his "rubbish" recent
+OL,18,Fraces, did everything right.
 OL,22,CSource: BBC Sport
 OL,23,A]
-OL,24,A Latest  B Fixtures C  Tables  F Index
-FL,185,187,189,130,8ff,8ff
+OL,24,AFootball  BIn Brief C Rugby FSport Ind
+FL,140,139,184,130,8ff,8ff
+PN,13202
+SC,0002
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F132A1795995929
+OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G2/4
+OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
+OL,3,Q5CF1 DRIVERS' STANDINGS              Qj
+OL,4,Q#######################################
+OL,5,G  FDriver        BTeam        WinG  Pts
+OL,6,G 1FK. Antonelli  BMercedes     10G  427
+OL,7,G 2FM. Verstappen BRed Bull      4G  316
+OL,8,G 3FG. Russell    BMercedes      3G  282
+OL,9,G 4FL. Hamilton   BFerrari       1G  275
+OL,10,G 5FL. Norris     BMcLaren       3G  274
+OL,11,G 6FC. Leclerc    BFerrari       1G  256
+OL,12,G 7FO. Piastri    BMcLaren       0G  182
+OL,13,G 8FI. Hadjar     BRed Bull      0G  126
+OL,14,G 9FL. Lawson     BRacing Bulls  0G   91
+OL,15,G10FP. Gasly      BAlpine        0G   52
+OL,16,G11FA. Lindblad   BRacing Bulls  0G   38
+OL,17,G12FF. Colapinto  BAlpine        0G   35
+OL,18,G13FO. Bearman    BHaas          0G   23
+OL,22,CSource: BBC Sport, updated 29.11
+OL,23,A]
+OL,24,AFootball  BIn Brief C Rugby FSport Ind
+FL,140,139,184,130,8ff,8ff
+PN,13203
+SC,0003
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F132A1795995929
+OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G3/4
+OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
+OL,3,Q5CF1 DRIVERS' STANDINGS              Qj
+OL,4,Q#######################################
+OL,5,G  FDriver        BTeam        WinG  Pts
+OL,6,G14FG. Bortoleto  BAudi          0G   15
+OL,7,G15FN. Hulkenberg BAudi          0G   14
+OL,8,G16FC. Sainz Jnr  BWilliams      0G   11
+OL,9,G17FE. Ocon       BHaas          0G    7
+OL,10,G18FF. Alonso     BAston Martin  0G    7
+OL,11,G19FA. Albon      BWilliams      0G    5
+OL,12,G20FY. Tsunoda    BRacing Bulls  0G    1
+OL,13,G21FR. Hirakawa   BHaas          0G    1
+OL,14,G22FL. Stroll     BAston Martin  0G    0
+OL,15,G23FV. Bottas     BCadillac      0G    0
+OL,16,G24FS. Perez      BCadillac      0G    0
+OL,17,G25FR. Camara     BHaas          0G    0
+OL,22,CSource: BBC Sport, updated 29.11
+OL,23,A]
+OL,24,AFootball  BIn Brief C Rugby FSport Ind
+FL,140,139,184,130,8ff,8ff
+PN,13204
+SC,0004
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F132A1795995929
+OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G4/4
+OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
+OL,3,Q5CF1 CONSTRUCTORS' STANDINGS         Qj
+OL,4,Q#######################################
+OL,5,G  FTeam            B Win PodG   Pts
+OL,6,G 1FMercedes        B  13  26G   709
+OL,7,G 2FFerrari         B   2  13G   531
+OL,8,G 3FRed Bull        B   4  16G   456
+OL,9,G 4FMcLaren         B   3  11G   456
+OL,10,G 5FRacing Bulls    B   0   0G   116
+OL,11,G 6FAlpine          B   0   0G    87
+OL,12,G 7FHaas            B   0   0G    31
+OL,13,G 8FAudi            B   0   0G    29
+OL,14,G 9FWilliams        B   0   0G    16
+OL,15,G10FAston Martin    B   0   0G     7
+OL,16,G11FCadillac        B   0   0G     0
+OL,22,CSource: BBC Sport, updated 29.11
+OL,23,A]
+OL,24,AFootball  BIn Brief C Rugby FSport Ind
+FL,140,139,184,130,8ff,8ff

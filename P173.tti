@@ -1,13 +1,13 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1795909826
-OL,1,Q~+${$h7-ju?jw"!#################G1/8
+OL,0,        ECIMSBORACLE     F173A1795995972
+OL,1,Q~+${$h7-ju?jw"!#################G1/7
 OL,2,Q+.!/*%/"-'*%/*- / CNEW ZEALAND-INDIA Qj
 OL,3,Q5G2nd Test NZL 1st     BChristchurch Qj
 OL,4,Q#######################################
-OL,5,CNEW ZEALAND 356
-OL,6,CINDIA 203-8
+OL,5,CNEW ZEALAND 356 & 240-3
+OL,6,CINDIA 246
 OL,7,BLatham   Fc Pant b Deep           G  59
 OL,8,BConway   Flbw b Brar              G  31
 OL,9,BNicholls Fc Deep b Kamboj         G  16
@@ -23,173 +23,161 @@ OL,18,CExs 28  TOTAL (all out, 116.3 ov)G  356
 OL,19,FBumrah   G26-6-49-0FKamboj   G22-5-79-2
 OL,20,FDeep   G31.3-8-99-5FBrar     G28-4-78-2
 OL,21,FSundar    G9-1-36-1
-OL,22,EIndia trail New Zealand by 153 runs wit
+OL,22,ENew Zealand lead India by 350 runs with
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17302
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1795909826
-OL,1,Q~+${$h7-ju?jw"!#################G2/8
+OL,0,        ECIMSBORACLE     F173A1795995972
+OL,1,Q~+${$h7-ju?jw"!#################G2/7
 OL,2,Q+.!/*%/"-'*%/*- / CNEW ZEALAND-INDIA Qj
 OL,3,Q5G2nd Test IND 1st     BChristchurch Qj
 OL,4,Q#######################################
-OL,5,CNEW ZEALAND 356
-OL,6,CINDIA 203-8
+OL,5,CNEW ZEALAND 356 & 240-3
+OL,6,CINDIA 246
 OL,7,BJaiswal  Fb Henry                 G   0
 OL,8,BRahul    Fc Conway b Duffy        G  25
 OL,9,BPadikkal Fc Blundell b Jamieson   G  21
 OL,10,BGill     Fc Latham b Jamieson     G  17
 OL,11,BPant     Fc Jamieson b Duffy      G  23
 OL,12,BSundar   Fc Latham b Smith        G  10
-OL,13,BJurel    Fnot out                 G 54*
+OL,13,BJurel    Fc Blundell b Jamieson   G  88
 OL,14,BKamboj   Fc Nicholls b Henry      G   0
 OL,15,BDeep     Fc Blundell b Smith      G  29
-OL,16,BBrar     Fnot out                 G  7*
-OL,18,CExs 17  TOTAL (8 wkts, 67.4 ov)  G  203
-OL,19,FHenry    G18-4-43-2FJamieson G20-5-58-2
-OL,20,FSmith  G17.4-3-54-2FDuffy    G12-3-44-2
-OL,22,EIndia trail New Zealand by 153 runs wit
+OL,16,BBrar     Fb Jamieson              G  10
+OL,17,BBumrah   Fnot out                 G  4*
+OL,18,CExs 19  TOTAL (all out, 86.1 ov) G  246
+OL,19,FHenry    G23-5-58-2FJamiesoG25.1-7-69-4
+OL,20,FSmith    G18-3-54-2FDuffy    G17-4-57-2
+OL,21,FRavindra   G3-1-2-0
+OL,22,ENew Zealand lead India by 350 runs with
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17303
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1795909826
-OL,1,Q~+${$h7-ju?jw"!#################G3/8
-OL,2,Q+.!/*%/"-'*%/*- / CMIEMI-DV          Qj
-OL,3,Q5GMIEmi                BAbu Dhabi    Qj
+OL,0,        ECIMSBORACLE     F173A1795995972
+OL,1,Q~+${$h7-ju?jw"!#################G3/7
+OL,2,Q+.!/*%/"-'*%/*- / CNEW ZEALAND-INDIA Qj
+OL,3,Q5G2nd Test NZL 2nd     BChristchurch Qj
 OL,4,Q#######################################
-OL,5,CMI EMIRATES 186-4 & 9-1
-OL,6,CDESERT VIPERS 186-8 & 7-1
-OL,7,BPerera   Fc Shadab b Curran       G  76
-OL,8,BWaseem   Fc Shadab b Payne        G   6
-OL,9,BPooran   Fnot out                 G 89*
-OL,10,BSingh    Fc Hetmyer b Mujeeb      G   2
-OL,11,BRutherforFc Aravind b Shadab      G   0
-OL,12,BPollard  Fnot out                 G  2*
-OL,18,CExs 11  TOTAL (4 wkts, 20.0 ov)  G  186
-OL,19,FPayne     G4-0-51-1FTanveer   G4-0-31-0
-OL,20,FCurran    G4-0-24-1FKhan      G4-0-41-1
-OL,21,FSaleem    G1-0-15-0FRahman    G3-0-24-1
-OL,22,EMatch Tied (MI Emirates win the super o
+OL,5,CNEW ZEALAND 356 & 240-3
+OL,6,CINDIA 246
+OL,7,BLatham   Fb Bumrah                G   8
+OL,8,BConway   Fc Jaiswal b Washington  G  51
+OL,9,BNicholls Fc & b Bumrah            G  22
+OL,10,BRavindra Fnot out                 G113*
+OL,11,BMitchell Fnot out                 G 43*
+OL,18,CExs 3  TOTAL (3 wkts, 68.2 ov)   G  240
+OL,19,FBumrah   G15-3-38-2FKamboj   G10-2-49-0
+OL,20,FKrishna  G16-0-55-0FBrar     G13-0-72-0
+OL,21,FSundar G14.2-3-25-1
+OL,22,ENew Zealand lead India by 350 runs with
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17304
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1795909826
-OL,1,Q~+${$h7-ju?jw"!#################G4/8
-OL,2,Q+.!/*%/"-'*%/*- / CMIEMI-DV          Qj
-OL,3,Q5GDV                   BAbu Dhabi    Qj
+OL,0,        ECIMSBORACLE     F173A1795995972
+OL,1,Q~+${$h7-ju?jw"!#################G4/7
+OL,2,Q+.!/*%/"-'*%/*- / CAUSTRALIA-ENGLAND Qj
+OL,3,Q5G4th T20I ENG         BSydney       Qj
 OL,4,Q#######################################
-OL,5,CMI EMIRATES 186-4 & 9-1
-OL,6,CDESERT VIPERS 186-8 & 7-1
-OL,7,BZaman    Fst Pooran b Rashid      G  42
-OL,8,BAzam     Fb Zahoor                G  11
-OL,9,BGous     Fc Singh b Jordan        G  35
-OL,10,BHetmyer  Fc Waseem b Jordan       G  25
-OL,11,BKhan     Fc Rutherford b Jordan   G   0
-OL,12,BClarke   Fb Rashid                G   8
-OL,13,BCurran   Fb Rashid                G  14
-OL,14,BAravind  Fc Pollard b Zahoor      G  25
-OL,15,BTanveer  Fnot out                 G 14*
-OL,16,BRahman   Fnot out                 G  5*
-OL,18,CExs 7  TOTAL (8 wkts, 20.0 ov)   G  186
-OL,19,FThompson  G2-0-12-0FFarooqi   G4-0-37-0
-OL,20,FGhazanfar G3-0-44-0FKhan      G4-0-43-2
-OL,21,FKhan      G4-0-25-3FJordan    G3-0-21-3
-OL,22,EMatch Tied (MI Emirates win the super o
+OL,5,CAUSTRALIA 174-7
+OL,6,CENGLAND 181-7
+OL,7,BSalt     Fc Edwards b Johnson     G   7
+OL,8,BDonald   Fc Davies b Meredith     G   7
+OL,9,BBrook    Fc David b Johnson       G   9
+OL,10,BBanton   Fc Marsh b Meredith      G   3
+OL,11,BCox      Fc Fraser-McGurk b ChaudhG  23
+OL,12,BColes    Fc Fraser-McGurk b Zampa G  33
+OL,13,BCurran   Fnot out                 G 50*
+OL,14,BDawson   Fc Shaw b Edwards        G  23
+OL,15,BOverton  Fnot out                 G 20*
+OL,18,CExs 6  TOTAL (7 wkts, 20.0 ov)   G  181
+OL,19,FDavies    G4-0-32-0FJohnson   G4-0-39-2
+OL,20,FMeredith  G4-0-44-2FZampa     G4-0-27-1
+OL,21,FEdwards   G3-0-34-1FChaudhary  G1-0-4-1
+OL,22,EEngland win by 7 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17305
 SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1795909826
-OL,1,Q~+${$h7-ju?jw"!#################G5/8
-OL,2,Q+.!/*%/"-'*%/*- / CMIEMI-DV          Qj
-OL,3,Q5GDV SO                BAbu Dhabi    Qj
+OL,0,        ECIMSBORACLE     F173A1795995972
+OL,1,Q~+${$h7-ju?jw"!#################G5/7
+OL,2,Q+.!/*%/"-'*%/*- / CAUSTRALIA-ENGLAND Qj
+OL,3,Q5G4th T20I AUS         BSydney       Qj
 OL,4,Q#######################################
-OL,5,CMI EMIRATES 186-4 & 9-1
-OL,6,CDESERT VIPERS 186-8 & 7-1
-OL,7,BKhan     Fnot out                 G  1*
-OL,8,BHetmyer  Fb Jordan                G   0
-OL,9,BCurran   Fnot out                 G  6*
-OL,18,CExs 0  TOTAL (1 wkts, 1.0 ov)    G    7
-OL,19,FJordan     G1-0-7-1
-OL,22,EMatch Tied (MI Emirates win the super o
+OL,5,CAUSTRALIA 174-7
+OL,6,CENGLAND 181-7
+OL,7,BMarsh    Fc Cox b Crocombe        G 119
+OL,8,BFraser-McFc Cox b Crocombe        G   0
+OL,9,BHarper   Fst Cox b Rashid         G  18
+OL,10,BChaudharyFc Curran b Overton      G  12
+OL,11,BDavid    Fc Cox b Dawson          G  12
+OL,12,BShaw     Fc Overton b Curran      G   6
+OL,13,BEdwards  Fnot out                 G  4*
+OL,14,BDavies   Flbw b Crocombe          G   0
+OL,15,BZampa    Fnot out                 G  1*
+OL,18,CExs 2  TOTAL (7 wkts, 20.0 ov)   G  174
+OL,19,FColes     G1-0-14-0FCrocombe  G3-0-28-3
+OL,20,FCurran    G4-0-26-1FDawson    G4-0-39-1
+OL,21,FRashid    G4-0-14-1FOverton   G4-0-53-1
+OL,22,EEngland win by 7 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17306
 SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1795909826
-OL,1,Q~+${$h7-ju?jw"!#################G6/8
-OL,2,Q+.!/*%/"-'*%/*- / CMIEMI-DV          Qj
-OL,3,Q5GMIEmi SO             BAbu Dhabi    Qj
+OL,0,        ECIMSBORACLE     F173A1795995972
+OL,1,Q~+${$h7-ju?jw"!#################G6/7
+OL,2,Q+.!/*%/"-'*%/*- / CADKR-SW           Qj
+OL,3,Q5GADKR                 BAbu Dhabi    Qj
 OL,4,Q#######################################
-OL,5,CMI EMIRATES 186-4 & 9-1
-OL,6,CDESERT VIPERS 186-8 & 7-1
-OL,7,BPollard  Fnot out                 G  2*
-OL,8,BRutherforFc Aravind b Khuzaima    G   1
-OL,9,BPooran   Fnot out                 G  6*
-OL,18,CExs 0  TOTAL (1 wkts, 1.0 ov)    G    9
-OL,19,FTanveer    G1-0-9-1
-OL,22,EMatch Tied (MI Emirates win the super o
+OL,5,CABU DHABI KNIGHT RIDERS 213-6
+OL,6,CSHARJAH WARRIORZ 210-3
+OL,7,BFletcher Fc Seifert b Milne       G   4
+OL,8,BAllen    Fc Vince b Sharafuddin   G  53
+OL,9,BMunro    Fc Sharafuddin b SiddiqueG  80
+OL,10,BSharafu  Fc Sharafuddin b Nabi    G  23
+OL,11,BNaib     Fnot out                 G 26*
+OL,12,BAli      Fc & b Walter            G   3
+OL,13,BHolder   Flbw b Gleeson           G  18
+OL,18,CExs 6  TOTAL (6 wkts, 20.0 ov)   G  213
+OL,19,FMilne     G4-0-29-1FGleeson   G4-0-45-1
+OL,20,FSiddique  G4-0-42-1FWalter    G3-0-30-1
+OL,21,FRaza      G2-0-22-0FAshraf    G2-0-28-1
+OL,22,EAbu Dhabi Knight Riders win by 3 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17307
 SC,0007
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1795909826
-OL,1,Q~+${$h7-ju?jw"!#################G7/8
-OL,2,Q+.!/*%/"-'*%/*- / CGG-DUC            Qj
-OL,3,Q5GGG                   BDubai        Qj
+OL,0,        ECIMSBORACLE     F173A1795995972
+OL,1,Q~+${$h7-ju?jw"!#################G7/7
+OL,2,Q+.!/*%/"-'*%/*- / CADKR-SW           Qj
+OL,3,Q5GSW                   BAbu Dhabi    Qj
 OL,4,Q#######################################
-OL,5,CGULF GIANTS 176-5
-OL,6,CDUBAI CAPITALS 178-4
-OL,7,BGurbaz   Fc Karim b Mills         G  63
-OL,8,BZadran   Frun out (Stoinis)       G   2
-OL,9,BLivingstoFc Billings b Mills      G   0
-OL,10,BOmarzai  Fc Hassan b Noor         G  11
-OL,11,BKlaasen  Fc Powell b Chameera     G  44
-OL,12,BMiller   Fnot out                 G 42*
-OL,13,BWiese    Fnot out                 G  1*
-OL,18,CExs 13  TOTAL (5 wkts, 20.0 ov)  G  176
-OL,19,FStoinis   G3-0-15-0FMills     G3-0-40-2
-OL,20,FChameera  G4-0-37-1FKhan      G3-0-19-0
-OL,21,FAhmad     G4-0-25-1FArfan      G1-0-8-0
-OL,22,EDubai Capitals win by 6 wkts
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17308
-SC,0008
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1795909826
-OL,1,Q~+${$h7-ju?jw"!#################G8/8
-OL,2,Q+.!/*%/"-'*%/*- / CGG-DUC            Qj
-OL,3,Q5GDuC                  BDubai        Qj
-OL,4,Q#######################################
-OL,5,CGULF GIANTS 176-5
-OL,6,CDUBAI CAPITALS 178-4
-OL,7,BGurbaz   Fc Miller b Azmatullah   G   9
-OL,8,BPlessis  Fc Ibrahim b Joseph      G  51
-OL,9,BHolden   Fc Miller b Shamsi       G  14
-OL,10,BStoinis  Fc Wiese b Azmatullah    G  47
-OL,11,BBillings Fnot out                 G 25*
-OL,12,BPowell   Fnot out                 G 26*
-OL,18,CExs 6  TOTAL (4 wkts, 18.4 ov)   G  178
-OL,19,FOmarzai G3.4-0-35-2FHosein    G3-0-31-0
-OL,20,FWiese     G3-0-38-0FJoseph    G4-0-42-1
-OL,21,FShamsi    G4-0-24-1FRazzaq     G1-0-6-0
-OL,22,EDubai Capitals win by 6 wkts
+OL,5,CABU DHABI KNIGHT RIDERS 213-6
+OL,6,CSHARJAH WARRIORZ 210-3
+OL,7,BSeifert  Fc Gulbadin b Holder     G  49
+OL,8,BWalter   Fb Holder                G  24
+OL,9,BVince    Fc Gulbadin b Silva      G  19
+OL,10,BRew      Fnot out                 G 57*
+OL,11,BRaza     Fnot out                 G 51*
+OL,18,CExs 10  TOTAL (3 wkts, 20.0 ov)  G  210
+OL,19,FNarine    G4-0-33-0FKhan      G4-0-38-0
+OL,20,FHolder    G4-0-45-2FSilva     G4-0-43-1
+OL,21,FTariq     G2-0-16-0FNaib      G1-0-19-0
+OL,22,EAbu Dhabi Knight Riders win by 3 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380

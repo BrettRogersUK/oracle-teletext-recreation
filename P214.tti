@@ -2,27 +2,27 @@ PN,21401
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F214A1795910000
+OL,0,        ECIMSBORACLE     F214A1795996147
 OL,1,Qws#s{pssk'3o?#k]]##############k
-OL,2,TQj 5*!x'z ?op1b] G]DSATURDAY QA]j
+OL,2,TQj 5*!x'z ?op1b] G]DSUNDAY   QA]j
 OL,3,TQ*,-,.!./////-,//-./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F00.10 GChopper           B    X28.11.G
-OL,6,F01.50 GRamsay's Kitchen Nightmares
-OL,7,       GUSA
-OL,8,F02.40 GNew: A Friend of the Family
-OL,9,F03.40 GCome Dine with Me
-OL,10,F04.05 GCome Dine with Me
-OL,11,F04.30 GCome Dine with Me
-OL,12,F04.55 GCome Dine with Me
-OL,13,F05.20 GCome Dine with Me
-OL,14,F05.45 GSunday Brunch
-OL,15,F05.55 GCheers
-OL,16,F06.25 GCheers
-OL,17,F06.50 GCheers
-OL,18,F07.20 GCheers
+OL,5,F01.25 GRamsay's Kitchen  B    X29.11.G
+OL,6,       GNightmares USA
+OL,7,F02.20 GThe Dog House
+OL,8,F03.15 GThe Simpsons
+OL,9,F03.40 GThe Simpsons
+OL,10,F04.05 GThe Simpsons
+OL,11,F04.30 GThe Simpsons
+OL,12,F04.55 GThe Simpsons
+OL,13,F05.20 GThe Simpsons
+OL,14,F05.45 GThe Simpsons
+OL,15,F06.10 GCheers
+OL,16,F06.40 GCheers
+OL,17,F07.05 GCheers
+OL,18,F07.35 GEverybody Loves Raymond
 OL,19,G
-OL,20,X07.50G   FMore programmes followH>
+OL,20,X08.00G   FMore programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DMUNSECURED LOANSAH48hr PAYOUTDIp191
 OL,23,F]A           ON PAGE 193
@@ -32,22 +32,19 @@ PN,21402
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F214A1795910000
+OL,0,        ECIMSBORACLE     F214A1795996147
 OL,1,Qws#s{pssk'3o?#k]]##############k
-OL,2,TQj 5*!x'z ?op1b] G]DSATURDAY QA]j
+OL,2,TQj 5*!x'z ?op1b] G]DSUNDAY   QA]j
 OL,3,TQ*,-,.!./////-,//-./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F07.50 GEverybody Loves   B    X28.11.G
+OL,5,F08.00 GEverybody Loves   B    X29.11.G
 OL,6,       GRaymond
-OL,7,F08.15 GEverybody Loves Raymond
-OL,8,F08.45 GFrasier
-OL,9,F09.15 GFrasier
-OL,10,F09.45 GThe Simpsons
-OL,11,F10.15 GThe Simpsons
-OL,12,F10.45 GThe Simpsons
-OL,13,F11.15 GSecret Headquarters
+OL,7,F08.30 GEverybody Loves Raymond
+OL,8,F08.55 GThe Simpsons
+OL,9,F09.25 GThe Simpsons
+OL,10,F10.00 GLive: Sunday Brunch
 OL,19,G
-OL,20,X13.15G   FAfternoon programmes followH>
+OL,20,X13.00G   FAfternoon programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DMUNSECURED LOANSAH48hr PAYOUTDIp191
 OL,23,F]A           ON PAGE 193
@@ -57,20 +54,19 @@ PN,21403
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F214A1795910000
+OL,0,        ECIMSBORACLE     F214A1795996147
 OL,1,Qws#s{pssk'3o?#k]]##############k
-OL,2,TQj 5*!x'z ?op1b] G]DSATURDAY QA]j
+OL,2,TQj 5*!x'z ?op1b] G]DSUNDAY   QA]j
 OL,3,TQ*,-,.!./////-,//-./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F13.15 GFour in a Bed     B    X28.11.G
-OL,6,F13.50 GFour in a Bed
-OL,7,F14.20 GFour in a Bed
-OL,8,F14.50 GFour in a Bed
-OL,9,F15.20 GFour in a Bed
-OL,10,F15.50 GThe Great British Bake Off
-OL,11,F17.10 GMen in Black
+OL,5,F13.00 GThe Simpsons      B    X29.11.G
+OL,6,F13.30 GThe Simpsons
+OL,7,F13.55 GThe Simpsons
+OL,8,F14.25 GThe Dog House
+OL,9,F15.30 GGeorge Clarke's Amazing Spaces
+OL,10,F16.30 GGroundhog Day
 OL,19,G
-OL,20,X19.00G   FEvening programmes followH>
+OL,20,X18.30G   FEvening programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DMUNSECURED LOANSAH48hr PAYOUTDIp191
 OL,23,F]A           ON PAGE 193
@@ -80,20 +76,20 @@ PN,21404
 SC,0004
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F214A1795910000
+OL,0,        ECIMSBORACLE     F214A1795996147
 OL,1,Qws#s{pssk'3o?#k]]##############k
-OL,2,TQj 5*!x'z ?op1b] G]DSATURDAY QA]j
+OL,2,TQj 5*!x'z ?op1b] G]DSUNDAY   QA]j
 OL,3,TQ*,-,.!./////-,//-./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F19.00 GChannel 4 News    B    X28.11.G
-OL,6,F19.30 GAlpine Train at Christmas
-OL,7,F20.30 GNew: Griff Across the Alps
-OL,8,F21.30 GF1 Qatar GP Qualifying
-OL,9,       GHighlights
-OL,10,F23.00 GThe Northman
+OL,5,F18.30 GChannel 4 News    B    X29.11.G
+OL,6,F19.00 GNew Zealand by Train
+OL,7,F20.00 GNew: Stacey Dooley's
+OL,8,       GAustralia:...
+OL,9,F21.00 GF1 Qatar GP Highlights
+OL,10,F23.30 GLe Mans '66
 OL,18,G
 OL,19,G
-OL,20,X00.10G   FMorning programmes followH>
+OL,20,X01.25G   FMorning programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DMUNSECURED LOANSAH48hr PAYOUTDIp191
 OL,23,F]A           ON PAGE 193

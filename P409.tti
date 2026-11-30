@@ -2,159 +2,157 @@ PN,40901
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F409A1795909976
+OL,0,        ECIMSBORACLE     F409A1795996122
 OL,1,]DBRITISH AIRWAYS  G]A London Heathrow
 OL,2,         ]AIntercontinental  G\1/6
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR SUNDAY 29NOV
-OL,6,BA74  FLagos       C0450B  expected 0420
-OL,7,BA78  FAccra       C0450B  expected 0442
-OL,8,BA64  FNairobi     C0615B  expected 0604
-OL,9,BA92  FToronto     C0615B  expected 0537
-OL,10,BA112 FNew York    C0615B  expected 0530
-OL,12,BA216 FWashington  C0615B  expected 0550
-OL,13,BA1511FNew York    C0620B  expected 0556
-OL,14,BA2364FDoha        C0625B  expected 0605
-OL,15,BA212 FBoston      C0625B  expected 0554
-OL,16,BA184 FNewark      C0630B  expected 0555
-OL,17,BA2302FDoha        C0635B  expected 0611
-OL,19,BA66  FPhiladelphiaC0635B  expected 0611
-OL,20,BA174 FNew York    C0640B  expected 0604
-OL,21,BA206 FMiami       C0645B  expected 0606
-OL,22,BA1505FDallas      C0650B  expected 0631
-OL,23,BA194 FHouston     C0650B  expected 0714
+OL,5,G]A FLIGHT ARRIVALS FOR MONDAY 30NOV
+OL,6,BA78  FAccra       C0450B  expected 0500
+OL,7,BA74  FLagos       C0450B  expected 0433
+OL,8,BA254 FBGI         C0550B  expected 0537
+OL,9,BA64  FNairobi     C0615B  expected 0601
+OL,10,BA216 FWashington  C0615B  expected 0548
+OL,12,BA92  FToronto     C0615B  expected 0535
+OL,13,BA112 FNew York    C0615B  expected 0548
+OL,14,BA1511FNew York    C0620B  expected 0606
+OL,15,BA2364FDoha        C0625B  expected 0554
+OL,16,BA212 FBoston      C0625B  expected 0558
+OL,17,BA184 FNewark      C0630B  expected 0555
+OL,19,BA66  FPhiladelphiaC0635B  expected 0620
+OL,20,BA174 FNew York    C0640B  expected 0612
+OL,21,BA206 FMiami       C0645B  expected 0627
+OL,22,BA1505FDallas      C0650B  expected 0642
+OL,23,BA194 FHouston     C0650B  expected 0632
 OL,24,AEuropean BGatwick CWorld Clock FAdverts
 FL,408,410,230,210,8ff,8ff
 PN,40902
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F409A1795909976
+OL,0,        ECIMSBORACLE     F409A1795996122
 OL,1,]DBRITISH AIRWAYS  G]A London Heathrow
 OL,2,         ]AIntercontinental  G\2/6
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR SUNDAY 29NOV
-OL,6,BA294 FChicago     C0655B  expected 0626
-OL,7,BA1540FBoston      C0700B
-OL,8,BA138 FMumbai      C0705B  expected 0646
-OL,9,BA176 FNew York    C0705B  expected 0630
-OL,10,BA228 FBaltimore   C0705B  expected 0648
-OL,12,BA52  FSeattle     C0710B  expected 0644
-OL,13,BA751 FGeneva      C0710B  expected 0649
-OL,14,BA1595FCharlotte   C0720B  expected 0652
-OL,15,BA126 FDoha        C0725B  expected 1142
-OL,16,BA142 FDelhi       C0740B  expected 0714
-OL,17,BA993 FBerlin      C0745B
-OL,19,BA1587FPhiladelphiaC0750B
-OL,20,BA2290FDoha        C0800B
-OL,21,BA865 FPrague      C0800B  expected 0731
-OL,22,BA116 FNew York    C0810B  expected 0732
-OL,23,BA1589FDallas      C0815B
+OL,5,G]A FLIGHT ARRIVALS FOR MONDAY 30NOV
+OL,6,BA294 FChicago     C0655B  expected 0628
+OL,7,BA323 FParis CDG   C0655B
+OL,8,BA1540FBoston      C0700B
+OL,9,BA138 FMumbai      C0705B  expected 0635
+OL,10,BA176 FNew York    C0705B  expected 0636
+OL,12,BA228 FBaltimore   C0705B  expected 0701
+OL,13,BA158 FBDA         C0715B  expected 0650
+OL,14,BA1595FCharlotte   C0720B  expected 0655
+OL,15,BA6170FDoha        C0720B  expected 0651
+OL,16,BA126 FDoha        C0725B  expected 0751
+OL,17,BA971 FHamburg     C0725B
+OL,19,BA993 FBerlin      C0730B  expected 0701
+OL,20,BA142 FDelhi       C0740B  expected 0707
+OL,21,BA1587FPhiladelphiaC0750B
+OL,22,BA2290FDoha        C0800B  expected 0726
+OL,23,BA819 FCopenhagen  C0800B
 OL,24,AEuropean BGatwick CWorld Clock FAdverts
 FL,408,410,230,210,8ff,8ff
 PN,40903
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F409A1795909976
+OL,0,        ECIMSBORACLE     F409A1795996122
 OL,1,]DBRITISH AIRWAYS  G]A London Heathrow
 OL,2,         ]AIntercontinental  G\3/6
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR SUNDAY 29NOV
-OL,6,BA1529FMiami       C0815B
-OL,7,BA497 FBarcelona   C0815B
-OL,8,BA248 FGIG         C0820B  expected 0904
-OL,9,BA130 FBLR         C0830B  expected 0813
-OL,10,BA154 FBGI         C0830B  expected 0823
-OL,12,BA1543FChicago     C0835B
-OL,13,BA172 FNew York    C0835B  expected 0809
-OL,14,BA222 FBNA         C0850B  expected 0819
-OL,15,BA94  FMontreal    C0855B  expected 0827
-OL,16,BA399 FCairo       C0905B
-OL,17,BA879 FBucharest   C0905B
-OL,19,BA218 FDenver      C0910B  expected 0831
-OL,20,BA1515FNew York    C0915B
-OL,21,BA202 FBoston      C0915B  expected 1013
-OL,22,BA1551FRaleigh     C0920B
-OL,23,BA210 FTPA         C0930B  expected 0928
+OL,5,G]A FLIGHT ARRIVALS FOR MONDAY 30NOV
+OL,6,BA116 FNew York    C0810B  expected 0737
+OL,7,BA1589FDallas      C0815B  expected 0826
+OL,8,BA248 FGIG         C0820B  expected 0814
+OL,9,BA497 FBarcelona   C0820B
+OL,10,BA130 FBLR         C0830B  expected 0851
+OL,12,BA1543FChicago     C0835B  expected 0753
+OL,13,BA172 FNew York    C0835B  expected 0813
+OL,14,BA222 FBNA         C0850B  expected 0849
+OL,15,BA94  FMontreal    C0905B  expected 0821
+OL,16,BA218 FDenver      C0910B  expected 0854
+OL,17,BA399 FCairo       C0910B  expected 0841
+OL,19,BA1515FNew York    C0915B
+OL,20,BA202 FBoston      C0915B  expected 0843
+OL,21,BA1551FRaleigh     C0920B
+OL,22,BA210 FTPA         C0930B  expected 0901
+OL,23,BA120 FCVG         C0930B  expected 0908
 OL,24,AEuropean BGatwick CWorld Clock FAdverts
 FL,408,410,230,210,8ff,8ff
 PN,40904
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F409A1795909976
+OL,0,        ECIMSBORACLE     F409A1795996122
 OL,1,]DBRITISH AIRWAYS  G]A London Heathrow
 OL,2,         ]AIntercontinental  G\4/6
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR SUNDAY 29NOV
-OL,6,BA188 FNewark      C0930B  expected 0948
+OL,5,G]A FLIGHT ARRIVALS FOR MONDAY 30NOV
+OL,6,BA188 FNewark      C0930B  expected 0920
 OL,7,BA1597FCharlotte   C0940B
-OL,8,BA170 FPIT         C0940B  expected 0932
-OL,9,BA114 FNew York    C0945B  expected 0910
-OL,10,BA681 FIstanbul    C0950B  expected 0902
-OL,12,BA405 FTel Aviv    C0955B  expected 0927
-OL,13,BA282 FLos Angeles C1000B  expected 0921
-OL,14,BA1541FChicago     C1000B
-OL,15,BA292 FWashington  C1000B  expected 1009
-OL,16,BA190 FAUS         C1005B  expected 0941
-OL,17,BA665 FLarnaca     C1015B  expected 0953
-OL,19,BA1531FDallas      C1025B
-OL,20,BA98  FToronto     C1025B  expected 1004
-OL,21,BA224 FMSY         C1035B  expected 0959
-OL,22,BA232 FSJO         C1050B  expected 1020
-OL,23,BA407 FCairo       C1050B
+OL,8,BA114 FNew York    C0945B  expected 0914
+OL,9,BA681 FIstanbul    C0950B  expected 0859
+OL,10,BA405 FTel Aviv    C0955B
+OL,12,BA282 FLos Angeles C1000B  expected 0927
+OL,13,BA1541FChicago     C1000B
+OL,14,BA292 FWashington  C1000B  expected 0933
+OL,15,BA190 FAUS         C1005B  expected 0923
+OL,16,BA665 FLarnaca     C1015B  expected 0948
+OL,17,BA1531FDallas      C1025B
+OL,19,BA98  FToronto     C1025B
+OL,20,BA232 FSJO         C1050B  expected 1026
+OL,21,BA407 FCairo       C1050B  expected 1025
+OL,22,BA182 FNew York    C1110B  expected 1146
+OL,23,BA252 FNAS         C1115B  expected 1041
 OL,24,AEuropean BGatwick CWorld Clock FAdverts
 FL,408,410,230,210,8ff,8ff
 PN,40905
 SC,0005
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F409A1795909976
+OL,0,        ECIMSBORACLE     F409A1795996122
 OL,1,]DBRITISH AIRWAYS  G]A London Heathrow
 OL,2,         ]AIntercontinental  G\5/6
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR SUNDAY 29NOV
-OL,6,BA252 FNAS         C1055B
-OL,7,BA182 FNew York    C1110B
-OL,8,BA226 FAtlanta     C1115B  expected 1100
-OL,9,BA208 FMiami       C1130B  expected 1045
-OL,10,BA296 FChicago     C1135B
-OL,12,BA1604FLos Angeles C1140B
-OL,13,BA284 FSan Fran    C1150B  expected 1120
-OL,14,BA136 FDelhi       C1155B  expected 1134
-OL,15,BA1599FCharlotte   C1200B
-OL,16,BA1500FMiami       C1205B
-OL,17,BA48  FSeattle     C1210B  expected 1145
-OL,19,BA1521FDallas      C1210B
-OL,20,BA192 FDallas      C1215B  expected 1134
-OL,21,BA7003FDoha        C1215B
-OL,22,BA280 FLos Angeles C1230B
-OL,23,BA134 FMumbai      C1235B
+OL,5,G]A FLIGHT ARRIVALS FOR MONDAY 30NOV
+OL,6,BA226 FAtlanta     C1115B  expected 1106
+OL,7,BA266 FPDX         C1120B  expected 1052
+OL,8,BA208 FMiami       C1130B  expected 1118
+OL,9,BA296 FChicago     C1135B  expected 1058
+OL,10,BA1604FLos Angeles C1140B
+OL,12,BA284 FSan Fran    C1150B  expected 1132
+OL,13,BA136 FDelhi       C1155B  expected 1207
+OL,14,BA1599FCharlotte   C1200B
+OL,15,BA1500FMiami       C1205B
+OL,16,BA48  FSeattle     C1210B  expected 1146
+OL,17,BA1521FDallas      C1210B
+OL,19,BA192 FDallas      C1215B
+OL,20,BA7003FDoha        C1215B  expected 1147
+OL,21,BA280 FLos Angeles C1230B  expected 1157
+OL,22,BA134 FMumbai      C1235B
+OL,23,BA272 FSan Diego   C1240B  expected 1238
 OL,24,AEuropean BGatwick CWorld Clock FAdverts
 FL,408,410,230,210,8ff,8ff
 PN,40906
 SC,0006
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F409A1795909976
+OL,0,        ECIMSBORACLE     F409A1795996122
 OL,1,]DBRITISH AIRWAYS  G]A London Heathrow
 OL,2,         ]AIntercontinental  G\6/6
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR SUNDAY 29NOV
-OL,6,BA272 FSan Diego   C1240B
-OL,7,BA196 FHouston     C1240B  expected 1223
-OL,8,BA276 FHYD         C1300B  expected 1247
-OL,9,BA1509FLos Angeles C1305B
-OL,10,BA118 FBLR         C1310B  expected 1408
-OL,12,BA242 FMexico City C1310B  expected 1415
-OL,13,BA36  FMAA         C1335B  expected 1409
-OL,14,BA288 FPhoenix     C1335B
+OL,5,G]A FLIGHT ARRIVALS FOR MONDAY 30NOV
+OL,6,BA276 FHYD         C1300B  expected 1246
+OL,7,BA1509FLos Angeles C1305B
+OL,8,BA118 FBLR         C1310B  expected 1305
+OL,9,BA242 FMexico City C1310B
+OL,10,BA36  FMAA         C1335B  expected 1337
+OL,12,BA288 FPhoenix     C1335B  expected 1323
 OL,24,AEuropean BGatwick CWorld Clock FAdverts
 FL,408,410,230,210,8ff,8ff
