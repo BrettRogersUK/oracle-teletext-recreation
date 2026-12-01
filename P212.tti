@@ -2,101 +2,72 @@ PN,21201
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F212A1795996147
+OL,0,        ECIMSBORACLE     F212A1796082465
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DSUNDAY   QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DMONDAY   QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F00.45 GSnooker: UK       B    X29.11.G
+OL,5,F00.40 GSnooker: UK       B    X30.11.G
 OL,6,       GChampionship Extra 2026
-OL,7,F02.45 GCelebrity Race Across the
-OL,8,       GWorld
-OL,9,F03.45 GBill's Included
-OL,10,F04.10 GThis is BBC Two
-OL,11,F06.15 GGlorious Gardens from Above
-OL,12,F07.00 GCountryfile
-OL,13,F07.55 GBBC News
-OL,14,F09.00 GLandward
-OL,15,F09.30 GSaturday Kitchen Best Bites
-OL,16,F11.00 GWhite Christmas Ffilm
+OL,7,F02.40 GQuestion Time
+OL,8,F03.40 GHoney
+OL,9,F04.25 GThis is BBC Two
+OL,10,F06.30 GBlue Planet III
+OL,11,F07.30 GMatch of the Day
+OL,12,F09.00 GBBC News
 OL,19,G
-OL,20,X13.00G   FAfternoon programmes followH>
-OL,21,A]D TV Guide  210       TV Plus  250
-OL,22,C]DCOMPUTING & ENGINEERING VACANCIES -
-OL,23,C]DPERM AND CONTRACTASEE PAGES 284/285
-OL,24,AToday - BBC1    BITV    CC4    FTV Plus
-FL,113,118,130,210,8ff,101
+OL,20,X12.15G   FAfternoon programmes followH>
+OL,21,A
+OL,22,C
+OL,23,A]
+OL,24,AToday - BBC1    BITV    CC4    FC5
+FL,211,213,214,215,8ff,8ff
 PN,21202
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F212A1795996147
-OL,1,B]DADVERTISEMENT    D  BBC2  FOLLOWSH>>>
-OL,2,G] T `p Q`ppppppppppppppppppppppppppppp
-OL,3,G] Tx?#mQ ${ %j!4k!4k n7(" !4k!$k!4k5
-OL,4,G]Th} jQ  5j0%z 5j o5j  o0%z 5j 5j5
-OL,5,G]Tj}Q#############################
-OL,6,G]Tj!Q0T j#4wj+jjsjjkjk jkjkjjjj
-OL,7,G]T oo4Qj5T *,!-*.*(.**.** ***.*..(
-OL,8,G] T*uo}Q"u SD
-OL,9,G] T *t||0 Q]G_1,500 -  _250,000 G]
-OL,10,G] T  k;j?+0D
-OL,11,G] T   o2}0kDA
-OL,12,G] T   "o~7    DCLEAR ALL YOUR
-OL,13,G] T     +/'D      COMMITMENTS
-OL,14,G]T       T9  DWITH ONE LOW PAYMENT AND
-OL,15,G]T >+t>+t>!     DHAVE CASH TO SPARE!
-OL,16,G]Tj!DA      D
-OL,17,G]T7 D D  A REDUNDANCY COVER AVAILABLE
-OL,18,G]T5  0D
-OL,19,G]Tmxt}      D FOR FULL DETAILS
-OL,20,G]T~ Txl0|$|$ |l0xl0xl0|$ x4`<t`<,
-OL,21,G]T5%5n(n T/l4$$ .!n5(4$ j5b=wj=l0
-OL,22,G]Tuuusz T+.!/$/$ /  /*%+,%/$ .-"-'"-.!
-OL,23,G]DLOANS
-OL,24,AToday - BBC1    BITV    CC4    FTV Plus
-FL,378,351,360,340,8ff,351
+OL,0,        ECIMSBORACLE     F212A1796082465
+OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DMONDAY   QA]j
+OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
+OL,4,G
+OL,5,F12.15 GPolitics Live     B    X30.11.G
+OL,6,F13.00 GSnooker: UK Championship 2026
+OL,7,F17.15 GFlog It!
+OL,19,G
+OL,20,X18.00G   FEvening programmes followH>
+OL,21,A
+OL,22,C
+OL,23,A]
+OL,24,AToday - BBC1    BITV    CC4    FC5
+FL,211,213,214,215,8ff,8ff
 PN,21203
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F212A1795996147
+OL,0,        ECIMSBORACLE     F212A1796082465
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DSUNDAY   QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DMONDAY   QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F13.00 GSnooker: UK       B    X29.11.G
-OL,6,       GChampionship 2026
-OL,19,G
-OL,20,X18.00G   FEvening programmes followH>
-OL,21,A]D TV Guide  210       TV Plus  250
-OL,22,C]DCOMPUTING & ENGINEERING VACANCIES -
-OL,23,C]DPERM AND CONTRACTASEE PAGES 284/285
-OL,24,AToday - BBC1    BITV    CC4    FTV Plus
-FL,113,118,130,210,8ff,101
-PN,21204
-SC,0004
-CT,20,T
-PS,c008
-OL,0,        ECIMSBORACLE     F212A1795996147
-OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DSUNDAY   QA]j
-OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
-OL,4,G
-OL,5,F18.00 GCelebrity Race    B    X29.11.G
-OL,6,       GAcross the World
-OL,7,F19.00 GWhy Sinkholes Collapse
-OL,8,F20.00 GLucy Worsley's Keys to the
-OL,9,       GCastle
-OL,10,F21.00 GNew: Mortimer and Whitehouse:
-OL,11,       GGone Fishing
-OL,12,F21.30 GA Course Called Ireland
-OL,13,F22.00 GSaving Private Ryan Ffilm
+OL,5,F18.00 GNew: House of     B    X30.11.G
+OL,6,       GGames
+OL,7,F18.30 GStrictly - It Takes Two
+OL,8,F19.00 GGlobal Eye
+OL,9,F19.30 GMastermind
+OL,10,F20.00 GOnly Connect
+OL,11,F20.30 GUniversity Challenge
+OL,12,F21.00 GLucy Worsley's Keys to the
+OL,13,       GCastle
+OL,14,F22.00 GPeelers: The PSNI for Real
+OL,15,F22.30 GNewsnight
+OL,16,F23.00 GThe Misadventures of Romesh
+OL,17,       GRanganathan
 OL,18,G
 OL,19,G
-OL,20,X00.45G   FMorning programmes followH>
-OL,21,A]D TV Guide  210       TV Plus  250
-OL,22,C]DCOMPUTING & ENGINEERING VACANCIES -
-OL,23,C]DPERM AND CONTRACTASEE PAGES 284/285
-OL,24,AToday - BBC1    BITV    CC4    FTV Plus
-FL,113,118,130,210,8ff,101
+OL,20,X00.40G   FMorning programmes followH>
+OL,21,A
+OL,22,C
+OL,23,A]
+OL,24,AToday - BBC1    BITV    CC4    FC5
+FL,211,213,214,215,8ff,8ff

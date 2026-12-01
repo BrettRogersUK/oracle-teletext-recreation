@@ -1,25 +1,43 @@
-PN,19700
-SC,0000
+PN,19701
+SC,0001
+CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F197A1795996062
-OL,1,Q~sh7}h7}h7}ju?jwjw= ##############C
+OL,0,        ECIMSBORACLE     F197A1796082369
+OL,1,Q~sh7}h7}h7}ju?jwjw= ##############G1/2
 OL,2,Q,'*%/"-'"-'*%/*-*%/CUK CHAMPIONSHIP  Qj
 OL,3,Q5CRESULTS                            Qj
 OL,4,Q#######################################
-OL,5,CSUNDAY 29 NOVEMBER            BResults
+OL,5,CMONDAY 30 NOVEMBER            BResults
 OL,6,EUK Championship
-OL,7,FR. O'Sullivan  G  6-4  FJack Lisowski
-OL,8,FNeil Robertson G  6-4  FLiam Highfield
-OL,9,FJudd Trump     G  6-3  FHossein Vafaei
-OL,11,CSATURDAY 28 NOVEMBER          BResults
-OL,12,EUK Championship
-OL,13,FMark Selby     G  6-2  FMatthew Selt
-OL,14,FMark Williams  G  6-5  FStephen Maguire
-OL,15,FChang Bingyu   G  6-5  FZhou Yuelong
-OL,16,FKyren Wilson   G  6-3  FFan Zhengyi
-OL,18,CSUNDAY 29 NOVEMBER            BFixtures
-OL,19,EUK Championship
-OL,20,B19.00FChris Wakelin G v FJoe O'Connor
+OL,7,FAli Carter     G  5-6  FDing Junhui
+OL,8,FWu Yize        G  6-5  FMichael Holt
+OL,9,FShaun Murphy   G  6-3  FT. Un Nooh
+OL,10,FBarry Hawkins  G  6-0  FTom Ford
+OL,12,CSUNDAY 29 NOVEMBER            BResults
+OL,13,EUK Championship
+OL,14,FR. O'Sullivan  G  6-4  FJack Lisowski
+OL,15,FNeil Robertson G  6-4  FLiam Highfield
+OL,16,FJudd Trump     G  6-3  FHossein Vafaei
+OL,17,FChris Wakelin  G  5-6  FJoe O'Connor
+OL,19,CSATURDAY 28 NOVEMBER          BResults
+OL,20,EUK Championship
+OL,21,FMark Selby     G  6-2  FMatthew Selt
+OL,22,CSource: BBC Sport
+OL,24,ALatest  BSchedule  CResults FIndex
+FL,195,196,197,130,8ff,230
+PN,19702
+SC,0002
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F197A1796082369
+OL,1,Q~sh7}h7}h7}ju?jwjw= ##############G2/2
+OL,2,Q,'*%/"-'"-'*%/*-*%/CUK CHAMPIONSHIP  Qj
+OL,3,Q5CRESULTS                            Qj
+OL,4,Q#######################################
+OL,5,CSATURDAY 28 NOVEMBER          BResults
+OL,6,FMark Williams  G  6-5  FStephen Maguire
+OL,7,FKyren Wilson   G  6-3  FFan Zhengyi
+OL,8,FChang Bingyu   G  6-5  FZhou Yuelong
 OL,22,CSource: BBC Sport
 OL,24,ALatest  BSchedule  CResults FIndex
 FL,195,196,197,130,8ff,230

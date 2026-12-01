@@ -1,27 +1,25 @@
 PN,17201
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1795995969
-OL,1,Q~+${$h7-ju?jw"!#################G1/9
+OL,0,        ECIMSBORACLE     F172A1796082274
+OL,1,Q~+${$h7-ju?jw"!#################G1/7
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
-OL,3,Q5GSUNDAY 29 NOVEMBER   B             Qj
+OL,3,Q5GMONDAY 30 NOVEMBER   B             Qj
 OL,4,Q#######################################
 OL,5,CDP World International League T20
-OL,6,FRes   GAbu Dhabi Knight Riders
-OL,7,G       v Sharjah Warriorz
-OL,8,B      win by 3 runs
-OL,9,FRes   GDesert Vipers v Gulf Giants
-OL,10,B      win by 4 wickets
-OL,11,CMen's International Test Match Series
-OL,12,FDay 4 GNew Zealand v India
-OL,13,B      New Zealand lead India by 350
-OL,14,B      runs with 7 wickets remaining
-OL,15,CMen's International Twenty20 Match
-OL,16,FRes   GAustralia v England
-OL,17,B      win by 7 runs
-OL,18,CCSA 1st Class Series - Group A
-OL,19,FRes   GBoland v Knights
-OL,20,B      win by an innings and 126 runs
+OL,6,FRes   GMI Emirates
+OL,7,G       v Abu Dhabi Knight Riders
+OL,8,B      win by 4 wickets
+OL,9,CMen's International Test Match Series
+OL,10,FDay 5 GNew Zealand v India
+OL,11,B      India require 268 runs to win
+OL,12,B      with 9 wickets remaining
+OL,13,CNew Zealand Plunket Shield
+OL,14,FRes   GAuckland Aces v Canterbury
+OL,15,B      win by 8 wickets
+OL,16,CWomen's Twenty20 Tour Match
+OL,17,FRes   GIndia A Women v England A Women
+OL,18,B      win by 69 runs
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
@@ -29,70 +27,8 @@ FL,171,172,173,130,8ff,8ff
 PN,17202
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1795995969
-OL,1,Q~+${$h7-ju?jw"!#################G2/9
-OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
-OL,3,Q5GSUNDAY 29 NOVEMBER   B             Qj
-OL,4,Q#######################################
-OL,5,CCSA 1st Class Series - Group B
-OL,6,FRes   GWarriors v Dolphins
-OL,7,B      win by 2 wickets
-OL,8,CNew Zealand Plunket Shield
-OL,9,FRes   GNorthern Districts
-OL,10,G       v Central Stags
-OL,11,B      win by 5 wickets
-OL,12,FDay 4 GOtago v Wellington Firebirds
-OL,13,B      Otago require 189 runs to win
-OL,14,B      with 7 wickets remaining
-OL,15,FDay 3 GAuckland Aces v Canterbury
-OL,16,B      Canterbury require 30 runs to win
-OL,17,B      with 9 wickets remaining
-OL,18,CWeber Women's Big Bash League
-OL,19,FRes   GBrisbane Heat Women
-OL,20,G       v Perth Scorchers Women
-OL,21,B      win by 8 wickets
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,ALatest NewsB FixturesCScoresFSport Ind
-FL,171,172,173,130,8ff,8ff
-PN,17203
-SC,0003
-PS,8000
-OL,0,        ECIMSBORACLE     F172A1795995969
-OL,1,Q~+${$h7-ju?jw"!#################G3/9
-OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
-OL,3,Q5GSUNDAY 29 NOVEMBER   B             Qj
-OL,4,Q#######################################
-OL,5,CWeber Women's Big Bash League
-OL,6,FRes   GAdelaide Strikers Women
-OL,7,G       v Hobart Hurricanes Women
-OL,8,B      win by 2 wickets
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,ALatest NewsB FixturesCScoresFSport Ind
-FL,171,172,173,130,8ff,8ff
-PN,17204
-SC,0004
-PS,8000
-OL,0,        ECIMSBORACLE     F172A1795995969
-OL,1,Q~+${$h7-ju?jw"!#################G4/9
-OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
-OL,3,Q5GMONDAY 30 NOVEMBER   B             Qj
-OL,4,Q#######################################
-OL,5,CDP World International League T20
-OL,6,F14.30 GMI Emirates
-OL,7,G       v Abu Dhabi Knight Riders
-OL,8,CWomen's Twenty20 Tour Match
-OL,9,F07.30 GIndia A Women v England A Women
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,ALatest NewsB FixturesCScoresFSport Ind
-FL,171,172,173,130,8ff,8ff
-PN,17205
-SC,0005
-PS,8000
-OL,0,        ECIMSBORACLE     F172A1795995969
-OL,1,Q~+${$h7-ju?jw"!#################G5/9
+OL,0,        ECIMSBORACLE     F172A1796082274
+OL,1,Q~+${$h7-ju?jw"!#################G2/7
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTUESDAY 1 DECEMBER   B             Qj
 OL,4,Q#######################################
@@ -112,11 +48,11 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
 FL,171,172,173,130,8ff,8ff
-PN,17206
-SC,0006
+PN,17203
+SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1795995969
-OL,1,Q~+${$h7-ju?jw"!#################G6/9
+OL,0,        ECIMSBORACLE     F172A1796082274
+OL,1,Q~+${$h7-ju?jw"!#################G3/7
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GWEDNESDAY 2 DECEMBER B             Qj
 OL,4,Q#######################################
@@ -134,11 +70,11 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
 FL,171,172,173,130,8ff,8ff
-PN,17207
-SC,0007
+PN,17204
+SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1795995969
-OL,1,Q~+${$h7-ju?jw"!#################G7/9
+OL,0,        ECIMSBORACLE     F172A1796082274
+OL,1,Q~+${$h7-ju?jw"!#################G4/7
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTHURSDAY 3 DECEMBER  B             Qj
 OL,4,Q#######################################
@@ -161,11 +97,11 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
 FL,171,172,173,130,8ff,8ff
-PN,17208
-SC,0008
+PN,17205
+SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1795995969
-OL,1,Q~+${$h7-ju?jw"!#################G8/9
+OL,0,        ECIMSBORACLE     F172A1796082274
+OL,1,Q~+${$h7-ju?jw"!#################G5/7
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GFRIDAY 4 DECEMBER    B             Qj
 OL,4,Q#######################################
@@ -179,11 +115,11 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
 FL,171,172,173,130,8ff,8ff
-PN,17209
-SC,0009
+PN,17206
+SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1795995969
-OL,1,Q~+${$h7-ju?jw"!#################G9/9
+OL,0,        ECIMSBORACLE     F172A1796082274
+OL,1,Q~+${$h7-ju?jw"!#################G6/7
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSATURDAY 5 DECEMBER  B             Qj
 OL,4,Q#######################################
@@ -195,6 +131,31 @@ OL,9,F04.00 GPakistan Under-19s
 OL,10,G       v England Under-19s
 OL,11,CWomen's Twenty20 Tour Match
 OL,12,F12.30 GIndia A Women v England A Women
+OL,22,CSource: BBC Sport
+OL,23,A]
+OL,24,ALatest NewsB FixturesCScoresFSport Ind
+FL,171,172,173,130,8ff,8ff
+PN,17207
+SC,0007
+PS,8000
+OL,0,        ECIMSBORACLE     F172A1796082274
+OL,1,Q~+${$h7-ju?jw"!#################G7/7
+OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
+OL,3,Q5GSUNDAY 6 DECEMBER    B             Qj
+OL,4,Q#######################################
+OL,5,CDP World International League T20
+OL,6,F10.00 GMI Emirates v Sharjah Warriorz
+OL,7,F14.30 GDesert Vipers v Dubai Capitals
+OL,8,CWomen's Youth Twenty20 International Ma
+OL,9,F07.30 GIndia Under-19s Women
+OL,10,G       v England Under-19s Women
+OL,11,CMen's One Day Match
+OL,12,F08.00 GSouth Africa A v England Lions
+OL,13,CNew Zealand Plunket Shield
+OL,14,F21.30 GAuckland Aces
+OL,15,G       v Wellington Firebirds
+OL,16,F21.30 GNorthern Districts v Canterbury
+OL,17,F21.30 GCentral Stags v Otago
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind

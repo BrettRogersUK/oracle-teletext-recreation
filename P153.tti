@@ -2,7 +2,7 @@ PN,15301
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F153A1795996036
+OL,0,        ECIMSBORACLE     F153A1796082346
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-   C LEAGUE ONE  Qj
 OL,3,Q5CFIXTURES & RESULTS                 Qj
@@ -30,7 +30,7 @@ PN,15302
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F153A1795996036
+OL,0,        ECIMSBORACLE     F153A1796082346
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G2/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-   C LEAGUE ONE  Qj
 OL,3,Q5CFIXTURES & RESULTS                 Qj
@@ -47,8 +47,6 @@ OL,13,FFT   G     StevenageC 0-0 GBlackpool
 OL,14,FFT   G     StockportC 1-2 GL Orient
 OL,15,FFT   G         WiganC 1-1 GPlymouth
 OL,16,FFT   G       WycombeC 2-2 GBradford
-OL,18,CTHURSDAY 26 NOVEMBER
-OL,19,FFT   G     DoncasterC 2-3 GHuddersfield
 OL,22,CSource: BBC Sport
 OL,23,A] G Use 'HOLD' button if required
 OL,24,ANext League B Tables C News FSport Ind

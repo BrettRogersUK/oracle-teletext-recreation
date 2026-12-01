@@ -2,23 +2,23 @@ PN,41701
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1795997013
-OL,1,Qk7jw=hw}j5jwj5"##################G1/7
+OL,0,        ECIMSBORACLE     F417A1796083329
+OL,1,Qk7jw=hw}j5jwj5"##################G1/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      MON 30 NOV 2026 00:03
-OL,7,  FCIRCLE LINE: Saturday 28 and Sunday
-OL,8,  F29 November - No service between
-OL,9,  FHammersmith and Tower Hill, Edgware
-OL,10,  FRoad and High Street Kensington due
-OL,11,  Fto planned engineering work.
-OL,12,  F
-OL,13,  FDISTRICT LINE: Saturday 28 and Sunday
-OL,14,  F29 November, no service between High
-OL,15,  FStreet Kensington and Edgware Road.
-OL,16,  FThere will also be no CIRCLE LINE
-OL,17,  Fservice on this section.
+OL,5,BUNDERGROUND:      TUE 01 DEC 2026 00:02
+OL,7,  FCENTRAL LINE: Minor delays due to
+OL,8,  Ftrain cancellations.
+OL,9,  F
+OL,10,  FDISTRICT LINE: Minor delays between
+OL,11,  FEaling Broadway and Turnham Green
+OL,12,  Feastbound only due to train
+OL,13,  Fcancellations. GOOD SERVICE on the
+OL,14,  Frest of the line.
+OL,15,  F
+OL,16,  F
+OL,17,  F
 OL,18,  F
 OL,20,                         Cmore followsH>
 OL,21,A]DTravel Index..160  World Clock..168
@@ -29,19 +29,46 @@ PN,41702
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1795997013
-OL,1,Qk7jw=hw}j5jwj5"##################G2/7
+OL,0,        ECIMSBORACLE     F417A1796083329
+OL,1,Qk7jw=hw}j5jwj5"##################G2/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      MON 30 NOV 2026 00:03
-OL,7,  FELIZABETH LINE: Saturday 28 and
-OL,8,  FSunday 29 November, no service
-OL,9,  Fbetween Maidenhead / Heathrow (all
-OL,10,  Fterminals) and Abbey Wood /
-OL,11,  FShenfield. Use PICCADILLY LINE
-OL,12,  Fservices between Heathrow and Central
-OL,13,  FLondon.
+OL,5,BUNDERGROUND:      TUE 01 DEC 2026 00:02
+OL,7,  FJUBILEE LINE: Severe delays due to an
+OL,8,  Fearlier signal failure at Southwark.
+OL,9,  FLondon Buses, DLR, Southeastern,
+OL,10,  FElizabeth line, Mildmay line, C2C and
+OL,11,  FThameslink are accepting valid
+OL,12,  Ftickets.
+OL,13,  F
+OL,14,  FMILDMAY: Minor delays between
+OL,15,  FWillesden Junction and Clapham
+OL,16,  FJunction due to an earlier faulty
+OL,17,  Ftrain at Shepherd's Bush. GOOD
+OL,18,  FSERVICE on the rest of the line.
+OL,20,                         Cmore followsH>
+OL,21,A]DTravel Index..160  World Clock..168
+OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
+OL,24,ATrains  BRoads   CFlights  FWorld Clock
+FL,167,164,176,168,8ff,160
+PN,41703
+SC,0003
+CT,20,T
+PS,C008
+OL,0,        ECIMSBORACLE     F417A1796083329
+OL,1,Qk7jw=hw}j5jwj5"##################G3/6
+OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
+OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
+OL,4,Q########### LONDON REGIONAL TRANSPORT #
+OL,5,BUNDERGROUND:      TUE 01 DEC 2026 00:02
+OL,7,  FPICCADILLY LINE: No service between
+OL,8,  FRayners Lane and Uxbridge to prevent
+OL,9,  Fdamage to train wheels caused by
+OL,10,  Fexpected significant leaf fall.
+OL,11,  FPlease use the Metropolitan line to
+OL,12,  Fcomplete your journey.
+OL,13,  F
 OL,14,  F
 OL,15,  F
 OL,16,  F
@@ -52,52 +79,25 @@ OL,21,A]DTravel Index..160  World Clock..168
 OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
 OL,24,ATrains  BRoads   CFlights  FWorld Clock
 FL,167,164,176,168,8ff,160
-PN,41703
-SC,0003
-CT,20,T
-PS,C008
-OL,0,        ECIMSBORACLE     F417A1795997013
-OL,1,Qk7jw=hw}j5jwj5"##################G3/7
-OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
-OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
-OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      MON 30 NOV 2026 00:03
-OL,7,  FHAMMERSMITH & CITY LINE: Saturday 28
-OL,8,  Fand Sunday 29 November, no service on
-OL,9,  Fthe entire line. There will also be
-OL,10,  Fno CIRCLE LINE service between
-OL,11,  FHammersmith / High Street Kensington
-OL,12,  Fand Tower Hill (via Kings Cross St
-OL,13,  FPancras).
-OL,14,  F
-OL,15,  FLIBERTY: Saturday 28 and Sunday 29
-OL,16,  FNovember, no service between Romford
-OL,17,  Fand Upminster. Use local London Buses
-OL,18,  Fservices 165 248 and 370 instead.
-OL,20,                         Cmore followsH>
-OL,21,A]DTravel Index..160  World Clock..168
-OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
-OL,24,ATrains  BRoads   CFlights  FWorld Clock
-FL,167,164,176,168,8ff,160
 PN,41704
 SC,0004
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1795997013
-OL,1,Qk7jw=hw}j5jwj5"##################G4/7
+OL,0,        ECIMSBORACLE     F417A1796083329
+OL,1,Qk7jw=hw}j5jwj5"##################G4/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      MON 30 NOV 2026 00:03
-OL,7,  FMETROPOLITAN LINE: Saturday 28 and
-OL,8,  FSunday 29 November, no service
-OL,9,  Fbetween Baker Street and Aldgate.
-OL,10,  FThere will also be no CIRCLE or
-OL,11,  FHAMMERSMITH & CITY LINE services on
-OL,12,  Fthis section.
-OL,13,  F
+OL,5,BUNDERGROUND:      TUE 01 DEC 2026 00:02
+OL,7,  FWINDRUSH: Monday 30 November, Tuesday
+OL,8,  F1, Wednesday 2 and Thursday 3
+OL,9,  FDecember, after 2215 each evening, no
+OL,10,  Fservice between Sydenham and West
+OL,11,  FCroydon. West Croydon trains will
+OL,12,  Fdivert to and depart from Crystal
+OL,13,  FPalace.
 OL,14,  F
-OL,15,  F
+OL,15,  FNormal services on all other lines.
 OL,16,  F
 OL,17,  F
 OL,18,  F
@@ -110,23 +110,23 @@ PN,41705
 SC,0005
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1795997013
-OL,1,Qk7jw=hw}j5jwj5"##################G5/7
+OL,0,        ECIMSBORACLE     F417A1796083329
+OL,1,Qk7jw=hw}j5jwj5"##################G5/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      MON 30 NOV 2026 00:03
-OL,7,  FWINDRUSH: From 0100 Saturday 28 and
-OL,8,  Fall day Sunday 29 November, including
-OL,9,  FFriday and Saturday Night Overground,
-OL,10,  Fno service between Highbury &
-OL,11,  FIslington and Battersea Park /
-OL,12,  FClapham Junction / New Cross / New
-OL,13,  FCross Gate.
-OL,14,  F
-OL,15,  FNormal services on all other lines.
-OL,16,  F
-OL,17,  F
+OL,5,BLONDON BUSES:     TUE 01 DEC 2026 00:02
+OL,7,  FROUTES 47, 54, 108, 122, 136 +5:
+OL,8,  FLEWISHAM HIGH STREET, SE13 - Nightly,
+OL,9,  Fbetween 21:00 - 05:00 from 30
+OL,10,  FNovember 2026 until 05 December 2026,
+OL,11,  FROUTES 47 54 122 136 181 199 208
+OL,12,  FN136.
+OL,13,  F
+OL,14,  FROUTES 13, 113, 139, 189, 274 +1:
+OL,15,  FBAKER STREET, NW1: 00 Wednesday 02
+OL,16,  FDecember 2026 due to water main
+OL,17,  Freplacement works.
 OL,18,  F
 OL,20,                         Cmore followsH>
 OL,21,A]DTravel Index..160  World Clock..168
@@ -137,39 +137,12 @@ PN,41706
 SC,0006
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1795997013
-OL,1,Qk7jw=hw}j5jwj5"##################G6/7
+OL,0,        ECIMSBORACLE     F417A1796083329
+OL,1,Qk7jw=hw}j5jwj5"##################G6/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     MON 30 NOV 2026 00:03
-OL,7,  FROUTES 3, 11, 24, 26, 148 +3:
-OL,8,  FVICTORIA STREET, SW1: Routes 3 11 24
-OL,9,  F26 148 N11 N44 & N136 towards
-OL,10,  FParliament Square are on diversion
-OL,11,  Fdue to a broken-down vehicle blocking
-OL,12,  Fthe.
-OL,13,  F
-OL,14,  F
-OL,15,  F
-OL,16,  F
-OL,17,  F
-OL,18,  F
-OL,20,                         Cmore followsH>
-OL,21,A]DTravel Index..160  World Clock..168
-OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
-OL,24,ATrains  BRoads   CFlights  FWorld Clock
-FL,167,164,176,168,8ff,160
-PN,41707
-SC,0007
-CT,20,T
-PS,C008
-OL,0,        ECIMSBORACLE     F417A1795997013
-OL,1,Qk7jw=hw}j5jwj5"##################G7/7
-OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
-OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
-OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     MON 30 NOV 2026 00:03
+OL,5,BLONDON BUSES:     TUE 01 DEC 2026 00:02
 OL,7,  FROUTES 13, 113, 139, 189, 274 +1:
 OL,8,  FBAKER STREET, W2 - ROUTES 13 113 139
 OL,9,  F189 274 N113 are on diversion

@@ -1,13 +1,13 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1795995972
-OL,1,Q~+${$h7-ju?jw"!#################G1/7
+OL,0,        ECIMSBORACLE     F173A1796082278
+OL,1,Q~+${$h7-ju?jw"!#################G1/8
 OL,2,Q+.!/*%/"-'*%/*- / CNEW ZEALAND-INDIA Qj
 OL,3,Q5G2nd Test NZL 1st     BChristchurch Qj
 OL,4,Q#######################################
-OL,5,CNEW ZEALAND 356 & 240-3
-OL,6,CINDIA 246
+OL,5,CNEW ZEALAND 356 & 307-5d
+OL,6,CINDIA 246 & 150-1
 OL,7,BLatham   Fc Pant b Deep           G  59
 OL,8,BConway   Flbw b Brar              G  31
 OL,9,BNicholls Fc Deep b Kamboj         G  16
@@ -23,20 +23,20 @@ OL,18,CExs 28  TOTAL (all out, 116.3 ov)G  356
 OL,19,FBumrah   G26-6-49-0FKamboj   G22-5-79-2
 OL,20,FDeep   G31.3-8-99-5FBrar     G28-4-78-2
 OL,21,FSundar    G9-1-36-1
-OL,22,ENew Zealand lead India by 350 runs with
+OL,22,EIndia require 268 runs to win with 9 wk
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17302
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1795995972
-OL,1,Q~+${$h7-ju?jw"!#################G2/7
+OL,0,        ECIMSBORACLE     F173A1796082278
+OL,1,Q~+${$h7-ju?jw"!#################G2/8
 OL,2,Q+.!/*%/"-'*%/*- / CNEW ZEALAND-INDIA Qj
 OL,3,Q5G2nd Test IND 1st     BChristchurch Qj
 OL,4,Q#######################################
-OL,5,CNEW ZEALAND 356 & 240-3
-OL,6,CINDIA 246
+OL,5,CNEW ZEALAND 356 & 307-5d
+OL,6,CINDIA 246 & 150-1
 OL,7,BJaiswal  Fb Henry                 G   0
 OL,8,BRahul    Fc Conway b Duffy        G  25
 OL,9,BPadikkal Fc Blundell b Jamieson   G  21
@@ -52,38 +52,117 @@ OL,18,CExs 19  TOTAL (all out, 86.1 ov) G  246
 OL,19,FHenry    G23-5-58-2FJamiesoG25.1-7-69-4
 OL,20,FSmith    G18-3-54-2FDuffy    G17-4-57-2
 OL,21,FRavindra   G3-1-2-0
-OL,22,ENew Zealand lead India by 350 runs with
+OL,22,EIndia require 268 runs to win with 9 wk
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17303
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1795995972
-OL,1,Q~+${$h7-ju?jw"!#################G3/7
+OL,0,        ECIMSBORACLE     F173A1796082278
+OL,1,Q~+${$h7-ju?jw"!#################G3/8
 OL,2,Q+.!/*%/"-'*%/*- / CNEW ZEALAND-INDIA Qj
 OL,3,Q5G2nd Test NZL 2nd     BChristchurch Qj
 OL,4,Q#######################################
-OL,5,CNEW ZEALAND 356 & 240-3
-OL,6,CINDIA 246
+OL,5,CNEW ZEALAND 356 & 307-5d
+OL,6,CINDIA 246 & 150-1
 OL,7,BLatham   Fb Bumrah                G   8
 OL,8,BConway   Fc Jaiswal b Washington  G  51
 OL,9,BNicholls Fc & b Bumrah            G  22
-OL,10,BRavindra Fnot out                 G113*
-OL,11,BMitchell Fnot out                 G 43*
-OL,18,CExs 3  TOTAL (3 wkts, 68.2 ov)   G  240
-OL,19,FBumrah   G15-3-38-2FKamboj   G10-2-49-0
-OL,20,FKrishna  G16-0-55-0FBrar     G13-0-72-0
-OL,21,FSundar G14.2-3-25-1
-OL,22,ENew Zealand lead India by 350 runs with
+OL,10,BRavindra Fc Gill b Kamboj         G 120
+OL,11,BMitchell Fnot out                 G 76*
+OL,12,BBlundell Fc Rahul b Washington    G  14
+OL,13,BPhillips Fnot out                 G 10*
+OL,18,CExs 6  TOTAL (5 dec, 75.0 ov)    G  307
+OL,19,FBumrah   G16-3-49-2FKamboj   G11-2-62-1
+OL,20,FKrishna  G16-0-55-0FBrar     G14-0-77-0
+OL,21,FSundar   G18-3-63-2
+OL,22,EIndia require 268 runs to win with 9 wk
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17304
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1795995972
-OL,1,Q~+${$h7-ju?jw"!#################G4/7
+OL,0,        ECIMSBORACLE     F173A1796082278
+OL,1,Q~+${$h7-ju?jw"!#################G4/8
+OL,2,Q+.!/*%/"-'*%/*- / CNEW ZEALAND-INDIA Qj
+OL,3,Q5G2nd Test IND 2nd     BChristchurch Qj
+OL,4,Q#######################################
+OL,5,CNEW ZEALAND 356 & 307-5d
+OL,6,CINDIA 246 & 150-1
+OL,7,BJaiswal  Fc Blundell b Smith      G  22
+OL,8,BRahul    Fnot out                 G 62*
+OL,9,BPadikkal Fnot out                 G 59*
+OL,18,CExs 7  TOTAL (1 wkts, 65.4 ov)   G  150
+OL,19,FHenry    G17-5-42-0FJamiesoG14.4-5-28-0
+OL,20,FSmith    G13-4-27-1FDuffy    G15-5-28-0
+OL,21,FPhillips  G6-0-21-0
+OL,22,EIndia require 268 runs to win with 9 wk
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17305
+SC,0005
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1796082278
+OL,1,Q~+${$h7-ju?jw"!#################G5/8
+OL,2,Q+.!/*%/"-'*%/*- / CMIEMI-ADKR        Qj
+OL,3,Q5GADKR                 BAbu Dhabi    Qj
+OL,4,Q#######################################
+OL,5,CMI EMIRATES 147-6
+OL,6,CABU DHABI KNIGHT RIDERS 146-9
+OL,7,BFletcher Fst Perera b Ghazanfar   G  20
+OL,8,BAllen    Fc Mayers b Ghazanfar    G   0
+OL,9,BMunro    Fb Ghazanfar             G   2
+OL,10,BSharafu  Fc Pollard b Mayers      G   4
+OL,11,BAli      Fb Rashid                G  47
+OL,12,BNaib     Fc Jordan b Rashid       G  26
+OL,13,BRussell  Fc Fazalhaq b Zahoor     G  18
+OL,14,BHolder   Fc Rutherford b Jordan   G  11
+OL,15,BTarakhailFc Waseem b Jordan       G   0
+OL,16,BNarine   Fnot out                 G  0*
+OL,17,BSilva    Fnot out                 G  4*
+OL,18,CExs 14  TOTAL (9 wkts, 20.0 ov)  G  146
+OL,19,FMayers    G3-0-16-1FGhazanfar G4-0-15-3
+OL,20,FKhan      G4-0-27-2FFarooqi   G2-0-11-0
+OL,21,FJordan    G4-0-41-2FKhan      G3-0-27-1
+OL,22,EMI Emirates win by 4 wkts
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17306
+SC,0006
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1796082278
+OL,1,Q~+${$h7-ju?jw"!#################G6/8
+OL,2,Q+.!/*%/"-'*%/*- / CMIEMI-ADKR        Qj
+OL,3,Q5GMIEmi                BAbu Dhabi    Qj
+OL,4,Q#######################################
+OL,5,CMI EMIRATES 147-6
+OL,6,CABU DHABI KNIGHT RIDERS 146-9
+OL,7,BPerera   Fc Tarakhail b Ali       G   1
+OL,8,BWaseem   Fc Munro b Rohid         G   2
+OL,9,BMayers   Fc (Qais) b Silva        G  24
+OL,10,BPooran   Fc Gulbadin b Ali        G   0
+OL,11,BSingh    Fc Silva b Narine        G  50
+OL,12,BKhan     Fc Holder b Russell      G  24
+OL,13,BRutherforFnot out                 G 14*
+OL,14,BPollard  Fnot out                 G 25*
+OL,18,CExs 7  TOTAL (6 wkts, 18.3 ov)   G  147
+OL,19,FKhan      G3-0-17-1FAli       G4-1-16-2
+OL,20,FNarine    G4-0-20-1FHolder    G2-0-28-0
+OL,21,FSilva     G2-0-16-1FRussell G2.3-0-30-1
+OL,22,EMI Emirates win by 4 wkts
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+OL,26,@qD@MpmqD@Rpn
+PN,17307
+SC,0007
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1796082278
+OL,1,Q~+${$h7-ju?jw"!#################G7/8
 OL,2,Q+.!/*%/"-'*%/*- / CAUSTRALIA-ENGLAND Qj
 OL,3,Q5G4th T20I ENG         BSydney       Qj
 OL,4,Q#######################################
@@ -106,11 +185,11 @@ OL,22,EEngland win by 7 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17305
-SC,0005
+PN,17308
+SC,0008
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1795995972
-OL,1,Q~+${$h7-ju?jw"!#################G5/7
+OL,0,        ECIMSBORACLE     F173A1796082278
+OL,1,Q~+${$h7-ju?jw"!#################G8/8
 OL,2,Q+.!/*%/"-'*%/*- / CAUSTRALIA-ENGLAND Qj
 OL,3,Q5G4th T20I AUS         BSydney       Qj
 OL,4,Q#######################################
@@ -130,54 +209,6 @@ OL,19,FColes     G1-0-14-0FCrocombe  G3-0-28-3
 OL,20,FCurran    G4-0-26-1FDawson    G4-0-39-1
 OL,21,FRashid    G4-0-14-1FOverton   G4-0-53-1
 OL,22,EEngland win by 7 runs
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17306
-SC,0006
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1795995972
-OL,1,Q~+${$h7-ju?jw"!#################G6/7
-OL,2,Q+.!/*%/"-'*%/*- / CADKR-SW           Qj
-OL,3,Q5GADKR                 BAbu Dhabi    Qj
-OL,4,Q#######################################
-OL,5,CABU DHABI KNIGHT RIDERS 213-6
-OL,6,CSHARJAH WARRIORZ 210-3
-OL,7,BFletcher Fc Seifert b Milne       G   4
-OL,8,BAllen    Fc Vince b Sharafuddin   G  53
-OL,9,BMunro    Fc Sharafuddin b SiddiqueG  80
-OL,10,BSharafu  Fc Sharafuddin b Nabi    G  23
-OL,11,BNaib     Fnot out                 G 26*
-OL,12,BAli      Fc & b Walter            G   3
-OL,13,BHolder   Flbw b Gleeson           G  18
-OL,18,CExs 6  TOTAL (6 wkts, 20.0 ov)   G  213
-OL,19,FMilne     G4-0-29-1FGleeson   G4-0-45-1
-OL,20,FSiddique  G4-0-42-1FWalter    G3-0-30-1
-OL,21,FRaza      G2-0-22-0FAshraf    G2-0-28-1
-OL,22,EAbu Dhabi Knight Riders win by 3 runs
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17307
-SC,0007
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1795995972
-OL,1,Q~+${$h7-ju?jw"!#################G7/7
-OL,2,Q+.!/*%/"-'*%/*- / CADKR-SW           Qj
-OL,3,Q5GSW                   BAbu Dhabi    Qj
-OL,4,Q#######################################
-OL,5,CABU DHABI KNIGHT RIDERS 213-6
-OL,6,CSHARJAH WARRIORZ 210-3
-OL,7,BSeifert  Fc Gulbadin b Holder     G  49
-OL,8,BWalter   Fb Holder                G  24
-OL,9,BVince    Fc Gulbadin b Silva      G  19
-OL,10,BRew      Fnot out                 G 57*
-OL,11,BRaza     Fnot out                 G 51*
-OL,18,CExs 10  TOTAL (3 wkts, 20.0 ov)  G  210
-OL,19,FNarine    G4-0-33-0FKhan      G4-0-38-0
-OL,20,FHolder    G4-0-45-2FSilva     G4-0-43-1
-OL,21,FTariq     G2-0-16-0FNaib      G1-0-19-0
-OL,22,EAbu Dhabi Knight Riders win by 3 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
