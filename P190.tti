@@ -1,16 +1,19 @@
 PN,19000
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F190A1796082366
+OL,0,        ECIMSBORACLE     F190A1796168735
 OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!########k
 OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
-OL,3,Q5CQATAR GRAND PRIX SPECIAL           Qj
+OL,3,Q5CABU DHABI GRAND PRIX SPECIAL       Qj
 OL,4,Q#######################################
-OL,5,F
-OL,6,F27-29 Nov
+OL,5,FYas Marina
+OL,6,F4-6 Dec
 OL,7,GLatest news                        B191
 OL,8,GSchedule                           B192
 OL,9,GResults                            B193
+OL,11,CNEXT: FRI 4 DEC
+OL,12,F09.30 First Practice
+OL,13,F13.00 Second Practice
 OL,22,CSource: BBC Sport
 OL,23,A]G
 OL,24,ALatest BSchedule  CResults FSport Ind

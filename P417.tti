@@ -2,20 +2,20 @@ PN,41701
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1796083329
+OL,0,        ECIMSBORACLE     F417A1796169698
 OL,1,Qk7jw=hw}j5jwj5"##################G1/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      TUE 01 DEC 2026 00:02
-OL,7,  FCENTRAL LINE: Minor delays due to
-OL,8,  Ftrain cancellations.
-OL,9,  F
-OL,10,  FDISTRICT LINE: Minor delays between
-OL,11,  FEaling Broadway and Turnham Green
-OL,12,  Feastbound only due to train
-OL,13,  Fcancellations. GOOD SERVICE on the
-OL,14,  Frest of the line.
+OL,5,BUNDERGROUND:      WED 02 DEC 2026 00:01
+OL,7,  FBAKERLOO LINE: Severe delays while we
+OL,8,  Ffix a signal failure at Piccadilly
+OL,9,  FCircus. Tickets are being accepted on
+OL,10,  FLondon Buses, Lioness line and
+OL,11,  FThameslink.
+OL,12,  F
+OL,13,  FJUBILEE LINE: Minor delays due to
+OL,14,  Ftrain cancellations.
 OL,15,  F
 OL,16,  F
 OL,17,  F
@@ -29,24 +29,24 @@ PN,41702
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1796083329
+OL,0,        ECIMSBORACLE     F417A1796169698
 OL,1,Qk7jw=hw}j5jwj5"##################G2/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      TUE 01 DEC 2026 00:02
-OL,7,  FJUBILEE LINE: Severe delays due to an
-OL,8,  Fearlier signal failure at Southwark.
-OL,9,  FLondon Buses, DLR, Southeastern,
-OL,10,  FElizabeth line, Mildmay line, C2C and
-OL,11,  FThameslink are accepting valid
-OL,12,  Ftickets.
-OL,13,  F
-OL,14,  FMILDMAY: Minor delays between
-OL,15,  FWillesden Junction and Clapham
-OL,16,  FJunction due to an earlier faulty
-OL,17,  Ftrain at Shepherd's Bush. GOOD
-OL,18,  FSERVICE on the rest of the line.
+OL,5,BUNDERGROUND:      WED 02 DEC 2026 00:01
+OL,7,  FMETROPOLITAN LINE: Minor delays
+OL,8,  Fbetween Harrow-on-the-Hill and
+OL,9,  FAmersham/Chesham/ Watford while we
+OL,10,  Ffix a signal failure and due to a
+OL,11,  Ftree on the track earlier at
+OL,12,  FChorleywood. GOOD SERVICE on the rest
+OL,13,  Fof the line.
+OL,14,  F
+OL,15,  FNORTHERN LINE: Minor delays due to a
+OL,16,  Fpoints failure at Kennington and an
+OL,17,  Fearlier obstruction on the track at
+OL,18,  FMorden.
 OL,20,                         Cmore followsH>
 OL,21,A]DTravel Index..160  World Clock..168
 OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
@@ -56,16 +56,16 @@ PN,41703
 SC,0003
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1796083329
+OL,0,        ECIMSBORACLE     F417A1796169698
 OL,1,Qk7jw=hw}j5jwj5"##################G3/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      TUE 01 DEC 2026 00:02
+OL,5,BUNDERGROUND:      WED 02 DEC 2026 00:01
 OL,7,  FPICCADILLY LINE: No service between
-OL,8,  FRayners Lane and Uxbridge to prevent
-OL,9,  Fdamage to train wheels caused by
-OL,10,  Fexpected significant leaf fall.
+OL,8,  FRayners Lane and Uxbridge all day to
+OL,9,  Fprevent damage to train wheels caused
+OL,10,  Fby expected significant leaf fall.
 OL,11,  FPlease use the Metropolitan line to
 OL,12,  Fcomplete your journey.
 OL,13,  F
@@ -83,12 +83,12 @@ PN,41704
 SC,0004
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1796083329
+OL,0,        ECIMSBORACLE     F417A1796169698
 OL,1,Qk7jw=hw}j5jwj5"##################G4/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      TUE 01 DEC 2026 00:02
+OL,5,BUNDERGROUND:      WED 02 DEC 2026 00:01
 OL,7,  FWINDRUSH: Monday 30 November, Tuesday
 OL,8,  F1, Wednesday 2 and Thursday 3
 OL,9,  FDecember, after 2215 each evening, no
@@ -110,12 +110,12 @@ PN,41705
 SC,0005
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1796083329
+OL,0,        ECIMSBORACLE     F417A1796169698
 OL,1,Qk7jw=hw}j5jwj5"##################G5/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     TUE 01 DEC 2026 00:02
+OL,5,BLONDON BUSES:     WED 02 DEC 2026 00:01
 OL,7,  FROUTES 47, 54, 108, 122, 136 +5:
 OL,8,  FLEWISHAM HIGH STREET, SE13 - Nightly,
 OL,9,  Fbetween 21:00 - 05:00 from 30
@@ -123,10 +123,10 @@ OL,10,  FNovember 2026 until 05 December 2026,
 OL,11,  FROUTES 47 54 122 136 181 199 208
 OL,12,  FN136.
 OL,13,  F
-OL,14,  FROUTES 13, 113, 139, 189, 274 +1:
-OL,15,  FBAKER STREET, NW1: 00 Wednesday 02
-OL,16,  FDecember 2026 due to water main
-OL,17,  Freplacement works.
+OL,14,  FROUTES 30, 73, 205, 214, 476 +2:
+OL,15,  FPENTONVILLE ROAD, N1: 00 - 06:00 from
+OL,16,  FTuesday 01 December until Friday 04
+OL,17,  FDecember, due to Vodafone works.
 OL,18,  F
 OL,20,                         Cmore followsH>
 OL,21,A]DTravel Index..160  World Clock..168
@@ -137,12 +137,12 @@ PN,41706
 SC,0006
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1796083329
+OL,0,        ECIMSBORACLE     F417A1796169698
 OL,1,Qk7jw=hw}j5jwj5"##################G6/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     TUE 01 DEC 2026 00:02
+OL,5,BLONDON BUSES:     WED 02 DEC 2026 00:01
 OL,7,  FROUTES 13, 113, 139, 189, 274 +1:
 OL,8,  FBAKER STREET, W2 - ROUTES 13 113 139
 OL,9,  F189 274 N113 are on diversion

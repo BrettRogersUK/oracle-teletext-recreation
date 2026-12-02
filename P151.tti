@@ -1,78 +1,24 @@
-PN,15101
-SC,0001
-CT,10,T
+PN,15100
+SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F151A1796082340
-OL,1,Q1~k4~k4k7jw=hw}j5j5#############GG1/3
+OL,0,        ECIMSBORACLE     F151A1796168713
+OL,1,Q1~k4~k4k7jw=hw}j5j5#############G1/2Qk
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  CPREMIER LEAGUEQj
 OL,3,Q5CFIXTURES & RESULTS                 Qj
 OL,4,Q#######################################
 OL,5,CTUESDAY 1 DECEMBER
-OL,6,F20.00G      CoventryC  v  GIpswich
-OL,8,CWEDNESDAY 2 DECEMBER
-OL,9,F19.30G       ChelseaC  v  GC Palace
-OL,10,F19.30G     Hull CityC  v  GN Forest
-OL,11,F19.30G     LiverpoolC  v  GSunderland
-OL,12,F19.30G      Man CityC  v  GLeeds
-OL,13,F20.15G       A VillaC  v  GEverton
-OL,14,F20.15G   BournemouthC  v  GBrighton
-OL,15,F20.15G     BrentfordC  v  GArsenal
-OL,16,F20.15G     NewcastleC  v  GMan Utd
-OL,18,CTHURSDAY 3 DECEMBER
-OL,19,F20.00G         SpursC  v  GFulham
-OL,21,CSATURDAY 5 DECEMBER
-OL,22,CSource: BBC Sport
-OL,23,A] G Use 'HOLD' button if required
-OL,24,ANext League B Tables C News FSport Ind
-FL,152,160,250,269,8ff,100
-PN,15102
-SC,0002
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F151A1796082340
-OL,1,Q1~k4~k4k7jw=hw}j5j5#############GG2/3
-OL,2,Q/ +.!+.!*%*-'*%/*-*-  CPREMIER LEAGUEQj
-OL,3,Q5CFIXTURES & RESULTS                 Qj
-OL,4,Q#######################################
-OL,5,CSATURDAY 5 DECEMBER
-OL,6,F12.30G       ChelseaC  v  GLiverpool
-OL,7,F15.00G       A VillaC  v  GC Palace
-OL,8,F15.00G   BournemouthC  v  GHull City
-OL,9,F15.00G         LeedsC  v  GIpswich
-OL,10,F15.00G       Man UtdC  v  GCoventry
-OL,11,F17.30G      N ForestC  v  GBrighton
-OL,12,F20.00G     BrentfordC  v  GMan City
-OL,14,CSUNDAY 6 DECEMBER
-OL,15,F14.00G       EvertonC  v  GFulham
-OL,16,F14.00G     NewcastleC  v  GSunderland
-OL,17,F16.30G         SpursC  v  GArsenal
-OL,19,CSUNDAY 29 NOVEMBER
-OL,20,FFT   G       EvertonC 1-1 GLiverpool
-OL,21,FFT   G      BrightonC 0-1 GNewcastle
-OL,22,CSource: BBC Sport
-OL,23,A] G Use 'HOLD' button if required
-OL,24,ANext League B Tables C News FSport Ind
-FL,152,160,250,269,8ff,100
-PN,15103
-SC,0003
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F151A1796082340
-OL,1,Q1~k4~k4k7jw=hw}j5j5#############GG3/3
-OL,2,Q/ +.!+.!*%*-'*%/*-*-  CPREMIER LEAGUEQj
-OL,3,Q5CFIXTURES & RESULTS                 Qj
-OL,4,Q#######################################
-OL,5,CSUNDAY 29 NOVEMBER
-OL,6,FFT   G      C PalaceC 2-3 GHull City
-OL,7,FFT   G        FulhamC 1-2 GBournemouth
-OL,8,FFT   G    SunderlandC 0-2 GSpurs
-OL,9,FFT   G       ArsenalC 2-2 GMan City
-OL,11,CSATURDAY 28 NOVEMBER
-OL,12,FFT   G         LeedsC 3-0 GCoventry
-OL,13,FFT   G       Man UtdC 0-4 GBrentford
-OL,14,FFT   G       IpswichC 2-2 GA Villa
-OL,16,CFRIDAY 27 NOVEMBER
-OL,17,FFT   G      N ForestC 3-2 GChelsea
+OL,6,FFT   G      CoventryC 2-0 GIpswich
+OL,8,CSUNDAY 29 NOVEMBER
+OL,9,FFT   G       EvertonC 1-1 GLiverpool
+OL,10,FFT   G      BrightonC 0-1 GNewcastle
+OL,11,FFT   G      C PalaceC 2-3 GHull City
+OL,12,FFT   G        FulhamC 1-2 GBournemouth
+OL,13,FFT   G    SunderlandC 0-2 GSpurs
+OL,14,FFT   G       ArsenalC 2-2 GMan City
+OL,16,CSATURDAY 28 NOVEMBER
+OL,17,FFT   G         LeedsC 3-0 GCoventry
+OL,18,FFT   G       Man UtdC 0-4 GBrentford
+OL,19,FFT   G       IpswichC 2-2 GA Villa
 OL,22,CSource: BBC Sport
 OL,23,A] G Use 'HOLD' button if required
 OL,24,ANext League B Tables C News FSport Ind

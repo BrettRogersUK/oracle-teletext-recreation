@@ -2,26 +2,27 @@ PN,15301
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F153A1796082346
+OL,0,        ECIMSBORACLE     F153A1796168719
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-   C LEAGUE ONE  Qj
 OL,3,Q5CFIXTURES & RESULTS                 Qj
 OL,4,Q#######################################
 OL,5,CTUESDAY 1 DECEMBER
-OL,6,F19.00G      L OrientC  v  GPeterborough
-OL,7,F19.45G      BarnsleyC  v  GWycombe
-OL,8,F19.45G     BlackpoolC  v  GLuton
-OL,9,F19.45G      BradfordC  v  GMK Dons
-OL,10,F19.45G        BurtonC  v  GWigan
-OL,11,F19.45G   Cambridge UC  v  GLeicester
-OL,12,F19.45G  HuddersfieldC  v  GStevenage
-OL,13,F19.45G     MansfieldC  v  GStockport
-OL,14,F19.45G      Notts CoC  v  GWimbledon
-OL,15,F19.45G      Oxford UC  v  GSheff Wed
-OL,16,F19.45G      PlymouthC  v  GBromley
-OL,17,F20.00G       ReadingC  v  GDoncaster
-OL,19,CSATURDAY 5 DECEMBER
-OL,20,F15.00G  PeterboroughC  v  GOxford U
+OL,6,FFT   G      L OrientC 2-1 GPeterborough
+OL,7,FFT   G      BarnsleyC 2-2 GWycombe
+OL,8,FFT   G     BlackpoolC 0-2 GLuton
+OL,9,FFT   G      BradfordC 1-1 GMK Dons
+OL,10,FFT   G        BurtonC 1-1 GWigan
+OL,11,FFT   G   Cambridge UC 3-0 GLeicester
+OL,12,FFT   G  HuddersfieldC 1-0 GStevenage
+OL,13,FFT   G     MansfieldC 0-2 GStockport
+OL,14,FFT   G      Notts CoC 1-1 GWimbledon
+OL,15,FFT   G      Oxford UC 2-1 GSheff Wed
+OL,16,FFT   G      PlymouthC 2-2 GBromley
+OL,17,FFT   G       ReadingC 1-2 GDoncaster
+OL,19,CSATURDAY 28 NOVEMBER
+OL,20,FFT   G       MK DonsC 0-0 GNotts Co
+OL,21,FFT   G  PeterboroughC 1-2 GCambridge U
 OL,22,CSource: BBC Sport
 OL,23,A] G Use 'HOLD' button if required
 OL,24,ANext League B Tables C News FSport Ind
@@ -30,23 +31,21 @@ PN,15302
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F153A1796082346
+OL,0,        ECIMSBORACLE     F153A1796168719
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G2/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-   C LEAGUE ONE  Qj
 OL,3,Q5CFIXTURES & RESULTS                 Qj
 OL,4,Q#######################################
 OL,5,CSATURDAY 28 NOVEMBER
-OL,6,FFT   G       MK DonsC 0-0 GNotts Co
-OL,7,FFT   G  PeterboroughC 1-2 GCambridge U
-OL,8,FFT   G     WimbledonC 2-0 GBarnsley
-OL,9,FFT   G       BromleyC 0-3 GBurton
-OL,10,FFT   G     LeicesterC 1-0 GMansfield
-OL,11,FFT   G         LutonC 2-2 GOxford U
-OL,12,FFT   G     Sheff WedC 1-4 GReading
-OL,13,FFT   G     StevenageC 0-0 GBlackpool
-OL,14,FFT   G     StockportC 1-2 GL Orient
-OL,15,FFT   G         WiganC 1-1 GPlymouth
-OL,16,FFT   G       WycombeC 2-2 GBradford
+OL,6,FFT   G     WimbledonC 2-0 GBarnsley
+OL,7,FFT   G       BromleyC 0-3 GBurton
+OL,8,FFT   G     LeicesterC 1-0 GMansfield
+OL,9,FFT   G         LutonC 2-2 GOxford U
+OL,10,FFT   G     Sheff WedC 1-4 GReading
+OL,11,FFT   G     StevenageC 0-0 GBlackpool
+OL,12,FFT   G     StockportC 1-2 GL Orient
+OL,13,FFT   G         WiganC 1-1 GPlymouth
+OL,14,FFT   G       WycombeC 2-2 GBradford
 OL,22,CSource: BBC Sport
 OL,23,A] G Use 'HOLD' button if required
 OL,24,ANext League B Tables C News FSport Ind

@@ -1,12 +1,12 @@
 PN,40800
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F408A1796082441
+OL,0,        ECIMSBORACLE     F408A1796168808
 OL,1,]DBRITISH AIRWAYS  G]A London Heathrow
 OL,2,         ]AEuropean arrivals G\
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR MONDAY 30NOV
+OL,5,G]A FLIGHT ARRIVALS FOR TUESDAY 01DEC
 OL,8,FNo scheduled BA arrivals in window.
 OL,24,AEuropean BGatwick CWorld Clock FAdverts
 FL,408,410,230,210,8ff,8ff
