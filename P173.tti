@@ -1,162 +1,163 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796168650
+OL,0,        ECIMSBORACLE     F173A1796254972
 OL,1,Q~+${$h7-ju?jw"!#################G1/6
-OL,2,Q+.!/*%/"-'*%/*- / CSA-BAN            Qj
-OL,3,Q5G1st ODI BAN          BKuGompo City Qj
+OL,2,Q+.!/*%/"-'*%/*- / CAUSTRALIA-ENGLAND Qj
+OL,3,Q5G5th T20I AUS         BCanberra     Qj
 OL,4,Q#######################################
-OL,5,CSOUTH AFRICA 249-4
-OL,6,CBANGLADESH 245
-OL,7,BTamim    Fb D Jansen              G  11
-OL,8,BShanto   Flbw b Jansen            G   0
-OL,9,BDas      Fc Brevis b Ngidi        G  18
-OL,10,BHridoy   Fc Pretorius b Maharaj   G  68
-OL,11,BEmon     Flbw b Stubbs            G  43
-OL,12,BAli      Frun out (Ngidi)         G  46
-OL,13,BMiraz    Fc Zorzi b Jansen        G  46
-OL,14,BAhmed    Fc Stubbs b Jansen       G   3
-OL,15,BIslam    Fc Jansen b Ngidi        G   1
-OL,16,BIslam    Frun out (Pretorius)     G   1
-OL,17,BRahman   Fnot out                 G  0*
-OL,18,CExs 8  TOTAL (all out, 49.3 ov)  G  245
-OL,19,FNgidi    G10-0-54-2FJansen  G9.3-0-45-4
-OL,20,FFortuin  G10-0-43-0FBosch     G4-0-34-0
-OL,21,FMaharaj  G10-1-41-1FStubbs    G6-0-25-1
-OL,22,ESouth Africa win by 6 wkts
+OL,5,CAUSTRALIA 164
+OL,6,CENGLAND 131
+OL,7,BOwen     Fc Salt b Curran         G  15
+OL,8,BMarsh    Fc Salt b Overton        G 105
+OL,9,BHarper   Fc Tribe b Crocombe      G  21
+OL,10,BChaudharyFc Tribe b Curran        G   3
+OL,11,BDavid    Fc & b Dawson            G   0
+OL,12,BShaw     Fc Rew b Overton         G   4
+OL,13,BEdwards  Frun out (Salt)          G   8
+OL,14,BDavies   Fc Donald b Rashid       G   0
+OL,15,BZampa    Frun out (Curran)        G   2
+OL,16,BJohnson  Fc Dawson b Crocombe     G   0
+OL,17,BMeredith Fnot out                 G  1*
+OL,18,CExs 5  TOTAL (all out, 19.4 ov)  G  164
+OL,19,FColes     G3-0-17-0FDawson    G3-0-24-1
+OL,20,FCrocombeG2.4-0-22-2FCurran    G4-0-22-2
+OL,21,FRashid    G4-0-39-1FOverton   G2-0-21-2
+OL,22,EAustralia win by 33 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17302
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796168650
+OL,0,        ECIMSBORACLE     F173A1796254972
 OL,1,Q~+${$h7-ju?jw"!#################G2/6
-OL,2,Q+.!/*%/"-'*%/*- / CSA-BAN            Qj
-OL,3,Q5G1st ODI SA           BKuGompo City Qj
+OL,2,Q+.!/*%/"-'*%/*- / CAUSTRALIA-ENGLAND Qj
+OL,3,Q5G5th T20I ENG         BCanberra     Qj
 OL,4,Q#######################################
-OL,5,CSOUTH AFRICA 249-4
-OL,6,CBANGLADESH 245
-OL,7,BPretoriusFc Ali b Mustafizur      G  57
-OL,8,BKock     Fc Shoriful b Miraz      G  70
-OL,9,BZorzi    Fnot out                 G 65*
-OL,10,BQeshile  Fb Tanvir                G  18
-OL,11,BBrevis   Fb Tanvir                G  10
-OL,12,BStubbs   Fnot out                 G 21*
-OL,18,CExs 8  TOTAL (4 wkts, 36.5 ov)   G  249
-OL,19,FIslam     G7-0-51-0FAhmed     G4-0-37-0
-OL,20,FMiraz   G9.5-0-66-1FRahman    G6-0-41-1
-OL,21,FHridoy    G1-0-16-0FIslam     G9-0-36-2
-OL,22,ESouth Africa win by 6 wkts
+OL,5,CAUSTRALIA 164
+OL,6,CENGLAND 131
+OL,7,BSalt     Fc & b Johnson           G   1
+OL,8,BDonald   Fc David b Davies        G   0
+OL,9,BBanton   Fc Chaudhary b Davies    G   1
+OL,10,BRew      Fst Harper b Davies      G   1
+OL,11,BTribe    Fc Marsh b Johnson       G   5
+OL,12,BColes    Fb Zampa                 G  16
+OL,13,BCurran   Fc David b Meredith      G  44
+OL,14,BDawson   Frun out (Davies)        G  39
+OL,15,BOverton  Fc Chaudhary b Zampa     G   3
+OL,16,BRashid   Fc Meredith b Edwards    G   7
+OL,17,BCrocombe Fnot out                 G  3*
+OL,18,CExs 11  TOTAL (all out, 19.2 ov) G  131
+OL,19,FDavies    G3-0-12-3FJohnson   G3-0-17-2
+OL,20,FMeredith  G4-0-39-1FZampa     G4-0-26-2
+OL,21,FChaudhary G2-0-15-0FEdwards G3.2-0-15-1
+OL,22,EAustralia win by 33 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17303
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796168650
+OL,0,        ECIMSBORACLE     F173A1796254972
 OL,1,Q~+${$h7-ju?jw"!#################G3/6
-OL,2,Q+.!/*%/"-'*%/*- / CGG-SW             Qj
-OL,3,Q5GGG                   BSharjah      Qj
+OL,2,Q+.!/*%/"-'*%/*- / CADKR-DV           Qj
+OL,3,Q5GDV                   BAbu Dhabi    Qj
 OL,4,Q#######################################
-OL,5,CGULF GIANTS 203-6
-OL,6,CSHARJAH WARRIORZ 153-9
-OL,7,BGurbaz   Fc Kaushik b Beek        G  11
-OL,8,BZadran   Fc Beek b Gleeson        G  35
-OL,9,BKalyan   Fc Milne b Walter        G  25
-OL,10,BOmarzai  Fc Beek b Waqar          G  26
-OL,11,BKlaasen  Fb Walter                G  28
-OL,12,BLivingstoFnot out                 G 27*
-OL,13,BMiller   Fc Seifert b Gleeson     G   1
-OL,14,BWiese    Fnot out                 G 44*
-OL,18,CExs 6  TOTAL (6 wkts, 20.0 ov)   G  203
-OL,19,FMilne     G4-0-48-0FGleeson   G4-0-49-2
-OL,20,FKhan      G2-0-21-0FBeek      G4-0-36-1
-OL,21,FSalamkheilG3-0-22-1FWalter    G3-0-24-2
-OL,22,EGulf Giants win by 50 runs
+OL,5,CABU DHABI KNIGHT RIDERS 139-4
+OL,6,CDESERT VIPERS 138-8
+OL,7,BGous     Fc Fletcher b Narine     G  12
+OL,8,BAzam     Fc Holder b Silva        G  52
+OL,9,BClarke   Frun out (Qais)          G   4
+OL,10,BHetmyer  Fc Holder b Russell      G  22
+OL,11,BNawaz    Fst Fletcher b Narine    G   7
+OL,12,BKhan     Fc & b Holder            G   3
+OL,13,BCurran   Flbw b Narine            G   0
+OL,14,BPahal    Fnot out                 G 12*
+OL,15,BKharote  Frun out (Allen)         G  19
+OL,16,BD'Souza  Fnot out                 G  1*
+OL,18,CExs 6  TOTAL (8 wkts, 20.0 ov)   G  138
+OL,19,FZaman     G2-0-13-0FHolder    G3-0-19-1
+OL,20,FSilva     G4-0-35-1FNarine    G4-0-14-3
+OL,21,FAhmad     G4-0-31-0FAli        G1-0-9-0
+OL,22,EAbu Dhabi Knight Riders win by 6 wkts
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17304
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796168650
+OL,0,        ECIMSBORACLE     F173A1796254972
 OL,1,Q~+${$h7-ju?jw"!#################G4/6
-OL,2,Q+.!/*%/"-'*%/*- / CGG-SW             Qj
-OL,3,Q5GSW                   BSharjah      Qj
+OL,2,Q+.!/*%/"-'*%/*- / CADKR-DV           Qj
+OL,3,Q5GADKR                 BAbu Dhabi    Qj
 OL,4,Q#######################################
-OL,5,CGULF GIANTS 203-6
-OL,6,CSHARJAH WARRIORZ 153-9
-OL,7,BSeifert  Fc Livingstone b Joseph  G  11
-OL,8,BWalter   Fc Miller b Joseph       G  23
-OL,9,BVince    Fb Hosein                G  25
-OL,10,BMendis   Fc Livingstone b Shamsi  G   4
-OL,11,BRaza     Fc Azmatullah b Hosein   G   6
-OL,12,BNabi     Fc Livingstone b AzmatullG  53
-OL,13,BBeek     Fc Klaasen b Shamsi      G   2
-OL,14,BKaushik  Fb Shamsi                G   0
-OL,15,BMilne    Fb Joseph                G   9
-OL,16,BKhan     Fnot out                 G 13*
-OL,17,BSalamkheiFnot out                 G  0*
-OL,18,CExs 7  TOTAL (9 wkts, 20.0 ov)   G  153
-OL,19,FJoseph    G4-0-33-3FOmarzai   G3-0-23-1
-OL,20,FHosein    G4-0-18-2FShamsi    G4-0-21-3
-OL,21,FLivingstonG2-0-17-0FWiese      G1-0-6-0
-OL,22,EGulf Giants win by 50 runs
+OL,5,CABU DHABI KNIGHT RIDERS 139-4
+OL,6,CDESERT VIPERS 138-8
+OL,7,BFletcher Fc D'Souza b Hunain      G  41
+OL,8,BAllen    Fnot out                 G 72*
+OL,9,BAli      Fb T Curran              G  21
+OL,10,BMunro    Flbw b Shadab            G   0
+OL,11,BSharafu  Fst Clarke b Nangeyalia  G   1
+OL,12,BNaib     Fnot out                 G  1*
+OL,18,CExs 3  TOTAL (4 wkts, 18.5 ov)   G  139
+OL,19,FRahman    G4-0-24-0FCurran    G3-0-25-1
+OL,20,FPahal     G2-0-22-0FKharote   G3-0-19-1
+OL,21,FKhan      G4-0-30-1FShah    G2.5-0-17-1
+OL,22,EAbu Dhabi Knight Riders win by 6 wkts
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17305
 SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796168650
+OL,0,        ECIMSBORACLE     F173A1796254972
 OL,1,Q~+${$h7-ju?jw"!#################G5/6
-OL,2,Q+.!/*%/"-'*%/*- / CIND-ENG           Qj
-OL,3,Q5G3rd T20I IND         BSurat        Qj
+OL,2,Q+.!/*%/"-'*%/*- / CDUC-MIEMI         Qj
+OL,3,Q5GDuC                  BDubai        Qj
 OL,4,Q#######################################
-OL,5,CINDIA UNDER-19S WOMEN 207-5
-OL,6,CENGLAND UNDER-19S WOMEN 131
-OL,7,BYadav    Fb Brett                 G  16
-OL,8,BJadhav   Fc Thomas b Thaker       G   0
-OL,9,BMahto    Fc Patil b Gillgrass     G  52
-OL,10,BAhire    Fc Garton b Brett        G  39
-OL,11,BSiwach   Fnot out                 G 35*
-OL,12,BRaghav   Fc Patil b Bishop        G  31
-OL,13,BPalak    Fnot out                 G 22*
-OL,18,CExs 12  TOTAL (5 wkts, 20.0 ov)  G  207
-OL,19,FBishop    G2-0-15-1FThaker    G3-0-36-1
-OL,20,FBrett     G4-0-38-2FJeer      G2-0-20-0
-OL,21,FAndrews   G3-0-34-0FGillgrass G3-0-30-1
-OL,22,EIndia Under-19s Women win by 76 runs
+OL,5,CDUBAI CAPITALS 141
+OL,6,CMI EMIRATES 144-4
+OL,7,BGurbaz   Fc Pooran b Rashid       G   6
+OL,8,BPlessis  Fc & b Rashid            G  26
+OL,9,BHolden   Fb Rashid                G   0
+OL,10,BStoinis  Fc Waseem b Shepherd     G  36
+OL,11,BBillings Fb Fazalhaq              G  33
+OL,12,BPowell   Fc Perera b Shepherd     G   0
+OL,13,BKhan     Fc Singh b Jordan        G   1
+OL,14,BJanat    Fc Jordan b Zahoor       G  19
+OL,15,BAdair    Fc Waseem b Fazalhaq     G   0
+OL,16,BArfan    Fnot out                 G 14*
+OL,17,BAhmad    Fc Jordan b Zahoor       G   0
+OL,18,CExs 6  TOTAL (all out, 19.5 ov)  G  141
+OL,19,FGhazanfar G4-0-31-0FFarooqi   G4-0-23-2
+OL,20,FKhan      G4-0-29-3FKhan    G2.5-0-21-2
+OL,21,FShepherd   G2-0-6-2FJordan    G3-0-29-1
+OL,22,EMI Emirates win by 6 wkts
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17306
 SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796168650
+OL,0,        ECIMSBORACLE     F173A1796254972
 OL,1,Q~+${$h7-ju?jw"!#################G6/6
-OL,2,Q+.!/*%/"-'*%/*- / CIND-ENG           Qj
-OL,3,Q5G3rd T20I ENG         BSurat        Qj
+OL,2,Q+.!/*%/"-'*%/*- / CDUC-MIEMI         Qj
+OL,3,Q5GMIEmi                BDubai        Qj
 OL,4,Q#######################################
-OL,5,CINDIA UNDER-19S WOMEN 207-5
-OL,6,CENGLAND UNDER-19S WOMEN 131
-OL,7,BGillgrassFb Tagde                 G  13
-OL,8,BOliver   Frun out (Maniar)        G   0
-OL,9,BPatil    Fc Jadhav b Mahto        G  27
-OL,10,BDavies   Fc Narwase b Siwach      G   0
-OL,11,BJeer     Fc Maniar b Mahto        G  39
-OL,12,BThomas   Fb Parmar                G  10
-OL,13,BBishop   Fb Mahto                 G   2
-OL,14,BThaker   Fst Ahire b Mahto        G  26
-OL,15,BBrett    Fb Jadhav                G   2
-OL,16,BGarton   Fb Mahto                 G   6
-OL,17,BAndrews  Fnot out                 G  1*
-OL,18,CExs 5  TOTAL (all out, 17.0 ov)  G  131
-OL,19,FTagde     G2-0-11-1FSiwach    G2-0-19-1
-OL,20,FManiar    G2-0-28-0FParmar    G3-0-22-1
-OL,21,FMahto     G4-0-18-5FPalak     G1-0-10-0
-OL,22,EIndia Under-19s Women win by 76 runs
+OL,5,CDUBAI CAPITALS 141
+OL,6,CMI EMIRATES 144-4
+OL,7,BPerera   Fc Gurbaz b Chameera     G  32
+OL,8,BWaseem   Fb Hassan                G  25
+OL,9,BPooran   Fnot out                 G 32*
+OL,10,BKhan     Fc Billings b Chameera   G   4
+OL,11,BRutherforFrun out (Arfan)         G   1
+OL,12,BPollard  Fnot out                 G 39*
+OL,18,CExs 11  TOTAL (4 wkts, 18.2 ov)  G  144
+OL,19,FStoinis   G3-0-18-0FAdair     G4-0-32-0
+OL,20,FKhan       G1-0-2-1FAhmad     G4-0-35-0
+OL,21,FChameera  G4-0-27-2FArfan   G1.2-0-19-0
+OL,22,EMI Emirates win by 6 wkts
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380

@@ -2,21 +2,21 @@ PN,41701
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1796169698
+OL,0,        ECIMSBORACLE     F417A1796256015
 OL,1,Qk7jw=hw}j5jwj5"##################G1/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      WED 02 DEC 2026 00:01
-OL,7,  FBAKERLOO LINE: Severe delays while we
-OL,8,  Ffix a signal failure at Piccadilly
-OL,9,  FCircus. Tickets are being accepted on
-OL,10,  FLondon Buses, Lioness line and
-OL,11,  FThameslink.
-OL,12,  F
-OL,13,  FJUBILEE LINE: Minor delays due to
-OL,14,  Ftrain cancellations.
-OL,15,  F
+OL,5,BUNDERGROUND:      THU 03 DEC 2026 00:00
+OL,7,  FBAKERLOO LINE: Minor delays due to an
+OL,8,  Fearlier power failure at Willesden
+OL,9,  FJunction.
+OL,10,  F
+OL,11,  FCENTRAL LINE: Minor delays due to
+OL,12,  Ftrain cancellations.
+OL,13,  F
+OL,14,  FDISTRICT LINE: Minor delays due to
+OL,15,  Ftrain cancellations.
 OL,16,  F
 OL,17,  F
 OL,18,  F
@@ -29,24 +29,24 @@ PN,41702
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1796169698
+OL,0,        ECIMSBORACLE     F417A1796256015
 OL,1,Qk7jw=hw}j5jwj5"##################G2/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      WED 02 DEC 2026 00:01
-OL,7,  FMETROPOLITAN LINE: Minor delays
-OL,8,  Fbetween Harrow-on-the-Hill and
-OL,9,  FAmersham/Chesham/ Watford while we
-OL,10,  Ffix a signal failure and due to a
-OL,11,  Ftree on the track earlier at
-OL,12,  FChorleywood. GOOD SERVICE on the rest
-OL,13,  Fof the line.
-OL,14,  F
-OL,15,  FNORTHERN LINE: Minor delays due to a
-OL,16,  Fpoints failure at Kennington and an
-OL,17,  Fearlier obstruction on the track at
-OL,18,  FMorden.
+OL,5,BUNDERGROUND:      THU 03 DEC 2026 00:00
+OL,7,  FHAMMERSMITH & CITY LINE: Hammersmith
+OL,8,  Fand City Line: Minor delays due to
+OL,9,  Ftrain cancellations.
+OL,10,  F
+OL,11,  FJUBILEE LINE: Minor delays due to
+OL,12,  Ftrain cancellations.
+OL,13,  F
+OL,14,  FNORTHERN LINE: Minor delays between
+OL,15,  FCamden Town and Kennington via
+OL,16,  FCharing Cross due to a points failure
+OL,17,  Fat Kennington. GOOD SERVICE on the
+OL,18,  Frest of the line.
 OL,20,                         Cmore followsH>
 OL,21,A]DTravel Index..160  World Clock..168
 OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
@@ -56,16 +56,16 @@ PN,41703
 SC,0003
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1796169698
+OL,0,        ECIMSBORACLE     F417A1796256015
 OL,1,Qk7jw=hw}j5jwj5"##################G3/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      WED 02 DEC 2026 00:01
+OL,5,BUNDERGROUND:      THU 03 DEC 2026 00:00
 OL,7,  FPICCADILLY LINE: No service between
-OL,8,  FRayners Lane and Uxbridge all day to
-OL,9,  Fprevent damage to train wheels caused
-OL,10,  Fby expected significant leaf fall.
+OL,8,  FRayners Lane and Uxbridge to prevent
+OL,9,  Fdamage to train wheels caused by
+OL,10,  Fexpected significant leaf fall.
 OL,11,  FPlease use the Metropolitan line to
 OL,12,  Fcomplete your journey.
 OL,13,  F
@@ -83,12 +83,12 @@ PN,41704
 SC,0004
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1796169698
+OL,0,        ECIMSBORACLE     F417A1796256015
 OL,1,Qk7jw=hw}j5jwj5"##################G4/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      WED 02 DEC 2026 00:01
+OL,5,BUNDERGROUND:      THU 03 DEC 2026 00:00
 OL,7,  FWINDRUSH: Monday 30 November, Tuesday
 OL,8,  F1, Wednesday 2 and Thursday 3
 OL,9,  FDecember, after 2215 each evening, no
@@ -110,24 +110,24 @@ PN,41705
 SC,0005
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1796169698
+OL,0,        ECIMSBORACLE     F417A1796256015
 OL,1,Qk7jw=hw}j5jwj5"##################G5/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     WED 02 DEC 2026 00:01
-OL,7,  FROUTES 47, 54, 108, 122, 136 +5:
-OL,8,  FLEWISHAM HIGH STREET, SE13 - Nightly,
-OL,9,  Fbetween 21:00 - 05:00 from 30
-OL,10,  FNovember 2026 until 05 December 2026,
-OL,11,  FROUTES 47 54 122 136 181 199 208
-OL,12,  FN136.
+OL,5,BLONDON BUSES:     THU 03 DEC 2026 00:00
+OL,7,  FROUTES 127, 166, 289, 405, 412 +2:
+OL,8,  FBANSTEAD ROAD, PURLEY CROSS: Routes
+OL,9,  F127 166 289 405 412 434 439 are
+OL,10,  Fsubject to delays, diversion and/or
+OL,11,  Fcurtailment due to the one-way
+OL,12,  Fsystem.
 OL,13,  F
-OL,14,  FROUTES 30, 73, 205, 214, 476 +2:
-OL,15,  FPENTONVILLE ROAD, N1: 00 - 06:00 from
-OL,16,  FTuesday 01 December until Friday 04
-OL,17,  FDecember, due to Vodafone works.
-OL,18,  F
+OL,14,  FROUTES 47, 188, 381, C10, N199 +1:
+OL,15,  FJAMAICA ROAD, SE16: Routes 47 188 381
+OL,16,  FC10 N199 N381 are subject to delays
+OL,17,  Fand diversions due emergency
+OL,18,  Fresurfacing works.
 OL,20,                         Cmore followsH>
 OL,21,A]DTravel Index..160  World Clock..168
 OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
@@ -137,18 +137,18 @@ PN,41706
 SC,0006
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1796169698
+OL,0,        ECIMSBORACLE     F417A1796256015
 OL,1,Qk7jw=hw}j5jwj5"##################G6/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     WED 02 DEC 2026 00:01
-OL,7,  FROUTES 13, 113, 139, 189, 274 +1:
-OL,8,  FBAKER STREET, W2 - ROUTES 13 113 139
-OL,9,  F189 274 N113 are on diversion
-OL,10,  Fnorthbound via Melcombe Street and
-OL,11,  FGloucester Place due to emergency
-OL,12,  FThames.
+OL,5,BLONDON BUSES:     THU 03 DEC 2026 00:00
+OL,7,  FROUTES 123, 217, 231, 444: WESTBURY
+OL,8,  FAVENUE, N22: From 10:00 on Monday 23
+OL,9,  FNovember until 17:00 on Sunday 13
+OL,10,  FDecember, ROUTES 123 217 231 and 444
+OL,11,  Fare on diversion in both.
+OL,12,  F
 OL,13,  F
 OL,14,  F
 OL,15,  F

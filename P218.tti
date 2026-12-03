@@ -2,20 +2,18 @@ PN,21801
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F218A1796168833
+OL,0,        ECIMSBORACLE     F218A1796255150
 OL,1,Qws#s{pssk#w#{#7k]]##############k
-OL,2,TQj 5*!x'z  0%z]G]DWEDNESDAYQA]j
+OL,2,TQj 5*!x'z  0%z]G]DTHURSDAY QA]j
 OL,3,TQ*,-,.!./////,/,//./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F00.10 GShop on TV        B    X02.12.G
-OL,6,F03.00 GBradley and Barney Walsh:
-OL,7,       GBreaking Dad
-OL,8,F03.25 GBradley and Barney Walsh:
-OL,9,       GBreaking Dad
-OL,10,F03.50 GUnwind with ITV
-OL,11,F05.05 GDeal or No Deal
-OL,12,F06.00 GGood Morning Britain
-OL,13,F10.00 GThis Morning
+OL,5,F00.00 GShop on TV        B    X03.12.G
+OL,6,F03.00 GCan We Cure Dementia? Tonight
+OL,7,F03.25 GPayback
+OL,8,F04.15 GUnwind with ITV
+OL,9,F05.35 GPictionary
+OL,10,F06.00 GGood Morning Britain
+OL,11,F10.00 GThis Morning
 OL,19,
 OL,20,X12.30G   FAfternoon programmes followH>
 OL,21,A]D TV Guide   210      TV Plus   250
@@ -27,12 +25,12 @@ PN,21802
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F218A1796168833
+OL,0,        ECIMSBORACLE     F218A1796255150
 OL,1,Qws#s{pssk#w#{#7k]]##############k
-OL,2,TQj 5*!x'z  0%z]G]DWEDNESDAYQA]j
+OL,2,TQj 5*!x'z  0%z]G]DTHURSDAY QA]j
 OL,3,TQ*,-,.!./////,/,//./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.30 GLoose Women       B    X02.12.G
+OL,5,F12.30 GLoose Women       B    X03.12.G
 OL,6,F13.30 GITV Lunchtime News
 OL,7,F13.55 GITV News Calendar
 OL,8,F14.00 GDickinson's Real Deal
@@ -50,24 +48,24 @@ PN,21803
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F218A1796168833
+OL,0,        ECIMSBORACLE     F218A1796255150
 OL,1,Qws#s{pssk#w#{#7k]]##############k
-OL,2,TQj 5*!x'z  0%z]G]DWEDNESDAYQA]j
+OL,2,TQj 5*!x'z  0%z]G]DTHURSDAY QA]j
 OL,3,TQ*,-,.!./////,/,//./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F18.00 GITV News Calendar B    X02.12.G
+OL,5,F18.00 GITV News Calendar B    X03.12.G
 OL,6,F18.30 GITV Evening News
-OL,7,F19.30 GNew: Tipping Point: Best Ever
-OL,8,       GFinals
+OL,7,F19.30 GEnergy Squeeze: How To Cut
+OL,8,       GYour Bills - Tonight
 OL,9,F20.00 GEmmerdale
 OL,10,F20.30 GCoronation Street
 OL,11,F21.00 GNew: I'm a Celebrity... Get Me
-OL,12,F22.20 GITV News at Ten
-OL,13,F22.50 GITV News Calendar
-OL,14,F23.10 GNew: Peston
+OL,12,F22.35 GITV News at Ten
+OL,13,F23.05 GITV News Calendar
+OL,14,F23.20 GLong Lost Family
 OL,18,
 OL,19,
-OL,20,X00.10G   FMorning programmes followH>
+OL,20,X00.00G   FMorning programmes followH>
 OL,21,A]D TV Guide   210      TV Plus   250
 OL,22,G]AHave you talked toDTELEVOXAyet?Dp182
 OL,23,G]DVoice ControlAthis TV?HTry it!!Dp182

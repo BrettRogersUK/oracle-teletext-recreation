@@ -2,7 +2,7 @@ PN,18901
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F189A1796168708
+OL,0,        ECIMSBORACLE     F189A1796255025
 OL,1,Q{$j5~c1{$z5###################G1/4
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CPREMIERSHIP TABLE    W+.!/*%/"-'*%/Qj
@@ -26,27 +26,27 @@ PN,18902
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F189A1796168708
+OL,0,        ECIMSBORACLE     F189A1796255025
 OL,1,Q{$j5~c1{$z5###################G2/4
 OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
 OL,3,Q5CSUPER LEAGUE TABLE W/$/$/*%+.!+.!/$Qj
 OL,4,Q#######################################
 OL,5,G  F             B P  W  D  L   PDGPts
-OL,6,G 1FWigan        B27 22  0  5 +412G 44
-OL,7,G 2FLeeds        B27 20  0  7 +478G 40
-OL,8,G 3FWarrington   B27 20  0  7 +261G 40
-OL,9,G 4FWakefield    B27 19  0  8 +223G 38
-OL,10,G 5FLeigh        B27 17  0 10 +147G 34
-OL,11,G 6FHull KR      B27 16  0 11 +245G 32
-OL,12,G 7FSt Helens    B27 15  0 12  +20G 30
-OL,13,G 8FToulouse     B27 10  0 17 -126G 20
-OL,14,G 9FCatalans     B27 10  0 17 -263G 20
-OL,15,G10FYork         B27  9  0 18 -246G 18
-OL,16,G11FHull FC      B27  8  0 19 -109G 16
-OL,17,G12FHuddersfield B27  8  0 19 -256G 16
-OL,18,G13FCastleford   B27  8  0 19 -402G 16
-OL,19,G14FBradford     B27  7  0 20 -384G 14
-OL,22,CSource: BBC Sport, updated 12.09
+OL,6,G 1FBradford     B 0  0  0  0    0G  0
+OL,7,G 2FCastleford   B 0  0  0  0    0G  0
+OL,8,G 3FCatalans     B 0  0  0  0    0G  0
+OL,9,G 4FHuddersfield B 0  0  0  0    0G  0
+OL,10,G 5FHull FC      B 0  0  0  0    0G  0
+OL,11,G 6FHull KR      B 0  0  0  0    0G  0
+OL,12,G 7FLeeds        B 0  0  0  0    0G  0
+OL,13,G 8FLeigh        B 0  0  0  0    0G  0
+OL,14,G 9FSt Helens    B 0  0  0  0    0G  0
+OL,15,G10FToulouse     B 0  0  0  0    0G  0
+OL,16,G11FWakefield    B 0  0  0  0    0G  0
+OL,17,G12FWarrington   B 0  0  0  0    0G  0
+OL,18,G13FWigan        B 0  0  0  0    0G  0
+OL,19,G14FYork         B 0  0  0  0    0G  0
+OL,22,CSource: BBC Sport, updated 02.12
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
 FL,186,188,189,130,8ff,8ff
@@ -54,7 +54,7 @@ PN,18903
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F189A1796168708
+OL,0,        ECIMSBORACLE     F189A1796255025
 OL,1,Q{$j5~c1{$z5###################G3/4
 OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
 OL,3,Q5CWORLD CUP POOL A   W/$/$/*%+.!+.!/$Qj
@@ -72,7 +72,7 @@ PN,18904
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F189A1796168708
+OL,0,        ECIMSBORACLE     F189A1796255025
 OL,1,Q{$j5~c1{$z5###################G4/4
 OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
 OL,3,Q5CWORLD CUP POOL B+C W/$/$/*%+.!+.!/$Qj

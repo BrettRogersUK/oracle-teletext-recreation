@@ -2,23 +2,24 @@ PN,21701
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1796168833
+OL,0,        ECIMSBORACLE     F217A1796255150
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DWEDNESDAYQA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DTHURSDAY QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F01.55 GMasterChef: The   B    X02.12.G
-OL,6,       GProfessionals
-OL,7,F02.55 GEscaping Idi Amin
-OL,8,F03.55 GMums v Big Pharma
-OL,9,F04.55 GThis is BBC Two
-OL,10,F06.45 GHouse of Games
-OL,11,F07.15 GBargain Hunt
-OL,12,F08.00 GMasterChef: The Professionals
-OL,13,F09.00 GBBC News
-OL,14,F11.15 GPolitics Live
+OL,5,F00.00 GSnooker: UK       B    X03.12.G
+OL,6,       GChampionship Extra 2026
+OL,7,F02.00 GThe Witch Farm
+OL,8,F03.00 GThe Witch Farm
+OL,9,F04.00 GCunk on Cinema
+OL,10,F04.25 GThis is BBC Two
+OL,11,F06.30 GHouse of Games
+OL,12,F07.00 GHomes Under the Hammer
+OL,13,F08.00 GGardeners' World Winter
+OL,14,       GSpecials
+OL,15,F09.00 GBBC News
 OL,19,G
-OL,20,X13.00G   FAfternoon programmes followH>
+OL,20,X12.15G   FAfternoon programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DCOMPUTING & ENGINEERING VACANCIES -
 OL,23,C]DPERM AND CONTRACTASEE PAGES 284/285
@@ -28,7 +29,7 @@ PN,21702
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1796168833
+OL,0,        ECIMSBORACLE     F217A1796255150
 OL,1,B]DADVERTISEMENT    D  BBC2  FOLLOWSH>>>
 OL,2,G] T `p Q`ppppppppppppppppppppppppppppp
 OL,3,G] Tx?#mQ ${ %j!4k!4k n7(" !4k!$k!4k5
@@ -58,13 +59,13 @@ PN,21703
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1796168833
+OL,0,        ECIMSBORACLE     F217A1796255150
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DWEDNESDAYQA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DTHURSDAY QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F13.00 GSnooker: UK       B    X02.12.G
-OL,6,       GChampionship 2026
+OL,5,F12.15 GPolitics Live     B    X03.12.G
+OL,6,F13.00 GSnooker: UK Championship 2026
 OL,7,F17.15 GFlog It!
 OL,19,G
 OL,20,X18.00G   FEvening programmes followH>
@@ -77,21 +78,22 @@ PN,21704
 SC,0004
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1796168833
+OL,0,        ECIMSBORACLE     F217A1796255150
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DWEDNESDAYQA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DTHURSDAY QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F18.00 GNew: House of     B    X02.12.G
+OL,5,F18.00 GNew: House of     B    X03.12.G
 OL,6,       GGames
 OL,7,F18.30 GStrictly - It Takes Two
 OL,8,F19.00 GSnooker: UK Championship 2026
-OL,9,F22.00 GQI
-OL,10,F22.30 GNewsnight
-OL,11,F23.00 GHighland Cops
+OL,9,F22.00 GMortimer and Whitehouse: Gone
+OL,10,       GFishing
+OL,11,F22.30 GNewsnight
+OL,12,F23.00 GBelfast FFILM
 OL,18,G
 OL,19,G
-OL,20,X01.55G   FMorning programmes followH>
+OL,20,X00.00G   FMorning programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DCOMPUTING & ENGINEERING VACANCIES -
 OL,23,C]DPERM AND CONTRACTASEE PAGES 284/285
