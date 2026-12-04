@@ -1,25 +1,52 @@
-PN,19100
-SC,0000
+PN,19101
+SC,0001
+CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F191A1796255053
-OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!########k
+OL,0,        ECIMSBORACLE     F191A1796341537
+OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G1/2
 OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
 OL,3,Q5CABU DHABI GP NEWS                  Qj
 OL,4,Q#######################################
-OL,5,CMercedes' rivals in 2027, Honda and
-OL,6,Cpenalties - F1 Q&A
-OL,8,FWorld champion Kimi Antonelli took his
-OL,9,F10th victory of the season at the
-OL,10,FQatar Grand Prix, ahead of Mercedes
-OL,11,Fteam-mate George Russell and McLaren's
-OL,12,FOscar Piastri.
-OL,14,FRussell led from pole position but his
-OL,15,Fpace was compromised after he
-OL,16,Fcollected debris from an early
-OL,17,Fincident.
-OL,19,FRed Bull's Max Verstappen finished
-OL,20,Ffourth and the second McLaren of Lando
-OL,21,FNorris completed the top five.
+OL,5,CHow to follow Abu Dhabi Grand Prix on
+OL,6,Cthe BBC
+OL,8,FThe final round of the 2026 Formula 1
+OL,9,Fseason heads to the Yas Marina circuit
+OL,10,Ffor the Abu Dhabi Grand Prix, from 4-6
+OL,11,FDecember.
+OL,13,FWorld champion Kimi Antonelli topped
+OL,14,Fthe podium at the last race in Qatar
+OL,15,Fafter Mercedes team-mate and
+OL,16,Fpolesitter George Russell picked up
+OL,17,Fdamage early in the race.
+OL,19,FFerrari secured second in the
+OL,20,Fconstructors' championship, 178 points
+OL,21,Fbehind Mercedes.
+OL,22,CSource: BBC Sport
+OL,23,A]G
+OL,24,ALatest BSchedule  CResults FSport Ind
+FL,191,192,193,130,8ff,8ff
+PN,19102
+SC,0002
+CT,20,T
+PS,c008
+OL,0,        ECIMSBORACLE     F191A1796341537
+OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G2/2
+OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
+OL,3,Q5CABU DHABI GP NEWS                  Qj
+OL,4,Q#######################################
+OL,5,CF1 quiz: How well do you remember the
+OL,6,C2026 season?
+OL,8,FThe 2026 Formula 1 season is drawing
+OL,9,Fto a close with the Abu Dhabi Grand
+OL,10,FPrix this weekend.
+OL,12,FThere has been plenty of drama both on
+OL,13,Fand off track since the opening race
+OL,14,Fin Australia in March.
+OL,16,FFrom a first win in Ferrari red for
+OL,17,FLewis Hamilton to Aston Martin's
+OL,18,Funusual issue caused by their Honda
+OL,19,Fpower unit, how much do you remember
+OL,20,Fabout this year?
 OL,22,CSource: BBC Sport
 OL,23,A]G
 OL,24,ALatest BSchedule  CResults FSport Ind

@@ -2,7 +2,7 @@ PN,18901
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F189A1796255025
+OL,0,        ECIMSBORACLE     F189A1796341505
 OL,1,Q{$j5~c1{$z5###################G1/4
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CPREMIERSHIP TABLE    W+.!/*%/"-'*%/Qj
@@ -26,7 +26,7 @@ PN,18902
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F189A1796255025
+OL,0,        ECIMSBORACLE     F189A1796341505
 OL,1,Q{$j5~c1{$z5###################G2/4
 OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
 OL,3,Q5CSUPER LEAGUE TABLE W/$/$/*%+.!+.!/$Qj
@@ -40,13 +40,14 @@ OL,10,G 5FHull FC      B 0  0  0  0    0G  0
 OL,11,G 6FHull KR      B 0  0  0  0    0G  0
 OL,12,G 7FLeeds        B 0  0  0  0    0G  0
 OL,13,G 8FLeigh        B 0  0  0  0    0G  0
-OL,14,G 9FSt Helens    B 0  0  0  0    0G  0
-OL,15,G10FToulouse     B 0  0  0  0    0G  0
-OL,16,G11FWakefield    B 0  0  0  0    0G  0
-OL,17,G12FWarrington   B 0  0  0  0    0G  0
-OL,18,G13FWigan        B 0  0  0  0    0G  0
-OL,19,G14FYork         B 0  0  0  0    0G  0
-OL,22,CSource: BBC Sport, updated 02.12
+OL,14,G 9FLondon BroncoB 0  0  0  0    0G  0
+OL,15,G10FSt Helens    B 0  0  0  0    0G  0
+OL,16,G11FToulouse     B 0  0  0  0    0G  0
+OL,17,G12FWakefield    B 0  0  0  0    0G  0
+OL,18,G13FWarrington   B 0  0  0  0    0G  0
+OL,19,G14FWigan        B 0  0  0  0    0G  0
+OL,20,G15FYork         B 0  0  0  0    0G  0
+OL,22,CSource: BBC Sport, updated 03.12
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
 FL,186,188,189,130,8ff,8ff
@@ -54,7 +55,7 @@ PN,18903
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F189A1796255025
+OL,0,        ECIMSBORACLE     F189A1796341505
 OL,1,Q{$j5~c1{$z5###################G3/4
 OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
 OL,3,Q5CWORLD CUP POOL A   W/$/$/*%+.!+.!/$Qj
@@ -72,7 +73,7 @@ PN,18904
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F189A1796255025
+OL,0,        ECIMSBORACLE     F189A1796341505
 OL,1,Q{$j5~c1{$z5###################G4/4
 OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
 OL,3,Q5CWORLD CUP POOL B+C W/$/$/*%+.!+.!/$Qj

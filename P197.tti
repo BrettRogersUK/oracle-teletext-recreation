@@ -2,26 +2,26 @@ PN,19701
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F197A1796255056
+OL,0,        ECIMSBORACLE     F197A1796341539
 OL,1,Q~sh7}h7}h7}ju?jwjw= ##############G1/3
 OL,2,Q,'*%/"-'"-'*%/*-*%/CUK CHAMPIONSHIP  Qj
 OL,3,Q5CRESULTS                            Qj
 OL,4,Q#######################################
-OL,5,CWEDNESDAY 2 DECEMBER          BResults
+OL,5,CTHURSDAY 3 DECEMBER           BResults
 OL,6,EUK Championship
-OL,7,FMark Selby     G  4-6  FChang Bingyu
-OL,8,FMark Williams  G  6-4  FKyren Wilson
-OL,9,FR. O'Sullivan  G  6-3  FNeil Robertson
-OL,10,FShaun Murphy   G  6-2  FBarry Hawkins
-OL,12,CTUESDAY 1 DECEMBER            BResults
+OL,7,FJudd Trump     G  6-2  FJoe O'Connor
+OL,8,FDing Junhui    G  5-6  FWu Yize
+OL,9,FMark Allen     G  6-4  FJohn Higgins
+OL,10,FZhao Xintong   G  1-6  FZhang Anda
+OL,12,CWEDNESDAY 2 DECEMBER          BResults
 OL,13,EUK Championship
-OL,14,FZhao Xintong   G  6-3  FDylan Emery
-OL,15,FMark Allen     G  6-3  FYuan Sijun
-OL,16,FXiao Guodong   G  3-6  FZhang Anda
-OL,17,FJohn Higgins   G  6-4  FArtemijs Zizins
-OL,19,CMONDAY 30 NOVEMBER            BResults
+OL,14,FMark Selby     G  4-6  FChang Bingyu
+OL,15,FMark Williams  G  6-4  FKyren Wilson
+OL,16,FR. O'Sullivan  G  6-3  FNeil Robertson
+OL,17,FShaun Murphy   G  6-2  FBarry Hawkins
+OL,19,CTUESDAY 1 DECEMBER            BResults
 OL,20,EUK Championship
-OL,21,FAli Carter     G  5-6  FDing Junhui
+OL,21,FZhao Xintong   G  6-3  FDylan Emery
 OL,22,CSource: BBC Sport
 OL,24,ALatest  BSchedule  CResults FIndex
 FL,195,196,197,130,8ff,230
@@ -29,26 +29,26 @@ PN,19702
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F197A1796255056
+OL,0,        ECIMSBORACLE     F197A1796341539
 OL,1,Q~sh7}h7}h7}ju?jwjw= ##############G2/3
 OL,2,Q,'*%/"-'"-'*%/*-*%/CUK CHAMPIONSHIP  Qj
 OL,3,Q5CRESULTS                            Qj
 OL,4,Q#######################################
-OL,5,CMONDAY 30 NOVEMBER            BResults
-OL,6,FWu Yize        G  6-5  FMichael Holt
-OL,7,FShaun Murphy   G  6-3  FT. Un Nooh
-OL,8,FBarry Hawkins  G  6-0  FTom Ford
-OL,10,CSUNDAY 29 NOVEMBER            BResults
+OL,5,CTUESDAY 1 DECEMBER            BResults
+OL,6,FMark Allen     G  6-3  FYuan Sijun
+OL,7,FJohn Higgins   G  6-4  FArtemijs Zizins
+OL,8,FXiao Guodong   G  3-6  FZhang Anda
+OL,10,CMONDAY 30 NOVEMBER            BResults
 OL,11,EUK Championship
-OL,12,FNeil Robertson G  6-4  FLiam Highfield
-OL,13,FR. O'Sullivan  G  6-4  FJack Lisowski
-OL,14,FChris Wakelin  G  5-6  FJoe O'Connor
-OL,15,FJudd Trump     G  6-3  FHossein Vafaei
-OL,17,CSATURDAY 28 NOVEMBER          BResults
+OL,12,FWu Yize        G  6-5  FMichael Holt
+OL,13,FAli Carter     G  5-6  FDing Junhui
+OL,14,FShaun Murphy   G  6-3  FT. Un Nooh
+OL,15,FBarry Hawkins  G  6-0  FTom Ford
+OL,17,CSUNDAY 29 NOVEMBER            BResults
 OL,18,EUK Championship
-OL,19,FMark Selby     G  6-2  FMatthew Selt
-OL,20,FMark Williams  G  6-5  FStephen Maguire
-OL,21,FChang Bingyu   G  6-5  FZhou Yuelong
+OL,19,FR. O'Sullivan  G  6-4  FJack Lisowski
+OL,20,FNeil Robertson G  6-4  FLiam Highfield
+OL,21,FJudd Trump     G  6-3  FHossein Vafaei
 OL,22,CSource: BBC Sport
 OL,24,ALatest  BSchedule  CResults FIndex
 FL,195,196,197,130,8ff,230
@@ -56,13 +56,19 @@ PN,19703
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F197A1796255056
+OL,0,        ECIMSBORACLE     F197A1796341539
 OL,1,Q~sh7}h7}h7}ju?jwjw= ##############G3/3
 OL,2,Q,'*%/"-'"-'*%/*-*%/CUK CHAMPIONSHIP  Qj
 OL,3,Q5CRESULTS                            Qj
 OL,4,Q#######################################
-OL,5,CSATURDAY 28 NOVEMBER          BResults
-OL,6,FKyren Wilson   G  6-3  FFan Zhengyi
+OL,5,CSUNDAY 29 NOVEMBER            BResults
+OL,6,FChris Wakelin  G  5-6  FJoe O'Connor
+OL,8,CSATURDAY 28 NOVEMBER          BResults
+OL,9,EUK Championship
+OL,10,FMark Selby     G  6-2  FMatthew Selt
+OL,11,FMark Williams  G  6-5  FStephen Maguire
+OL,12,FChang Bingyu   G  6-5  FZhou Yuelong
+OL,13,FKyren Wilson   G  6-3  FFan Zhengyi
 OL,22,CSource: BBC Sport
 OL,24,ALatest  BSchedule  CResults FIndex
 FL,195,196,197,130,8ff,230

@@ -1,8 +1,111 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796254972
+OL,0,        ECIMSBORACLE     F173A1796341449
 OL,1,Q~+${$h7-ju?jw"!#################G1/6
+OL,2,Q+.!/*%/"-'*%/*- / CGG-ADKR           Qj
+OL,3,Q5GGG                   BDubai        Qj
+OL,4,Q#######################################
+OL,5,CGULF GIANTS 154-5
+OL,6,CABU DHABI KNIGHT RIDERS 156-6
+OL,7,BGurbaz   Fc Russell b Holder      G   0
+OL,8,BZadran   Fb Russell               G  26
+OL,9,BKalyan   Fb Holder                G  27
+OL,10,BKlaasen  Fnot out                 G 67*
+OL,11,BMiller   Fc Russell b Tariq       G   2
+OL,12,BLivingstoFc Gulbadin b Holder     G  23
+OL,13,BWiese    Fnot out                 G  2*
+OL,18,CExs 7  TOTAL (5 wkts, 20.0 ov)   G  154
+OL,19,FHolder    G4-0-27-3FZaman     G4-0-34-0
+OL,20,FRussell   G3-0-27-1FNarine    G4-0-15-0
+OL,21,FTarakhail G1-0-12-0FTariq     G4-0-34-1
+OL,22,EAbu Dhabi Knight Riders win by 4 wkts
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17302
+SC,0002
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1796341449
+OL,1,Q~+${$h7-ju?jw"!#################G2/6
+OL,2,Q+.!/*%/"-'*%/*- / CGG-ADKR           Qj
+OL,3,Q5GADKR                 BDubai        Qj
+OL,4,Q#######################################
+OL,5,CGULF GIANTS 154-5
+OL,6,CABU DHABI KNIGHT RIDERS 156-6
+OL,7,BFletcher Frun out (Gurbaz)        G  10
+OL,8,BAllen    Fb Shamsi                G  29
+OL,9,BTromp    Fc Gurbaz b Joseph       G   8
+OL,10,BSharafu  Fc Gurbaz b Joseph       G   0
+OL,11,BAli      Fc Ibrahim b Hosein      G  43
+OL,12,BNaib     Fc Livingstone b MuzarabaG  16
+OL,13,BRussell  Fnot out                 G 34*
+OL,14,BHolder   Fnot out                 G  7*
+OL,18,CExs 9  TOTAL (6 wkts, 19.2 ov)   G  156
+OL,19,FJoseph    G4-0-31-2FMuzarabaniG3-0-31-1
+OL,20,FHosein    G4-0-26-1FWiese     G2-0-21-0
+OL,21,FShamsi    G4-0-24-1FLivingstG2.2-0-21-0
+OL,22,EAbu Dhabi Knight Riders win by 4 wkts
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17303
+SC,0003
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1796341449
+OL,1,Q~+${$h7-ju?jw"!#################G3/6
+OL,2,Q+.!/*%/"-'*%/*- / CIND-ENG           Qj
+OL,3,Q5G4th T20I ENG         BSurat        Qj
+OL,4,Q#######################################
+OL,5,CINDIA UNDER-19S WOMEN 103-3
+OL,6,CENGLAND UNDER-19S WOMEN 100
+OL,7,BOliver   Fc Mahto b Kashvi        G  12
+OL,8,BGillgrassFc Parmar b Singh        G   6
+OL,9,BPatil    Fb Parmar                G  17
+OL,10,BClive    Flbw b Narwase           G  15
+OL,11,BBishop   Flbw b Kashvi            G  13
+OL,12,BJeer     Fb Singh                 G   8
+OL,13,BThomas   Fc Mahto b Parmar        G   1
+OL,14,BThaker   Fb Singh                 G   4
+OL,15,BGarton   Fst Chavan b Narwase     G   1
+OL,16,BAndrews  Fc Jadhav b Parmar       G  12
+OL,17,BWeerappulFnot out                 G  3*
+OL,18,CExs 8  TOTAL (all out, 18.5 ov)  G  100
+OL,19,FSingh     G4-0-14-3FSiwach    G3-0-14-0
+OL,20,FKashvi    G3-1-10-2FParmar  G3.5-0-17-3
+OL,21,FNarwase   G3-0-24-2FMahto     G2-0-15-0
+OL,22,EIndia Under-19s Women win by 7 wkts
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17304
+SC,0004
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1796341449
+OL,1,Q~+${$h7-ju?jw"!#################G4/6
+OL,2,Q+.!/*%/"-'*%/*- / CIND-ENG           Qj
+OL,3,Q5G4th T20I IND         BSurat        Qj
+OL,4,Q#######################################
+OL,5,CINDIA UNDER-19S WOMEN 103-3
+OL,6,CENGLAND UNDER-19S WOMEN 100
+OL,7,BAwasare  Fc Clive b Bishop        G   6
+OL,8,BJadhav   Fnot out                 G 44*
+OL,9,BChavan   Fc Garton b Thaker       G   1
+OL,10,BParmar   Flbw b Andrews           G  17
+OL,11,BKashvi   Fnot out                 G 23*
+OL,18,CExs 12  TOTAL (3 wkts, 13.0 ov)  G  103
+OL,19,FBishop    G2-0-18-1FThaker    G4-0-38-1
+OL,20,FAndrews   G2-0-14-1FGarton    G2-0-11-0
+OL,21,FWeerappuli G1-0-4-0FGillgrass  G1-0-4-0
+OL,22,EIndia Under-19s Women win by 7 wkts
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17305
+SC,0005
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1796341449
+OL,1,Q~+${$h7-ju?jw"!#################G5/6
 OL,2,Q+.!/*%/"-'*%/*- / CAUSTRALIA-ENGLAND Qj
 OL,3,Q5G5th T20I AUS         BCanberra     Qj
 OL,4,Q#######################################
@@ -27,11 +130,11 @@ OL,22,EAustralia win by 33 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17302
-SC,0002
+PN,17306
+SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796254972
-OL,1,Q~+${$h7-ju?jw"!#################G2/6
+OL,0,        ECIMSBORACLE     F173A1796341449
+OL,1,Q~+${$h7-ju?jw"!#################G6/6
 OL,2,Q+.!/*%/"-'*%/*- / CAUSTRALIA-ENGLAND Qj
 OL,3,Q5G5th T20I ENG         BCanberra     Qj
 OL,4,Q#######################################
@@ -53,111 +156,6 @@ OL,19,FDavies    G3-0-12-3FJohnson   G3-0-17-2
 OL,20,FMeredith  G4-0-39-1FZampa     G4-0-26-2
 OL,21,FChaudhary G2-0-15-0FEdwards G3.2-0-15-1
 OL,22,EAustralia win by 33 runs
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17303
-SC,0003
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1796254972
-OL,1,Q~+${$h7-ju?jw"!#################G3/6
-OL,2,Q+.!/*%/"-'*%/*- / CADKR-DV           Qj
-OL,3,Q5GDV                   BAbu Dhabi    Qj
-OL,4,Q#######################################
-OL,5,CABU DHABI KNIGHT RIDERS 139-4
-OL,6,CDESERT VIPERS 138-8
-OL,7,BGous     Fc Fletcher b Narine     G  12
-OL,8,BAzam     Fc Holder b Silva        G  52
-OL,9,BClarke   Frun out (Qais)          G   4
-OL,10,BHetmyer  Fc Holder b Russell      G  22
-OL,11,BNawaz    Fst Fletcher b Narine    G   7
-OL,12,BKhan     Fc & b Holder            G   3
-OL,13,BCurran   Flbw b Narine            G   0
-OL,14,BPahal    Fnot out                 G 12*
-OL,15,BKharote  Frun out (Allen)         G  19
-OL,16,BD'Souza  Fnot out                 G  1*
-OL,18,CExs 6  TOTAL (8 wkts, 20.0 ov)   G  138
-OL,19,FZaman     G2-0-13-0FHolder    G3-0-19-1
-OL,20,FSilva     G4-0-35-1FNarine    G4-0-14-3
-OL,21,FAhmad     G4-0-31-0FAli        G1-0-9-0
-OL,22,EAbu Dhabi Knight Riders win by 6 wkts
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17304
-SC,0004
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1796254972
-OL,1,Q~+${$h7-ju?jw"!#################G4/6
-OL,2,Q+.!/*%/"-'*%/*- / CADKR-DV           Qj
-OL,3,Q5GADKR                 BAbu Dhabi    Qj
-OL,4,Q#######################################
-OL,5,CABU DHABI KNIGHT RIDERS 139-4
-OL,6,CDESERT VIPERS 138-8
-OL,7,BFletcher Fc D'Souza b Hunain      G  41
-OL,8,BAllen    Fnot out                 G 72*
-OL,9,BAli      Fb T Curran              G  21
-OL,10,BMunro    Flbw b Shadab            G   0
-OL,11,BSharafu  Fst Clarke b Nangeyalia  G   1
-OL,12,BNaib     Fnot out                 G  1*
-OL,18,CExs 3  TOTAL (4 wkts, 18.5 ov)   G  139
-OL,19,FRahman    G4-0-24-0FCurran    G3-0-25-1
-OL,20,FPahal     G2-0-22-0FKharote   G3-0-19-1
-OL,21,FKhan      G4-0-30-1FShah    G2.5-0-17-1
-OL,22,EAbu Dhabi Knight Riders win by 6 wkts
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17305
-SC,0005
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1796254972
-OL,1,Q~+${$h7-ju?jw"!#################G5/6
-OL,2,Q+.!/*%/"-'*%/*- / CDUC-MIEMI         Qj
-OL,3,Q5GDuC                  BDubai        Qj
-OL,4,Q#######################################
-OL,5,CDUBAI CAPITALS 141
-OL,6,CMI EMIRATES 144-4
-OL,7,BGurbaz   Fc Pooran b Rashid       G   6
-OL,8,BPlessis  Fc & b Rashid            G  26
-OL,9,BHolden   Fb Rashid                G   0
-OL,10,BStoinis  Fc Waseem b Shepherd     G  36
-OL,11,BBillings Fb Fazalhaq              G  33
-OL,12,BPowell   Fc Perera b Shepherd     G   0
-OL,13,BKhan     Fc Singh b Jordan        G   1
-OL,14,BJanat    Fc Jordan b Zahoor       G  19
-OL,15,BAdair    Fc Waseem b Fazalhaq     G   0
-OL,16,BArfan    Fnot out                 G 14*
-OL,17,BAhmad    Fc Jordan b Zahoor       G   0
-OL,18,CExs 6  TOTAL (all out, 19.5 ov)  G  141
-OL,19,FGhazanfar G4-0-31-0FFarooqi   G4-0-23-2
-OL,20,FKhan      G4-0-29-3FKhan    G2.5-0-21-2
-OL,21,FShepherd   G2-0-6-2FJordan    G3-0-29-1
-OL,22,EMI Emirates win by 6 wkts
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17306
-SC,0006
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1796254972
-OL,1,Q~+${$h7-ju?jw"!#################G6/6
-OL,2,Q+.!/*%/"-'*%/*- / CDUC-MIEMI         Qj
-OL,3,Q5GMIEmi                BDubai        Qj
-OL,4,Q#######################################
-OL,5,CDUBAI CAPITALS 141
-OL,6,CMI EMIRATES 144-4
-OL,7,BPerera   Fc Gurbaz b Chameera     G  32
-OL,8,BWaseem   Fb Hassan                G  25
-OL,9,BPooran   Fnot out                 G 32*
-OL,10,BKhan     Fc Billings b Chameera   G   4
-OL,11,BRutherforFrun out (Arfan)         G   1
-OL,12,BPollard  Fnot out                 G 39*
-OL,18,CExs 11  TOTAL (4 wkts, 18.2 ov)  G  144
-OL,19,FStoinis   G3-0-18-0FAdair     G4-0-32-0
-OL,20,FKhan       G1-0-2-1FAhmad     G4-0-35-0
-OL,21,FChameera  G4-0-27-2FArfan   G1.2-0-19-0
-OL,22,EMI Emirates win by 6 wkts
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
