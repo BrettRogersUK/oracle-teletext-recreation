@@ -2,21 +2,21 @@ PN,41701
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1796342497
-OL,1,Qk7jw=hw}j5jwj5"##################G1/6
+OL,0,        ECIMSBORACLE     F417A1796428868
+OL,1,Qk7jw=hw}j5jwj5"##################G1/4
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      FRI 04 DEC 2026 00:01
-OL,7,  FBAKERLOO LINE: Minor delays due to
-OL,8,  Ftrain cancellations.
-OL,9,  F
-OL,10,  FCENTRAL LINE: Severe delays between
-OL,11,  FLeytonstone and Epping while we fix a
-OL,12,  Ffaulty train at South Woodford. MINOR
-OL,13,  FDELAYS on the rest of the line due to
-OL,14,  Ftrain cancellations. Tickets are
-OL,15,  Fbeing accepted on London Buses.
+OL,5,BUNDERGROUND:      SAT 05 DEC 2026 00:01
+OL,7,  FDISTRICT LINE: Severe delays between
+OL,8,  FEaling Broadway and Turnham Green
+OL,9,  Feastbound only due to train
+OL,10,  Fcancellations. Tickets are being
+OL,11,  Faccepted on London Buses. GOOD
+OL,12,  FSERVICE on the rest of the line.
+OL,13,  F
+OL,14,  F
+OL,15,  F
 OL,16,  F
 OL,17,  F
 OL,18,  F
@@ -29,22 +29,22 @@ PN,41702
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1796342497
-OL,1,Qk7jw=hw}j5jwj5"##################G2/6
+OL,0,        ECIMSBORACLE     F417A1796428868
+OL,1,Qk7jw=hw}j5jwj5"##################G2/4
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      FRI 04 DEC 2026 00:01
-OL,7,  FDISTRICT LINE: Minor delays between
-OL,8,  FTower Hill and Upminster eastbound
-OL,9,  Fonly due to train cancellations. GOOD
-OL,10,  Fservice on the rest of the line.
-OL,11,  F
-OL,12,  FJUBILEE LINE: Severe delays due to an
-OL,13,  Fearlier person ill on a train at
-OL,14,  FCanning Town. London Buses are
-OL,15,  Faccepting tickets via any reasonable
-OL,16,  Froute.
+OL,5,BUNDERGROUND:      SAT 05 DEC 2026 00:01
+OL,7,  FPICCADILLY LINE: No service between
+OL,8,  FRayners Lane and Uxbridge due to
+OL,9,  Fshortage of available trains caused
+OL,10,  Fby significant leaf fall. Please use
+OL,11,  Fthe Metropolitan line to complete
+OL,12,  Fyour journey. GOOD SERVICE on the
+OL,13,  Frest of the line.
+OL,14,  F
+OL,15,  FNormal services on all other lines.
+OL,16,  F
 OL,17,  F
 OL,18,  F
 OL,20,                         Cmore followsH>
@@ -56,24 +56,24 @@ PN,41703
 SC,0003
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1796342497
-OL,1,Qk7jw=hw}j5jwj5"##################G3/6
+OL,0,        ECIMSBORACLE     F417A1796428868
+OL,1,Qk7jw=hw}j5jwj5"##################G3/4
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      FRI 04 DEC 2026 00:01
-OL,7,  FMILDMAY: Minor delays between Clapham
-OL,8,  FJunction and Willesden Junction while
-OL,9,  Fwe fix a signal failure between
-OL,10,  FWillesden Junction and Shepherd's
-OL,11,  FBush. GOOD SERVICE on the rest of the
-OL,12,  Fline.
+OL,5,BLONDON BUSES:     SAT 05 DEC 2026 00:01
+OL,7,  FROUTES 47, 54, 108, 122, 136 +5:
+OL,8,  FLEWISHAM HIGH STREET, SE13 - Nightly,
+OL,9,  Fbetween 21:00 - 05:00 from 30
+OL,10,  FNovember 2026 until 05 December 2026,
+OL,11,  FROUTES 47 54 122 136 181 199 208
+OL,12,  FN136.
 OL,13,  F
-OL,14,  FNORTHERN LINE: Minor delays between
-OL,15,  FCamden Town and Kennington via
-OL,16,  FCharing Cross due to a points failure
-OL,17,  Fat Kennington. GOOD SERVICE on the
-OL,18,  Frest of the line.
+OL,14,  FROUTES 60, 119, 166, 312, 405 +4:
+OL,15,  FHIGH STREET CROYDON, CR0: ROUTES 60,
+OL,16,  F119, 166, 312, 405, 407, 412, 466,
+OL,17,  FN68 are on Wellesley Road, Park Lane,
+OL,18,  FSt Peters Road, Aberdeen Road and.
 OL,20,                         Cmore followsH>
 OL,21,A]DTravel Index..160  World Clock..168
 OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
@@ -83,72 +83,18 @@ PN,41704
 SC,0004
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1796342497
-OL,1,Qk7jw=hw}j5jwj5"##################G4/6
+OL,0,        ECIMSBORACLE     F417A1796428868
+OL,1,Qk7jw=hw}j5jwj5"##################G4/4
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      FRI 04 DEC 2026 00:01
-OL,7,  FWINDRUSH: Monday 30 November, Tuesday
-OL,8,  F1, Wednesday 2 and Thursday 3
-OL,9,  FDecember, after 2215 each evening, no
-OL,10,  Fservice between Sydenham and West
-OL,11,  FCroydon. West Croydon trains will
-OL,12,  Fdivert to and depart from Crystal
-OL,13,  FPalace.
-OL,14,  F
-OL,15,  FNormal services on all other lines.
-OL,16,  F
-OL,17,  F
-OL,18,  F
-OL,20,                         Cmore followsH>
-OL,21,A]DTravel Index..160  World Clock..168
-OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
-OL,24,ATrains  BRoads   CFlights  FWorld Clock
-FL,167,164,176,168,8ff,160
-PN,41705
-SC,0005
-CT,20,T
-PS,C008
-OL,0,        ECIMSBORACLE     F417A1796342497
-OL,1,Qk7jw=hw}j5jwj5"##################G5/6
-OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
-OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
-OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     FRI 04 DEC 2026 00:01
-OL,7,  FROUTES 47, 54, 108, 122, 136 +5:
-OL,8,  FLEWISHAM HIGH STREET, SE13 - Nightly,
-OL,9,  Fbetween 21:00 - 05:00 from 30
-OL,10,  FNovember 2026 until 05 December 2026,
-OL,11,  FROUTES 47 54 122 136 181 199 208
-OL,12,  FN136.
-OL,13,  F
-OL,14,  F
-OL,15,  F
-OL,16,  F
-OL,17,  F
-OL,18,  F
-OL,20,                         Cmore followsH>
-OL,21,A]DTravel Index..160  World Clock..168
-OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
-OL,24,ATrains  BRoads   CFlights  FWorld Clock
-FL,167,164,176,168,8ff,160
-PN,41706
-SC,0006
-CT,20,T
-PS,C008
-OL,0,        ECIMSBORACLE     F417A1796342497
-OL,1,Qk7jw=hw}j5jwj5"##################G6/6
-OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
-OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
-OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     FRI 04 DEC 2026 00:01
-OL,7,  FROUTES 60, 119, 166, 312, 405 +4:
-OL,8,  FHIGH STREET, CR0: Routes 60 119 166
-OL,9,  F312 405 407 412 466 N68 are on
-OL,10,  Fdiversion southbound from Wellesley
-OL,11,  FRoad at Park Street via Wellesley
-OL,12,  FRoad.
+OL,5,BLONDON BUSES:     SAT 05 DEC 2026 00:01
+OL,7,  FROUTES 12, 24, 26, 87, 88 +1: UNITE
+OL,8,  FTHE KINGDOM EVENT - PUTTING CHRIST
+OL,9,  FBACK INTO CHRISTMAS Whitehall SW1
+OL,10,  FClosed due to an protest on 12
+OL,11,  FDecember 12:00--18:00.
+OL,12,  F
 OL,13,  F
 OL,14,  F
 OL,15,  F

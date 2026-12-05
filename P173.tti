@@ -1,8 +1,118 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796341449
+OL,0,        ECIMSBORACLE     F173A1796427826
 OL,1,Q~+${$h7-ju?jw"!#################G1/6
+OL,2,Q+.!/*%/"-'*%/*- / CSA-BAN            Qj
+OL,3,Q5G2nd ODI SA           BGqeberha     Qj
+OL,4,Q#######################################
+OL,5,CSOUTH AFRICA 357-8
+OL,6,CBANGLADESH 234-9
+OL,7,BHermann  Fc Das b Mustafizur      G   7
+OL,8,BKock     Fb Mustafizur            G  27
+OL,9,BQeshile  Fc Das b Khaled          G  20
+OL,10,BBrevis   Fc Shanto b Mustafizur   G   0
+OL,11,BPretoriusFb Tanvir                G 124
+OL,12,BStubbs   Frun out (Tanzid)        G 136
+OL,13,BBosch    Fc Khaled b Tanvir       G  10
+OL,14,BMokoena  Fc Tanvir b Mustafizur   G  12
+OL,15,BFortuin  Fnot out                 G  2*
+OL,16,BMaharaj  Fnot out                 G  2*
+OL,18,CExs 17  TOTAL (8 wkts, 50.0 ov)  G  357
+OL,19,FIslam   G4.2-0-38-0FRahman   G10-0-94-4
+OL,20,FAhmed    G10-1-69-1FMiraz    G10-0-57-0
+OL,21,FIslam    G10-0-60-2FHridoy  G5.4-0-33-0
+OL,22,ESouth Africa win by 123 runs
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17302
+SC,0002
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1796427826
+OL,1,Q~+${$h7-ju?jw"!#################G2/6
+OL,2,Q+.!/*%/"-'*%/*- / CSA-BAN            Qj
+OL,3,Q5G2nd ODI BAN          BGqeberha     Qj
+OL,4,Q#######################################
+OL,5,CSOUTH AFRICA 357-8
+OL,6,CBANGLADESH 234-9
+OL,7,BTamim    Fc Kock b Nortje         G  23
+OL,8,BShanto   Fb Nortje                G 113
+OL,9,BDas      Fc Kock b Mokoena        G   8
+OL,10,BHridoy   Fc Pretorius b Mokoena   G   4
+OL,11,BEmon     Fc Brevis b Mokoena      G   0
+OL,12,BAli      Fc Qeshile b Bosch       G  39
+OL,13,BMiraz    Flbw b Fortuin           G  34
+OL,14,BIslam    Fc Kock b Bosch          G   2
+OL,15,BAhmed    Fb Nortje                G   0
+OL,16,BRahman   Fnot out                 G  0*
+OL,18,CExs 11  TOTAL (9 wkts, 39.4 ov)  G  234
+OL,19,FNortje    G7-0-31-3FMokoena   G7-2-43-3
+OL,20,FBosch   G8.4-0-51-2FMaharaj   G6-0-37-0
+OL,21,FFortuin   G7-0-46-1FStubbs    G4-0-22-0
+OL,22,ESouth Africa win by 123 runs
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17303
+SC,0003
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1796427826
+OL,1,Q~+${$h7-ju?jw"!#################G3/6
+OL,2,Q+.!/*%/"-'*%/*- / CDV-SW             Qj
+OL,3,Q5GDV                   BSharjah      Qj
+OL,4,Q#######################################
+OL,5,CDESERT VIPERS 164-7
+OL,6,CSHARJAH WARRIORZ 150-7
+OL,7,BGous     Fc Walter b Beek         G  36
+OL,8,BAzam     Frun out (Khan)          G  21
+OL,9,BClarke   Fc Raza b Waqar          G  11
+OL,10,BNawaz    Fc Beek b Milne          G  27
+OL,11,BHetmyer  Fc Waqar b Raza          G   8
+OL,12,BKhan     Fc Raza b Rashid         G  20
+OL,13,BKharote  Fretired out             G   2
+OL,14,BCurran   Fnot out                 G  6*
+OL,15,BPahal    Fnot out                 G 27*
+OL,18,CExs 6  TOTAL (7 wkts, 20.0 ov)   G  164
+OL,19,FRaza      G4-0-28-1FMilne     G4-0-49-1
+OL,20,FNabi      G1-0-10-0FBeek      G3-0-38-1
+OL,21,FSalamkheilG4-0-20-1FRashid    G4-0-18-1
+OL,22,EDesert Vipers win by 14 runs
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17304
+SC,0004
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1796427826
+OL,1,Q~+${$h7-ju?jw"!#################G4/6
+OL,2,Q+.!/*%/"-'*%/*- / CDV-SW             Qj
+OL,3,Q5GSW                   BSharjah      Qj
+OL,4,Q#######################################
+OL,5,CDESERT VIPERS 164-7
+OL,6,CSHARJAH WARRIORZ 150-7
+OL,7,BSeifert  Fb Mujeeb                G   1
+OL,8,BWalter   Fc Hunain b Shadab       G  59
+OL,9,BVince    Fb T Curran              G   1
+OL,10,BBanton   Fc Nawaz b Mujeeb        G  16
+OL,11,BKaushik  Fc & b Curran            G   2
+OL,12,BRaza     Fc Hetmyer b Nangeyalia  G  29
+OL,13,BNabi     Fc Hetmyer b Hunain      G  22
+OL,14,BBeek     Fnot out                 G 11*
+OL,15,BRashid   Fnot out                 G  1*
+OL,18,CExs 8  TOTAL (7 wkts, 20.0 ov)   G  150
+OL,19,FRahman    G4-0-16-2FCurran    G4-0-35-2
+OL,20,FShah      G3-0-28-1FNawaz     G1-0-15-0
+OL,21,FKhan      G4-0-27-1FKharote   G4-0-24-1
+OL,22,EDesert Vipers win by 14 runs
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17305
+SC,0005
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1796427826
+OL,1,Q~+${$h7-ju?jw"!#################G5/6
 OL,2,Q+.!/*%/"-'*%/*- / CGG-ADKR           Qj
 OL,3,Q5GGG                   BDubai        Qj
 OL,4,Q#######################################
@@ -23,11 +133,11 @@ OL,22,EAbu Dhabi Knight Riders win by 4 wkts
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17302
-SC,0002
+PN,17306
+SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796341449
-OL,1,Q~+${$h7-ju?jw"!#################G2/6
+OL,0,        ECIMSBORACLE     F173A1796427826
+OL,1,Q~+${$h7-ju?jw"!#################G6/6
 OL,2,Q+.!/*%/"-'*%/*- / CGG-ADKR           Qj
 OL,3,Q5GADKR                 BDubai        Qj
 OL,4,Q#######################################
@@ -46,116 +156,6 @@ OL,19,FJoseph    G4-0-31-2FMuzarabaniG3-0-31-1
 OL,20,FHosein    G4-0-26-1FWiese     G2-0-21-0
 OL,21,FShamsi    G4-0-24-1FLivingstG2.2-0-21-0
 OL,22,EAbu Dhabi Knight Riders win by 4 wkts
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17303
-SC,0003
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1796341449
-OL,1,Q~+${$h7-ju?jw"!#################G3/6
-OL,2,Q+.!/*%/"-'*%/*- / CIND-ENG           Qj
-OL,3,Q5G4th T20I ENG         BSurat        Qj
-OL,4,Q#######################################
-OL,5,CINDIA UNDER-19S WOMEN 103-3
-OL,6,CENGLAND UNDER-19S WOMEN 100
-OL,7,BOliver   Fc Mahto b Kashvi        G  12
-OL,8,BGillgrassFc Parmar b Singh        G   6
-OL,9,BPatil    Fb Parmar                G  17
-OL,10,BClive    Flbw b Narwase           G  15
-OL,11,BBishop   Flbw b Kashvi            G  13
-OL,12,BJeer     Fb Singh                 G   8
-OL,13,BThomas   Fc Mahto b Parmar        G   1
-OL,14,BThaker   Fb Singh                 G   4
-OL,15,BGarton   Fst Chavan b Narwase     G   1
-OL,16,BAndrews  Fc Jadhav b Parmar       G  12
-OL,17,BWeerappulFnot out                 G  3*
-OL,18,CExs 8  TOTAL (all out, 18.5 ov)  G  100
-OL,19,FSingh     G4-0-14-3FSiwach    G3-0-14-0
-OL,20,FKashvi    G3-1-10-2FParmar  G3.5-0-17-3
-OL,21,FNarwase   G3-0-24-2FMahto     G2-0-15-0
-OL,22,EIndia Under-19s Women win by 7 wkts
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17304
-SC,0004
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1796341449
-OL,1,Q~+${$h7-ju?jw"!#################G4/6
-OL,2,Q+.!/*%/"-'*%/*- / CIND-ENG           Qj
-OL,3,Q5G4th T20I IND         BSurat        Qj
-OL,4,Q#######################################
-OL,5,CINDIA UNDER-19S WOMEN 103-3
-OL,6,CENGLAND UNDER-19S WOMEN 100
-OL,7,BAwasare  Fc Clive b Bishop        G   6
-OL,8,BJadhav   Fnot out                 G 44*
-OL,9,BChavan   Fc Garton b Thaker       G   1
-OL,10,BParmar   Flbw b Andrews           G  17
-OL,11,BKashvi   Fnot out                 G 23*
-OL,18,CExs 12  TOTAL (3 wkts, 13.0 ov)  G  103
-OL,19,FBishop    G2-0-18-1FThaker    G4-0-38-1
-OL,20,FAndrews   G2-0-14-1FGarton    G2-0-11-0
-OL,21,FWeerappuli G1-0-4-0FGillgrass  G1-0-4-0
-OL,22,EIndia Under-19s Women win by 7 wkts
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17305
-SC,0005
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1796341449
-OL,1,Q~+${$h7-ju?jw"!#################G5/6
-OL,2,Q+.!/*%/"-'*%/*- / CAUSTRALIA-ENGLAND Qj
-OL,3,Q5G5th T20I AUS         BCanberra     Qj
-OL,4,Q#######################################
-OL,5,CAUSTRALIA 164
-OL,6,CENGLAND 131
-OL,7,BOwen     Fc Salt b Curran         G  15
-OL,8,BMarsh    Fc Salt b Overton        G 105
-OL,9,BHarper   Fc Tribe b Crocombe      G  21
-OL,10,BChaudharyFc Tribe b Curran        G   3
-OL,11,BDavid    Fc & b Dawson            G   0
-OL,12,BShaw     Fc Rew b Overton         G   4
-OL,13,BEdwards  Frun out (Salt)          G   8
-OL,14,BDavies   Fc Donald b Rashid       G   0
-OL,15,BZampa    Frun out (Curran)        G   2
-OL,16,BJohnson  Fc Dawson b Crocombe     G   0
-OL,17,BMeredith Fnot out                 G  1*
-OL,18,CExs 5  TOTAL (all out, 19.4 ov)  G  164
-OL,19,FColes     G3-0-17-0FDawson    G3-0-24-1
-OL,20,FCrocombeG2.4-0-22-2FCurran    G4-0-22-2
-OL,21,FRashid    G4-0-39-1FOverton   G2-0-21-2
-OL,22,EAustralia win by 33 runs
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17306
-SC,0006
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1796341449
-OL,1,Q~+${$h7-ju?jw"!#################G6/6
-OL,2,Q+.!/*%/"-'*%/*- / CAUSTRALIA-ENGLAND Qj
-OL,3,Q5G5th T20I ENG         BCanberra     Qj
-OL,4,Q#######################################
-OL,5,CAUSTRALIA 164
-OL,6,CENGLAND 131
-OL,7,BSalt     Fc & b Johnson           G   1
-OL,8,BDonald   Fc David b Davies        G   0
-OL,9,BBanton   Fc Chaudhary b Davies    G   1
-OL,10,BRew      Fst Harper b Davies      G   1
-OL,11,BTribe    Fc Marsh b Johnson       G   5
-OL,12,BColes    Fb Zampa                 G  16
-OL,13,BCurran   Fc David b Meredith      G  44
-OL,14,BDawson   Frun out (Davies)        G  39
-OL,15,BOverton  Fc Chaudhary b Zampa     G   3
-OL,16,BRashid   Fc Meredith b Edwards    G   7
-OL,17,BCrocombe Fnot out                 G  3*
-OL,18,CExs 11  TOTAL (all out, 19.2 ov) G  131
-OL,19,FDavies    G3-0-12-3FJohnson   G3-0-17-2
-OL,20,FMeredith  G4-0-39-1FZampa     G4-0-26-2
-OL,21,FChaudhary G2-0-15-0FEdwards G3.2-0-15-1
-OL,22,EAustralia win by 33 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380

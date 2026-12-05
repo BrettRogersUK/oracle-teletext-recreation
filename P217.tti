@@ -2,35 +2,38 @@ PN,21701
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1796341631
+OL,0,        ECIMSBORACLE     F217A1796428004
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DFRIDAY   QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DSATURDAY QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F00.35 GSnooker: UK       B    X04.12.G
-OL,6,       GChampionship Extra 2026
-OL,7,F02.35 GMasterChef: The Professionals
-OL,8,F03.35 GCelebrity Race Across the
-OL,9,       GWorld
-OL,10,F04.35 GThis is BBC Two
-OL,11,F06.45 GHouse of Games
-OL,12,F07.15 GBargain Hunt
-OL,13,F08.00 GMortimer & Whitehouse: Gone
-OL,14,       GFishing
-OL,15,F08.35 GThe Future with Hannah Fry
-OL,16,F09.00 GBBC News
+OL,5,F01.45 GA Course Called   B    X05.12.G
+OL,6,       GIreland
+OL,7,F02.15 GThe Great House Revival
+OL,8,F03.05 GEva Longoria: Searching for
+OL,9,       GFrance
+OL,10,F03.45 GThis is BBC Two
+OL,11,F06.35 GPiripenguins
+OL,12,F06.45 GBig Lizard
+OL,13,F06.55 GThe Weasy Family
+OL,14,F07.00 GSuper Happy Magic Forest
+OL,15,F07.15 GGrizzy and the Lemmings: World
+OL,16,       GTour
+OL,17,F07.20 GDuck and Frog
+OL,18,F07.30 GPokemon Horizons
 OL,19,G
-OL,20,X12.30G   FAfternoon programmes followH>
+OL,20,X12.05G   FAfternoon programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DCOMPUTING & ENGINEERING VACANCIES -
 OL,23,C]DPERM AND CONTRACTASEE PAGES 284/285
 OL,24,AToday - BBC1    BITV    CC4    FTV Plus
 FL,113,118,130,210,8ff,101
+OL,26,@zD@Krr
 PN,21702
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1796341631
+OL,0,        ECIMSBORACLE     F217A1796428004
 OL,1,B]DADVERTISEMENT    D  BBC2  FOLLOWSH>>>
 OL,2,G] T `p Q`ppppppppppppppppppppppppppppp
 OL,3,G] Tx?#mQ ${ %j!4k!4k n7(" !4k!$k!4k5
@@ -60,17 +63,23 @@ PN,21703
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1796341631
+OL,0,        ECIMSBORACLE     F217A1796428004
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DFRIDAY   QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DSATURDAY QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.30 GPolitical ThinkingB    X04.12.G
-OL,6,       Gwith Nick...
-OL,7,F13.00 GSnooker: UK Championship 2026
-OL,8,F17.15 GFlog It!
+OL,5,F12.05 GMarcus Wareing's  B    X05.12.G
+OL,6,       GTales from a Kitchen Garden
+OL,7,F12.35 GHomes Under the Hammer
+OL,8,F13.20 GThe Titfield Thunderbolt FFILM
+OL,9,F14.45 GCelebrity Race Across the
+OL,10,       GWorld: The Final
+OL,11,F15.45 GFinal Score
+OL,12,F16.30 GFlog It!
+OL,13,F17.00 GMOTD Live: Dover Athletic v
+OL,14,       GLeicester City
 OL,19,G
-OL,20,X18.00G   FEvening programmes followH>
+OL,20,X19.30G   FEvening programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DCOMPUTING & ENGINEERING VACANCIES -
 OL,23,C]DPERM AND CONTRACTASEE PAGES 284/285
@@ -80,22 +89,20 @@ PN,21704
 SC,0004
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1796341631
+OL,0,        ECIMSBORACLE     F217A1796428004
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DFRIDAY   QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DSATURDAY QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F18.00 GNew: House of     B    X04.12.G
-OL,6,       GGames
-OL,7,F18.30 GStrictly - It Takes Two
-OL,8,F19.00 GNewsnight
-OL,9,F19.30 GNaturewatch
-OL,10,F20.00 GSnooker: UK Championship 2026
-OL,11,F22.00 GThe Krays FFILM
-OL,12,F23.55 GThe History Boys FFILM
+OL,5,F19.30 GSnooker: UK       B    X05.12.G
+OL,6,       GChampionship 2026
+OL,7,F22.00 GChristmas Hits: The Videos
+OL,8,       GThat Sleighed
+OL,9,F23.00 GTOTP2: Christmas
+OL,10,F23.40 GTOTP: Christmas Hits
 OL,18,G
 OL,19,G
-OL,20,X00.35G   FMorning programmes followH>
+OL,20,X01.45G   FMorning programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DCOMPUTING & ENGINEERING VACANCIES -
 OL,23,C]DPERM AND CONTRACTASEE PAGES 284/285

@@ -2,15 +2,15 @@ PN,21101
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F211A1796341631
+OL,0,        ECIMSBORACLE     F211A1796428003
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DTHURSDAY QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DFRIDAY   QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F00.15 GMichael McIntyre'sB    X03.12.G
-OL,6,       GThe Wheel
-OL,7,F01.10 GWeather for the Week Ahead
-OL,8,F01.15 GBBC News
+OL,5,F00.10 GThe Famous Finish B    X04.12.G
+OL,6,       GLine
+OL,7,F00.55 GWeather for the Week Ahead
+OL,8,F01.00 GBBC News
 OL,9,F06.00 GBreakfast
 OL,10,F09.30 GMorning Live at Christmas
 OL,11,F10.45 GFarm 999
@@ -24,20 +24,19 @@ PN,21102
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F211A1796341631
+OL,0,        ECIMSBORACLE     F211A1796428003
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DTHURSDAY QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DFRIDAY   QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.15 GBargain Hunt      B    X03.12.G
+OL,5,F12.15 GBargain Hunt      B    X04.12.G
 OL,6,F13.00 GBBC News at One including Look
 OL,7,       GNorth (Yorkshire)
-OL,8,F14.00 GScam Interceptors
-OL,9,F14.30 GDoorbell Detectives
-OL,10,F15.00 GEscape to the Country
-OL,11,F15.45 GThe Repair Shop on the Road
-OL,12,F16.30 GThe Finish Line
-OL,13,F17.15 GPointless
+OL,8,F14.00 GThe Northumbria Mysteries
+OL,9,F14.45 GEscape to the Country
+OL,10,F15.45 GThe Repair Shop on the Road
+OL,11,F16.30 GThe Finish Line
+OL,12,F17.15 GPointless
 OL,20,X18.00G   FEvening programmes followH>
 OL,22,
 OL,23,A]
@@ -47,22 +46,24 @@ PN,21103
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F211A1796341631
+OL,0,        ECIMSBORACLE     F211A1796428003
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DTHURSDAY QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DFRIDAY   QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F18.00 GBBC News          B    X03.12.G
+OL,5,F18.00 GBBC News          B    X04.12.G
 OL,6,F18.30 GLook North (Yorkshire)
 OL,7,F19.00 GThe One Show
-OL,8,F19.30 GEastEnders
-OL,9,F20.00 GMasterChef: The Professionals
-OL,10,F21.00 GShetland
-OL,11,F22.00 GBBC News and Weather
-OL,12,F22.30 GLook North (Yorkshire)
-OL,13,F22.40 GQuestion Time
-OL,14,F23.40 GNewscast
-OL,20,X00.15G   FMorning programmes followH>
+OL,8,F19.30 GPolicing Paradise
+OL,9,F20.00 GReturn to Paradise
+OL,10,F21.00 GHave I Got News for You
+OL,11,F21.35 GBill's Included
+OL,12,F22.00 GBBC News and Weather
+OL,13,F22.30 GLook North (Yorkshire)
+OL,14,F22.40 GThe Graham Norton Show
+OL,15,F23.35 GPlanes, Trains and Automobiles
+OL,16,       GFFILM
+OL,20,X00.10G   FMorning programmes followH>
 OL,22,
 OL,23,A]
 OL,24,AToday - BBC2  BITV    CCH4 FTmrw - BBC1

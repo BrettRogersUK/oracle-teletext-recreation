@@ -2,43 +2,43 @@ PN,41001
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F410A1796341606
+OL,0,        ECIMSBORACLE     F410A1796427979
 OL,1,]DBRITISH AIRWAYS  G]AGatwick/Birmingham
 OL,2,         ]AGatwick arrivals  G\1/2
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR FRIDAY 04DEC
-OL,6,BA2066FAccra       C0355B  expected 0407
-OL,7,BA2156FANU         C0515B  expected 0458
-OL,8,BA2305FDoha        C0555B  expected 0540
-OL,9,BA2036FOrlando     C0730B  expected 0728
-OL,10,BA2158FUVF         C0735B  expected 0711
-OL,12,BA1481FGlasgow     C0755B  expected 0750
-OL,13,BA2241FRIX         C0815B
-OL,14,BA8056FBarcelona   C0820B
-OL,15,BA2204FPUJ         C0840B  expected 1123
-OL,16,BA8086FBIO         C0840B
-OL,17,BA8053FSeville     C0850B
-OL,19,BA2202FCUN         C0900B  expected 0908
-OL,20,BA8058FBarcelona   C0920B
-OL,21,BA2262FKIN         C1015B  expected 1001
-OL,22,BA2152FBGI         C1025B  expected 1008
-OL,23,BA4225FMadrid      C1050B  expected 1043
+OL,5,G]A FLIGHT ARRIVALS FOR SATURDAY 05DEC
+OL,6,BA2160FISB         C0430B  expected 0511
+OL,7,BA2156FANU         C0515B  expected 0449
+OL,8,BA2230FBangkok     C0525B  expected 0538
+OL,9,BA2064FMRU         C0545B  expected 0532
+OL,10,BA2305FDoha        C0555B  expected 0539
+OL,12,BA2036FOrlando     C0730B  expected 0824
+OL,13,BA8056FBarcelona   C0750B
+OL,14,BA2241FRIX         C0815B
+OL,15,BA2158FUVF         C0820B
+OL,16,BA1481FGlasgow     C0835B
+OL,17,BA8086FBIO         C0840B
+OL,19,BA2238FPOS         C0845B  expected 0847
+OL,20,BA2202FCUN         C0910B  expected 0916
+OL,21,BA2152FBGI         C0920B
+OL,22,BA4225FMadrid      C1050B  expected 1042
 OL,24,AEuropean BGatwick CWorld Clock FAdverts
 FL,408,410,230,210,8ff,8ff
 PN,41002
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F410A1796341606
+OL,0,        ECIMSBORACLE     F410A1796427979
 OL,1,]DBRITISH AIRWAYS  G]AGatwick/Birmingham
 OL,2,         ]ABirmingham arrivalsG\2/2
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR FRIDAY 04DEC
-OL,6,BA2102FDublin      C0750B
-OL,7,BA8892FBelfast     C0805B
-OL,8,BA8930FDublin      C0840B
-OL,9,BA4482FDoha        C1240B  expected 1242
+OL,5,G]A FLIGHT ARRIVALS FOR SATURDAY 05DEC
+OL,6,BA4483FDoha        C0635B  expected 0632
+OL,7,BA2102FDublin      C0750B
+OL,8,BA8892FBelfast     C0805B
+OL,9,BA8930FDublin      C0840B
+OL,10,BA2126FDublin      C1050B
 OL,24,AEuropean BGatwick CWorld Clock FAdverts
 FL,408,410,230,210,8ff,8ff
