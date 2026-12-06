@@ -2,8 +2,8 @@ PN,18601
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F186A1796427863
-OL,1,Q{$j5~c1{$z5###################G1/7
+OL,0,        ECIMSBORACLE     F186A1796513928
+OL,1,Q{$j5~c1{$z5###################G1/4
 OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
 OL,3,Q5CRUGBY LEAGUE NEWS  W/$/$/*%+.!+.!/$Qj
 OL,4,Q#######################################
@@ -28,8 +28,8 @@ PN,18602
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F186A1796427863
-OL,1,Q{$j5~c1{$z5###################G2/7
+OL,0,        ECIMSBORACLE     F186A1796513928
+OL,1,Q{$j5~c1{$z5###################G2/4
 OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
 OL,3,Q5CRUGBY LEAGUE NEWS  W/$/$/*%+.!+.!/$Qj
 OL,4,Q#######################################
@@ -53,8 +53,8 @@ PN,18603
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F186A1796427863
-OL,1,Q{$j5~c1{$z5###################G3/7
+OL,0,        ECIMSBORACLE     F186A1796513928
+OL,1,Q{$j5~c1{$z5###################G3/4
 OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
 OL,3,Q5CRUGBY LEAGUE NEWS  W/$/$/*%+.!+.!/$Qj
 OL,4,Q#######################################
@@ -80,8 +80,8 @@ PN,18604
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F186A1796427863
-OL,1,Q{$j5~c1{$z5###################G4/7
+OL,0,        ECIMSBORACLE     F186A1796513928
+OL,1,Q{$j5~c1{$z5###################G4/4
 OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
 OL,3,Q5CRUGBY LEAGUE NEWS  W/$/$/*%+.!+.!/$Qj
 OL,4,Q#######################################
@@ -96,76 +96,6 @@ OL,14,FWales great Griffiths has been
 OL,15,Fperformance director since April 2024,
 OL,16,Fbringing his vast experience and
 OL,17,Fknowledge to the role.
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,A Latest  B Fixtures C  Tables  F Index
-FL,186,188,189,130,8ff,8ff
-PN,18605
-SC,0005
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F186A1796427863
-OL,1,Q{$j5~c1{$z5###################G5/7
-OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
-OL,3,Q5CRUGBY LEAGUE NEWS  W/$/$/*%+.!+.!/$Qj
-OL,4,Q#######################################
-OL,5,CLondon Broncos sign half-back Medforth
-OL,8,FLondon Broncos have signed half-back
-OL,9,FSully Medforth on a two-year deal to
-OL,10,Frun until the end of the 2028 season.
-OL,12,FMedforth came through Hull FC's junior
-OL,13,Fpathway, scoring 10 tries in 27
-OL,14,Fappearances in 2026 to earn him the
-OL,15,FYoung Championship Player of the Year
-OL,16,Faward.
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,A Latest  B Fixtures C  Tables  F Index
-FL,186,188,189,130,8ff,8ff
-PN,18606
-SC,0006
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F186A1796427863
-OL,1,Q{$j5~c1{$z5###################G6/7
-OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
-OL,3,Q5CRUGBY LEAGUE NEWS  W/$/$/*%+.!+.!/$Qj
-OL,4,Q#######################################
-OL,5,CWakefield kick off Super League season
-OL,6,Cagainst Leeds
-OL,8,FWakefield Trinity will begin the
-OL,9,Fdefence of their title with a home
-OL,10,Fmatch against Leeds Rhinos in the
-OL,11,Fopening fixture of Super League 2027.
-OL,13,FDaryl Powell's side became the sixth
-OL,14,Fclub to win the competition after
-OL,15,Fbeating Warrington Wolves in their
-OL,16,Ffirst ever Grand Final in October with
-OL,17,Fthe unlikely success arriving only two
-OL,18,Fyears after being in the Championship.
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,A Latest  B Fixtures C  Tables  F Index
-FL,186,188,189,130,8ff,8ff
-PN,18607
-SC,0007
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F186A1796427863
-OL,1,Q{$j5~c1{$z5###################G7/7
-OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
-OL,3,Q5CRUGBY LEAGUE NEWS  W/$/$/*%+.!+.!/$Qj
-OL,4,Q#######################################
-OL,5,CHuddersfield sign Sailor on four-year
-OL,6,Ccontract
-OL,8,FHuddersfield Giants have signed
-OL,9,Fversatile Australian back Tristan
-OL,10,FSailor on a four-year contract.
-OL,12,FSailor, 28, appeared in every match of
-OL,13,Fthe past two seasons for St Helens,
-OL,14,Fscoring 33 tries in 63 games.
-OL,16,FHis departure from Saints was
-OL,17,Fannounced on Tuesday.
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index

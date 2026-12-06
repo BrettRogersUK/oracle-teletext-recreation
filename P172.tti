@@ -1,25 +1,25 @@
 PN,17201
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1796427822
-OL,1,Q~+${$h7-ju?jw"!#################G1/8
+OL,0,        ECIMSBORACLE     F172A1796513891
+OL,1,Q~+${$h7-ju?jw"!#################G1/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
-OL,3,Q5GFRIDAY 4 DECEMBER    B             Qj
+OL,3,Q5GSATURDAY 5 DECEMBER  B             Qj
 OL,4,Q#######################################
 OL,5,CDP World International League T20
-OL,6,FRes   GDesert Vipers v Sharjah Warriorz
-OL,7,B      win by 14 runs
-OL,8,CMen's One Day International Series
-OL,9,FRes   GSouth Africa v Bangladesh
-OL,10,B      win by 123 runs
-OL,11,CCSA 1st Class Series
-OL,12,FDay 2 GDolphins v Boland
-OL,13,B      Boland are 434 for 3
-OL,14,FDay 2 GKnights v Warriors
-OL,15,B      Knights lead Warriors by 107 runs
-OL,16,B      with 10 wickets remaining
-OL,17,FDay 2 GTitans v Lions
-OL,18,B      Lions trail Titans by 175 runs
+OL,6,FRes   GAbu Dhabi Knight Riders
+OL,7,G       v Gulf Giants
+OL,8,B      win by 6 wickets
+OL,9,CMen's Youth One-Day International Match
+OL,10,FRes   GPakistan Under-19s
+OL,11,G       v England Under-19s
+OL,12,B      No result
+OL,13,CCSA 1st Class Series
+OL,14,FDay 3 GDolphins v Boland
+OL,15,B      Dolphins trail Boland by 140 runs
+OL,16,B      with 6 wickets remaining
+OL,17,FDay 3 GKnights v Warriors
+OL,18,B      Warriors require 367 runs to win
 OL,19,B      with 8 wickets remaining
 OL,22,CSource: BBC Sport
 OL,23,A]
@@ -28,26 +28,26 @@ FL,171,172,173,130,8ff,8ff
 PN,17202
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1796427822
-OL,1,Q~+${$h7-ju?jw"!#################G2/8
+OL,0,        ECIMSBORACLE     F172A1796513891
+OL,1,Q~+${$h7-ju?jw"!#################G2/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
-OL,3,Q5GFRIDAY 4 DECEMBER    B             Qj
+OL,3,Q5GSATURDAY 5 DECEMBER  B             Qj
 OL,4,Q#######################################
-OL,5,CMen's One Day Match
-OL,6,FRes   GSouth Africa A v England Lions
-OL,7,B      win by 4 wickets
-OL,8,CSheffield Shield
-OL,9,FDay 3 GNew South Wales
-OL,10,G       v Western Australia
-OL,11,B      Western Australia trail New South
-OL,12,B      Wales by 163 runs with 5 wickets
-OL,13,FDay 3 GVictoria v Queensland Bulls
-OL,14,B      Queensland Bulls trail Victoria
-OL,15,B      by 278 runs with 4 wickets
+OL,5,CCSA 1st Class Series
+OL,6,FDay 3 GTitans v Lions
+OL,7,B      Titans lead Lions by 318 runs
+OL,8,B      with 7 wickets remaining
+OL,9,CSheffield Shield
+OL,10,FDay 4 GNew South Wales
+OL,11,G       v Western Australia
+OL,12,B      New South Wales lead Western
+OL,13,B      Australia by 45 runs with 3
+OL,14,FRes   GVictoria v Queensland Bulls
+OL,15,B      win by an innings and 118 runs
 OL,16,FDay 3 GSouth Australia
 OL,17,G       v Tasmanian Tigers
-OL,18,B      Tasmanian Tigers trail South
-OL,19,B      Australia by 85 runs with 4
+OL,18,B      Tasmanian Tigers require 313 runs
+OL,19,B      to win with 9 wickets remaining
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
@@ -55,22 +55,18 @@ FL,171,172,173,130,8ff,8ff
 PN,17203
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1796427822
-OL,1,Q~+${$h7-ju?jw"!#################G3/8
+OL,0,        ECIMSBORACLE     F172A1796513891
+OL,1,Q~+${$h7-ju?jw"!#################G3/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSATURDAY 5 DECEMBER  B             Qj
 OL,4,Q#######################################
-OL,5,CDP World International League T20
-OL,6,F14.30 GAbu Dhabi Knight Riders
-OL,7,G       v Gulf Giants
-OL,8,CMen's Youth One-Day International Match
-OL,9,F04.00 GPakistan Under-19s
-OL,10,G       v England Under-19s
-OL,11,CWeber Women's Big Bash League
-OL,12,F08.20 GSydney Sixers Women
-OL,13,G       v Perth Scorchers Women
-OL,14,CWomen's Twenty20 Tour Match
-OL,15,F12.30 GIndia A Women v England A Women
+OL,5,CWeber Women's Big Bash League
+OL,6,FRes   GSydney Sixers Women
+OL,7,G       v Perth Scorchers Women
+OL,8,B      win by 1 wicket
+OL,9,CWomen's Twenty20 Tour Match
+OL,10,FRes   GIndia A Women v England A Women
+OL,11,B      win by 8 wickets
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
@@ -78,8 +74,8 @@ FL,171,172,173,130,8ff,8ff
 PN,17204
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1796427822
-OL,1,Q~+${$h7-ju?jw"!#################G4/8
+OL,0,        ECIMSBORACLE     F172A1796513891
+OL,1,Q~+${$h7-ju?jw"!#################G4/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSUNDAY 6 DECEMBER    B             Qj
 OL,4,Q#######################################
@@ -103,8 +99,8 @@ FL,171,172,173,130,8ff,8ff
 PN,17205
 SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1796427822
-OL,1,Q~+${$h7-ju?jw"!#################G5/8
+OL,0,        ECIMSBORACLE     F172A1796513891
+OL,1,Q~+${$h7-ju?jw"!#################G5/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GMONDAY 7 DECEMBER    B             Qj
 OL,4,Q#######################################
@@ -122,8 +118,8 @@ FL,171,172,173,130,8ff,8ff
 PN,17206
 SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1796427822
-OL,1,Q~+${$h7-ju?jw"!#################G6/8
+OL,0,        ECIMSBORACLE     F172A1796513891
+OL,1,Q~+${$h7-ju?jw"!#################G6/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTUESDAY 8 DECEMBER   B             Qj
 OL,4,Q#######################################
@@ -141,8 +137,8 @@ FL,171,172,173,130,8ff,8ff
 PN,17207
 SC,0007
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1796427822
-OL,1,Q~+${$h7-ju?jw"!#################G7/8
+OL,0,        ECIMSBORACLE     F172A1796513891
+OL,1,Q~+${$h7-ju?jw"!#################G7/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GWEDNESDAY 9 DECEMBER B             Qj
 OL,4,Q#######################################
@@ -168,8 +164,8 @@ FL,171,172,173,130,8ff,8ff
 PN,17208
 SC,0008
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1796427822
-OL,1,Q~+${$h7-ju?jw"!#################G8/8
+OL,0,        ECIMSBORACLE     F172A1796513891
+OL,1,Q~+${$h7-ju?jw"!#################G8/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTHURSDAY 10 DECEMBER B             Qj
 OL,4,Q#######################################
@@ -190,6 +186,22 @@ OL,18,F08.00 GSouth Africa A v England Lions
 OL,19,F08.00 GGarden Route Badgers
 OL,20,G       v Northern Cape Heat
 OL,21,F08.00 GLimpopo Impalas v Eastern Storm
+OL,22,CSource: BBC Sport
+OL,23,A]
+OL,24,ALatest NewsB FixturesCScoresFSport Ind
+FL,171,172,173,130,8ff,8ff
+PN,17209
+SC,0009
+PS,8000
+OL,0,        ECIMSBORACLE     F172A1796513891
+OL,1,Q~+${$h7-ju?jw"!#################G9/9
+OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
+OL,3,Q5GFRIDAY 11 DECEMBER   B             Qj
+OL,4,Q#######################################
+OL,5,CDP World International League T20
+OL,6,F14.30 GSharjah Warriorz v MI Emirates
+OL,7,CWomen's One Day Match
+OL,8,F08.30 GIndia A Women v England A Women
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind

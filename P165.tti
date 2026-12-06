@@ -1,24 +1,24 @@
 PN,16501
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F165A1796427883
+OL,0,        ECIMSBORACLE     F165A1796513948
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  CNATIONAL      Qj
-OL,3,Q5GTO DECEMBER 4        CLEAGUE       Qj
+OL,3,Q5GTO DECEMBER 5        CLEAGUE       Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
 OL,7,G 1FBoreham Wood B20 17  3  0 56 23G 54
-OL,8,G 2FHarrogate TowB19 12  2  5 42 26G 38
-OL,9,G 3FSouthend UnitB20 11  5  4 46 32G 38
-OL,10,G 4FYeovil Town  B19 10  5  4 43 25G 35
-OL,11,G 5FCarlisle UnitB20 10  5  5 40 25G 35
-OL,12,G 6FBarrow       B19 10  4  5 32 22G 34
-OL,13,G 7FWorthing     B20  9  6  5 40 33G 33
+OL,8,G 2FHarrogate TowB20 12  3  5 43 27G 39
+OL,9,G 3FSouthend UnitB21 11  6  4 47 33G 39
+OL,10,G 4FWorthing     B21 10  6  5 42 33G 36
+OL,11,G 5FYeovil Town  B20 10  5  5 43 28G 35
+OL,12,G 6FCarlisle UnitB20 10  5  5 40 25G 35
+OL,13,G 7FBarrow       B19 10  4  5 32 22G 34
 OL,14,G 8FFylde        B20 10  3  7 34 30G 33
-OL,15,G 9FAltrincham   B20 10  2  8 30 32G 32
+OL,15,G 9FAltrincham   B21 10  3  8 31 33G 33
 OL,16,G10FHalifax Town B20  9  4  7 37 24G 31
 OL,17,G11FSutton UnitedB20  8  4  8 21 26G 28
-OL,18,G12FHornchurch   B20  9  1 10 21 31G 28
+OL,18,G12FHornchurch   B21  9  1 11 23 34G 28
 OL,21,                           C       >>>>>
 OL,22,W]A  Use 'HOLD' button if required
 OL,23,A] GSport headlines 130  Football 140
@@ -27,24 +27,24 @@ FL,213,219,250,269,8ff,100
 PN,16502
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F165A1796427883
+OL,0,        ECIMSBORACLE     F165A1796513948
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G2/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  CNATIONAL      Qj
-OL,3,Q5GTO DECEMBER 4        CLEAGUE       Qj
+OL,3,Q5GTO DECEMBER 5        CLEAGUE       Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
-OL,7,G13FAldershot TowB20  8  3  9 24 25G 27
+OL,7,G13FAldershot TowB21  8  3 10 26 30G 27
 OL,8,G14FKidderminsterB20  6  8  6 23 22G 26
-OL,9,G15FEastleigh    B20  7  4  9 27 32G 25
-OL,10,G16FWealdstone   B21  7  4 10 31 38G 25
-OL,11,G17FWoking       B20  7  3 10 31 36G 24
-OL,12,G18FForest Green B17  6  4  7 28 30G 22
-OL,13,G19FHartlepool UnB20  7  1 12 24 31G 22
-OL,14,G20FTamworth     B19  6  2 11 30 41G 20
-OL,15,G21FSolihull MoorB20  6  1 13 23 44G 19
-OL,16,G22FBoston UnitedB20  5  3 12 21 35G 18
+OL,9,G15FForest Green B18  7  4  7 33 32G 25
+OL,10,G16FHartlepool UnB21  8  1 12 27 31G 25
+OL,11,G17FEastleigh    B21  7  4 10 28 34G 25
+OL,12,G18FWealdstone   B21  7  4 10 31 38G 25
+OL,13,G19FWoking       B20  7  3 10 31 36G 24
+OL,14,G20FSolihull MoorB21  7  1 13 25 45G 22
+OL,15,G21FTamworth     B20  6  3 11 31 42G 21
+OL,16,G22FBoston UnitedB21  5  3 13 21 37G 18
 OL,17,G23FScunthorpe UnB19  4  2 13 25 36G 14
-OL,18,G24FGateshead    B19  2  1 16 13 43G  7
+OL,18,G24FGateshead    B20  3  1 16 16 45G 10
 OL,21,                           C       >>>>>
 OL,22,W]A  Use 'HOLD' button if required
 OL,23,A] GSport headlines 130  Football 140

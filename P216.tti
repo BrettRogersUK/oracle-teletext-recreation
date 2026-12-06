@@ -2,20 +2,24 @@ PN,21601
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F216A1796428004
+OL,0,        ECIMSBORACLE     F216A1796514055
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSATURDAY QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSUNDAY   QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,G                   G
-OL,5,F01.00 GWeather for the       BX05.12.G
+OL,5,F01.30 GWeather for the       BX06.12.G
 OL,6,       GWeek Ahead
-OL,7,F01.05 GBBC News
-OL,8,F06.00 GBreakfast
-OL,9,F10.00 GSaturday Kitchen Live:
-OL,10,       GCountdown to Christmas
-OL,11,F11.30 GSimply Nigella
+OL,7,F01.35 GBBC News
+OL,8,F06.00 GBBC News
+OL,9,F07.32 GMatch of the Day
+OL,10,F09.00 GSunday with Laura Kuenssberg
+OL,11,F10.00 GPolitics North (Yorkshire and
+OL,12,       GLincolnshire)
+OL,13,F10.30 GMy Life at Christmas with
+OL,14,       GAnita Rani: Matt Goss
+OL,15,F11.30 GBargain Hunt
 OL,19,
-OL,20,X12.00G   FAfternoon programmes followH>
+OL,20,X12.10G   FAfternoon programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,G]AHave you talked toDTELEVOXAyet?Dp182
 OL,23,G]DVoice ControlAthis TV?HTry it!!Dp182
@@ -25,7 +29,7 @@ PN,21602
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F216A1796428004
+OL,0,        ECIMSBORACLE     F216A1796514055
 OL,1,B]ADADVERTISEMENT     BBC1 FOLLOWSH>>>>
 OL,2,D]Sx|t  `<<th4xl0|h4l<h<$
 OL,3,D]S/S  j55j5j5j5j5j= H G]A PRESS  D]
@@ -47,21 +51,24 @@ PN,21603
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F216A1796428004
+OL,0,        ECIMSBORACLE     F216A1796514055
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSATURDAY QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSUNDAY   QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,                    G
-OL,5,F12.00 GBargain Hunt      B    X05.12.G
-OL,6,F12.30 GThe Football Interview
+OL,5,F12.10 GSongs of Praise:  B    X06.12.G
+OL,6,       GWomen of the Christmas Story
 OL,7,F12.45 GBBC News
-OL,8,F13.00 GSnooker: UK Championship 2026
-OL,9,F16.30 GFinal Score
-OL,10,F17.15 GBBC News
-OL,11,F17.25 GLook North (Yorkshire)
-OL,12,F17.35 GThe Hit List
+OL,8,F12.55 GWeather for the Week Ahead
+OL,9,F13.00 GSnooker: UK Championship 2026
+OL,10,F14.30 GHomes Under the Hammer
+OL,11,F15.00 GEscape to the Country
+OL,12,F15.50 GBlue Planet III
+OL,13,F16.50 GBBC News
+OL,14,F17.05 GLook North (Yorkshire)
+OL,15,F17.15 GCountryfile
 OL,19,
-OL,20,X18.20G   FEvening programmes followH>
+OL,20,X18.15G   FEvening programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DMUNSECURED LOANSAH48hr PAYOUTDIp191
 OL,23,C] APLAY WINNING COMBINATIONSDONAp193
@@ -71,22 +78,23 @@ PN,21604
 SC,0004
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F216A1796428004
+OL,0,        ECIMSBORACLE     F216A1796514055
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSATURDAY QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSUNDAY   QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,                    G
-OL,5,F18.20 GThe Famous Finish B    X05.12.G
-OL,6,       GLine
-OL,7,F19.05 GStrictly Come Dancing:
-OL,8,       GMusicals Week
-OL,9,F20.20 GMichael McIntyre's The Wheel
-OL,10,F21.20 GHoney
-OL,11,F22.10 GBBC News
-OL,12,F22.25 GMatch of the Day
-OL,13,F23.50 GOffice Christmas Party FFILM
+OL,5,F18.15 GAntiques Roadshow B    X06.12.G
+OL,6,       Gat Christmas
+OL,7,F19.15 GStrictly Come Dancing: The
+OL,8,       GResults
+OL,9,F20.00 GBlue Planet III
+OL,10,F21.00 GStrike: The Running Grave
+OL,11,F22.00 GBBC News and Weather
+OL,12,F22.25 GLook North (Yorkshire)
+OL,13,F22.30 GMatch of the Day
+OL,14,F23.25 G47 Meters Down FFILM
 OL,19,
-OL,20,X01.00G   FMorning programmes followH>
+OL,20,X01.30G   FMorning programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]AMCHERISHED NUMBER PLATES DPAGE 293
 OL,23,C] APLAY WINNING COMBINATIONSDONAp193

@@ -1,13 +1,22 @@
 PN,15200
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F152A1796427887
+OL,0,        ECIMSBORACLE     F152A1796513952
 OL,1,Q1~k4~k4k7jw=hw}j5j5#############G1/2Qk
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  C CHAMPIONSHIP Qj
 OL,3,Q5CFIXTURES & RESULTS                 Qj
 OL,4,Q#######################################
-OL,5,CFRIDAY 4 DECEMBER
-OL,6,FFT   G     Sheff UtdC 1-1 GWest Ham
+OL,5,CSATURDAY 5 DECEMBER
+OL,6,FFT   G        BoltonC 3-1 GBlackburn
+OL,7,FFT   G     Bristol CC 2-4 GSwansea
+OL,8,FFT   G MiddlesbroughC 1-1 GDerby
+OL,9,FFT   G       WatfordC 1-2 GMillwall
+OL,10,FFT   G       CardiffC 3-2 GLincoln
+OL,11,FFT   G      CharltonC 2-1 GBirmingham
+OL,12,FFT   G       NorwichC 1-1 GWrexham
+OL,13,FFT   G    PortsmouthC 0-2 GWest Brom
+OL,14,FFT   G         StokeC 1-0 GQPR
+OL,15,FFT   G        WolvesC 4-1 GSouthampton
 OL,22,CSource: BBC Sport
 OL,23,A] G Use 'HOLD' button if required
 OL,24,ANext League B Tables C News FSport Ind

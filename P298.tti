@@ -2,7 +2,7 @@ PN,29801
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F298A1796428085
+OL,0,        ECIMSBORACLE     F298A1796514137
 OL,1,W|||||||||||||||||||||||||||||||||||||||
 OL,2, ]   DM                BRITISH AIRWAYS
 OL,4,T]Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,l|<
@@ -10,11 +10,11 @@ OL,5,T]Q                               x'
 OL,6,T]Q    W                    Q    "#!
 OL,7,T] M  QV]DW O R L D   C L O C K  ]
 OL,9,T|||||||||||||||||||||||||
-OL,11, CAUCKLAND D12:48  C   BOGOTA D18:48
-OL,13, CTOKYO    D08:48  CSINGAPORE D07:48
-OL,15, CCARACAS  D19:48  C  NAIROBI D02:48
-OL,17, CATHENS   D01:48  CSEYCHELLE D03:48
-OL,19, CROME     D00:48  CABU DHABI D03:48
+OL,11, CAUCKLAND D12:42  C   BOGOTA D18:42
+OL,13, CTOKYO    D08:42  CSINGAPORE D07:42
+OL,15, CCARACAS  D19:42  C  NAIROBI D02:42
+OL,17, CATHENS   D01:42  CSEYCHELLE D03:42
+OL,19, CROME     D00:42  CABU DHABI D03:42
 OL,21,D]  D]GThe world's favourite airline
 OL,22,M]D BRITISH AIRWAYS FLIGHT ARRIVALSA406
 OL,24,AHoliday NewsBHolidays CAdvertsFTV Guide
@@ -23,7 +23,7 @@ PN,29802
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F298A1796428085
+OL,0,        ECIMSBORACLE     F298A1796514137
 OL,1,W|||||||||||||||||||||||||||||||||||||||
 OL,2, ]   DM                BRITISH AIRWAYS
 OL,4,T]Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,l|<
@@ -31,11 +31,11 @@ OL,5,T]Q                               x'
 OL,6,T]Q    W                    Q    "#!
 OL,7,T] M  QV]DW O R L D   C L O C K  ]
 OL,9,T|||||||||||||||||||||||||
-OL,11, CLONDON   D23:48  C   SYDNEY D10:48
-OL,13, CPARIS    D00:48  C     L.A. D15:48
-OL,15, CCHICAGO  D17:48  CHONG KONG D07:48
-OL,17, CNEW YORK D18:48  C  JO'BURG D01:48
-OL,19, CDELHI    D05:18  C  TORONTO D18:48
+OL,11, CLONDON   D23:42  C   SYDNEY D10:42
+OL,13, CPARIS    D00:42  C     L.A. D15:42
+OL,15, CCHICAGO  D17:42  CHONG KONG D07:42
+OL,17, CNEW YORK D18:42  C  JO'BURG D01:42
+OL,19, CDELHI    D05:12  C  TORONTO D18:42
 OL,21,  D]GThe world's favourite airline  \
 OL,22,C]MDFor reservations call 0344 493 0787
 OL,24,AHoliday NewsBHolidays CAdvertsFTV Guide
