@@ -69,7 +69,3 @@ The pages contain data from third parties. Each source remains the property of i
 - **TfL.** Use of TfL data must not suggest TfL endorses you.
 - **No warranty.** Everything is provided "as is". Do not rely on these pages for travel, safety or weather decisions. Check official sources.
 - **Providers' terms change.** The summaries above were checked on 29 November 2026 and are not legal advice. Check each provider's current terms before relying on them.
-
-## Licence
-
-The original page layouts, templates and scripts by the repository owner: no licence has been set yet, so all rights are reserved by default. Add a `LICENSE` file to allow reuse. This does **not** cover third-party data, which stays under the providers' terms above.
