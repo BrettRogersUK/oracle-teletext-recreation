@@ -6,7 +6,7 @@ This is an unofficial, non-commercial hobby project. It is not affiliated with, 
 
 ## What's in this repository
 
-Only the finished `.tti` page files. They are a **snapshot**: content is as fresh as the last push (once a day), not live.
+Only the finished `.tti` page files. They are a **snapshot**: content is as fresh as the last push (there is an update to this repo every 6 hours Daily).
 
 | Page(s) | Content |
 |---------|---------|
