@@ -2,8 +2,35 @@ PN,19101
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F191A1796513968
-OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G1/4
+OL,0,        ECIMSBORACLE     F191A1796599874
+OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G1/3
+OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
+OL,3,Q5CABU DHABI GP NEWS                  Qj
+OL,4,Q#######################################
+OL,5,CEmotional Verstappen passes Piastri for
+OL,6,Cthrilling win
+OL,8,FRed Bull's Max Verstappen drove one of
+OL,9,Fhis great races to win a gripping Abu
+OL,10,FDhabi Grand Prix, passing four cars in
+OL,11,Fthe closing stages to bring the 2026
+OL,12,FFormula 1 season to a spectacular
+OL,13,Fclose.
+OL,15,FBut Verstappen's victory, clinched by
+OL,16,Fpassing McLaren's Oscar Piastri with
+OL,17,Ftwo laps to go, was initially not
+OL,18,Fenough for Red Bull to beat McLaren to
+OL,19,Fthird place in the constructors'
+OL,20,Fchampionship.
+OL,22,CSource: BBC Sport
+OL,23,A]G
+OL,24,ALatest BSchedule  CResults FSport Ind
+FL,191,192,193,130,8ff,8ff
+PN,19102
+SC,0002
+CT,20,T
+PS,c008
+OL,0,        ECIMSBORACLE     F191A1796599874
+OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G2/3
 OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
 OL,3,Q5CABU DHABI GP NEWS                  Qj
 OL,4,Q#######################################
@@ -24,34 +51,12 @@ OL,22,CSource: BBC Sport
 OL,23,A]G
 OL,24,ALatest BSchedule  CResults FSport Ind
 FL,191,192,193,130,8ff,8ff
-PN,19102
-SC,0002
-CT,20,T
-PS,c008
-OL,0,        ECIMSBORACLE     F191A1796513968
-OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G2/4
-OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
-OL,3,Q5CABU DHABI GP NEWS                  Qj
-OL,4,Q#######################################
-OL,5,CHow to follow Abu Dhabi Grand Prix on
-OL,6,Cthe BBC
-OL,8,FThe final round of the 2026 Formula 1
-OL,9,Fseason heads to the Yas Marina circuit
-OL,10,Ffor the Abu Dhabi Grand Prix.
-OL,12,FRed Bull's Isack Hadjar claimed his
-OL,13,Fmaiden F1 pole position in the final
-OL,14,Fqualifying session of the season on
-OL,15,FSaturday.
-OL,22,CSource: BBC Sport
-OL,23,A]G
-OL,24,ALatest BSchedule  CResults FSport Ind
-FL,191,192,193,130,8ff,8ff
 PN,19103
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F191A1796513968
-OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G3/4
+OL,0,        ECIMSBORACLE     F191A1796599874
+OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G3/3
 OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
 OL,3,Q5CABU DHABI GP NEWS                  Qj
 OL,4,Q#######################################
@@ -66,29 +71,6 @@ OL,14,Fquicker than his four-time world
 OL,15,Fchampion team-mate Max Verstappen, who
 OL,16,Fcould manage only fourth behind the
 OL,17,Fsecond Mercedes of George Russell.
-OL,22,CSource: BBC Sport
-OL,23,A]G
-OL,24,ALatest BSchedule  CResults FSport Ind
-FL,191,192,193,130,8ff,8ff
-PN,19104
-SC,0004
-CT,20,T
-PS,c008
-OL,0,        ECIMSBORACLE     F191A1796513968
-OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G4/4
-OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
-OL,3,Q5CABU DHABI GP NEWS                  Qj
-OL,4,Q#######################################
-OL,5,CNorris heads Verstappen in Abu Dhabi
-OL,6,Cpractice
-OL,8,FMcLaren's Lando Norris and Red Bull's
-OL,9,FMax Verstappen were the class of the
-OL,10,Ffield in Friday practice at the Abu
-OL,11,FDhabi Grand Prix.
-OL,13,FNorris led with a lap time 0.141
-OL,14,Fseconds faster than Verstappen. Both
-OL,15,Fwere well clear of their rivals on
-OL,16,Fboth qualifying and race pace.
 OL,22,CSource: BBC Sport
 OL,23,A]G
 OL,24,ALatest BSchedule  CResults FSport Ind

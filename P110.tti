@@ -1,20 +1,21 @@
 PN,11000
 SC,0000
 PS,8000
-OL,0,        ECIMSBORACLE     F110A1796514103
+OL,0,        ECIMSBORACLE     F110A1796600012
 OL,1,V7w3s7s35E
-OL,2,V55555555CAre weather forecasts
-OL,3,Vu5u5u5u5Cpredicting a cold snap next...
+OL,2,V55555555CNew Yorkers march to honour
+OL,3,Vu5u5u5u5Cimmigrant chef killed in...
 OL,4,G
-OL,5,GYou may have seen headlines referring
-OL,6,Gto the something called the ECMWF
-OL,7,Gweather model and its possible
-OL,8,Gindications for a spell of colder,
-OL,9,Gwintry weather in the UK into the
-OL,10,Gmiddle of December.
-OL,12,GHowever, is there any truth in these
-OL,13,Gheadlines and what is the most likely
-OL,14,Gscenario for the coming weeks?
+OL,5,GThousands of protesters marched across
+OL,6,GNew York City's Brooklyn Bridge on
+OL,7,GSaturday demanding justice for a man
+OL,8,Gwho was brutally beaten to death on
+OL,9,Gthe subway.
+OL,11,GLiang Jie Cai, a 42-year-old chef and
+OL,12,GChinese immigrant, was travelling home
+OL,13,Gfrom work on 25 November when he was
+OL,14,Gattacked by a group of teenagers on
+OL,15,Gthe train and platform.
 OL,19,C
 OL,20,C
 OL,21,FSource: BBC News

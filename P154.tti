@@ -1,14 +1,24 @@
 PN,15400
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F154A1796513954
+OL,0,        ECIMSBORACLE     F154A1796599860
 OL,1,Q1~k4~k4k7jw=hw}j5j5#############G1/2Qk
 OL,2,Q/ +.!+.!*%*-'*%/*-*-   C LEAGUE TWO  Qj
 OL,3,Q5CFIXTURES & RESULTS                 Qj
 OL,4,Q#######################################
-OL,5,CSATURDAY 5 DECEMBER
-OL,6,FFT   G      TranmereC 2-1 GSalford
-OL,7,FFT   G       WalsallC 0-2 GCrawley
+OL,5,CSATURDAY 12 DECEMBER
+OL,6,F12.30G  ChesterfieldC  v  GGrimsby
+OL,7,F12.30G      TranmereC  v  GYork
+OL,8,F15.00G        BarnetC  v  GNorthampton
+OL,9,F15.00G     Bristol RC  v  GAccrington
+OL,10,F15.00G    CheltenhamC  v  GCrewe
+OL,11,F15.00G       CrawleyC  v  GNewport
+OL,12,F15.00G        ExeterC  v  GRochdale
+OL,13,F15.00G     FleetwoodC  v  GSwindon
+OL,14,F15.00G        OldhamC  v  GGillingham
+OL,15,F15.00G     RotherhamC  v  GWalsall
+OL,16,F15.00G       SalfordC  v  GColchester
+OL,17,F15.00G    ShrewsburyC  v  GPort Vale
 OL,22,CSource: BBC Sport
 OL,23,A] G Use 'HOLD' button if required
 OL,24,ANext League B Tables  CNews FSport Ind
