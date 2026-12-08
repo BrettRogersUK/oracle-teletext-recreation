@@ -1,19 +1,19 @@
 PN,54400
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F544A1796687843
+OL,0,        ECIMSBORACLE     F544A1796745682
 OL,1,Qh7#}j5j5"c?  k7j5~kk41##############k
 OL,2,Q"-='"-.!/*-,  *%*%/**%/$S   CEVERY   Qj
 OL,3,Q5   C     A                 C DAY    Qj
 OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
 OL,5,FQuestion 9 of 10              CScore: 7
-OL,6,BSports
-OL,8,G How many points did LeBron James score
-OL,9,G in his first NBA game?
-OL,14,AAG 25
-OL,16,BBG 41
-OL,18,CCG 19
-OL,20,FDG 69
+OL,6,BGeography
+OL,8,G Which Russian oblast forms a border
+OL,9,G with Poland?
+OL,14,AAG Kaliningrad
+OL,16,BBG Samara
+OL,18,CCG Omsk
+OL,20,FDG Nizhny Novgorod
 OL,22,F Press the colour of your answer
 OL,24,AA BB CC FD
 FL,554,553,553,553,8ff,500

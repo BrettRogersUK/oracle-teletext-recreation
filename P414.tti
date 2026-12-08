@@ -2,7 +2,7 @@ PN,41401
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F414A1796739876
+OL,0,        ECIMSBORACLE     F414A1796753019
 OL,1,T]W^   ~   ||%                    G1/2
 OL,2,T]W^  :! p{?     Q jj51~{4k7jujwjw=
 OL,3,T]W^ b(nb|4   Q+..!/$/*%*%*%/*-*%/
@@ -15,10 +15,10 @@ OL,9,T]R^   ??   B Cloudy, drizzle.
 OL,10,T]F12R         BMax 12c
 OL,11,T]R^h.   '  
 OL,12,T]R^"5      j0
-OL,13,T]R^ 5   `  jF12S   C Cloudy,
-OL,14,T]S^x% R b}~S     Cdrizzle.
-OL,15,T]S^5    !ju|t0  CMax 12c
-OL,16,T]S^      zF11S7  CW wind
+OL,13,T]R^ 5   `  jF12S   C Mostly cloudy.
+OL,14,T]S^x% R b}~S     CMax 12c
+OL,15,T]S^5    !ju|t0  CW wind
+OL,16,T]S^      zF11S7
 OL,17,T]S^   (|?!
 OL,18,T]S^    ""+o#  G** Rain or
 OL,19,T]S^      |F12S?     GShowers **
@@ -32,17 +32,17 @@ PN,41402
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F414A1796739876
+OL,0,        ECIMSBORACLE     F414A1796753019
 OL,1,Qjj51~{4k7jujwjw= #############C2/2Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/FCUK - TWO DAY    Qj
 OL,3,Q5C              R B CWEATHERWATCH    Qj
 OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
-OL,6,CWEDNESDAY:FDamp and cloudy with patchy
-OL,7,Fdrizzle across southern and central
-OL,8,Fareas, while Scotland and the north
-OL,9,Fwill be damp and cloudy with patchy
-OL,10,Fdrizzle. Expect a light to moderate W
-OL,11,Fwind with highs of 12c.
+OL,6,CWEDNESDAY:FRather cloudy and dry across
+OL,7,Fsouthern and central areas, while
+OL,8,FScotland and the north will be damp and
+OL,9,Fcloudy with patchy drizzle. Expect a
+OL,10,Flight to moderate W wind with highs of
+OL,11,F12c.
 OL,12,F
 OL,14,CTHURSDAY:FDamp and cloudy with patchy
 OL,15,Fdrizzle in England and Wales, though

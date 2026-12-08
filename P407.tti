@@ -1,19 +1,20 @@
 PN,40700
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F407A1796739865
+OL,0,        ECIMSBORACLE     F407A1796753008
 OL,1,]DBRITISH AIRWAYS  G]A London Heathrow
 OL,2,         ]ADomestic arrivals G\
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
 OL,5,G]A FLIGHT ARRIVALS FOR TUESDAY 08DEC
-OL,6,BA1331FNewcastle   C1350A  cancelled
-OL,7,BA1367FManchester  C1350B
-OL,8,BA1495FGlasgow     C1415B  expected 1353
-OL,9,BA1421FInverness   C1420B  expected 1400
-OL,10,BA1447FEdinburgh   C1435B
-OL,12,BA1345FGuernsey    C1455B
-OL,13,BA1469FGlasgow     C1530B
-OL,14,BA1449FEdinburgh   C1540B
+OL,6,BA1313FAberdeen    C1740B
+OL,7,BA1453FEdinburgh   C1740B
+OL,8,BA7829FIsle of Man C1745B
+OL,9,BA1353FJersey      C1750B
+OL,10,BA1335FNewcastle   C1805B
+OL,12,BA1401FBelfast     C1815A  cancelled
+OL,13,BA1373FManchester  C1830B
+OL,14,BA1485FGlasgow     C1840B
+OL,15,BA1315FAberdeen    C1915B
 OL,24,AEuropean BGatwick CWorld Clock FAdverts
 FL,408,410,230,210,8ff,8ff

@@ -2,7 +2,7 @@ PN,18701
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796739758
+OL,0,        ECIMSBORACLE     F187A1796752908
 OL,1,Q{$j5~c1{$z5##################G1/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
@@ -31,7 +31,7 @@ PN,18702
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796739758
+OL,0,        ECIMSBORACLE     F187A1796752908
 OL,1,Q{$j5~c1{$z5##################G2/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
@@ -61,7 +61,7 @@ PN,18703
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796739758
+OL,0,        ECIMSBORACLE     F187A1796752908
 OL,1,Q{$j5~c1{$z5##################G3/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
@@ -91,7 +91,7 @@ PN,18704
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796739758
+OL,0,        ECIMSBORACLE     F187A1796752908
 OL,1,Q{$j5~c1{$z5##################G4/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
@@ -121,7 +121,7 @@ PN,18705
 SC,0005
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796739758
+OL,0,        ECIMSBORACLE     F187A1796752908
 OL,1,Q{$j5~c1{$z5##################G5/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
@@ -151,7 +151,7 @@ PN,18706
 SC,0006
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796739758
+OL,0,        ECIMSBORACLE     F187A1796752908
 OL,1,Q{$j5~c1{$z5##################G6/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
@@ -181,7 +181,7 @@ PN,18707
 SC,0007
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796739758
+OL,0,        ECIMSBORACLE     F187A1796752908
 OL,1,Q{$j5~c1{$z5##################G7/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
@@ -211,7 +211,7 @@ PN,18708
 SC,0008
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796739758
+OL,0,        ECIMSBORACLE     F187A1796752908
 OL,1,Q{$j5~c1{$z5##################G8/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
@@ -241,7 +241,7 @@ PN,18709
 SC,0009
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796739758
+OL,0,        ECIMSBORACLE     F187A1796752908
 OL,1,Q{$j5~c1{$z5##################G9/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
@@ -260,9 +260,9 @@ OL,15,FCrymych        G 19-31 FHendy
 OL,16,FFelinfoel      G 29-21 FLampeter Town
 OL,17,FSt. Clears     G 10-24 FCarmarthen Ath
 OL,18,EWRU Division One - West Central
-OL,19,FAberavon Green C  0-0  FYstalyfera
-OL,20,FBuilth Wells   G 20-25 FWaunarlwydd
-OL,21,FNantyffyllon   G 14-28 FAberavon Quins
+OL,19,FBuilth Wells   G 20-25 FWaunarlwydd
+OL,20,FNantyffyllon   G 14-28 FAberavon Quins
+OL,21,FNeath Athletic C  0-0  FHeol y Cyw
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
@@ -271,27 +271,26 @@ PN,18710
 SC,0010
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796739758
+OL,0,        ECIMSBORACLE     F187A1796752908
 OL,1,Q{$j5~c1{$z5#################G10/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
-OL,5,CSATURDAY 5 DECEMBER           BResults
-OL,6,FNeath Athletic C  0-0  FHeol y Cyw
-OL,8,CFRIDAY 4 DECEMBER             BResults
-OL,9,EUnited Rugby Championship
-OL,10,FEdinburgh      G 26-21 FDragons
-OL,11,FOspreys        G  7-45 FLeinster
-OL,12,EArnold Clark Men's Premiership
-OL,13,FKelso          C  0-0  FHawick
-OL,14,EPremiership Women's Rugby
-OL,15,FTrailfinders W G 48-33 FBristol Bears W
-OL,16,EEnglish Champ Rugby
-OL,17,FNottingham     G 36-21 FCaldy
-OL,18,EEnglish Gallagher Prem
-OL,19,FBath           G 26-38 FBristol
-OL,20,EEnglish National League 1
-OL,21,FRams           G 45-17 FLondon Scottish
+OL,5,CFRIDAY 4 DECEMBER             BResults
+OL,6,EUnited Rugby Championship
+OL,7,FEdinburgh      G 26-21 FDragons
+OL,8,FOspreys        G  7-45 FLeinster
+OL,9,EPremiership Women's Rugby
+OL,10,FTrailfinders W G 48-33 FBristol Bears W
+OL,11,EEnglish Champ Rugby
+OL,12,FNottingham     G 36-21 FCaldy
+OL,13,EEnglish Gallagher Prem
+OL,14,FBath           G 26-38 FBristol
+OL,15,EEnglish National League 1
+OL,16,FRams           G 45-17 FLondon Scottish
+OL,18,CTHURSDAY 3 DECEMBER           BResults
+OL,19,ESuper Rygbi Cymru Trophy
+OL,20,FCarmarthen     G 34-19 FBridgend
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index

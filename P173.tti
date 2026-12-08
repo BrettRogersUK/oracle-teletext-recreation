@@ -1,8 +1,61 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796739736
+OL,0,        ECIMSBORACLE     F173A1796752884
 OL,1,Q~+${$h7-ju?jw"!#################G1/6
+OL,2,Q+.!/*%/"-'*%/*- / CDUC-SW            Qj
+OL,3,Q5GDuC                  BDubai        Qj
+OL,4,Q#######################################
+OL,5,CDUBAI CAPITALS 160-8
+OL,6,CSHARJAH WARRIORZ 160-6
+OL,7,BSalt     Fc Nabi b Raza           G  27
+OL,8,BPlessis  Fc Raza b Khan           G   3
+OL,9,BAtal     Flbw b Linde             G   2
+OL,10,BStoinis  Fc Banton b Waqar        G  10
+OL,11,BBillings Flbw b Rashid            G  12
+OL,12,BPowell   Fc Waqar b Raza          G   2
+OL,13,BKhan     Fnot out                 G 61*
+OL,14,BMoores   Fc Walter b Rashid       G  28
+OL,15,BAdair    Frun out (Walter)        G   2
+OL,18,CExs 13  TOTAL (8 wkts, 20.0 ov)  G  160
+OL,19,FKhan      G3-0-15-1FLinde     G2-0-19-1
+OL,20,FRaza      G4-0-11-2FSalamkheilG3-0-32-1
+OL,21,FRashid    G4-0-33-2FNabi      G2-0-21-0
+OL,22,EScores are level! Sharjah Warriorz are
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17302
+SC,0002
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1796752884
+OL,1,Q~+${$h7-ju?jw"!#################G2/6
+OL,2,Q+.!/*%/"-'*%/*- / CDUC-SW            Qj
+OL,3,Q5GSW                   BDubai        Qj
+OL,4,Q#######################################
+OL,5,CDUBAI CAPITALS 160-8
+OL,6,CSHARJAH WARRIORZ 160-6
+OL,7,BSeifert  Fc Powell b Zubair       G  35
+OL,8,BWalter   Fb Zuhaib Zubair         G  45
+OL,9,BVince    Fc Zubair b Adair        G  22
+OL,10,BBanton   Fc Sediq b Zubair        G  13
+OL,11,BRaza     Fnot out                 G 35*
+OL,12,BLinde    Fc Billings b Adair      G   4
+OL,13,BNabi     Fc Hassan b Adair        G   0
+OL,14,BBeek     Fnot out                 G  0*
+OL,18,CExs 6  TOTAL (6 wkts, 19.3 ov)   G  160
+OL,19,FAdair     G3-0-33-3FKhan      G4-0-34-0
+OL,20,FAhmad     G4-0-25-0FArfan     G2-0-20-0
+OL,21,FStoinis G2.3-0-23-0FZubair    G4-0-22-3
+OL,22,EScores are level! Sharjah Warriorz are
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17303
+SC,0003
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1796752884
+OL,1,Q~+${$h7-ju?jw"!#################G3/6
 OL,2,Q+.!/*%/"-'*%/*- / CSA-BAN            Qj
 OL,3,Q5G3rd ODI BAN          BCape Town    Qj
 OL,4,Q#######################################
@@ -28,11 +81,11 @@ OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 OL,26,@tD@TpmtD@\pnvD@MpmvD@Spn
-PN,17302
-SC,0002
+PN,17304
+SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796739736
-OL,1,Q~+${$h7-ju?jw"!#################G2/6
+OL,0,        ECIMSBORACLE     F173A1796752884
+OL,1,Q~+${$h7-ju?jw"!#################G4/6
 OL,2,Q+.!/*%/"-'*%/*- / CSA-BAN            Qj
 OL,3,Q5G3rd ODI SA           BCape Town    Qj
 OL,4,Q#######################################
@@ -56,11 +109,11 @@ OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 OL,26,@pD@MpmpD@Tpn
-PN,17303
-SC,0003
+PN,17305
+SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796739736
-OL,1,Q~+${$h7-ju?jw"!#################G3/6
+OL,0,        ECIMSBORACLE     F173A1796752884
+OL,1,Q~+${$h7-ju?jw"!#################G5/6
 OL,2,Q+.!/*%/"-'*%/*- / CMIEMI-GG          Qj
 OL,3,Q5GMIEmi                BAbu Dhabi    Qj
 OL,4,Q#######################################
@@ -85,11 +138,11 @@ OL,22,EGulf Giants win by 8 wkts
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17304
-SC,0004
+PN,17306
+SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796739736
-OL,1,Q~+${$h7-ju?jw"!#################G4/6
+OL,0,        ECIMSBORACLE     F173A1796752884
+OL,1,Q~+${$h7-ju?jw"!#################G6/6
 OL,2,Q+.!/*%/"-'*%/*- / CMIEMI-GG          Qj
 OL,3,Q5GGG                   BAbu Dhabi    Qj
 OL,4,Q#######################################
@@ -104,59 +157,6 @@ OL,19,FThompson  G3-0-33-0FAkram   G1.1-0-18-0
 OL,20,FFarooqi   G4-0-35-0FKhan      G3-0-29-1
 OL,21,FMotie     G3-0-25-0FShepherd  G1-0-15-0
 OL,22,EGulf Giants win by 8 wkts
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17305
-SC,0005
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1796739736
-OL,1,Q~+${$h7-ju?jw"!#################G5/6
-OL,2,Q+.!/*%/"-'*%/*- / CPAK-ENG           Qj
-OL,3,Q5G2nd ODI ENG          BRawalpindi   Qj
-OL,4,Q#######################################
-OL,5,CPAKISTAN UNDER-19S 213-5
-OL,6,CENGLAND UNDER-19S 210-8
-OL,7,BMohammed Flbw b Rizwanullah       G  17
-OL,8,BSelvey-ClFb Hammad Aziz           G   6
-OL,9,BMichael  Fc Qadir b Niqab         G  19
-OL,10,BAlbert   Fc Niqab b Aziz          G  14
-OL,11,BNelson   Fc Husnain b Aziz        G  16
-OL,12,BAhmed    Fc Seyam b Niqab         G  54
-OL,13,BBowman   Fc Seyam b Rizwanullah   G  43
-OL,14,BHands    Frun out (Hamza)         G  16
-OL,15,BSimpson  Fnot out                 G  8*
-OL,16,BEdwards  Fnot out                 G  1*
-OL,18,CExs 16  TOTAL (8 wkts, 45.0 ov)  G  210
-OL,19,FSeyam     G9-0-43-0FAziz      G9-3-23-3
-OL,20,FShafiq    G9-0-43-2FRizwanullaG9-0-36-2
-OL,21,FAhsan     G3-0-16-0FDar       G5-0-33-0
-OL,22,EPakistan Under-19s win by 5 wkts
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17306
-SC,0006
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1796739736
-OL,1,Q~+${$h7-ju?jw"!#################G6/6
-OL,2,Q+.!/*%/"-'*%/*- / CPAK-ENG           Qj
-OL,3,Q5G2nd ODI PAK          BRawalpindi   Qj
-OL,4,Q#######################################
-OL,5,CPAKISTAN UNDER-19S 213-5
-OL,6,CENGLAND UNDER-19S 210-8
-OL,7,BKhan     Fc Bowman b Albert       G  28
-OL,8,BKhan     Fb Edwards               G  20
-OL,9,BQadir    Fc Hands b Edwards       G   6
-OL,10,BYousaf   Fnot out                 G101*
-OL,11,BDar      Flbw b Nelson            G  16
-OL,12,BAhsan    Fb Edwards               G  19
-OL,13,BZahoor   Fnot out                 G  9*
-OL,18,CExs 14  TOTAL (5 wkts, 37.1 ov)  G  213
-OL,19,FEdwards G7.1-1-44-3FVaraich   G3-0-21-0
-OL,20,FSimpson   G4-0-26-0FAhmed     G8-1-39-0
-OL,21,FAlbert    G7-0-27-1FHands     G2-0-14-0
-OL,22,EPakistan Under-19s win by 5 wkts
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
