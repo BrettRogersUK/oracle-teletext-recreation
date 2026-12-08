@@ -2,21 +2,21 @@ PN,40201
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F402A1796601744
-OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,,A1/6
+OL,0,        ECIMSBORACLE     F402A1796741663
+OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,,A1/4
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
 OL,4,Q#######################################
-OL,5,CNATIONAL HW LONDON & SE REPORT MONDAY
+OL,5,CNATIONAL HW LONDON & SE REPORT TUESDAY
 OL,7,BLondon & South East:
-OL,8,FM1GBedsCnorthbound Jct 11A to Jct 13
-OL,9, Ccarriageway closure
-OL,11,FM4GSurreyCWestbound Jct 4 exit slip
-OL,12, Croad lane 1 closure
-OL,14,FM11GHertsCNorthbound Jct 5 to Jct 6
-OL,15, Clane 1 closure
-OL,17,FM11GEssexCNorthbound Jct 6 exit slip
-OL,18, Croad lane 1 closure
+OL,8,FA1(M)GHertsCnorthbound Jct 8 exit slip
+OL,9, Croad hard shoulder closure
+OL,11,FA1(M)GHertsCboth directions Jct 10 to
+OL,12, CJct 6 mobile lane closure
+OL,14,FM3GHampshireCsouthbound hardshoulder
+OL,15, Cclosure (78/3 to 79/0)
+OL,17,FM11GEssexCsouthbound Hatfield Road
+OL,18, CBridge hard shoulder closure
 OL,20,                        Cmore follows G>
 OL,21, ]D   POWERED BY 'NATIONAL HIGHWAYS'
 OL,22,G]D       TRANSPORT DATA FEEDS
@@ -26,21 +26,21 @@ PN,40202
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F402A1796601744
-OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,,A2/6
+OL,0,        ECIMSBORACLE     F402A1796741663
+OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,,A2/4
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
 OL,4,Q#######################################
-OL,5,CNATIONAL HW LONDON & SE REPORT MONDAY
+OL,5,CNATIONAL HW LONDON & SE REPORT TUESDAY
 OL,7,BLondon & South East:
-OL,8,FM23GSurreyCnorthbound Jct 10 lane 1
-OL,9, Cclosure and exit slip road
-OL,11,FM23GSurreyCnorthbound Jct 10 24 hour
-OL,12, Clane 1 closure on exit slip road
-OL,14,FM25GSurreyCWestbound T5 Spur to Jct 14
-OL,15, Ccarriageway closure
-OL,17,FM25GSurreyCAnti-Clockwise Jct 15 entry
-OL,18, Cslip road lane 1,2 closure
+OL,8,FM20GKentCwestbound hard shoulder
+OL,9, Cclosure ( 88/5 - 88/1)
+OL,11,FM20GKentCeastbound hard shoulder
+OL,12, Cclosure ( 84/2a to 84/6a)
+OL,14,FM25GSurreyCClockwise Jct 11 exit slip
+OL,15, Croad lane 1 closure
+OL,17,FM25GKentCAnti-clockwise Jct 3 exit slip
+OL,18, Croad 24 Hour lane closure
 OL,20,                        Cmore follows G>
 OL,21, ]D   POWERED BY 'NATIONAL HIGHWAYS'
 OL,22,G]D       TRANSPORT DATA FEEDS
@@ -50,22 +50,21 @@ PN,40203
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F402A1796601744
-OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,,A3/6
+OL,0,        ECIMSBORACLE     F402A1796741663
+OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,,A3/4
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
 OL,4,Q#######################################
-OL,5,CNATIONAL HW LONDON & SE REPORT MONDAY
+OL,5,CNATIONAL HW LONDON & SE REPORT TUESDAY
 OL,7,BLondon & South East:
-OL,8,FM25GBerkshireCAnti-Clockwise Jct 14
-OL,9, Cexit slip road closure
-OL,11,FM25GSurreyCM4 Westbound Jct 4B to M25
-OL,12, CAnti-Clockwise Jct 15 link road
-OL,13, Cclosure
-OL,15,FM25GKentCAnti-clockwise Jct 3 exit slip
-OL,16, Croad 24 Hour lane closure
-OL,18,FM25GSurreyCClockwise Jct 11 exit slip
-OL,19, Croad lane 1 closure
+OL,8,FM27GHampshireCeastbound narrow lanes
+OL,9, Cand lane 1 closure (34/7 to 39/7)
+OL,11,FM40GBucksCSouthbound, Jct 5 to Jct 4,
+OL,12, Chard shoulder closure.
+OL,14,FM40GBucksCSouthbound, Jct 5 to Jct 4
+OL,15, Chard shoulder closure
+OL,17,FA2GKentCeastbound hard shoulder closure
+OL,18, C(40/7A to 41/8A)
 OL,20,                        Cmore follows G>
 OL,21, ]D   POWERED BY 'NATIONAL HIGHWAYS'
 OL,22,G]D       TRANSPORT DATA FEEDS
@@ -75,70 +74,15 @@ PN,40204
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F402A1796601744
-OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,,A4/6
+OL,0,        ECIMSBORACLE     F402A1796741663
+OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,,A4/4
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
 OL,4,Q#######################################
-OL,5,CNATIONAL HW LONDON & SE REPORT MONDAY
-OL,7,BLondon & South East:
-OL,8,FM25GBerkshireCClockwise Jct 13 to Jct
-OL,9, C14 lane 1,2 closure
-OL,11,FM25GBerkshireCClockwise Jct 14 exit
-OL,12, Cslip road lane 2 closure
-OL,14,FM25GKentCAnti-Clockwise Jct 2 exit slip
-OL,15, Croad closure
-OL,17,FA2GKentCeastbound hard shoulder closure
-OL,18, C(40/7A to 41/8A)
-OL,20,                        Cmore follows G>
-OL,21, ]D   POWERED BY 'NATIONAL HIGHWAYS'
-OL,22,G]D       TRANSPORT DATA FEEDS
-OL,23,G]D    www.nationalhighways.co.uk
-OL,24,ALocal Roads BTrains  CBus/Tube FFlights
-PN,40205
-SC,0005
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F402A1796601744
-OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,,A5/6
-OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
-OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
-OL,4,Q#######################################
-OL,5,CNATIONAL HW LONDON & SE REPORT MONDAY
+OL,5,CNATIONAL HW LONDON & SE REPORT TUESDAY
 OL,7,BLondon & South East:
 OL,8,FA2GKentCeastbound hard shoulder closure
 OL,9, C(39/8A to 40/7A)
-OL,11,FA12GEssexCnorthbound Jct 25 carriageway
-OL,12, Cclosure in between slips
-OL,14,FA12GEssexCnorthbound Jct 22 to Jct 23
-OL,15, Clane 1 closure
-OL,17,FA34GHampshireCnorthbound M3 Jct 9 to
-OL,18, CBullington carriageway closure
-OL,20,                        Cmore follows G>
-OL,21, ]D   POWERED BY 'NATIONAL HIGHWAYS'
-OL,22,G]D       TRANSPORT DATA FEEDS
-OL,23,G]D    www.nationalhighways.co.uk
-OL,24,ALocal Roads BTrains  CBus/Tube FFlights
-PN,40206
-SC,0006
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F402A1796601744
-OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,,A6/6
-OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
-OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
-OL,4,Q#######################################
-OL,5,CNATIONAL HW LONDON & SE REPORT MONDAY
-OL,7,BLondon & South East:
-OL,8,FA34GOxonCnorthbound Marcham to Abingdon
-OL,9, Ccarriageway closure
-OL,11,FA34GOxonCsouthbound Hinksey Hill to
-OL,12, CMarcham carriageway closure
-OL,14,FA249GKentCnorthbound Key Street
-OL,16,FA282GKentCNorthbound Dartford Crossing
-OL,17, CEast Tunnel closure No access over
-OL,18, CDartford Crossing for vehicles over
-OL,19, C4.8m
 OL,21, ]D   POWERED BY 'NATIONAL HIGHWAYS'
 OL,22,G]D       TRANSPORT DATA FEEDS
 OL,23,G]D    www.nationalhighways.co.uk

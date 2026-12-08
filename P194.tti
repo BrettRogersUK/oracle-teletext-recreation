@@ -1,7 +1,7 @@
 PN,19400
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F194A1796599887
+OL,0,        ECIMSBORACLE     F194A1796687651
 OL,1,Q~sh7}h7}h7}ju?jwjw= ##############C
 OL,2,Q,'*%/"-'"-'*%/*-*%/CUK CHAMPIONSHIP  Qj
 OL,3,Q5CSPECIAL                            Qj
@@ -11,8 +11,6 @@ OL,6,F27 Nov - 6 Dec
 OL,7,GLatest news                        B195
 OL,8,GSchedule                           B196
 OL,9,GResults                            B197
-OL,11,CTODAY
-OL,12,FUK Championship
 OL,22,CSource: BBC Sport
 OL,24,ALatest  BSchedule  CResults FIndex
 FL,195,196,197,130,8ff,230

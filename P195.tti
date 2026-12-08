@@ -2,13 +2,13 @@ PN,19501
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F195A1796599887
-OL,1,Q~sh7}h7}h7}ju?jwjw= ##############G1/5
+OL,0,        ECIMSBORACLE     F195A1796687651
+OL,1,Q~sh7}h7}h7}ju?jwjw= ##############G1/2
 OL,2,Q,'*%/"-'"-'*%/*-*%/CUK CHAMPS NEWS   Qj
-OL,3,Q5CTO DECEMBER 6                      Qj
+OL,3,Q5CTO DECEMBER 7                      Qj
 OL,4,Q#######################################
-OL,5,CUK Championship previous winners, prize
-OL,6,Cmoney, results & BBC coverage
+OL,5,CUK Championship full results, previous
+OL,6,Cwinners & prize money
 OL,8,FEngland's Judd Trump outclassed
 OL,9,FChina's world champion Wu Yize 10-6 to
 OL,10,Fwin the 50th UK Championship at York
@@ -18,6 +18,9 @@ OL,14,FTriple Crown event of the season, with
 OL,15,Fthe other two - the Masters and the
 OL,16,FWorld Championship - both taking place
 OL,17,Fin 2027.
+OL,19,FThe prize fund has gone up nearly
+OL,20,F#300,000 from 2025, with the winner
+OL,21,Fearning #312,500 this year.
 OL,22,CSource: BBC Sport
 OL,24,ALatest  BSchedule  CResults FIndex
 FL,195,196,197,130,8ff,230
@@ -25,10 +28,10 @@ PN,19502
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F195A1796599887
-OL,1,Q~sh7}h7}h7}ju?jwjw= ##############G2/5
+OL,0,        ECIMSBORACLE     F195A1796687651
+OL,1,Q~sh7}h7}h7}ju?jwjw= ##############G2/2
 OL,2,Q,'*%/"-'"-'*%/*-*%/CUK CHAMPS NEWS   Qj
-OL,3,Q5CTO DECEMBER 6                      Qj
+OL,3,Q5CTO DECEMBER 7                      Qj
 OL,4,Q#######################################
 OL,5,CTrump defeats Wu to claim third UK
 OL,6,Ctitle
@@ -44,75 +47,6 @@ OL,18,Fvictory over Wu Yize in the final at
 OL,19,Fthe York Barbican, to show he was far
 OL,20,Ffrom ready to make way for younger
 OL,21,Frivals at the top end of the sport.
-OL,22,CSource: BBC Sport
-OL,24,ALatest  BSchedule  CResults FIndex
-FL,195,196,197,130,8ff,230
-PN,19503
-SC,0003
-CT,20,T
-PS,c008
-OL,0,        ECIMSBORACLE     F195A1796599887
-OL,1,Q~sh7}h7}h7}ju?jwjw= ##############G3/5
-OL,2,Q,'*%/"-'"-'*%/*-*%/CUK CHAMPS NEWS   Qj
-OL,3,Q5CTO DECEMBER 6                      Qj
-OL,4,Q#######################################
-OL,5,CTrump to face world champion Wu in UK
-OL,6,Cfinal
-OL,8,FFormer world number one Judd Trump
-OL,9,Fwill play China's reigning world
-OL,10,Fchampion Wu Yize in an eagerly
-OL,11,Fanticipated UK Championship final at
-OL,12,FYork Barbican on Sunday.
-OL,14,FTrump beat China's Chang Bingyu 6-4 to
-OL,15,Fmove into the final for a third
-OL,16,Fsuccessive year, before Wu defeated
-OL,17,Fcompatriot Zhang Anda by the same
-OL,18,Fscore in the second semi-final.
-OL,22,CSource: BBC Sport
-OL,24,ALatest  BSchedule  CResults FIndex
-FL,195,196,197,130,8ff,230
-PN,19504
-SC,0004
-CT,20,T
-PS,c008
-OL,0,        ECIMSBORACLE     F195A1796599887
-OL,1,Q~sh7}h7}h7}ju?jwjw= ##############G4/5
-OL,2,Q,'*%/"-'"-'*%/*-*%/CUK CHAMPS NEWS   Qj
-OL,3,Q5CTO DECEMBER 6                      Qj
-OL,4,Q#######################################
-OL,5,CAllen more positive about snooker after
-OL,6,CUK exit
-OL,8,FMark Allen says he is "more positive
-OL,9,Fabout his snooker going forward" after
-OL,10,Fexiting the UK Championship at the
-OL,11,Fquarter-final stage on Friday night.
-OL,13,FThe Northern Ireland player lost 6-4
-OL,14,Fto China's Zhang Anda at York Barbican
-OL,15,Fin what was only his second tournament
-OL,16,Fin seven months.
-OL,22,CSource: BBC Sport
-OL,24,ALatest  BSchedule  CResults FIndex
-FL,195,196,197,130,8ff,230
-PN,19505
-SC,0005
-CT,20,T
-PS,c008
-OL,0,        ECIMSBORACLE     F195A1796599887
-OL,1,Q~sh7}h7}h7}ju?jwjw= ##############G5/5
-OL,2,Q,'*%/"-'"-'*%/*-*%/CUK CHAMPS NEWS   Qj
-OL,3,Q5CTO DECEMBER 6                      Qj
-OL,4,Q#######################################
-OL,5,CTrump overcomes O'Sullivan to reach UK
-OL,6,Csemi-finals
-OL,8,FJudd Trump held off Ronnie O'Sullivan
-OL,9,Fto win 6-4 and move into the semi-
-OL,10,Ffinals of the UK Championship at York
-OL,11,FBarbican.
-OL,13,FWhile O'Sullivan made a superb break
-OL,14,Fof 125 in the second frame, Trump
-OL,15,Flargely controlled the match and
-OL,16,Fcompiled breaks of 77 and 66 to lead 3-
-OL,17,F1 at the interval.
 OL,22,CSource: BBC Sport
 OL,24,ALatest  BSchedule  CResults FIndex
 FL,195,196,197,130,8ff,230

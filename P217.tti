@@ -2,21 +2,23 @@ PN,21701
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1796599967
+OL,0,        ECIMSBORACLE     F217A1796731203
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DMONDAY   QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DWEDNESDAYQA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F00.00 GBeing There FFILM B    X07.12.G
-OL,6,F02.05 GQuestion Time
-OL,7,F03.05 GHoney
-OL,8,F03.50 GThis is BBC Two
-OL,9,F06.35 GHouse of Games
-OL,10,F07.05 GBlue Planet III
-OL,11,F08.00 GMatch of the Day
-OL,12,F09.00 GBBC News
+OL,5,F00.50 GMasterChef: The   B    X09.12.G
+OL,6,       GProfessionals
+OL,7,F01.50 GThe Great House Revival
+OL,8,F02.45 GThis is BBC Two
+OL,9,F06.15 GHomes Under the Hammer
+OL,10,F07.15 GThe Marvellous Miniature
+OL,11,       GWorkshop
+OL,12,F08.00 GMasterChef: The Professionals
+OL,13,F09.00 GBBC News
+OL,14,F11.15 GPolitics Live
 OL,19,G
-OL,20,X12.15G   FAfternoon programmes followH>
+OL,20,X13.00G   FAfternoon programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DCOMPUTING & ENGINEERING VACANCIES -
 OL,23,C]DPERM AND CONTRACTASEE PAGES 284/285
@@ -26,7 +28,7 @@ PN,21702
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1796599967
+OL,0,        ECIMSBORACLE     F217A1796731203
 OL,1,B]DADVERTISEMENT    D  BBC2  FOLLOWSH>>>
 OL,2,G] T `p Q`ppppppppppppppppppppppppppppp
 OL,3,G] Tx?#mQ ${ %j!4k!4k n7(" !4k!$k!4k5
@@ -56,20 +58,19 @@ PN,21703
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1796599967
+OL,0,        ECIMSBORACLE     F217A1796731203
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DMONDAY   QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DWEDNESDAYQA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.15 GPolitics Live     B    X07.12.G
-OL,6,F13.00 GImpossible
-OL,7,F13.45 GBridge of Lies
-OL,8,F14.30 GGreat Coastal Railway Journeys
-OL,9,F15.00 GThe Hairy Bikers' Pubs That
-OL,10,       GBuilt Britain
-OL,11,F15.30 GThe Great British Winter
-OL,12,F16.30 GVintage Antiques Roadshow
-OL,13,F17.05 GFlog It!
+OL,5,F13.00 GImpossible        B    X09.12.G
+OL,6,F13.45 GBridge of Lies
+OL,7,F14.30 GGreat Coastal Railway Journeys
+OL,8,F15.00 GThe Hairy Bikers' Pubs That
+OL,9,       GBuilt Britain
+OL,10,F15.30 GThe Great British Winter
+OL,11,F16.30 GVintage Antiques Roadshow
+OL,12,F17.15 GFlog It!
 OL,19,G
 OL,20,X18.00G   FEvening programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
@@ -81,26 +82,25 @@ PN,21704
 SC,0004
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1796599967
+OL,0,        ECIMSBORACLE     F217A1796731203
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DMONDAY   QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DWEDNESDAYQA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F18.00 GFestive House of  B    X07.12.G
+OL,5,F18.00 GFestive House of  B    X09.12.G
 OL,6,       GGames
 OL,7,F18.30 GStrictly - It Takes Two
-OL,8,F19.00 GGlobal Eye
-OL,9,F19.30 GMastermind
-OL,10,F20.00 GOnly Connect
-OL,11,F20.30 GUniversity Challenge
-OL,12,F21.00 GLucy Worsley's Keys to the
-OL,13,       GCastle
-OL,14,F22.00 GPeelers: The PSNI for Real
-OL,15,F22.30 GNewsnight
-OL,16,F23.00 GBlinded by the Light FFILM
+OL,8,F19.00 GMy Epic Camel Adventure with
+OL,9,       GGordon Buchanan
+OL,10,F20.00 GMortimer & Whitehouse: Gone
+OL,11,       GChristmas Fishing 2021
+OL,12,F21.00 GDetectorists Special
+OL,13,F22.15 GMandy
+OL,14,F22.30 GNewsnight
+OL,15,F23.00 GBrooklyn FFILM
 OL,18,G
 OL,19,G
-OL,20,X00.00G   FMorning programmes followH>
+OL,20,X00.50G   FMorning programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DCOMPUTING & ENGINEERING VACANCIES -
 OL,23,C]DPERM AND CONTRACTASEE PAGES 284/285

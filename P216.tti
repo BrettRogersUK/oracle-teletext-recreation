@@ -2,15 +2,15 @@ PN,21601
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F216A1796599967
+OL,0,        ECIMSBORACLE     F216A1796731203
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DMONDAY   QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DWEDNESDAYQA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,G                   G
-OL,5,F00.50 GThe Graham Norton     BX07.12.G
-OL,6,       GShow
-OL,7,F01.40 GWeather for the Week Ahead
-OL,8,F01.45 GBBC News
+OL,5,F00.50 GMichael McIntyre's    BX09.12.G
+OL,6,       GThe Wheel
+OL,7,F01.45 GWeather for the Week Ahead
+OL,8,F01.50 GBBC News
 OL,9,F06.00 GBreakfast
 OL,10,F09.30 GMorning Live at Christmas
 OL,11,F10.45 GFarm 999
@@ -26,7 +26,7 @@ PN,21602
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F216A1796599967
+OL,0,        ECIMSBORACLE     F216A1796731203
 OL,1,B]ADADVERTISEMENT     BBC1 FOLLOWSH>>>>
 OL,2,D]Sx|t  `<<th4xl0|h4l<h<$
 OL,3,D]S/S  j55j5j5j5j5j= H G]A PRESS  D]
@@ -48,12 +48,12 @@ PN,21603
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F216A1796599967
+OL,0,        ECIMSBORACLE     F216A1796731203
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DMONDAY   QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DWEDNESDAYQA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,                    G
-OL,5,F12.15 GBargain Hunt      B    X07.12.G
+OL,5,F12.15 GBargain Hunt      B    X09.12.G
 OL,6,F13.00 GBBC News at One including Look
 OL,7,       GNorth (Yorkshire)
 OL,8,F14.00 GScam Interceptors
@@ -75,23 +75,21 @@ PN,21604
 SC,0004
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F216A1796599967
+OL,0,        ECIMSBORACLE     F216A1796731203
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DMONDAY   QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DWEDNESDAYQA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,                    G
-OL,5,F18.00 GBBC News          B    X07.12.G
+OL,5,F18.00 GBBC News          B    X09.12.G
 OL,6,F18.30 GLook North (Yorkshire)
 OL,7,F19.00 GThe One Show
 OL,8,F19.30 GEastEnders
-OL,9,F20.00 GWhy Are Energy Bills Rising
-OL,10,       GAgain? - Panorama
-OL,11,F20.30 GHere We Go Christmas Special
-OL,12,F21.00 GStrike: The Running Grave
-OL,13,F22.00 GBBC News and Weather
-OL,14,F22.30 GLook North (Yorkshire)
-OL,15,F22.40 GHave I Got News for You
-OL,16,F23.15 GThe Traitors Ireland
+OL,9,F20.00 GMary Berry's Christmas
+OL,10,       GCountdown
+OL,11,F21.00 GMasterChef: The Professionals
+OL,12,F22.00 GBBC News and Weather
+OL,13,F22.30 GLook North (Yorkshire)
+OL,14,F22.40 GMOTD: UEFA Champions League
 OL,19,
 OL,20,X00.50G   FMorning programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250

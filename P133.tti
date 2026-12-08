@@ -2,22 +2,23 @@ PN,13301
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F133A1796599762
+OL,0,        ECIMSBORACLE     F133A1796739692
 OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G1/4
 OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
 OL,3,Q5CMOTORSPORT NEWS                    Qj
 OL,4,Q#######################################
-OL,5,CEmotions overwhelm Verstappen as he
-OL,6,Cmakes major statement with one of hi...
-OL,8,FThis was Kimi Antonelli's year in
-OL,9,FFormula 1 but it ended with Max
-OL,10,FVerstappen reminding everyone of his
-OL,11,Fstatus as the pre-eminent driver of
-OL,12,Fhis generation.
-OL,14,FAn unusually captivating grand prix on
-OL,15,Fan Abu Dhabi circuit that too often
-OL,16,Funderwhelms was won by the Red Bull
-OL,17,Fdriver with one of his great drives.
+OL,5,CF1 prospect, 16, signals change in
+OL,6,CMcLaren focus
+OL,8,FMcLaren have reorganised their driver
+OL,9,Fdevelopment programme, giving it a
+OL,10,Ffocus on younger talent and a new
+OL,11,Fleader.
+OL,13,FThe team will next year not be
+OL,14,Fsupporting drivers in Formula 2 and
+OL,15,FFormula 3, and have identified
+OL,16,FDutchman Dries van Langendonck as
+OL,17,Ftheir next likely candidate for a seat
+OL,18,Fin Formula 1.
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,AFootball  BIn Brief C Rugby FSport Ind
@@ -26,7 +27,7 @@ PN,13302
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F133A1796599762
+OL,0,        ECIMSBORACLE     F133A1796739692
 OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G2/4
 OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
 OL,3,Q5CF1 DRIVERS' STANDINGS              Qj
@@ -53,7 +54,7 @@ PN,13303
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F133A1796599762
+OL,0,        ECIMSBORACLE     F133A1796739692
 OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G3/4
 OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
 OL,3,Q5CF1 DRIVERS' STANDINGS              Qj
@@ -79,7 +80,7 @@ PN,13304
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F133A1796599762
+OL,0,        ECIMSBORACLE     F133A1796739692
 OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G4/4
 OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
 OL,3,Q5CF1 CONSTRUCTORS' STANDINGS         Qj

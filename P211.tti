@@ -2,23 +2,20 @@ PN,21101
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F211A1796599967
+OL,0,        ECIMSBORACLE     F211A1796731202
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSUNDAY   QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DTUESDAY  QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F01.30 GWeather for the   B    X06.12.G
-OL,6,       GWeek Ahead
-OL,7,F01.35 GBBC News
-OL,8,F06.00 GBBC News
-OL,9,F07.32 GMatch of the Day
-OL,10,F09.00 GSunday with Laura Kuenssberg
-OL,11,F10.00 GPolitics North (Yorkshire and
-OL,12,       GLincolnshire)
-OL,13,F10.30 GMy Life at Christmas with
-OL,14,       GAnita Rani: Matt Goss
-OL,15,F11.30 GBargain Hunt
-OL,20,X12.10G   FAfternoon programmes followH>
+OL,5,F00.05 GThe Traitors      B    X08.12.G
+OL,6,       GIreland
+OL,7,F00.55 GWeather for the Week Ahead
+OL,8,F01.00 GBBC News
+OL,9,F06.00 GBreakfast
+OL,10,F09.30 GMorning Live at Christmas
+OL,11,F10.45 GFarm 999
+OL,12,F11.15 GHomes Under the Hammer
+OL,20,X12.15G   FAfternoon programmes followH>
 OL,22,
 OL,23,A]
 OL,24,AToday - BBC2  BITV    CCH4 FTmrw - BBC1
@@ -27,23 +24,23 @@ PN,21102
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F211A1796599967
+OL,0,        ECIMSBORACLE     F211A1796731202
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSUNDAY   QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DTUESDAY  QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.10 GSongs of Praise:  B    X06.12.G
-OL,6,       GWomen of the Christmas Story
-OL,7,F12.45 GBBC News
-OL,8,F12.55 GWeather for the Week Ahead
-OL,9,F13.00 GSnooker: UK Championship 2026
-OL,10,F14.30 GHomes Under the Hammer
+OL,5,F12.15 GBargain Hunt      B    X08.12.G
+OL,6,F13.00 GBBC News at One including Look
+OL,7,       GNorth (Yorkshire)
+OL,8,F14.00 GScam Interceptors
+OL,9,F14.30 GCelebrity Escape to the
+OL,10,       GCountry
 OL,11,F15.00 GEscape to the Country
-OL,12,F15.50 GBlue Planet III
-OL,13,F16.50 GBBC News
-OL,14,F17.05 GLook North (Yorkshire)
-OL,15,F17.15 GCountryfile
-OL,20,X18.15G   FEvening programmes followH>
+OL,12,F15.45 GThe Marvellous Miniature
+OL,13,       GWorkshop
+OL,14,F16.30 GThe Finish Line
+OL,15,F17.15 GPointless
+OL,20,X18.00G   FEvening programmes followH>
 OL,22,
 OL,23,A]
 OL,24,AToday - BBC2  BITV    CCH4 FTmrw - BBC1
@@ -52,22 +49,23 @@ PN,21103
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F211A1796599967
+OL,0,        ECIMSBORACLE     F211A1796731202
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSUNDAY   QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DTUESDAY  QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F18.15 GAntiques Roadshow B    X06.12.G
-OL,6,       Gat Christmas
-OL,7,F19.15 GStrictly Come Dancing: The
-OL,8,       GResults
-OL,9,F20.00 GBlue Planet III
-OL,10,F21.00 GStrike: The Running Grave
-OL,11,F22.00 GBBC News and Weather
-OL,12,F22.25 GLook North (Yorkshire)
-OL,13,F22.30 GMatch of the Day
-OL,14,F23.25 G47 Meters Down FFILM
-OL,20,X01.30G   FMorning programmes followH>
+OL,5,F18.00 GBBC News          B    X08.12.G
+OL,6,F18.30 GLook North (Yorkshire)
+OL,7,F19.00 GThe One Show
+OL,8,F19.30 GEastEnders
+OL,9,F20.00 GStacey & Joe's Crafty
+OL,10,       GChristmas
+OL,11,F21.00 GMasterChef: The Professionals
+OL,12,F22.00 GBBC News and Weather
+OL,13,F22.30 GLook North (Yorkshire)
+OL,14,F22.40 GTall Tales & Murder
+OL,15,F23.30 GSomething in the Water FFILM
+OL,20,X00.05G   FMorning programmes followH>
 OL,22,
 OL,23,A]
 OL,24,AToday - BBC2  BITV    CCH4 FTmrw - BBC1

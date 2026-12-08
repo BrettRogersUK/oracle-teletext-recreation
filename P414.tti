@@ -2,27 +2,27 @@ PN,41401
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F414A1796599953
+OL,0,        ECIMSBORACLE     F414A1796739876
 OL,1,T]W^   ~   ||%                    G1/2
 OL,2,T]W^  :! p{?     Q jj51~{4k7jujwjw=
 OL,3,T]W^ b(nb|4   Q+..!/$/*%*%*%/*-*%/
-OL,4,T]W^ $ 0hF10W         S]D  MONDAY T
+OL,4,T]W^ $ 0hF11W         S]DWEDNESDAYT
 OL,5,T]W^  &h?{%
 OL,6,T]R^    z,  G Cloudy, drizzle.
-OL,7,T]R^  "%59t G  Max 10c
-OL,8,T]R^up  %hF 9R
-OL,9,T]R^   ??   B Mostly cloudy.
-OL,10,T]F11R         BMax 9c
+OL,7,T]R^  "%59t G  Max 11c
+OL,8,T]R^up  %hF11R
+OL,9,T]R^   ??   B Cloudy, drizzle.
+OL,10,T]F12R         BMax 12c
 OL,11,T]R^h.   '  
 OL,12,T]R^"5      j0
-OL,13,T]R^ 5   `  jF 9S   C Mostly cloudy.
-OL,14,T]S^x% R b}~S     CMax 9c
-OL,15,T]S^5    !ju|t0  CSSE wind
-OL,16,T]S^      zF 8S7
+OL,13,T]R^ 5   `  jF12S   C Cloudy,
+OL,14,T]S^x% R b}~S     Cdrizzle.
+OL,15,T]S^5    !ju|t0  CMax 12c
+OL,16,T]S^      zF11S7  CW wind
 OL,17,T]S^   (|?!
 OL,18,T]S^    ""+o#  G** Rain or
-OL,19,T]S^      |F 9S?     GShowers **
-OL,20,T]S^    xF 9S?;?
+OL,19,T]S^      |F12S?     GShowers **
+OL,20,T]S^    xF12S?;?
 OL,21,T]S^   n'#'         S]DIndex on 400T]]
 OL,22,C]D          WEATHER DATA BY
 OL,23,C]A          OPEN-METEO.COM
@@ -32,23 +32,23 @@ PN,41402
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F414A1796599953
+OL,0,        ECIMSBORACLE     F414A1796739876
 OL,1,Qjj51~{4k7jujwjw= #############C2/2Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/FCUK - TWO DAY    Qj
 OL,3,Q5C              R B CWEATHERWATCH    Qj
 OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
-OL,6,CMONDAY:FRather cloudy and dry across
-OL,7,Fsouthern and central areas, while
-OL,8,FScotland and the north will be damp and
-OL,9,Fcloudy with patchy drizzle. Expect a
-OL,10,Flight SSE wind with highs of 11c.
-OL,11,F
+OL,6,CWEDNESDAY:FDamp and cloudy with patchy
+OL,7,Fdrizzle across southern and central
+OL,8,Fareas, while Scotland and the north
+OL,9,Fwill be damp and cloudy with patchy
+OL,10,Fdrizzle. Expect a light to moderate W
+OL,11,Fwind with highs of 12c.
 OL,12,F
-OL,14,CTUESDAY:FRather cloudy and dry in
-OL,15,FEngland and Wales, though parts of
-OL,16,FScotland and Northern Ireland may turn
-OL,17,Fdamp and cloudy with patchy drizzle.
-OL,18,FTemperatures reaching 12c.
+OL,14,CTHURSDAY:FDamp and cloudy with patchy
+OL,15,Fdrizzle in England and Wales, though
+OL,16,Fparts of Scotland and Northern Ireland
+OL,17,Fmay turn cloudy with spells of rain at
+OL,18,Ftimes. Temperatures reaching 12c.
 OL,19,F
 OL,20,F   CWeather data by Open-Meteo.com
 OL,21,T]GWeather/Travel..400  TV Guide..210

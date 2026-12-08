@@ -1,7 +1,7 @@
 PN,10000
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F100A1796600054
+OL,0,        ECIMSBORACLE     F100A1796687853
 OL,1,Q|<l,,<l<lR||<,|,,|<,|<,|,|,l|Q<l,,<l<l|
 OL,2,Q5j5j5j5jR 5j %z %j uz  oQ5j5j5j5j
 OL,3,Q5j5ju*%zR 5j 5j 5j 7k  Q5j5ju*%z
@@ -13,10 +13,10 @@ OL,9,A
 OL,10,FGNEWS ........B101 GTV PLUS ......B---
 OL,11,DGSPORT .......B130 GADVERTISING ..B---
 OL,12,DGTV GUIDE ....B210 GRECRUITMENT ..B---
-OL,13, GABOUT .......B220 GWEATHER/TRAVELB400
-OL,14,AGHISTORY .....B221 GHOLIDAY NEWS .B---
+OL,13, GABOUT .......B--- GWEATHER/TRAVELB400
+OL,14,AGHISTORY .....B--- GHOLIDAY NEWS .B---
 OL,15,  LOTTERY .....B299 GHOLIDAYS .....B---
-OL,16, GUSER GUIDE ..B--- GA-Z INDEX ....B---
+OL,16, GDAILY QUIZ ..B500 GA-Z INDEX ....B---
 OL,17,                    G
 OL,18,QZ,,,,,,,,,,,BON CHANNEL 4:Q,,,,,,,,,,,
 OL,19,   B City   Racing  Reviews     Rock
