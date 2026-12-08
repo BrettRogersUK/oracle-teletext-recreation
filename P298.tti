@@ -1,8 +1,8 @@
 PN,29801
 SC,0001
 CT,20,T
-PS,C008
-OL,0,        ECIMSBORACLE     F298A1796757428
+PS,C000
+OL,0,        ECIMSBORACLE     F298A1796759721
 OL,1,W|||||||||||||||||||||||||||||||||||||||
 OL,2, ]   DM                BRITISH AIRWAYS
 OL,4,T]Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,l|<
@@ -10,11 +10,11 @@ OL,5,T]Q                               x'
 OL,6,T]Q    W                    Q    "#!
 OL,7,T] M  QV]DW O R L D   C L O C K  ]
 OL,9,T|||||||||||||||||||||||||
-OL,11, CAUCKLAND D08:17  C   BOGOTA D14:17
-OL,13, CTOKYO    D04:17  CSINGAPORE D03:17
-OL,15, CCARACAS  D15:17  C  NAIROBI D22:17
-OL,17, CATHENS   D21:17  CSEYCHELLE D23:17
-OL,19, CROME     D20:17  CABU DHABI D23:17
+OL,11, CAUCKLAND D%t+26  C   BOGOTA D%t-10
+OL,13, CTOKYO    D%t+18  CSINGAPORE D%t+16
+OL,15, CCARACAS  D%t-08  C  NAIROBI D%t+06
+OL,17, CATHENS   D%t+04  CSEYCHELLE D%t+08
+OL,19, CROME     D%t+02  CABU DHABI D%t+08
 OL,21,D]  D]GThe world's favourite airline
 OL,22,M]D BRITISH AIRWAYS FLIGHT ARRIVALSA406
 OL,24,AHoliday NewsBHolidays CAdvertsFTV Guide
@@ -22,8 +22,8 @@ FL,5fa,8ff,8ff,8ff,8ff,8ff
 PN,29802
 SC,0002
 CT,20,T
-PS,C008
-OL,0,        ECIMSBORACLE     F298A1796757428
+PS,C000
+OL,0,        ECIMSBORACLE     F298A1796759721
 OL,1,W|||||||||||||||||||||||||||||||||||||||
 OL,2, ]   DM                BRITISH AIRWAYS
 OL,4,T]Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,l|<
@@ -31,11 +31,11 @@ OL,5,T]Q                               x'
 OL,6,T]Q    W                    Q    "#!
 OL,7,T] M  QV]DW O R L D   C L O C K  ]
 OL,9,T|||||||||||||||||||||||||
-OL,11, CLONDON   D19:17  C   SYDNEY D06:17
-OL,13, CPARIS    D20:17  C     L.A. D11:17
-OL,15, CCHICAGO  D13:17  CHONG KONG D03:17
-OL,17, CNEW YORK D14:17  C  JO'BURG D21:17
-OL,19, CDELHI    D00:47  C  TORONTO D14:17
+OL,11, CLONDON   D%t+00  C   SYDNEY D%t+22
+OL,13, CPARIS    D%t+02  C     L.A. D%t-16
+OL,15, CCHICAGO  D%t-12  CHONG KONG D%t+16
+OL,17, CNEW YORK D%t-10  C  JO'BURG D%t+04
+OL,19, CDELHI    D%t+11  C  TORONTO D%t-10
 OL,21,  D]GThe world's favourite airline  \
 OL,22,C]MDFor reservations call 0344 493 0787
 OL,24,AHoliday NewsBHolidays CAdvertsFTV Guide
