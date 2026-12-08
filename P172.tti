@@ -1,26 +1,28 @@
 PN,17201
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1796752880
+OL,0,        ECIMSBORACLE     F172A1796756615
 OL,1,Q~+${$h7-ju?jw"!#################G1/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTUESDAY 8 DECEMBER   B             Qj
 OL,4,Q#######################################
 OL,5,CDP World International League T20
-OL,6,FLive  GDubai Capitals v Sharjah Warrior
-OL,7,B      Scores are level! Sharjah
-OL,8,B      Warriorz are 160 for 6 in the 2nd
-OL,9,CWomen's International Twenty20 Match
-OL,10,F22.30 GWest Indies Women
-OL,11,G       v Pakistan Women
-OL,12,CNew Zealand Plunket Shield
-OL,13,FDay 3 GAuckland Aces
-OL,14,G       v Wellington Firebirds
-OL,15,B      Wellington Firebirds trail
-OL,16,B      Auckland Aces by 64 runs with 5
-OL,17,FDay 3 GNorthern Districts v Canterbury
-OL,18,B      Canterbury require 42 runs to win
-OL,19,B      with 8 wickets remaining
+OL,6,FRes   GDubai Capitals v Sharjah Warrior
+OL,7,B      win by 4 wickets
+OL,8,CWomen's International Twenty20 Match
+OL,9,F22.30 GWest Indies Women
+OL,10,G       v Pakistan Women
+OL,11,CNew Zealand Plunket Shield
+OL,12,FDay 3 GAuckland Aces
+OL,13,G       v Wellington Firebirds
+OL,14,B      Wellington Firebirds trail
+OL,15,B      Auckland Aces by 64 runs with 5
+OL,16,FDay 3 GNorthern Districts v Canterbury
+OL,17,B      Canterbury require 42 runs to win
+OL,18,B      with 8 wickets remaining
+OL,19,FDay 3 GCentral Stags v Otago
+OL,20,B      Otago trail Central Stags by 437
+OL,21,B      runs with 8 wickets remaining
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
@@ -28,18 +30,14 @@ FL,171,172,173,130,8ff,8ff
 PN,17202
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1796752880
+OL,0,        ECIMSBORACLE     F172A1796756615
 OL,1,Q~+${$h7-ju?jw"!#################G2/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTUESDAY 8 DECEMBER   B             Qj
 OL,4,Q#######################################
-OL,5,CNew Zealand Plunket Shield
-OL,6,FDay 3 GCentral Stags v Otago
-OL,7,B      Otago trail Central Stags by 437
-OL,8,B      runs with 8 wickets remaining
-OL,9,CWomen's One Day Match
-OL,10,FRes   GIndia A Women v England A Women
-OL,11,B      win by 44 runs
+OL,5,CWomen's One Day Match
+OL,6,FRes   GIndia A Women v England A Women
+OL,7,B      win by 44 runs
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
@@ -47,7 +45,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17203
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1796752880
+OL,0,        ECIMSBORACLE     F172A1796756615
 OL,1,Q~+${$h7-ju?jw"!#################G3/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GWEDNESDAY 9 DECEMBER B             Qj
@@ -74,7 +72,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17204
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1796752880
+OL,0,        ECIMSBORACLE     F172A1796756615
 OL,1,Q~+${$h7-ju?jw"!#################G4/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTHURSDAY 10 DECEMBER B             Qj
@@ -103,7 +101,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17205
 SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1796752880
+OL,0,        ECIMSBORACLE     F172A1796756615
 OL,1,Q~+${$h7-ju?jw"!#################G5/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GFRIDAY 11 DECEMBER   B             Qj
@@ -119,7 +117,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17206
 SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1796752880
+OL,0,        ECIMSBORACLE     F172A1796756615
 OL,1,Q~+${$h7-ju?jw"!#################G6/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSATURDAY 12 DECEMBER B             Qj
@@ -144,7 +142,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17207
 SC,0007
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1796752880
+OL,0,        ECIMSBORACLE     F172A1796756615
 OL,1,Q~+${$h7-ju?jw"!#################G7/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSUNDAY 13 DECEMBER   B             Qj
@@ -166,7 +164,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17208
 SC,0008
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1796752880
+OL,0,        ECIMSBORACLE     F172A1796756615
 OL,1,Q~+${$h7-ju?jw"!#################G8/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GMONDAY 14 DECEMBER   B             Qj

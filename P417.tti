@@ -2,12 +2,12 @@ PN,41701
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1796753898
-OL,1,Qk7jw=hw}j5jwj5"##################G1/4
+OL,0,        ECIMSBORACLE     F417A1796757637
+OL,1,Qk7jw=hw}j5jwj5"##################G1/3
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      TUE 08 DEC 2026 18:18
+OL,5,BUNDERGROUND:      TUE 08 DEC 2026 19:20
 OL,7,  FCENTRAL LINE: Severe delays due to
 OL,8,  Ftrain cancellations. Tickets will be
 OL,9,  Faccepted on London Buses, Liberty
@@ -16,10 +16,10 @@ OL,11,  FRailways, Great Western Railway and
 OL,12,  FGreater Anglia services via any
 OL,13,  Freasonable route.
 OL,14,  F
-OL,15,  F
-OL,16,  F
+OL,15,  FJUBILEE LINE: Minor delays due to
+OL,16,  Ftrain cancellations.
 OL,17,  F
-OL,18,  F
+OL,18,  FNormal services on all other lines.
 OL,20,                         Cmore followsH>
 OL,21,A]DTravel Index..160  World Clock..168
 OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
@@ -29,39 +29,12 @@ PN,41702
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1796753898
-OL,1,Qk7jw=hw}j5jwj5"##################G2/4
+OL,0,        ECIMSBORACLE     F417A1796757637
+OL,1,Qk7jw=hw}j5jwj5"##################G2/3
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      TUE 08 DEC 2026 18:18
-OL,7,  FJUBILEE LINE: Severe delays due to
-OL,8,  Ftrain cancellations. Tickets will be
-OL,9,  Faccepted on London Buses, Mildmay
-OL,10,  Fline, DLR, Elizabeth line, C2C,
-OL,11,  FSoutheastern, and Thameslink services
-OL,12,  Fvia any reasonable route.
-OL,13,  F
-OL,14,  FNormal services on all other lines.
-OL,15,  F
-OL,16,  F
-OL,17,  F
-OL,18,  F
-OL,20,                         Cmore followsH>
-OL,21,A]DTravel Index..160  World Clock..168
-OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
-OL,24,ATrains  BRoads   CFlights  FWorld Clock
-FL,167,164,176,168,8ff,160
-PN,41703
-SC,0003
-CT,20,T
-PS,C008
-OL,0,        ECIMSBORACLE     F417A1796753898
-OL,1,Qk7jw=hw}j5jwj5"##################G3/4
-OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
-OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
-OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     TUE 08 DEC 2026 18:18
+OL,5,BLONDON BUSES:     TUE 08 DEC 2026 19:20
 OL,7,  FROUTES 12, 24, 26, 87, 88 +1: UNITE
 OL,8,  FTHE KINGDOM EVENT - PUTTING CHRIST
 OL,9,  FBACK INTO CHRISTMAS Whitehall SW1
@@ -79,16 +52,16 @@ OL,21,A]DTravel Index..160  World Clock..168
 OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
 OL,24,ATrains  BRoads   CFlights  FWorld Clock
 FL,167,164,176,168,8ff,160
-PN,41704
-SC,0004
+PN,41703
+SC,0003
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1796753898
-OL,1,Qk7jw=hw}j5jwj5"##################G4/4
+OL,0,        ECIMSBORACLE     F417A1796757637
+OL,1,Qk7jw=hw}j5jwj5"##################G3/3
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     TUE 08 DEC 2026 18:18
+OL,5,BLONDON BUSES:     TUE 08 DEC 2026 19:20
 OL,7,  FROUTES 123, 217, 231, 444: WESTBURY
 OL,8,  FAVENUE, N22: From 10:00 on Monday 23
 OL,9,  FNovember until 17:00 on Sunday 13
