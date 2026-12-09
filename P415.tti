@@ -2,27 +2,27 @@ PN,41500
 SC,0000
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F415A1796758024
+OL,0,        ECIMSBORACLE     F415A1796776015
 OL,1,Qjj51~{4k7jujwjw= Q#################k
 OL,2,Q+..!/$/*%*%*%/*-*%/ V1j5{$~k4{$1Qj
-OL,3,Q5CEvening Tuesday   V/$+.!/*%+.!/  /$Qj
+OL,3,Q5CMorning Wednesday V/$+.!/*%+.!/  /$Qj
 OL,4,Q#######################################
-OL,5,FAmsterdam GCloudy  6FLisbon GSunny   13
-OL,6,FAthens    GSunny   5FLONDON GRain     9
-OL,7,FBarcelona GCloudy 11FMadrid GFair     8
-OL,8,FBerlin    GBright  2FMajorcaGMisty    7
-OL,9,FBiarritz  GCloudy  6FMalaga GBright  14
+OL,5,FAmsterdam GRain    6FLisbon GSunny    9
+OL,6,FAthens    GSunny   2FLONDON GRain    10
+OL,7,FBarcelona GFair    9FMadrid GMisty    2
+OL,8,FBerlin    GRain    0FMajorcaGMisty    4
+OL,9,FBiarritz  GCloudy  4FMalaga GFair    12
 OL,10,F
-OL,11,FBordeaux  GRain    1FMalta  GShowrs  13
-OL,12,FBrussels  GCloudy  2FMoscow GSnow    -1
-OL,13,FCologne   GCloudy  2FMunich GSnow     0
-OL,14,FCopenhagenGCloudy  2FNaples GFair    10
-OL,15,FFlorence  GCloudy  3FNice   GCloudy   7
+OL,11,FBordeaux  GMisty   1FMalta  GCloudy  13
+OL,12,FBrussels  GCloudy  2FMoscow GSnow    -2
+OL,13,FCologne   GCloudy  3FMunich GSnow     0
+OL,14,FCopenhagenGCloudy  2FNaples GCloudy   6
+OL,15,FFlorence  GCloudy  2FNice   GFair     7
 OL,17,FGeneva    GCloudy  2FOslo   GCloudy  -2
-OL,18,FGibraltar GBright 15FParis  GCloudy   3
-OL,19,FInnsbruck GCloudy  0FRome   GBright   4
-OL,20,FJersey    GCloudy 10FVenice GCloudy   3
-OL,21,FLas PalmasGCloudy 20FVienna GRain     1
+OL,18,FGibraltar GBright 15FParis  GCloudy   4
+OL,19,FInnsbruck GCloudy -1FRome   GMisty    0
+OL,20,FJersey    GCloudy 12FVenice GBright   3
+OL,21,FLas PalmasGBright 19FVienna GBright   2
 OL,22,S]A         WEATHER DATA BY
 OL,23,S]A         OPEN-METEO.COM
 OL,24,A Nat Roads BWeather Map CFlightsDTube

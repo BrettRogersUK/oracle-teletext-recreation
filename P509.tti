@@ -1,18 +1,21 @@
 PN,50900
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F509A1796758129
+OL,0,        ECIMSBORACLE     F509A1796774734
 OL,1,Qh7#}j5j5"c?  k7j5~kk41##############k
 OL,2,Q"-='"-.!/*-,  *%*%/**%/$S   CEVERY   Qj
 OL,3,Q5   C     A                 C DAY    Qj
 OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
 OL,5,FQuestion 4 of 10              CScore: 2
-OL,6,BGeography
-OL,8,G In which country is Tallinn located?
-OL,14,AAG Estonia
-OL,16,BBG Poland
-OL,18,CCG Finland
-OL,20,FDG Sweden
+OL,6,BHistory
+OL,8,G In 1845, a series of wars named after
+OL,9,G which indigenous people began in New
+OL,10,G Zealand?
+OL,14,AAG Papuans
+OL,16,BBG Maori
+OL,18,CCG Aborigines
+OL,20,FDG Polynesians
 OL,22,F Press the colour of your answer
 OL,24,AA BB CC FD
-FL,514,513,513,513,8ff,500
+FL,513,514,513,513,8ff,500
+OL,26,@xD@Eup

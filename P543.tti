@@ -1,19 +1,21 @@
 PN,54300
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F543A1796758129
+OL,0,        ECIMSBORACLE     F543A1796774734
 OL,1,Qh7#}j5j5"c?  k7j5~kk41##############k
 OL,2,Q"-='"-.!/*-,  *%*%/**%/$S   CEVERY   Qj
 OL,3,Q5   C     A                 C DAY    Qj
 OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
 OL,5,FQuestion 9 of 10              CScore: 6
-OL,6,BGeography
-OL,8,G Which Russian oblast forms a border
-OL,9,G with Poland?
-OL,14,AAG Kaliningrad
-OL,16,BBG Samara
-OL,18,CCG Omsk
-OL,20,FDG Nizhny Novgorod
+OL,6,BHistory
+OL,8,G In 1720, England was in massive debt
+OL,9,G and became involved in the South Sea
+OL,10,G Bubble. Who was the main mastermind
+OL,11,G behind it?
+OL,14,AAG Robert Harley
+OL,16,BBG Daniel Defoe
+OL,18,CCG John Churchill
+OL,20,FDG John Blunt
 OL,22,F Press the colour of your answer
 OL,24,AA BB CC FD
-FL,553,552,552,552,8ff,500
+FL,552,552,552,553,8ff,500

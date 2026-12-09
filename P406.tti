@@ -1,7 +1,7 @@
 PN,40600
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F406A1796758011
+OL,0,        ECIMSBORACLE     F406A1796776004
 OL,1,W|||||||||||||||||||||||||||||||||||||||
 OL,2, ]    DM               BRITISH AIRWAYS
 OL,4,T]Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,l|<
@@ -23,5 +23,5 @@ OL,20,D]
 OL,21,D]CAll calls are answered in sequence
 OL,22,D]C  by automatic queueing system.
 OL,23,D]CDuring busy periods please hold on.
-OL,24,AHeathrow BGatwick CWorld Clock FAdverts
-FL,213,227,228,210,8ff,220
+OL,24,AHeathrow BGatwick CWorld Clock FTV Guide
+FL,409,410,298,210,8ff,8ff

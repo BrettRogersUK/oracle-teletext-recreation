@@ -1,19 +1,14 @@
 PN,19300
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F193A1796687634
-OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!########k
-OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
-OL,3,Q5CABU DHABI GRAND PRIX RESULT        Qj
+OL,0,        ECIMSBORACLE     F193A1796775935
+OL,1,Qk4~{4{$k7hw1"#######################k
+OL,2,Q/.!/*%/*%*%(.!  CWORLD DARTS         Qj
+OL,3,Q5CRESULTS                            Qj
 OL,4,Q#######################################
-OL,5,CRACE RESULT
-OL,7,G 1F Max Verstappen      BRed Bull
-OL,8,G    1:27:36.635 F Grid G4  F Pts G25
-OL,10,G 2F Oscar Piastri       BMcLaren
-OL,11,G    +1.672      F Grid G5  F Pts G18
-OL,13,G 3F Kimi Antonelli      BMercedes
-OL,14,G    +2.315      F Grid G2  F Pts G15
-OL,22,CSource: BBC Sport, updated 06.12
-OL,23,A]G
-OL,24,ALatest BSchedule  CResults FSport Ind
+OL,5,CNo results yet
+OL,6,FCheck back after the first matches.
+OL,22,CSource: BBC Sport
+OL,23,Q]G Sport headlines 130  Racing Ch4 470
+OL,24,ALatest BSchedule  CResults FIndex
 FL,191,192,193,130,8ff,8ff

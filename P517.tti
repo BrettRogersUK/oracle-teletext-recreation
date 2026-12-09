@@ -1,18 +1,18 @@
 PN,51700
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F517A1796758129
+OL,0,        ECIMSBORACLE     F517A1796774734
 OL,1,Qh7#}j5j5"c?  k7j5~kk41##############k
 OL,2,Q"-='"-.!/*-,  *%*%/**%/$S   CEVERY   Qj
 OL,3,Q5   C     A                 C DAY    Qj
 OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
 OL,5,FQuestion 6 of 10              CScore: 1
-OL,6,BGeography
-OL,8,G What is the busiest port in Europe?
-OL,14,AAG Port of Amsterdam
-OL,16,BBG Port of Hamburg
-OL,18,CCG Port of Antwerp
-OL,20,FDG Port of Rotterdam
+OL,6,BHistory
+OL,8,G Who was the first president of Kenya?
+OL,14,AAG Oginga Odinga
+OL,16,BBG Jomo Kenyatta
+OL,18,CCG Daniel Moi
+OL,20,FDG Tom Mboya
 OL,22,F Press the colour of your answer
 OL,24,AA BB CC FD
-FL,523,523,523,524,8ff,500
+FL,523,524,523,523,8ff,500
