@@ -1,7 +1,7 @@
 PN,17201
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1796775873
+OL,0,        ECIMSBORACLE     F172A1796794504
 OL,1,Q~+${$h7-ju?jw"!#################G1/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GWEDNESDAY 9 DECEMBER B             Qj
@@ -10,17 +10,18 @@ OL,5,CDP World International League T20
 OL,6,F14.30 GSharjah Warriorz
 OL,7,G       v Abu Dhabi Knight Riders
 OL,8,CMen's International Test Match Series
-OL,9,F02.20 GAustralia v New Zealand
-OL,10,CMen's Youth One-Day International Match
-OL,11,F04.00 GPakistan Under-19s
-OL,12,G       v England Under-19s
-OL,13,CWomen's International Test Match Series
-OL,14,F08.00 GSouth Africa Women v India Women
-OL,15,CCSA 1st Class Series
-OL,16,F08.00 GNorth West Dragons
-OL,17,G       v Western Province Cobras
-OL,18,CMen's Minor Multi-Day Match
-OL,19,F07.30 GCSA Invitation XI v England
+OL,9,FDay 1 GAustralia v New Zealand
+OL,10,B      Australia are 119 for 3
+OL,11,CMen's Youth One-Day International Match
+OL,12,FLive  GPakistan Under-19s
+OL,13,G       v England Under-19s
+OL,14,B      Pakistan Under-19s are 156 for 2
+OL,15,B      with 24.2 overs remaining
+OL,16,CWomen's International Test Match Series
+OL,17,F08.00 GSouth Africa Women v India Women
+OL,18,CCSA 1st Class Series
+OL,19,F08.00 GNorth West Dragons
+OL,20,G       v Western Province Cobras
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
@@ -28,15 +29,16 @@ FL,171,172,173,130,8ff,8ff
 PN,17202
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1796775873
+OL,0,        ECIMSBORACLE     F172A1796794504
 OL,1,Q~+${$h7-ju?jw"!#################G2/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GWEDNESDAY 9 DECEMBER B             Qj
 OL,4,Q#######################################
-OL,5,CNew Zealand Plunket Shield
-OL,6,FDay 3 GCentral Stags v Otago
-OL,7,B      Otago trail Central Stags by 346
-OL,8,B      runs with 8 wickets remaining
+OL,5,CMen's Minor Multi-Day Match
+OL,6,F07.30 GCSA Invitation XI v England
+OL,7,CNew Zealand Plunket Shield
+OL,8,FRes   GCentral Stags v Otago
+OL,9,B      win by an innings and 253 runs
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
@@ -44,7 +46,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17203
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1796775873
+OL,0,        ECIMSBORACLE     F172A1796794504
 OL,1,Q~+${$h7-ju?jw"!#################G3/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTHURSDAY 10 DECEMBER B             Qj
@@ -73,7 +75,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17204
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1796775873
+OL,0,        ECIMSBORACLE     F172A1796794504
 OL,1,Q~+${$h7-ju?jw"!#################G4/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GFRIDAY 11 DECEMBER   B             Qj
@@ -89,7 +91,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17205
 SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1796775873
+OL,0,        ECIMSBORACLE     F172A1796794504
 OL,1,Q~+${$h7-ju?jw"!#################G5/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSATURDAY 12 DECEMBER B             Qj
@@ -114,7 +116,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17206
 SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1796775873
+OL,0,        ECIMSBORACLE     F172A1796794504
 OL,1,Q~+${$h7-ju?jw"!#################G6/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSUNDAY 13 DECEMBER   B             Qj
@@ -136,7 +138,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17207
 SC,0007
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1796775873
+OL,0,        ECIMSBORACLE     F172A1796794504
 OL,1,Q~+${$h7-ju?jw"!#################G7/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GMONDAY 14 DECEMBER   B             Qj
@@ -157,7 +159,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17208
 SC,0008
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1796775873
+OL,0,        ECIMSBORACLE     F172A1796794504
 OL,1,Q~+${$h7-ju?jw"!#################G8/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTUESDAY 15 DECEMBER  B             Qj

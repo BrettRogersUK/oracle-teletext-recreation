@@ -2,13 +2,13 @@ PN,41401
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F414A1796776015
+OL,0,        ECIMSBORACLE     F414A1796794639
 OL,1,T]W^   ~   ||%                    G1/2
 OL,2,T]W^  :! p{?     Q jj51~{4k7jujwjw=
 OL,3,T]W^ b(nb|4   Q+..!/$/*%*%*%/*-*%/
 OL,4,T]W^ $ 0hF11W         S]D THURSDAYT
 OL,5,T]W^  &h?{%
-OL,6,T]R^    z,  G Cloudy, drizzle.
+OL,6,T]R^    z,  G Rain at times.
 OL,7,T]R^  "%59t G  Max 11c
 OL,8,T]R^up  %hF12R
 OL,9,T]R^   ??   B Cloudy, drizzle.
@@ -32,7 +32,7 @@ PN,41402
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F414A1796776015
+OL,0,        ECIMSBORACLE     F414A1796794639
 OL,1,Qjj51~{4k7jujwjw= #############C2/2Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/FCUK - TWO DAY    Qj
 OL,3,Q5C              R B CWEATHERWATCH    Qj
@@ -40,8 +40,8 @@ OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
 OL,6,CTHURSDAY:FDamp and cloudy with patchy
 OL,7,Fdrizzle across southern and central
 OL,8,Fareas, while Scotland and the north
-OL,9,Fwill be damp and cloudy with patchy
-OL,10,Fdrizzle. Expect a light to moderate W
+OL,9,Fwill be cloudy with spells of rain at
+OL,10,Ftimes. Expect a light to moderate W
 OL,11,Fwind with highs of 12c.
 OL,12,F
 OL,14,CFRIDAY:FDamp and cloudy with patchy

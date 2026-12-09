@@ -1,8 +1,53 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796775877
-OL,1,Q~+${$h7-ju?jw"!#################G1/8
+OL,0,        ECIMSBORACLE     F173A1796794508
+OL,1,Q~+${$h7-ju?jw"!#################G1/4
+OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
+OL,3,Q5G1st Test AUS 1st     BPerth        Qj
+OL,4,Q#######################################
+OL,5,CAUSTRALIA 119-3
+OL,6,CNEW ZEALAND yet to bat
+OL,7,BHead     Fc Blundell b Henry      G   3
+OL,8,BRenshaw  Fc Blundell b Smith      G  25
+OL,9,BClayton  Fnot out                 G 45*
+OL,10,BSmith    Fc Nicholls b Jamieson   G  28
+OL,11,BGreen    Fnot out                 G 15*
+OL,18,CExs 3  TOTAL (3 wkts, 34.4 ov)   G  119
+OL,19,FHenry     G9-3-30-1FJamieson  G9-2-30-1
+OL,20,FSmith    G10-1-35-1FO'RourkeG5.4-1-22-0
+OL,21,FPhillips   G1-0-1-0
+OL,22,EAustralia are 119 for 3
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17302
+SC,0002
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1796794508
+OL,1,Q~+${$h7-ju?jw"!#################G2/4
+OL,2,Q+.!/*%/"-'*%/*- / CPAK-ENG           Qj
+OL,3,Q5G3rd ODI PAK          BRawalpindi   Qj
+OL,4,Q#######################################
+OL,5,CPAKISTAN UNDER-19S 156-3
+OL,6,CENGLAND UNDER-19S yet to bat
+OL,7,BKhan     Fb Ali                   G   7
+OL,8,BAsif     Fc Symington b Nelson    G  82
+OL,9,BQadir    Fb Albert                G  24
+OL,10,BYousaf   Fnot out                 G 27*
+OL,18,CExs 16  TOTAL (3 wkts, 20.5 ov)  G  156
+OL,19,FEdwards   G4-0-18-0FTaylor    G3-0-28-0
+OL,20,FAli       G4-0-35-1FAhmed     G4-0-30-0
+OL,21,FAlbert    G4-0-22-1FNelson  G1.5-0-16-1
+OL,22,EPakistan Under-19s are 156 for 3 with 2
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17303
+SC,0003
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1796794508
+OL,1,Q~+${$h7-ju?jw"!#################G3/4
 OL,2,Q+.!/*%/"-'*%/*- / CDUC-SW            Qj
 OL,3,Q5GDuC                  BDubai        Qj
 OL,4,Q#######################################
@@ -25,11 +70,11 @@ OL,22,ESharjah Warriorz win by 4 wkts
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17302
-SC,0002
+PN,17304
+SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796775877
-OL,1,Q~+${$h7-ju?jw"!#################G2/8
+OL,0,        ECIMSBORACLE     F173A1796794508
+OL,1,Q~+${$h7-ju?jw"!#################G4/4
 OL,2,Q+.!/*%/"-'*%/*- / CDUC-SW            Qj
 OL,3,Q5GSW                   BDubai        Qj
 OL,4,Q#######################################
@@ -48,170 +93,6 @@ OL,19,FAdair     G3-0-33-3FKhan      G4-0-34-0
 OL,20,FAhmad     G4-0-25-0FArfan     G2-0-20-0
 OL,21,FStoinis G2.4-0-27-0FZubair    G4-0-22-3
 OL,22,ESharjah Warriorz win by 4 wkts
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17303
-SC,0003
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1796775877
-OL,1,Q~+${$h7-ju?jw"!#################G3/8
-OL,2,Q+.!/*%/"-'*%/*- / CCD-OTA            Qj
-OL,3,Q5GRound 3 CD 1st       BNapier       Qj
-OL,4,Q#######################################
-OL,5,CCENTRAL STAGS 523-7d
-OL,6,COTAGO 117 & 60-2
-OL,7,BBettelheiFc Chu b Hart            G  23
-OL,8,BHeaphy   Fc Lockrose b McKay      G 124
-OL,9,BSchmulianFc Johnson b McKay       G 126
-OL,10,BBruce    Fb Clarke                G  39
-OL,11,BCleaver  Fnot out                 G 84*
-OL,12,BClarkson Fc Chu b Clarke          G  16
-OL,13,BSchaw    Fb O'Connor              G  59
-OL,14,BRandell  Fc Chu b Johnson         G  16
-OL,15,BGibson   Fnot out                 G 12*
-OL,18,CExs 24  TOTAL (7 dec, 150.0 ov)  G  523
-OL,19,FO'Connor G27-4-90-1FClarke   G14-3-57-2
-OL,20,FMcKay   G27-10-52-2FHart    G25-4-116-1
-OL,21,FLockrosG37-10-118-0FJohnson  G17-0-72-1
-OL,22,EOtago trail Central Stags by 346 runs w
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17304
-SC,0004
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1796775877
-OL,1,Q~+${$h7-ju?jw"!#################G4/8
-OL,2,Q+.!/*%/"-'*%/*- / CCD-OTA            Qj
-OL,3,Q5GRound 3 OTA 1st      BNapier       Qj
-OL,4,Q#######################################
-OL,5,CCENTRAL STAGS 523-7d
-OL,6,COTAGO 117 & 60-2
-OL,7,BCumming  Fc Bruce b Clarkson      G  18
-OL,8,BBoyle    Fb Toole                 G  35
-OL,9,BParkes   Flbw b Gibson            G  20
-OL,10,BJones    Fc Cleaver b Randell     G   5
-OL,11,BChu      Fc Cleaver b Clarkson    G   7
-OL,12,BJohnson  Fc Patel b Toole         G   2
-OL,13,BLockrose Fc Bettelheim b Toole    G  12
-OL,14,BO'Connor Fb Gibson                G   0
-OL,15,BClarke   Fb Clarkson              G   0
-OL,16,BMcKay    Fnot out                 G  4*
-OL,17,BHart     Fc Cleaver b Gibson      G   0
-OL,18,CExs 14  TOTAL (all out, 46.3 ov) G  117
-OL,19,FRandell  G11-3-37-1FToole    G13-4-20-3
-OL,20,FPatel      G5-2-5-0FClarkson  G9-1-27-3
-OL,21,FGibson  G7.3-1-21-3FSchaw      G1-1-0-0
-OL,22,EOtago trail Central Stags by 346 runs w
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17305
-SC,0005
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1796775877
-OL,1,Q~+${$h7-ju?jw"!#################G5/8
-OL,2,Q+.!/*%/"-'*%/*- / CCD-OTA            Qj
-OL,3,Q5GRound 3 OTA 2nd      BNapier       Qj
-OL,4,Q#######################################
-OL,5,CCENTRAL STAGS 523-7d
-OL,6,COTAGO 117 & 60-2
-OL,7,BBoyle    Fc Cleaver b Randell     G   0
-OL,8,BCumming  Fnot out                 G 23*
-OL,9,BParkes   Flbw b Randell           G   7
-OL,10,BChu      Fnot out                 G 25*
-OL,18,CExs 5  TOTAL (2 wkts, 13.0 ov)   G   60
-OL,19,FRandell   G4-1-13-2FToole      G2-0-6-0
-OL,20,FPatel     G6-1-35-0FSchaw      G1-0-4-0
-OL,22,EOtago trail Central Stags by 346 runs w
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17306
-SC,0006
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1796775877
-OL,1,Q~+${$h7-ju?jw"!#################G6/8
-OL,2,Q+.!/*%/"-'*%/*- / CAUK-WEL           Qj
-OL,3,Q5GRound 3 AUK 1st      BAuckland     Qj
-OL,4,Q#######################################
-OL,5,CAUCKLAND ACES 297
-OL,6,CWELLINGTON FIREBIRDS 98 & 197
-OL,7,BSolia    Fc Greenwood b Tsourgas  G  39
-OL,8,BPhillips Fc McLachlan b Tsourgas  G  26
-OL,9,BWatson   Fc Greenwood b Abbas     G   5
-OL,10,BO'Dowd   Fc McLachlan b Abbas     G  26
-OL,11,BStackpoleFc Tsourgas b Jackson    G  20
-OL,12,BFletcher Fc Jackson b Paranjpe    G  11
-OL,13,BKeene    Fnot out                 G 80*
-OL,14,BHarrison Fc Robinson b Paranjpe   G   4
-OL,15,BDixit    Fc Greenwood b Tsourgas  G  16
-OL,16,BSandhu   Fc McLachlan b Dudding   G  12
-OL,17,BSingh    Fc McLachlan b Paranjpe  G   6
-OL,18,CExs 52  TOTAL (all out, 80.3 ov) G  297
-OL,19,FDudding  G20-7-40-1FParanjpG19.3-1-68-3
-OL,20,FTsourgas G20-0-84-3FAbbas     G9-1-23-2
-OL,21,FJackson   G6-0-32-1FTashkoff  G6-2-12-0
-OL,22,EAuckland Aces win by an innings and 2 r
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17307
-SC,0007
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1796775877
-OL,1,Q~+${$h7-ju?jw"!#################G7/8
-OL,2,Q+.!/*%/"-'*%/*- / CAUK-WEL           Qj
-OL,3,Q5GRound 3 WEL 1st      BAuckland     Qj
-OL,4,Q#######################################
-OL,5,CAUCKLAND ACES 297
-OL,6,CWELLINGTON FIREBIRDS 98 & 197
-OL,7,BTashkoff Fc Fletcher b Keene      G   0
-OL,8,BGreenwoodFc Solia b Sandhu        G   9
-OL,9,BSeverin  Flbw b Keene             G   5
-OL,10,BRobinson Fc Watson b Sandhu       G   1
-OL,11,BAbbas    Fc Stackpole b Sandhu    G   5
-OL,12,BMycock   Fb Singh                 G  17
-OL,13,BMcLachlanFlbw b Keene             G  21
-OL,14,BJackson  Fc Fletcher b Singh      G  17
-OL,15,BParanjpe Fnot out                 G  7*
-OL,16,BDudding  Fc Watson b Singh        G   0
-OL,17,BTsourgas Frun out (Stackpole)     G   0
-OL,18,CExs 16  TOTAL (all out, 28.2 ov) G   98
-OL,19,FKeene    G10-4-21-3FSandhu    G7-1-25-3
-OL,20,FHarrison  G4-2-12-0FSingh     G7-0-27-3
-OL,21,FDixit    G0.2-0-0-0
-OL,22,EAuckland Aces win by an innings and 2 r
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17308
-SC,0008
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1796775877
-OL,1,Q~+${$h7-ju?jw"!#################G8/8
-OL,2,Q+.!/*%/"-'*%/*- / CAUK-WEL           Qj
-OL,3,Q5GRound 3 WEL 2nd      BAuckland     Qj
-OL,4,Q#######################################
-OL,5,CAUCKLAND ACES 297
-OL,6,CWELLINGTON FIREBIRDS 98 & 197
-OL,7,BTashkoff Flbw b Harrison          G  26
-OL,8,BGreenwoodFc Phillips b Singh      G  21
-OL,9,BSeverin  Flbw b Harrison          G   5
-OL,10,BRobinson Flbw b Dixit             G  37
-OL,11,BAbbas    Fc Phillips b Harrison   G  51
-OL,12,BMycock   Fc Fletcher b Singh      G  12
-OL,13,BMcLachlanFc Solia b Harrison      G  13
-OL,14,BJackson  Fc Fletcher b Sandhu     G   5
-OL,15,BParanjpe Fc Singh b Keene         G  15
-OL,16,BDudding  Fc Solia b Singh         G   6
-OL,17,BTsourgas Fnot out                 G  0*
-OL,18,CExs 6  TOTAL (all out, 57.4 ov)  G  197
-OL,19,FKeene    G11-2-24-1FSandhu   G10-1-46-1
-OL,20,FHarrison G13-2-41-4FSingh  G13.4-3-51-3
-OL,21,FSolia     G4-1-13-0FDixit     G6-1-21-1
-OL,22,EAuckland Aces win by an innings and 2 r
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
