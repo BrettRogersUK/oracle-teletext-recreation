@@ -2,41 +2,13 @@ PN,41001
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F410A1796794628
+OL,0,        ECIMSBORACLE     F410A1796817005
 OL,1,]DBRITISH AIRWAYS  G]AGatwick/Birmingham
 OL,2,         ]AGatwick arrivals  G\1/3
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
 OL,5,G]A FLIGHT ARRIVALS FOR WEDNESDAY 09DEC
-OL,6,BA2230FBangkok     C0525B  expected 0601
-OL,7,BA2305FDoha        C0555B  expected 0604
-OL,8,BA2036FOrlando     C0730A  cancelled
-OL,9,BA2158FUVF         C0735B  expected 0743
-OL,10,BA2156FANU         C0740B  expected 0744
-OL,12,BA8056FBarcelona   C0750B
-OL,13,BA1481FGlasgow     C0755B  expected 0748
-OL,14,BA8086FBIO         C0840B
-OL,15,BA2204FPUJ         C0840B  expected 0841
-OL,16,BA2202FCUN         C0900B  expected 1017
-OL,17,BA8058FBarcelona   C0920B
-OL,19,BA2152FBGI         C0920B
-OL,20,BA8042FFLR         C0940B
-OL,21,BA2527FJersey      C1000B  expected 1005
-OL,22,BA2262FKIN         C1015B  expected 1018
-OL,23,BA4225FMadrid      C1050B  expected 1044
-OL,24,AEuropean BGatwick CWorld Clock FTV Guide
-FL,408,410,298,210,8ff,8ff
-PN,41002
-SC,0002
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F410A1796794628
-OL,1,]DBRITISH AIRWAYS  G]AGatwick/Birmingham
-OL,2,         ]AGatwick arrivals  G\2/3
-OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
-OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR WEDNESDAY 09DEC
-OL,6,BA2621FINN         C1155B  expected 1152
+OL,6,BA2621FINN         C1155B  expected 1157
 OL,7,BA2633FGRZ         C1300B  expected 1309
 OL,8,BA2591FVerona      C1320B  expected 1319
 OL,9,BA2641FMalaga      C1350B  expected 1346
@@ -46,29 +18,49 @@ OL,13,BA2553FGeneva      C1430B  expected 1422
 OL,14,BA8066FBarcelona   C1445B
 OL,15,BA2811FMarrakech   C1530B  expected 1529
 OL,16,BA2655FAlicante    C1540B  expected 1543
-OL,17,BA2861FIVL         C1605B  expected 1535
+OL,17,BA2861FIVL         C1605B  expected 1559
 OL,19,BA2243FRIX         C1645B
-OL,20,BA2817FALG         C1710B
+OL,20,BA2817FALG         C1710B  expected 1716
 OL,21,BA2705FLanzarote   C1750B  expected 1751
+OL,22,BA8096FMalaga      C1845B
+OL,23,BA8090FBIO         C1850B
+OL,24,AEuropean BGatwick CWorld Clock FTV Guide
+FL,408,410,298,210,8ff,8ff
+PN,41002
+SC,0002
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F410A1796817005
+OL,1,]DBRITISH AIRWAYS  G]AGatwick/Birmingham
+OL,2,         ]AGatwick arrivals  G\2/3
+OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
+OL,4,D``````````````````````````````````````
+OL,5,G]A FLIGHT ARRIVALS FOR WEDNESDAY 09DEC
+OL,6,BA4238FMadrid      C1900B
+OL,7,BA8046FFLR         C1915B
+OL,8,BA2717FFNC         C1955B  expected 1959
+OL,9,BA2707FGran CanariaC2030B
+OL,10,BA2815FSSH         C2100B  expected 2055
+OL,12,BA2643FMalaga      C2110B
+OL,13,BA2703FTenerife    C2245B
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff
 PN,41003
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F410A1796794628
+OL,0,        ECIMSBORACLE     F410A1796817005
 OL,1,]DBRITISH AIRWAYS  G]AGatwick/Birmingham
 OL,2,         ]ABirmingham arrivalsG\3/3
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
 OL,5,G]A FLIGHT ARRIVALS FOR WEDNESDAY 09DEC
-OL,6,BA2102FDublin      C0750B
-OL,7,BA7831FAberdeen    C0800B
-OL,8,BA8892FBelfast     C0805B
-OL,9,BA8930FDublin      C0840B
-OL,10,BA2126FDublin      C1050B
-OL,12,BA8998FBelfast     C1125B
-OL,13,BA4482FDoha        C1240B  expected 1304
-OL,14,BA8886FBelfast     C1455B
+OL,6,BA8998FBelfast     C1125B
+OL,7,BA4482FDoha        C1240B  expected 1247
+OL,8,BA8886FBelfast     C1455B
+OL,9,BA2112FDublin      C1630B
+OL,10,BA8896FBelfast     C1910B
+OL,12,BA8858FDublin      C1930B
+OL,13,BA7837FAberdeen    C1935B
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff

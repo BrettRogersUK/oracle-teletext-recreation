@@ -2,7 +2,7 @@ PN,41401
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F414A1796794639
+OL,0,        ECIMSBORACLE     F414A1796817016
 OL,1,T]W^   ~   ||%                    G1/2
 OL,2,T]W^  :! p{?     Q jj51~{4k7jujwjw=
 OL,3,T]W^ b(nb|4   Q+..!/$/*%*%*%/*-*%/
@@ -11,7 +11,7 @@ OL,5,T]W^  &h?{%
 OL,6,T]R^    z,  G Rain at times.
 OL,7,T]R^  "%59t G  Max 11c
 OL,8,T]R^up  %hF12R
-OL,9,T]R^   ??   B Cloudy, drizzle.
+OL,9,T]R^   ??   B Rain at times.
 OL,10,T]F12R         BMax 12c
 OL,11,T]R^h.   '  
 OL,12,T]R^"5      j0
@@ -32,7 +32,7 @@ PN,41402
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F414A1796794639
+OL,0,        ECIMSBORACLE     F414A1796817016
 OL,1,Qjj51~{4k7jujwjw= #############C2/2Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/FCUK - TWO DAY    Qj
 OL,3,Q5C              R B CWEATHERWATCH    Qj

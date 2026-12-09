@@ -1,100 +1,26 @@
-PN,13101
-SC,0001
-CT,20,T
+PN,13100
+SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F131A1796794462
-OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G1/4
-OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
-OL,3,Q5CMOTORSPORT NEWS                    Qj
+OL,0,        ECIMSBORACLE     F131A1796816832
+OL,1,Q{$j5~c1{$z5#######################k
+OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
+OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
-OL,5,CHamilton to keep speaking up despite
-OL,6,CMusk's 'hypocrite' comment
-OL,8,FLewis Hamilton says he will continue
-OL,9,Fto speak out on social and
-OL,10,Fhumanitarian issues despite being
-OL,11,Fcalled a "hypocrite" by Elon Musk.
-OL,13,FHamilton said he would "rather face
-OL,14,Fcriticism for speaking up than avoid
-OL,15,Fit by staying quiet".
+OL,5,CExeter boss hopes Champions Cup can
+OL,6,Ckickstart season
+OL,8,FExeter boss Rob Baxter hopes a good
+OL,9,FChampions Cup performance against
+OL,10,FConnacht on Sunday can kickstart his
+OL,11,Fside's season.
+OL,13,FThe Chiefs have won just one game in
+OL,14,Fthe Prem and Europe this season.
+OL,16,FThey are second-from-bottom of the
+OL,17,FPrem table after their 31-31 draw at
+OL,18,FSale last weekend and were beaten 43-
+OL,19,F40 by in their opening Champions Cup
+OL,20,Fpool match by six-time champions
+OL,21,FToulouse in mid-October.
 OL,22,CSource: BBC Sport
 OL,23,A]
-OL,24,AFootball  BIn Brief C Rugby FSport Ind
-FL,140,139,184,130,8ff,8ff
-PN,13102
-SC,0002
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F131A1796794462
-OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G2/4
-OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
-OL,3,Q5CF1 DRIVERS' STANDINGS              Qj
-OL,4,Q#######################################
-OL,5,G  FDriver        BTeam        WinG  Pts
-OL,6,G 1FK. Antonelli  BMercedes     10G  442
-OL,7,G 2FM. Verstappen BRed Bull      5G  341
-OL,8,G 3FG. Russell    BMercedes      3G  294
-OL,9,G 4FL. Norris     BMcLaren       3G  284
-OL,10,G 5FL. Hamilton   BFerrari       1G  283
-OL,11,G 6FC. Leclerc    BFerrari       1G  262
-OL,12,G 7FO. Piastri    BMcLaren       0G  200
-OL,13,G 8FI. Hadjar     BRed Bull      0G  130
-OL,14,G 9FL. Lawson     BRacing Bulls  0G   91
-OL,15,G10FP. Gasly      BAlpine        0G   54
-OL,16,G11FA. Lindblad   BRacing Bulls  0G   38
-OL,17,G12FF. Colapinto  BAlpine        0G   35
-OL,18,G13FO. Bearman    BHaas          0G   24
-OL,22,CSource: BBC Sport, updated 06.12
-OL,23,A]
-OL,24,AFootball  BIn Brief C Rugby FSport Ind
-FL,140,139,184,130,8ff,8ff
-PN,13103
-SC,0003
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F131A1796794462
-OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G3/4
-OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
-OL,3,Q5CF1 DRIVERS' STANDINGS              Qj
-OL,4,Q#######################################
-OL,5,G  FDriver        BTeam        WinG  Pts
-OL,6,G14FG. Bortoleto  BAudi          0G   15
-OL,7,G15FN. Hulkenberg BAudi          0G   14
-OL,8,G16FC. Sainz Jnr  BWilliams      0G   11
-OL,9,G17FE. Ocon       BHaas          0G    7
-OL,10,G18FF. Alonso     BAston Martin  0G    7
-OL,11,G19FA. Albon      BWilliams      0G    5
-OL,12,G20FY. Tsunoda    BRacing Bulls  0G    1
-OL,13,G21FR. Hirakawa   BHaas          0G    1
-OL,14,G22FL. Stroll     BAston Martin  0G    0
-OL,15,G23FV. Bottas     BCadillac      0G    0
-OL,16,G24FS. Perez      BCadillac      0G    0
-OL,17,G25FR. Camara     BHaas          0G    0
-OL,22,CSource: BBC Sport, updated 06.12
-OL,23,A]
-OL,24,AFootball  BIn Brief C Rugby FSport Ind
-FL,140,139,184,130,8ff,8ff
-PN,13104
-SC,0004
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F131A1796794462
-OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G4/4
-OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
-OL,3,Q5CF1 CONSTRUCTORS' STANDINGS         Qj
-OL,4,Q#######################################
-OL,5,G  FTeam            B Win PodG   Pts
-OL,6,G 1FMercedes        B  13  27G   736
-OL,7,G 2FFerrari         B   2  13G   545
-OL,8,G 3FRed Bull        B   5  17G   485
-OL,9,G 4FMcLaren         B   3  12G   484
-OL,10,G 5FRacing Bulls    B   0   0G   116
-OL,11,G 6FAlpine          B   0   0G    89
-OL,12,G 7FHaas            B   0   0G    32
-OL,13,G 8FAudi            B   0   0G    29
-OL,14,G 9FWilliams        B   0   0G    16
-OL,15,G10FAston Martin    B   0   0G     7
-OL,16,G11FCadillac        B   0   0G     0
-OL,22,CSource: BBC Sport, updated 06.12
-OL,23,A]
-OL,24,AFootball  BIn Brief C Rugby FSport Ind
-FL,140,139,184,130,8ff,8ff
+OL,24,A Latest  B Fixtures C  Tables  F Index
+FL,185,187,189,130,8ff,8ff

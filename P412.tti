@@ -2,112 +2,84 @@ PN,41201
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F412A1796794628
+OL,0,        ECIMSBORACLE     F412A1796817005
 OL,1,]DBRITISH AIRWAYS  G]A Irish Airports
-OL,2,         ]ADublin arrivals   G\1/5
+OL,2,         ]ADublin arrivals   G\1/4
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
 OL,5,G]A FLIGHT ARRIVALS FOR WEDNESDAY 09DEC
-OL,6,BA6162FBDL         C0505B  landed 0429
-OL,7,BA6156FToronto     C0510B  expected 0445
-OL,8,BA6132FNewark      C0515B  landed 0431
-OL,9,BA6142FChicago     C0515B  expected 0456
-OL,10,BA6150FPhiladelphiaC0515B
-OL,12,BA2070FNew York    C0700B
-OL,13,BA824 FHeathrow    C0750B  expected 0756
-OL,14,BA4460FLondon City C0815B  expected 0804
-OL,15,BA6136FBoston      C0820B  expected 0740
-OL,16,BA2085FBNA         C0840B  expected 0805
-OL,17,BA6158FWashington  C0845B  expected 0759
-OL,19,BA6128FNew York    C0845B  expected 0814
-OL,20,BA8911FDonegal     C0850B
-OL,21,BA2087FPIT         C0850B  expected 0800
-OL,22,BA1579FPhiladelphiaC0900B  expected 0901
-OL,23,BA6120FOrlando     C0905B
+OL,6,BA5955FHeathrow    C1115B
+OL,7,BA6146FSan Fran    C1130B  expected 1126
+OL,8,BA830 FHeathrow    C1210A  cancelled
+OL,9,BA2127FBirmingham  C1240B
+OL,10,BA8869FManchester  C1315B
+OL,12,BA8923FGlasgow     C1320B
+OL,13,BA5959FHeathrow    C1335B
+OL,14,BA8937FBristol     C1335B
+OL,15,BA8947FEdinburgh   C1340B
+OL,16,BA8851FLiverpool   C1340B  expected 1400
+OL,17,BA8983FAberdeen    C1420B
+OL,19,BA826 FHeathrow    C1420B
+OL,20,BA8925FGlasgow     C1430B  expected 1447
+OL,21,BA2079FManchester  C1515B
+OL,22,BA4464FLondon City C1520B
+OL,23,BA8913FDonegal     C1530B
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff
 PN,41202
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F412A1796794628
+OL,0,        ECIMSBORACLE     F412A1796817005
 OL,1,]DBRITISH AIRWAYS  G]A Irish Airports
-OL,2,         ]ADublin arrivals   G\2/5
+OL,2,         ]ADublin arrivals   G\2/4
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
 OL,5,G]A FLIGHT ARRIVALS FOR WEDNESDAY 09DEC
-OL,6,BA5951FHeathrow    C0910B
-OL,7,BA2073FManchester  C0915B
-OL,8,BA2103FBirmingham  C0930B
-OL,9,BA6144FChicago     C0930B  expected 0924
-OL,10,BA828 FHeathrow    C0940B  expected 0941
-OL,12,BA8921FGlasgow     C0940B
-OL,13,BA8945FEdinburgh   C0950B
-OL,14,BA8961FLeeds       C0950B
-OL,15,BA8965FNewcastle   C0955B
-OL,16,BA5953FHeathrow    C1015B
-OL,17,BA8931FBirmingham  C1030B
-OL,19,BA4462FLondon City C1030B
-OL,20,BA6165FManchester  C1055B
-OL,21,BA8981FSouthampton C1100B
-OL,22,BA5955FHeathrow    C1115B
-OL,23,BA6146FSan Fran    C1130B
+OL,6,BA5965FHeathrow    C1540B
+OL,7,BA4466FLondon City C1620B  expected 1617
+OL,8,BA8941FBristol     C1640B
+OL,9,BA834 FHeathrow    C1655B
+OL,10,BA8871FLeeds       C1700B  expected 1654
+OL,12,BA2121FManchester  C1715B
+OL,13,BA8853FLiverpool   C1720B  expected 1713
+OL,14,BA8951FEdinburgh   C1740B
+OL,15,BA5969FHeathrow    C1745B
+OL,16,BA2113FBirmingham  C1820B
+OL,17,BA8955FManchester  C1825B
+OL,19,BA4468FLondon City C1835B
+OL,20,BA2105FEdinburgh   C1835B
+OL,21,BA5973FHeathrow    C1905B
+OL,22,BA4472FLondon City C1925B
+OL,23,BA838 FHeathrow    C1945B
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff
 PN,41203
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F412A1796794628
+OL,0,        ECIMSBORACLE     F412A1796817005
 OL,1,]DBRITISH AIRWAYS  G]A Irish Airports
-OL,2,         ]ADublin arrivals   G\3/5
+OL,2,         ]ACork arrivals     G\3/4
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
 OL,5,G]A FLIGHT ARRIVALS FOR WEDNESDAY 09DEC
-OL,6,BA830 FHeathrow    C1210A  cancelled
-OL,7,BA2127FBirmingham  C1240B
-OL,8,BA8869FManchester  C1315B
-OL,9,BA8923FGlasgow     C1320B
-OL,10,BA5959FHeathrow    C1335B
-OL,12,BA8937FBristol     C1335B
-OL,13,BA8947FEdinburgh   C1340B
-OL,14,BA8851FLiverpool   C1340B
-OL,15,BA8983FAberdeen    C1420B
-OL,16,BA826 FHeathrow    C1420B
-OL,17,BA8925FGlasgow     C1430B
-OL,19,BA2079FManchester  C1515B
-OL,20,BA4464FLondon City C1520B
-OL,21,BA8913FDonegal     C1530B
-OL,22,BA5965FHeathrow    C1540B
+OL,6,BA5927FHeathrow    C1110B
+OL,7,BA5929FHeathrow    C1525B
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff
 PN,41204
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F412A1796794628
+OL,0,        ECIMSBORACLE     F412A1796817005
 OL,1,]DBRITISH AIRWAYS  G]A Irish Airports
-OL,2,         ]ACork arrivals     G\4/5
+OL,2,         ]AShannon arrivals  G\4/4
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
 OL,5,G]A FLIGHT ARRIVALS FOR WEDNESDAY 09DEC
-OL,6,BA2111FBristol     C0955B
-OL,7,BA5927FHeathrow    C1110B
-OL,8,BA5929FHeathrow    C1525B
-OL,24,AEuropean BGatwick CWorld Clock FTV Guide
-FL,408,410,298,210,8ff,8ff
-PN,41205
-SC,0005
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F412A1796794628
-OL,1,]DBRITISH AIRWAYS  G]A Irish Airports
-OL,2,         ]AShannon arrivals  G\5/5
-OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
-OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR WEDNESDAY 09DEC
-OL,6,BA6134FBoston      C0550B  expected 0447
-OL,7,BA6130FNew York    C0610B  expected 0543
-OL,8,BA5941FHeathrow    C1130B
+OL,6,BA5941FHeathrow    C1130B
+OL,7,BA5943FHeathrow    C1645B
+OL,8,BA5945FHeathrow    C1925B
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff

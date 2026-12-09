@@ -1,45 +1,22 @@
-PN,40701
-SC,0001
-CT,10,T
+PN,40700
+SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F407A1796794628
+OL,0,        ECIMSBORACLE     F407A1796817005
 OL,1,]DBRITISH AIRWAYS  G]A London Heathrow
-OL,2,         ]ADomestic arrivals G\1/2
+OL,2,         ]ADomestic arrivals G\
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
 OL,5,G]A FLIGHT ARRIVALS FOR WEDNESDAY 09DEC
-OL,6,BA1323FAberdeen    C0715B
-OL,7,BA1497FGlasgow     C0720B
-OL,8,BA1383FManchester  C0725B  expected 0656
-OL,9,BA1461FEdinburgh   C0805B  expected 0739
-OL,10,BA1411FBelfast     C0810B  expected 0738
-OL,12,BA1341FNewcastle   C0810B  expected 0743
-OL,13,BA1357FJersey      C0830B  expected 0811
-OL,14,BA1463FEdinburgh   C0845B  expected 0819
-OL,15,BA4003FIsle of Man C0900B
-OL,16,BA1465FEdinburgh   C0940B  expected 0911
-OL,17,BA1499FGlasgow     C0950B  expected 0928
-OL,19,BA1359FManchester  C0950B
-OL,20,BA1391FBelfast     C1005B
-OL,21,BA1439FEdinburgh   C1020B  expected 1001
-OL,22,BA1473FGlasgow     C1030B  expected 1007
-OL,23,BA1361FManchester  C1035B
-OL,24,AEuropean BGatwick CWorld Clock FTV Guide
-FL,408,410,298,210,8ff,8ff
-PN,40702
-SC,0002
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F407A1796794628
-OL,1,]DBRITISH AIRWAYS  G]A London Heathrow
-OL,2,         ]ADomestic arrivals G\2/2
-OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
-OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR WEDNESDAY 09DEC
-OL,6,BA1393FBelfast     C1040B
-OL,7,BA1301FAberdeen    C1100B  expected 1030
-OL,8,BA1329FNewcastle   C1100B  expected 1038
-OL,9,BA1441FEdinburgh   C1105B  expected 1043
-OL,10,BA1475FGlasgow     C1120B  expected 1059
+OL,6,BA1475FGlasgow     C1120B  expected 1059
+OL,7,BA1347FJersey      C1145A  cancelled
+OL,8,BA1421FInverness   C1155B  expected 1135
+OL,9,BA1303FAberdeen    C1230A  cancelled
+OL,10,BA1477FGlasgow     C1230B
+OL,12,BA1443FEdinburgh   C1230B  expected 1206
+OL,13,BA1395FBelfast     C1305A  cancelled
+OL,14,BA1479FGlasgow     C1315B
+OL,15,BA1367FManchester  C1325B
+OL,16,BA1331FNewcastle   C1345B
+OL,17,BA1399FBelfast     C1345B
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff

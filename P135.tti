@@ -1,25 +1,105 @@
-PN,13500
-SC,0000
+PN,13501
+SC,0001
+CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F135A1796794462
-OL,1,Q{$~k4oz%h7}h7q######################k
-OL,2,Q/.!+.!/*%/*%/"-'     CBOXING NEWS    Qj
-OL,3,Q5C                                   Qj
+OL,0,        ECIMSBORACLE     F135A1796816833
+OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G1/4
+OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
+OL,3,Q5CMOTORSPORT NEWS                    Qj
 OL,4,Q#######################################
-OL,5,CKlitschko predicts victory for
-OL,6,C'powerhouse' Joshua
-OL,8,FWladimir Klitschko has backed Anthony
-OL,9,FJoshua to beat Tyson Fury in the
-OL,10,Fpair's long-awaited fight in Cardiff.
-OL,12,FThe two former world heavyweight
-OL,13,Fchampions will headline Friday's card
-OL,14,Fat Cardiff's Principality Stadium in a
-OL,15,Ffight more than a decade in the making.
-OL,17,FThey are expected to walk to the ring
-OL,18,Fno earlier than 01:00 GMT on Saturday
-OL,19,Fto accommodate American television
-OL,20,Faudiences.
+OL,5,CMore sprints and engine tweaks - what's
+OL,6,Cnew in F1 in 2027?
+OL,8,FWith Kimi Antonelli crowned drivers'
+OL,9,Fchampion and his Mercedes team the
+OL,10,Fconstructors' winners in 2026,
+OL,11,Fattention now turns to the 2027 season.
+OL,13,FNext year, Formula 1 introduces more
+OL,14,Fsprint races, a change to the engine
+OL,15,Fdesign and Turkey and Portugal return
+OL,16,Fto the calendar.
+OL,18,FBBC Sport breaks down what to expect
+OL,19,Fwhen the campaign starts in March,
+OL,20,Fwith the first race scheduled in
+OL,21,FBahrain, from 12-14 March.
 OL,22,CSource: BBC Sport
 OL,23,A]
-OL,24,AIn Brief  BFootball C Rugby FSport Ind
-FL,139,140,184,130,8ff,8ff
+OL,24,AFootball  BIn Brief C Rugby FSport Ind
+FL,140,139,184,130,8ff,8ff
+PN,13502
+SC,0002
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F135A1796816833
+OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G2/4
+OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
+OL,3,Q5CF1 DRIVERS' STANDINGS              Qj
+OL,4,Q#######################################
+OL,5,G  FDriver        BTeam        WinG  Pts
+OL,6,G 1FK. Antonelli  BMercedes     10G  442
+OL,7,G 2FM. Verstappen BRed Bull      5G  341
+OL,8,G 3FG. Russell    BMercedes      3G  294
+OL,9,G 4FL. Norris     BMcLaren       3G  284
+OL,10,G 5FL. Hamilton   BFerrari       1G  283
+OL,11,G 6FC. Leclerc    BFerrari       1G  262
+OL,12,G 7FO. Piastri    BMcLaren       0G  200
+OL,13,G 8FI. Hadjar     BRed Bull      0G  130
+OL,14,G 9FL. Lawson     BRacing Bulls  0G   91
+OL,15,G10FP. Gasly      BAlpine        0G   54
+OL,16,G11FA. Lindblad   BRacing Bulls  0G   38
+OL,17,G12FF. Colapinto  BAlpine        0G   35
+OL,18,G13FO. Bearman    BHaas          0G   24
+OL,22,CSource: BBC Sport, updated 06.12
+OL,23,A]
+OL,24,AFootball  BIn Brief C Rugby FSport Ind
+FL,140,139,184,130,8ff,8ff
+PN,13503
+SC,0003
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F135A1796816833
+OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G3/4
+OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
+OL,3,Q5CF1 DRIVERS' STANDINGS              Qj
+OL,4,Q#######################################
+OL,5,G  FDriver        BTeam        WinG  Pts
+OL,6,G14FG. Bortoleto  BAudi          0G   15
+OL,7,G15FN. Hulkenberg BAudi          0G   14
+OL,8,G16FC. Sainz Jnr  BWilliams      0G   11
+OL,9,G17FE. Ocon       BHaas          0G    7
+OL,10,G18FF. Alonso     BAston Martin  0G    7
+OL,11,G19FA. Albon      BWilliams      0G    5
+OL,12,G20FY. Tsunoda    BRacing Bulls  0G    1
+OL,13,G21FR. Hirakawa   BHaas          0G    1
+OL,14,G22FL. Stroll     BAston Martin  0G    0
+OL,15,G23FV. Bottas     BCadillac      0G    0
+OL,16,G24FS. Perez      BCadillac      0G    0
+OL,17,G25FR. Camara     BHaas          0G    0
+OL,22,CSource: BBC Sport, updated 06.12
+OL,23,A]
+OL,24,AFootball  BIn Brief C Rugby FSport Ind
+FL,140,139,184,130,8ff,8ff
+PN,13504
+SC,0004
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F135A1796816833
+OL,1,Q~kk4~k4k7h7}jw=hwsjw=h7}jw="!####G4/4
+OL,2,Q/**%+.!*%"-'*%/(,'*% "-'*%/ /C       Qj
+OL,3,Q5CF1 CONSTRUCTORS' STANDINGS         Qj
+OL,4,Q#######################################
+OL,5,G  FTeam            B Win PodG   Pts
+OL,6,G 1FMercedes        B  13  27G   736
+OL,7,G 2FFerrari         B   2  13G   545
+OL,8,G 3FRed Bull        B   5  17G   485
+OL,9,G 4FMcLaren         B   3  12G   484
+OL,10,G 5FRacing Bulls    B   0   0G   116
+OL,11,G 6FAlpine          B   0   0G    89
+OL,12,G 7FHaas            B   0   0G    32
+OL,13,G 8FAudi            B   0   0G    29
+OL,14,G 9FWilliams        B   0   0G    16
+OL,15,G10FAston Martin    B   0   0G     7
+OL,16,G11FCadillac        B   0   0G     0
+OL,22,CSource: BBC Sport, updated 06.12
+OL,23,A]
+OL,24,AFootball  BIn Brief C Rugby FSport Ind
+FL,140,139,184,130,8ff,8ff

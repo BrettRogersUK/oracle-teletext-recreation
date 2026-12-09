@@ -1,7 +1,7 @@
 PN,17000
 SC,0000
 PS,8000
-OL,0,        ECIMSBORACLE     F170A1796794508
+OL,0,        ECIMSBORACLE     F170A1796816878
 OL,1,Q~+${$h7-ju?jw"!################G
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET           Qj
 OL,3,Q5GTO DECEMBER 9        B             Qj
@@ -11,11 +11,15 @@ OL,6,CFixturesG the next 7 days          B172
 OL,7,CScorecardsG latest matches         B173
 OL,9,CLATEST SCORES
 OL,10,GDubai Capita 160-8 v Sharjah Warr 164-6
-OL,11,GAustralia 119-3 v New Zealand
-OL,12,GPakistan Under- 156-2 v England Under-1
+OL,11,GAustralia 294-6 v New Zealand
+OL,12,GPakistan Unde 270-9 v England Under 151
 OL,14,CLATEST NEWS
-OL,15,FEx-England captain Stokes signs neB171
-OL,16,FWhen is England's tour of BangladeB171
+OL,15,FBoos for Australia captain CumminsB171
+OL,16,FJersey suffer Uganda loss in WorldB171
+OL,17,FHow friends risked a house depositB171
+OL,18,FCarse in contention for Test returB171
+OL,19,FEx-England captain Stokes signs neB171
+OL,20,FWhen is England's tour of BangladeB171
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
