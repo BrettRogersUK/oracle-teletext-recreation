@@ -1,25 +1,22 @@
 PN,10900
 SC,0000
 PS,8000
-OL,0,        ECIMSBORACLE     F109A1796818887
+OL,0,        ECIMSBORACLE     F109A1796839463
 OL,1,V7w3s7s35E
-OL,2,V55555555CFlights cancelled across
-OL,3,Vu5u5u5u5CJapan after outage hits...
+OL,2,V55555555CUS Federal Reserve expected
+OL,3,Vu5u5u5u5Cto raise rates as Trump...
 OL,4,G
-OL,5,GMore than 110 flights were cancelled
-OL,6,Gin Japan after reported outages at
-OL,7,Gdozens of airports across the country.
-OL,9,GIn response to the BBC's query about
-OL,10,Gthe outages, aviation services
-OL,11,Gprovider Amadeus confirmed that it was
-OL,12,Gdue to an issue with their systems,
-OL,13,Gwhich were "seeing recovery".
-OL,14,C
-OL,15,GMore than 50 airports and some 14,000
-OL,16,Gtravellers across the country were
-OL,17,Gaffected, according to Japan Airlines
-OL,18,G- including Haneda Airport in Tokyo,
-OL,19,Gthe country's busiest flight hub.
+OL,5,GThe US Federal Reserve is expected to
+OL,6,Graise interest rates in its last
+OL,7,Gmeeting of the year, but President
+OL,8,GDonald Trump has urged the central
+OL,9,Gbank to cut them instead.
+OL,11,GIn its last meeting, the Fed held
+OL,12,Ginterest rates at 3.75% - 4%.
+OL,14,GBut economists expect an increase to
+OL,15,G4%-4.25% as inflation remains above
+OL,16,Gthe Fed's target.
+OL,19,C
 OL,20,C
 OL,21,FSource: BBC News
 OL,22,C]MDE/DISNEY - KIDS GO FREE A p370/379

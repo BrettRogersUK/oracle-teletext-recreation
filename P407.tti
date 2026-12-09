@@ -1,22 +1,25 @@
 PN,40700
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F407A1796817005
+OL,0,        ECIMSBORACLE     F407A1796839427
 OL,1,]DBRITISH AIRWAYS  G]A London Heathrow
 OL,2,         ]ADomestic arrivals G\
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
 OL,5,G]A FLIGHT ARRIVALS FOR WEDNESDAY 09DEC
-OL,6,BA1475FGlasgow     C1120B  expected 1059
-OL,7,BA1347FJersey      C1145A  cancelled
-OL,8,BA1421FInverness   C1155B  expected 1135
-OL,9,BA1303FAberdeen    C1230A  cancelled
-OL,10,BA1477FGlasgow     C1230B
-OL,12,BA1443FEdinburgh   C1230B  expected 1206
-OL,13,BA1395FBelfast     C1305A  cancelled
-OL,14,BA1479FGlasgow     C1315B
-OL,15,BA1367FManchester  C1325B
-OL,16,BA1331FNewcastle   C1345B
-OL,17,BA1399FBelfast     C1345B
+OL,6,BA1453FEdinburgh   C1740B  expected 1739
+OL,7,BA7829FIsle of Man C1745B  expected 1717
+OL,8,BA1485FGlasgow     C1800B
+OL,9,BA1353FJersey      C1800B  expected 1753
+OL,10,BA1335FNewcastle   C1805B
+OL,12,BA1313FAberdeen    C1815B  expected 1755
+OL,13,BA1373FManchester  C1825B
+OL,14,BA1403FBelfast     C1855B
+OL,15,BA1455FEdinburgh   C1925B
+OL,16,BA1487FGlasgow     C1930B
+OL,17,BA1355FJersey      C1940B
+OL,19,BA1457FEdinburgh   C2025B  expected 2014
+OL,20,BA1489FGlasgow     C2035B
+OL,21,BA1337FNewcastle   C2045B
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff
