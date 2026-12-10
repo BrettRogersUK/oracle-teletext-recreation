@@ -2,21 +2,21 @@ PN,40201
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F402A1796839404
+OL,0,        ECIMSBORACLE     F402A1796884197
 OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,,A1/2
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
 OL,4,Q#######################################
-OL,5,CNATIONAL HW LONDON & SE REPORT WEDNESDA
+OL,5,CNATIONAL HW LONDON & SE REPORT THURSDAY
 OL,7,BLondon & South East:
-OL,8,FM3GHampshireCsouthbound hardshoulder
-OL,9, Cclosure (78/3 to 79/0)
-OL,11,FM25GKentCAnti-clockwise Jct 3 exit slip
-OL,12, Croad 24 Hour lane closure
-OL,14,FM25GSurreyCClockwise Jct 11 exit slip
-OL,15, Croad lane 1 closure
-OL,17,FM27GHampshireCeastbound narrow lanes
-OL,18, Cand lane 1 closure (34/7 to 39/7)
+OL,8,FA1(M)GHertsCnorthbound Jct 8 exit slip
+OL,9, Croad hard shoulder closure
+OL,11,FM23GSurreyCnorthbound Jct 10 lane 1
+OL,12, Cclosure and exit slip road
+OL,14,FM25GKentCAnti-clockwise Jct 3 exit slip
+OL,15, Croad 24 Hour lane closure
+OL,17,FM25GSurreyCClockwise Jct 11 exit slip
+OL,18, Croad lane 1 closure
 OL,20,                        Cmore follows G>
 OL,21, ]D   POWERED BY 'NATIONAL HIGHWAYS'
 OL,22,G]D       TRANSPORT DATA FEEDS
@@ -26,17 +26,17 @@ PN,40202
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F402A1796839404
+OL,0,        ECIMSBORACLE     F402A1796884197
 OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,,A2/2
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
 OL,4,Q#######################################
-OL,5,CNATIONAL HW LONDON & SE REPORT WEDNESDA
+OL,5,CNATIONAL HW LONDON & SE REPORT THURSDAY
 OL,7,BLondon & South East:
-OL,8,FA2GKentCeastbound hard shoulder closure
-OL,9, C(40/7A to 41/8A)
+OL,8,FM40GBucksCSouthbound, Jct 5 to Jct 4
+OL,9, Chard shoulder closure
 OL,11,FA2GKentCeastbound hard shoulder closure
-OL,12, C(39/8A to 40/7A)
+OL,12, C(40/7A to 41/8A)
 OL,21, ]D   POWERED BY 'NATIONAL HIGHWAYS'
 OL,22,G]D       TRANSPORT DATA FEEDS
 OL,23,G]D    www.nationalhighways.co.uk

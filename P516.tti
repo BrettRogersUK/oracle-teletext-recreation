@@ -1,18 +1,19 @@
 PN,51600
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F516A1796774734
+OL,0,        ECIMSBORACLE     F516A1796861134
 OL,1,Qh7#}j5j5"c?  k7j5~kk41##############k
 OL,2,Q"-='"-.!/*-,  *%*%/**%/$S   CEVERY   Qj
 OL,3,Q5   C     A                 C DAY    Qj
 OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
 OL,5,FQuestion 6 of 10              CScore: 0
-OL,6,BHistory
-OL,8,G Who was the first president of Kenya?
-OL,14,AAG Oginga Odinga
-OL,16,BBG Jomo Kenyatta
-OL,18,CCG Daniel Moi
-OL,20,FDG Tom Mboya
+OL,6,BArt
+OL,8,G What color is produced by mixing black
+OL,9,G and white?
+OL,14,AAG White
+OL,16,BBG Brown
+OL,18,CCG Black
+OL,20,FDG Grey
 OL,22,F Press the colour of your answer
 OL,24,AA BB CC FD
-FL,522,523,522,522,8ff,500
+FL,522,522,522,523,8ff,500

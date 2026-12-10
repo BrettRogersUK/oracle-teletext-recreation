@@ -2,7 +2,7 @@ PN,18701
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796839323
+OL,0,        ECIMSBORACLE     F187A1796884117
 OL,1,Q{$j5~c1{$z5##################G1/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
@@ -31,7 +31,7 @@ PN,18702
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796839323
+OL,0,        ECIMSBORACLE     F187A1796884117
 OL,1,Q{$j5~c1{$z5##################G2/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
@@ -61,7 +61,7 @@ PN,18703
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796839323
+OL,0,        ECIMSBORACLE     F187A1796884117
 OL,1,Q{$j5~c1{$z5##################G3/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
@@ -91,7 +91,7 @@ PN,18704
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796839323
+OL,0,        ECIMSBORACLE     F187A1796884117
 OL,1,Q{$j5~c1{$z5##################G4/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
@@ -121,7 +121,7 @@ PN,18705
 SC,0005
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796839323
+OL,0,        ECIMSBORACLE     F187A1796884117
 OL,1,Q{$j5~c1{$z5##################G5/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
@@ -151,7 +151,7 @@ PN,18706
 SC,0006
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796839323
+OL,0,        ECIMSBORACLE     F187A1796884117
 OL,1,Q{$j5~c1{$z5##################G6/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
@@ -181,7 +181,7 @@ PN,18707
 SC,0007
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796839323
+OL,0,        ECIMSBORACLE     F187A1796884117
 OL,1,Q{$j5~c1{$z5##################G7/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
@@ -211,7 +211,7 @@ PN,18708
 SC,0008
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796839323
+OL,0,        ECIMSBORACLE     F187A1796884117
 OL,1,Q{$j5~c1{$z5##################G8/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
@@ -241,7 +241,7 @@ PN,18709
 SC,0009
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796839323
+OL,0,        ECIMSBORACLE     F187A1796884117
 OL,1,Q{$j5~c1{$z5##################G9/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
@@ -271,26 +271,26 @@ PN,18710
 SC,0010
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796839323
+OL,0,        ECIMSBORACLE     F187A1796884117
 OL,1,Q{$j5~c1{$z5#################G10/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
-OL,5,CFRIDAY 4 DECEMBER             BResults
-OL,6,EUnited Rugby Championship
-OL,7,FEdinburgh      G 26-21 FDragons
-OL,8,FOspreys        G  7-45 FLeinster
-OL,9,EPremiership Women's Rugby
-OL,10,FTrailfinders W G 48-33 FBristol Bears W
-OL,11,EEnglish Champ Rugby
-OL,12,FNottingham     G 36-21 FCaldy
-OL,13,EEnglish Gallagher Prem
-OL,14,FBath           G 26-38 FBristol
-OL,15,EEnglish National League 1
-OL,16,FRams           G 45-17 FLondon Scottish
-OL,18,CTHURSDAY 10 DECEMBER          BFixtures
-OL,19,ESuper Rygbi Cymru Trophy
-OL,20,B19.30FNewport       G v FEbbw Vale
+OL,5,CTHURSDAY 10 DECEMBER          BFixtures
+OL,6,ESuper Rygbi Cymru Trophy
+OL,7,B19.30FNewport       G v FEbbw Vale
+OL,9,CFRIDAY 11 DECEMBER            BFixtures
+OL,10,EInvestec Champions Cup - Pool 1
+OL,11,B20.00FGlasgow       G v FPau
+OL,12,EInvestec Champions Cup - Pool 4
+OL,13,B20.00FStade Franc   G v FNorthampton
+OL,14,EPremiership Women's Rugby
+OL,15,B19.45FBristol Bears G v FGlos-Hartpury
+OL,17,CSATURDAY 12 DECEMBER          BFixtures
+OL,18,EArnold Clark Men's Premiership
+OL,19,B14.00FEdin Accies   G v FGlas Hutcheson
+OL,20,B15.00FHawick        G v FAyr
+OL,21,B15.00FKelso         G v FHeriots
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index

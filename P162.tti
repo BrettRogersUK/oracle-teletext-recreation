@@ -1,24 +1,24 @@
 PN,16201
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F162A1796839345
+OL,0,        ECIMSBORACLE     F162A1796884136
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  CCHAMPIONSHIP  Qj
-OL,3,Q5G  TO DECEMBER 9                    Qj
+OL,3,Q5G  TO DECEMBER 10                   Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
 OL,7,G 1FWolves       B20 12  5  3 36 20G 41
 OL,8,G 2FMiddlesbroughB20 11  6  3 37 23G 39
 OL,9,G 3FWest Brom    B20 11  6  3 32 19G 39
-OL,10,G 4FStoke City   B19 12  2  5 28 20G 38
+OL,10,G 4FStoke City   B20 12  2  6 28 22G 38
 OL,11,G 5FBirmingham   B20  9  6  5 36 24G 33
 OL,12,G 6FSwansea City B20 10  3  7 33 26G 33
-OL,13,G 7FSouthampton  B19 10  5  4 35 20G 31
+OL,13,G 7FSouthampton  B20 10  6  4 36 21G 32
 OL,14,G 8FSheff Utd    B20  7  8  5 30 24G 29
 OL,15,G 9FQPR          B20  7  8  5 27 22G 29
 OL,16,G10FWrexham      B20  7  8  5 24 22G 29
-OL,17,G11FBlackburn    B20  8  5  7 29 30G 29
-OL,18,G12FWest Ham     B20  7  7  6 40 28G 28
+OL,17,G11FPortsmouth   B20  8  5  7 23 22G 29
+OL,18,G12FBlackburn    B20  8  5  7 29 30G 29
 OL,21,                           C       >>>>>
 OL,22,W]A  Use 'HOLD' button if required
 OL,23,A] GSport headlines 130  Football 140
@@ -27,24 +27,24 @@ FL,213,219,250,269,8ff,100
 PN,16202
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F162A1796839345
+OL,0,        ECIMSBORACLE     F162A1796884136
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G2/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  CCHAMPIONSHIP  Qj
-OL,3,Q5G  TO DECEMBER 9                    Qj
+OL,3,Q5G  TO DECEMBER 10                   Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
-OL,7,G13FNorwich City B20  8  4  8 39 30G 28
-OL,8,G14FBolton       B20  8  3  9 31 37G 27
-OL,9,G15FPortsmouth   B19  7  5  7 22 22G 26
+OL,7,G13FWest Ham     B20  7  7  6 40 28G 28
+OL,8,G14FNorwich City B20  8  4  8 39 30G 28
+OL,9,G15FBolton       B20  8  3  9 31 37G 27
 OL,10,G16FCharlton     B20  6  5  9 20 29G 23
 OL,11,G17FMillwall     B20  6  4 10 28 34G 22
 OL,12,G18FCardiff City B20  5  7  8 32 39G 22
-OL,13,G19FBristol City B19  5  4 10 19 32G 19
-OL,14,G20FWatford      B20  4  5 11 17 33G 17
-OL,15,G21FLincoln      B19  4  4 11 17 34G 16
-OL,16,G22FBurnley      B19  2  9  8 26 36G 15
-OL,17,G23FPreston NE   B19  3  5 11 20 33G 14
-OL,18,G24FDerby County B19  2  6 11 15 36G 12
+OL,13,G19FLincoln      B20  5  4 11 19 34G 19
+OL,14,G20FBristol City B20  5  4 11 19 35G 19
+OL,15,G21FWatford      B20  4  5 11 17 33G 17
+OL,16,G22FBurnley      B20  2 10  8 27 37G 16
+OL,17,G23FDerby County B20  3  6 11 18 36G 15
+OL,18,G24FPreston NE   B20  3  5 12 20 34G 14
 OL,21,                           C       >>>>>
 OL,22,W]A  Use 'HOLD' button if required
 OL,23,A] GSport headlines 130  Football 140

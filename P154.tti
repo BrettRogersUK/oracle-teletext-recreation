@@ -1,8 +1,9 @@
-PN,15400
-SC,0000
+PN,15401
+SC,0001
+CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F154A1796839353
-OL,1,Q1~k4~k4k7jw=hw}j5j5#############G1/2Qk
+OL,0,        ECIMSBORACLE     F154A1796884144
+OL,1,Q1~k4~k4k7jw=hw}j5j5#############GG1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-   C LEAGUE TWO  Qj
 OL,3,Q5CFIXTURES & RESULTS                 Qj
 OL,4,Q#######################################
@@ -21,6 +22,21 @@ OL,16,F15.00G       SalfordC  v  GColchester
 OL,17,F15.00G    ShrewsburyC  v  GPort Vale
 OL,19,CTUESDAY 15 DECEMBER
 OL,20,F19.45G    ColchesterC  v  GPort Vale
+OL,22,CSource: BBC Sport
+OL,23,A] G Use 'HOLD' button if required
+OL,24,ANext League B Tables  CNews FSport Ind
+FL,155,160,140,130,8ff,100
+PN,15402
+SC,0002
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F154A1796884144
+OL,1,Q1~k4~k4k7jw=hw}j5j5#############GG2/2
+OL,2,Q/ +.!+.!*%*-'*%/*-*-   C LEAGUE TWO  Qj
+OL,3,Q5CFIXTURES & RESULTS                 Qj
+OL,4,Q#######################################
+OL,5,CTHURSDAY 17 DECEMBER
+OL,6,F20.00G         CreweC  v  GSalford
 OL,22,CSource: BBC Sport
 OL,23,A] G Use 'HOLD' button if required
 OL,24,ANext League B Tables  CNews FSport Ind

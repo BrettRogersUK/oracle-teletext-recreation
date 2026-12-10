@@ -1,21 +1,19 @@
 PN,51200
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F512A1796774734
+OL,0,        ECIMSBORACLE     F512A1796861134
 OL,1,Qh7#}j5j5"c?  k7j5~kk41##############k
 OL,2,Q"-='"-.!/*-,  *%*%/**%/$S   CEVERY   Qj
 OL,3,Q5   C     A                 C DAY    Qj
 OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
 OL,5,FQuestion 5 of 10              CScore: 1
-OL,6,BHistory
-OL,8,G The son of which pope supposedly held
-OL,9,G a lecherous fete involving 50
-OL,10,G courtesans in the papal palace?
-OL,14,AAG Innocent V
-OL,16,BBG Urban II
-OL,18,CCG Pius III
-OL,20,FDG Alexander VI
+OL,6,BArt
+OL,8,G Which artist painted the late 15th
+OL,9,G century mural 'The Last Supper'?
+OL,14,AAG Luca Pacioli
+OL,16,BBG Paolo Uccello
+OL,18,CCG Piero della Francesca
+OL,20,FDG Leonardo da Vinci
 OL,22,F Press the colour of your answer
 OL,24,AA BB CC FD
 FL,517,517,517,518,8ff,500
-OL,26,@qD@Osr

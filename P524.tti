@@ -1,19 +1,20 @@
 PN,52400
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F524A1796774734
+OL,0,        ECIMSBORACLE     F524A1796861134
 OL,1,Qh7#}j5j5"c?  k7j5~kk41##############k
 OL,2,Q"-='"-.!/*-,  *%*%/**%/$S   CEVERY   Qj
 OL,3,Q5   C     A                 C DAY    Qj
 OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
 OL,5,FQuestion 7 of 10              CScore: 2
-OL,6,BHistory
-OL,8,G Who led the Communist Revolution of
-OL,9,G Russia?
-OL,14,AAG Mikhail Gorbachev
-OL,16,BBG Vladimir Putin
-OL,18,CCG Joseph Stalin
-OL,20,FDG Vladimir Lenin
+OL,6,BArt
+OL,8,G What French sculptor designed the
+OL,9,G Statue of Liberty?
+OL,14,AAG Auguste Rodin
+OL,16,BBG Frederic Auguste Bartholdi
+OL,18,CCG Henri Matisse
+OL,20,FDG Jean-Leon Gerome
 OL,22,F Press the colour of your answer
 OL,24,AA BB CC FD
-FL,531,531,531,532,8ff,500
+FL,531,532,531,531,8ff,500
+OL,26,@xD@FrrxD@Hrr|D@Jrr|D@Orr|D@Qsw

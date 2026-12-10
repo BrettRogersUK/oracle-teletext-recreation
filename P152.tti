@@ -1,16 +1,26 @@
 PN,15200
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F152A1796839350
+OL,0,        ECIMSBORACLE     F152A1796884141
 OL,1,Q1~k4~k4k7jw=hw}j5j5#############G1/2Qk
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  C CHAMPIONSHIP Qj
 OL,3,Q5CFIXTURES & RESULTS                 Qj
 OL,4,Q#######################################
-OL,5,CWEDNESDAY 9 DECEMBER
-OL,6,F19.45G         DerbyC  v  GBristol C
-OL,7,F19.45G       LincolnC  v  GStoke
-OL,8,F19.45G       PrestonC  v  GPortsmouth
-OL,9,F20.00G   SouthamptonC  v  GBurnley
+OL,5,CFRIDAY 11 DECEMBER
+OL,6,F20.00G        BoltonC  v  GWrexham
+OL,8,CSATURDAY 12 DECEMBER
+OL,9,F12.30G       PrestonC  v  GMiddlesbroug
+OL,10,F12.30G           QPRC  v  GWatford
+OL,11,F12.30G         StokeC  v  GWest Brom
+OL,12,F15.00G     BlackburnC  v  GDerby
+OL,13,F15.00G       CardiffC  v  GSouthampton
+OL,14,F15.00G      CharltonC  v  GSwansea
+OL,15,F15.00G    PortsmouthC  v  GBirmingham
+OL,16,F15.00G     Sheff UtdC  v  GBurnley
+OL,17,F15.00G      West HamC  v  GBristol C
+OL,18,F15.00G        WolvesC  v  GMillwall
+OL,20,CSUNDAY 13 DECEMBER
+OL,21,F14.00G       LincolnC  v  GNorwich
 OL,22,CSource: BBC Sport
 OL,23,A] G Use 'HOLD' button if required
 OL,24,ANext League B Tables C News FSport Ind

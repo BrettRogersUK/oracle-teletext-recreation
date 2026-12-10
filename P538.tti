@@ -1,21 +1,19 @@
 PN,53800
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F538A1796774734
+OL,0,        ECIMSBORACLE     F538A1796861134
 OL,1,Qh7#}j5j5"c?  k7j5~kk41##############k
 OL,2,Q"-='"-.!/*-,  *%*%/**%/$S   CEVERY   Qj
 OL,3,Q5   C     A                 C DAY    Qj
 OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
 OL,5,FQuestion 9 of 10              CScore: 1
-OL,6,BHistory
-OL,8,G In 1720, England was in massive debt
-OL,9,G and became involved in the South Sea
-OL,10,G Bubble. Who was the main mastermind
-OL,11,G behind it?
-OL,14,AAG Robert Harley
-OL,16,BBG Daniel Defoe
-OL,18,CCG John Churchill
-OL,20,FDG John Blunt
+OL,6,BArt
+OL,8,G What nationality was the famous artist
+OL,9,G Van Gogh?
+OL,14,AAG Russian
+OL,16,BBG Dutch
+OL,18,CCG French
+OL,20,FDG Polish
 OL,22,F Press the colour of your answer
 OL,24,AA BB CC FD
-FL,547,547,547,548,8ff,500
+FL,547,548,547,547,8ff,500

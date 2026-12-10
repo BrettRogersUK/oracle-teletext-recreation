@@ -1,25 +1,45 @@
-PN,40700
-SC,0000
+PN,40701
+SC,0001
+CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F407A1796839427
+OL,0,        ECIMSBORACLE     F407A1796880486
 OL,1,]DBRITISH AIRWAYS  G]A London Heathrow
-OL,2,         ]ADomestic arrivals G\
+OL,2,         ]ADomestic arrivals G\1/2
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR WEDNESDAY 09DEC
-OL,6,BA1453FEdinburgh   C1740B  expected 1739
-OL,7,BA7829FIsle of Man C1745B  expected 1717
-OL,8,BA1485FGlasgow     C1800B
-OL,9,BA1353FJersey      C1800B  expected 1753
-OL,10,BA1335FNewcastle   C1805B
-OL,12,BA1313FAberdeen    C1815B  expected 1755
-OL,13,BA1373FManchester  C1825B
-OL,14,BA1403FBelfast     C1855B
-OL,15,BA1455FEdinburgh   C1925B
-OL,16,BA1487FGlasgow     C1930B
-OL,17,BA1355FJersey      C1940B
-OL,19,BA1457FEdinburgh   C2025B  expected 2014
-OL,20,BA1489FGlasgow     C2035B
-OL,21,BA1337FNewcastle   C2045B
+OL,5,G]A FLIGHT ARRIVALS FOR THURSDAY 10DEC
+OL,6,BA1383FManchester  C0625B
+OL,7,BA1497FGlasgow     C0655B  expected 0630
+OL,8,BA1323FAberdeen    C0730B  expected 0702
+OL,9,BA1461FEdinburgh   C0740B  expected 0713
+OL,10,BA1341FNewcastle   C0800B
+OL,12,BA1411FBelfast     C0805B
+OL,13,BA1499FGlasgow     C0810B
+OL,14,BA1463FEdinburgh   C0830B  expected 0801
+OL,15,BA1357FJersey      C0830B  expected 0812
+OL,16,BA4003FIsle of Man C0900B
+OL,17,BA1465FEdinburgh   C0935B  expected 0908
+OL,19,BA1347FJersey      C0935B
+OL,20,BA1359FManchester  C1005B
+OL,21,BA1439FEdinburgh   C1010B  expected 0945
+OL,22,BA1301FAberdeen    C1040B
+OL,23,BA1441FEdinburgh   C1100B  expected 1035
+OL,24,AEuropean BGatwick CWorld Clock FTV Guide
+FL,408,410,298,210,8ff,8ff
+PN,40702
+SC,0002
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F407A1796880486
+OL,1,]DBRITISH AIRWAYS  G]A London Heathrow
+OL,2,         ]ADomestic arrivals G\2/2
+OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
+OL,4,D``````````````````````````````````````
+OL,5,G]A FLIGHT ARRIVALS FOR THURSDAY 10DEC
+OL,6,BA1329FNewcastle   C1100B  expected 1038
+OL,7,BA1361FManchester  C1100B
+OL,8,BA1475FGlasgow     C1105B
+OL,9,BA1303FAberdeen    C1155B  expected 1124
+OL,10,BA1477FGlasgow     C1155B  expected 1131
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff
