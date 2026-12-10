@@ -1,13 +1,13 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796884092
-OL,1,Q~+${$h7-ju?jw"!#################G1/5
+OL,0,        ECIMSBORACLE     F173A1796925186
+OL,1,Q~+${$h7-ju?jw"!#################G1/6
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G1st Test AUS 1st     BPerth        Qj
 OL,4,Q#######################################
 OL,5,CAUSTRALIA 379
-OL,6,CNEW ZEALAND 61-1
+OL,6,CNEW ZEALAND 148-2
 OL,7,BHead     Fc Blundell b Henry      G   3
 OL,8,BRenshaw  Fc Blundell b Smith      G  25
 OL,9,BClayton  Fc Phillips b Smith      G 144
@@ -23,40 +23,42 @@ OL,18,CExs 20  TOTAL (all out, 112.5 ov)G  379
 OL,19,FHenry    G12-3-58-1FJamieson G21-4-74-2
 OL,20,FSmith  G25.5-5-72-3FO'Rourke G22-3-81-1
 OL,21,FPhillips G12-0-36-0FRavindra G20-6-44-3
-OL,22,ENew Zealand trail Australia by 318 runs
+OL,22,ENew Zealand trail Australia by 231 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17302
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796884092
-OL,1,Q~+${$h7-ju?jw"!#################G2/5
+OL,0,        ECIMSBORACLE     F173A1796925186
+OL,1,Q~+${$h7-ju?jw"!#################G2/6
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G1st Test NZL 1st     BPerth        Qj
 OL,4,Q#######################################
 OL,5,CAUSTRALIA 379
-OL,6,CNEW ZEALAND 61-1
+OL,6,CNEW ZEALAND 148-2
 OL,7,BLatham   Fc Carey b Starc         G   2
-OL,8,BConway   Fnot out                 G 30*
-OL,9,BNicholls Fnot out                 G 28*
-OL,18,CExs 1  TOTAL (1 wkts, 17.5 ov)   G   61
-OL,19,FStarc     G6-2-16-1FCummins G4.5-0-21-0
-OL,20,FBoland    G5-1-17-0FRocchicciolG2-0-7-0
-OL,22,ENew Zealand trail Australia by 318 runs
+OL,8,BConway   Flbw b Rocchiccioli      G  68
+OL,9,BNicholls Fnot out                 G 74*
+OL,10,BO'Rourke Fnot out                 G  0*
+OL,18,CExs 4  TOTAL (2 wkts, 58.0 ov)   G  148
+OL,19,FStarc    G13-3-27-1FCummins  G13-3-39-0
+OL,20,FBoland   G11-2-35-0FRocchicciG17-2-41-1
+OL,21,FGreen      G4-2-6-0
+OL,22,ENew Zealand trail Australia by 231 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17303
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796884092
-OL,1,Q~+${$h7-ju?jw"!#################G3/5
+OL,0,        ECIMSBORACLE     F173A1796925186
+OL,1,Q~+${$h7-ju?jw"!#################G3/6
 OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
 OL,3,Q5GOnly Test SA 1st     BGqeberha     Qj
 OL,4,Q#######################################
 OL,5,CSOUTH AFRICA WOMEN 276
-OL,6,CINDIA WOMEN yet to bat
+OL,6,CINDIA WOMEN 388-6
 OL,7,BWolvaardtFc Sharma b Rana         G  23
 OL,8,BCandler  Flbw b Satghare          G  41
 OL,9,BShangase Fc Verma b Rana          G   0
@@ -72,56 +74,75 @@ OL,18,CExs 15  TOTAL (all out, 98.5 ov) G  276
 OL,19,FSatghare G18-4-52-4FGaud     G19-3-53-0
 OL,20,FRana     G29-6-75-3FKalita   G14-3-36-1
 OL,21,FSharma G17.5-5-46-2FVerma      G1-1-0-0
-OL,22,ESouth Africa Women lead India Women by
+OL,22,EIndia Women lead South Africa Women by
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17304
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796884092
-OL,1,Q~+${$h7-ju?jw"!#################G4/5
-OL,2,Q+.!/*%/"-'*%/*- / CNZL-BAN           Qj
-OL,3,Q5G1st T20I NZL         BNelson       Qj
+OL,0,        ECIMSBORACLE     F173A1796925186
+OL,1,Q~+${$h7-ju?jw"!#################G4/6
+OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
+OL,3,Q5GOnly Test IND 1st    BGqeberha     Qj
 OL,4,Q#######################################
-OL,5,CNEW ZEALAND WOMEN 177-2
-OL,6,CBANGLADESH WOMEN 106-7
-OL,7,BKerr     Fc Joty b Nahida         G  50
-OL,8,BPlimmer  Fc Nahida b Disha        G  33
-OL,9,BSharp    Fnot out                 G 62*
-OL,10,BGreen    Fnot out                 G 28*
-OL,18,CExs 4  TOTAL (2 wkts, 20.0 ov)   G  177
-OL,19,FAkther    G4-0-33-0FPinky     G3-0-38-0
-OL,20,FBiswas    G4-0-49-1FKhan      G4-0-24-0
-OL,21,FAkter     G4-0-25-1FEra        G1-0-7-0
-OL,22,ENew Zealand Women win by 71 runs (DLS M
+OL,5,CSOUTH AFRICA WOMEN 276
+OL,6,CINDIA WOMEN 388-6
+OL,7,BMandhana Fb Luus                  G  95
+OL,8,BVerma    Flbw b Kapp              G   7
+OL,9,BBhatia   Flbw b Wyngaard          G  46
+OL,10,BRodriguesFc Meso b Wyngaard       G   1
+OL,11,BKaur     Fnot out                 G122*
+OL,12,BSharma   Flbw b Wyngaard          G   5
+OL,13,BGhosh    Fc Wolvaardt b Dercksen  G  88
+OL,14,BRana     Fnot out                 G  3*
+OL,18,CExs 21  TOTAL (6 wkts, 95.0 ov)  G  388
+OL,19,FKapp     G12-3-27-1FMarx    G5.1-1-14-0
+OL,20,FWyngaard G19-4-66-3FSiyo    G6.5-0-38-0
+OL,21,FMlaba    G24-2-95-0FDercksen  G7-0-43-1
+OL,22,EIndia Women lead South Africa Women by
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17305
 SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796884092
-OL,1,Q~+${$h7-ju?jw"!#################G5/5
-OL,2,Q+.!/*%/"-'*%/*- / CNZL-BAN           Qj
-OL,3,Q5G1st T20I BAN         BNelson       Qj
+OL,0,        ECIMSBORACLE     F173A1796925186
+OL,1,Q~+${$h7-ju?jw"!#################G5/6
+OL,2,Q+.!/*%/"-'*%/*- / CSA-BAN            Qj
+OL,3,Q5G1st T20I BAN         BKimberley    Qj
 OL,4,Q#######################################
-OL,5,CNEW ZEALAND WOMEN 177-2
-OL,6,CBANGLADESH WOMEN 106-7
-OL,7,BDola     Fc Green b Kerr          G   7
-OL,8,BFerdous  Fc Inglis b Illing       G   4
-OL,9,BRani     Fc Mair b Illing         G  30
-OL,10,BJoty     Fc & b Kerr              G  32
-OL,11,BMostary  Fc Inglis b Kerr         G   1
-OL,12,BEra      Fc Green b Illing        G   3
-OL,13,BKhan     Fc & b Illing            G   0
-OL,14,BAkter    Fnot out                 G 12*
-OL,15,BBiswas   Fnot out                 G 11*
-OL,18,CExs 6  TOTAL (7 wkts, 19.0 ov)   G  106
-OL,19,FIlling    G4-1-15-4FKerr      G4-0-22-1
-OL,20,FMair      G4-0-29-0FPatel     G3-0-21-0
-OL,21,FKerr      G4-1-15-2
-OL,22,ENew Zealand Women win by 71 runs (DLS M
+OL,5,CSOUTH AFRICA 14-0
+OL,6,CBANGLADESH 208-4
+OL,7,BHassan   Fc Stubbs b Mokoena      G  23
+OL,8,BTamim    Fnot out                 G100*
+OL,9,BDas      Fc Stubbs b Mokoena      G   6
+OL,10,BHridoy   Fc Esterhuizen b Fortuin G  23
+OL,11,BEmon     Frun out (Hermann)       G  32
+OL,12,BHossain  Fnot out                 G 17*
+OL,18,CExs 7  TOTAL (4 wkts, 20.0 ov)   G  208
+OL,19,FBosch     G4-0-32-0FSubrayen  G4-0-37-0
+OL,20,FMokoena   G4-0-39-2FVuuren    G4-0-50-0
+OL,21,FFortuin   G3-0-34-1FFerreira  G1-0-15-0
+OL,22,ESouth Africa need 195 runs to win from
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17306
+SC,0006
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1796925186
+OL,1,Q~+${$h7-ju?jw"!#################G6/6
+OL,2,Q+.!/*%/"-'*%/*- / CSA-BAN            Qj
+OL,3,Q5G1st T20I SA          BKimberley    Qj
+OL,4,Q#######################################
+OL,5,CSOUTH AFRICA 14-0
+OL,6,CBANGLADESH 208-4
+OL,7,BHermann  Fnot out                 G  7*
+OL,8,BQeshile  Fnot out                 G  7*
+OL,18,CExs 0  TOTAL (0 wkts, 1.0 ov)    G   14
+OL,19,FAhmed     G1-0-14-0
+OL,22,ESouth Africa need 195 runs to win from
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380

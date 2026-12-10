@@ -2,7 +2,7 @@ PN,41301
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F413A1796880497
+OL,0,        ECIMSBORACLE     F413A1796925332
 OL,1,Qjj51~{4k7jujwjw= ############C1/10Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/ G   GSOUTH EAST  Qj
 OL,3,Q5C                 B BLondon &       Qj
@@ -10,12 +10,12 @@ OL,4,Q5C10/11 Dec       B   Home Counties  Qj
 OL,5,Qupppppppppppppppppppppppppppppppppppppz
 OL,7,CTONIGHT:FDamp and cloudy with patchy
 OL,8,Fdrizzle with a light to moderate W
-OL,9,Fwind. Minimum temperature around 9c.
+OL,9,Fwind. Minimum temperature around 10c.
 OL,10,F
 OL,12,CFRIDAY:FDamp and cloudy with patchy
-OL,13,Fdrizzle through the day with a light
-OL,14,FNNW wind. Maximum temperature 9c.
-OL,15,F
+OL,13,Fdrizzle through the day with a light to
+OL,14,Fmoderate NNW wind. Maximum temperature
+OL,15,F10c.
 OL,16,F
 OL,17,F
 OL,19,F             BSouth & West Country >>G>
@@ -28,7 +28,7 @@ PN,41302
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F413A1796880497
+OL,0,        ECIMSBORACLE     F413A1796925332
 OL,1,Qjj51~{4k7jujwjw= ############C2/10Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/ G   GSOUTH WEST  Qj
 OL,3,Q5C                 B BSouth &        Qj
@@ -36,7 +36,7 @@ OL,4,Q5C10/11 Dec       B   West Country   Qj
 OL,5,Qupppppppppppppppppppppppppppppppppppppz
 OL,7,CTONIGHT:FDamp and cloudy with patchy
 OL,8,Fdrizzle with a moderate to fresh W
-OL,9,Fwind. Minimum temperature around 9c.
+OL,9,Fwind. Minimum temperature around 10c.
 OL,10,F
 OL,12,CFRIDAY:FDamp and cloudy with patchy
 OL,13,Fdrizzle through the day with a light to
@@ -54,7 +54,7 @@ PN,41303
 SC,0003
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F413A1796880497
+OL,0,        ECIMSBORACLE     F413A1796925332
 OL,1,Qjj51~{4k7jujwjw= ############C3/10Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/ G   GEAST        Qj
 OL,3,Q5C                 B BEast Anglia    Qj
@@ -62,12 +62,12 @@ OL,4,Q5C10/11 Dec       B   & Essex        Qj
 OL,5,Qupppppppppppppppppppppppppppppppppppppz
 OL,7,CTONIGHT:FDamp and cloudy with patchy
 OL,8,Fdrizzle with a moderate to fresh WNW
-OL,9,Fwind. Minimum temperature around 7c.
+OL,9,Fwind. Minimum temperature around 8c.
 OL,10,F
-OL,12,CFRIDAY:FDamp and cloudy with patchy
-OL,13,Fdrizzle through the day with a light to
-OL,14,Fmoderate WNW wind. Maximum temperature
-OL,15,F7c.
+OL,12,CFRIDAY:FRather cloudy and dry through
+OL,13,Fthe day with a light to moderate NW
+OL,14,Fwind. Maximum temperature 8c.
+OL,15,F
 OL,16,F
 OL,17,F
 OL,19,F     BWest Midlands and Birmingham >>G>
@@ -80,7 +80,7 @@ PN,41304
 SC,0004
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F413A1796880497
+OL,0,        ECIMSBORACLE     F413A1796925332
 OL,1,Qjj51~{4k7jujwjw= ############C4/10Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/ G   GCENTRAL     Qj
 OL,3,Q5C                 B BWest Midlands  Qj
@@ -88,12 +88,12 @@ OL,4,Q5C10/11 Dec       B   and Birmingham Qj
 OL,5,Qupppppppppppppppppppppppppppppppppppppz
 OL,7,CTONIGHT:FDamp and cloudy with patchy
 OL,8,Fdrizzle with a moderate to fresh W
-OL,9,Fwind. Minimum temperature around 7c.
+OL,9,Fwind. Minimum temperature around 8c.
 OL,10,F
 OL,12,CFRIDAY:FDamp and cloudy with patchy
-OL,13,Fdrizzle through the day with a light
-OL,14,FNNW wind. Maximum temperature 7c.
-OL,15,F
+OL,13,Fdrizzle through the day with a light to
+OL,14,Fmoderate NNW wind. Maximum temperature
+OL,15,F8c.
 OL,16,F
 OL,17,F
 OL,19,F                    BEast Midlands >>G>
@@ -106,19 +106,19 @@ PN,41305
 SC,0005
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F413A1796880497
+OL,0,        ECIMSBORACLE     F413A1796925332
 OL,1,Qjj51~{4k7jujwjw= ############C5/10Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/ G   GCENTRAL     Qj
 OL,3,Q5C                 B BEast Midlands  Qj
 OL,4,Q5C10/11 Dec       B                  Qj
 OL,5,Qupppppppppppppppppppppppppppppppppppppz
 OL,7,CTONIGHT:FDamp and cloudy with patchy
-OL,8,Fdrizzle with a light to moderate W
-OL,9,Fwind. Minimum temperature around 7c.
+OL,8,Fdrizzle with a moderate to fresh W
+OL,9,Fwind. Minimum temperature around 8c.
 OL,10,F
 OL,12,CFRIDAY:FRather cloudy and dry through
 OL,13,Fthe day with a light to moderate NW
-OL,14,Fwind. Maximum temperature 7c.
+OL,14,Fwind. Maximum temperature 8c.
 OL,15,F
 OL,16,F
 OL,17,F
@@ -132,15 +132,15 @@ PN,41306
 SC,0006
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F413A1796880497
+OL,0,        ECIMSBORACLE     F413A1796925332
 OL,1,Qjj51~{4k7jujwjw= ############C6/10Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/ G   GWALES       Qj
 OL,3,Q5C                 B BWales          Qj
 OL,4,Q5C10/11 Dec       B                  Qj
 OL,5,Qupppppppppppppppppppppppppppppppppppppz
 OL,7,CTONIGHT:FCloudy with spells of rain at
-OL,8,Ftimes with a light to moderate W wind.
-OL,9,FMinimum temperature around 9c.
+OL,8,Ftimes with a moderate to fresh W wind.
+OL,9,FMinimum temperature around 10c.
 OL,10,F
 OL,12,CFRIDAY:FRather cloudy and dry through
 OL,13,Fthe day with a light to moderate WNW
@@ -158,18 +158,18 @@ PN,41307
 SC,0007
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F413A1796880497
+OL,0,        ECIMSBORACLE     F413A1796925332
 OL,1,Qjj51~{4k7jujwjw= ############C7/10Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/ G   GNORTH WEST  Qj
 OL,3,Q5C                 B BNorth West &   Qj
 OL,4,Q5C10/11 Dec       B   Gtr Manchester Qj
 OL,5,Qupppppppppppppppppppppppppppppppppppppz
 OL,7,CTONIGHT:FCloudy with spells of rain at
-OL,8,Ftimes with a light to moderate WNW
-OL,9,Fwind. Minimum temperature around 7c.
+OL,8,Ftimes with a light to moderate W wind.
+OL,9,FMinimum temperature around 7c.
 OL,10,F
 OL,12,CFRIDAY:FRather cloudy and dry through
-OL,13,Fthe day with a light N wind. Maximum
+OL,13,Fthe day with a light NNW wind. Maximum
 OL,14,Ftemperature 7c.
 OL,15,F
 OL,16,F
@@ -184,19 +184,19 @@ PN,41308
 SC,0008
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F413A1796880497
+OL,0,        ECIMSBORACLE     F413A1796925332
 OL,1,Qjj51~{4k7jujwjw= ############C8/10Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/ G   GNORTH       Qj
 OL,3,Q5C                 B BYorkshire &    Qj
 OL,4,Q5C10/11 Dec       B   North East     Qj
 OL,5,Qupppppppppppppppppppppppppppppppppppppz
-OL,7,CTONIGHT:FCloudy with spells of rain at
-OL,8,Ftimes with a moderate to fresh WNW
-OL,9,Fwind. Minimum temperature around 5c.
+OL,7,CTONIGHT:FDamp and cloudy with patchy
+OL,8,Fdrizzle with a moderate to fresh WNW
+OL,9,Fwind. Minimum temperature around 6c.
 OL,10,F
 OL,12,CFRIDAY:FRather cloudy and dry through
-OL,13,Fthe day with a light WNW wind. Maximum
-OL,14,Ftemperature 5c.
+OL,13,Fthe day with a light to moderate WNW
+OL,14,Fwind. Maximum temperature 6c.
 OL,15,F
 OL,16,F
 OL,17,F
@@ -210,19 +210,19 @@ PN,41309
 SC,0009
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F413A1796880497
+OL,0,        ECIMSBORACLE     F413A1796925332
 OL,1,Qjj51~{4k7jujwjw= ############C9/10Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/ G   GSCOTLAND    Qj
 OL,3,Q5C                 B BScotland       Qj
 OL,4,Q5C10/11 Dec       B                  Qj
 OL,5,Qupppppppppppppppppppppppppppppppppppppz
-OL,7,CTONIGHT:FCloudy with spells of rain at
-OL,8,Ftimes with a light to moderate W wind.
-OL,9,FMinimum temperature around 3c.
+OL,7,CTONIGHT:FDamp and cloudy with patchy
+OL,8,Fdrizzle with a light to moderate W
+OL,9,Fwind. Minimum temperature around 3c.
 OL,10,F
 OL,12,CFRIDAY:FRather cloudy and dry through
 OL,13,Fthe day with a light WSW wind. Maximum
-OL,14,Ftemperature 3c.
+OL,14,Ftemperature 4c.
 OL,15,F
 OL,16,F
 OL,17,F
@@ -236,20 +236,20 @@ PN,41310
 SC,0010
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F413A1796880497
+OL,0,        ECIMSBORACLE     F413A1796925332
 OL,1,Qjj51~{4k7jujwjw= ###########C10/10Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/ G   GN IRELAND   Qj
 OL,3,Q5C                 B BNorthern       Qj
 OL,4,Q5C10/11 Dec       B   Ireland        Qj
 OL,5,Qupppppppppppppppppppppppppppppppppppppz
-OL,7,CTONIGHT:FDamp and cloudy with patchy
-OL,8,Fdrizzle with a light to moderate WNW
-OL,9,Fwind. Minimum temperature around 7c.
+OL,7,CTONIGHT:FCloudy with spells of rain at
+OL,8,Ftimes with a light to moderate WNW
+OL,9,Fwind. Minimum temperature around 8c.
 OL,10,F
-OL,12,CFRIDAY:FDamp and cloudy with patchy
-OL,13,Fdrizzle through the day with a light to
-OL,14,Fmoderate W wind. Maximum temperature
-OL,15,F8c.
+OL,12,CFRIDAY:FRather cloudy and dry through
+OL,13,Fthe day with a light to moderate W
+OL,14,Fwind. Maximum temperature 8c.
+OL,15,F
 OL,16,F
 OL,17,F
 OL,19,F           BLondon & Home Counties >>G>
