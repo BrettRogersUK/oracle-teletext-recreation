@@ -2,97 +2,68 @@ PN,41101
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F411A1796925321
+OL,0,        ECIMSBORACLE     F411A1796947735
 OL,1,]DBRITISH AIRWAYS  G]A Regional Airports
 OL,2,         ]ABelfast arrivals  G\1/4
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR THURSDAY 10DEC
-OL,6,BA8905FManchester  C1720B  landed 1740
-OL,7,BA8873FLeeds       C1740B  landed 1721
-OL,8,BA8971FGlasgow     C1740B
-OL,9,BA8917FSouthampton C1745B
-OL,10,BA8895FBirmingham  C1800B  expected 1747
-OL,12,BA1406FHeathrow    C1905B
-OL,13,BA1410FHeathrow    C2010B
-OL,14,BA8758FLondon City C2010B
-OL,15,BA2077FBirmingham  C2015B
-OL,16,BA8897FBirmingham  C2100B
-OL,17,BA8889FEdinburgh   C2100B
-OL,19,BA8907FManchester  C2105B
-OL,20,BA8987FLeeds       C2110B
+OL,5,G]A FLIGHT ARRIVALS FOR FRIDAY 11DEC
+OL,6,BA1390FHeathrow    C0740B
+OL,7,BA4025FAberdeen    C0850B
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff
 PN,41102
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F411A1796925321
+OL,0,        ECIMSBORACLE     F411A1796947735
 OL,1,]DBRITISH AIRWAYS  G]A Regional Airports
 OL,2,         ]AManchester arrivalsG\2/4
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR THURSDAY 10DEC
-OL,6,BA6007FHelsinki    C1715B  landed 1745
-OL,7,BA1378FHeathrow    C1840B  expected 1831
-OL,8,BA8956FDublin      C1845B  expected 1821
-OL,9,BA4057FInverness   C1920B
-OL,10,BA7828FNewquay     C1925B
-OL,12,BA8906FBelfast     C1925B
-OL,13,BA5813FDoha        C1930B  expected 1913
-OL,14,BA2082FDublin      C1935B
-OL,15,BA1382FHeathrow    C1940B
-OL,16,G]A FLIGHT ARRIVALS FOR FRIDAY 11DEC
-OL,17,BA5811FDoha        C0600B  expected 0553
+OL,5,G]A FLIGHT ARRIVALS FOR FRIDAY 11DEC
+OL,6,BA5811FDoha        C0600B  expected 0554
+OL,7,BA2072FDublin      C0735B
+OL,8,BA7821FAberdeen    C0745B
+OL,9,BA8900FBelfast     C0810B
+OL,10,BA4051FInverness   C0815B
+OL,12,BA1358FHeathrow    C0815B
+OL,13,BA6003FHelsinki    C0910B
+OL,14,BA5807FDoha        C1220B
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff
 PN,41103
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F411A1796925321
+OL,0,        ECIMSBORACLE     F411A1796947735
 OL,1,]DBRITISH AIRWAYS  G]A Regional Airports
 OL,2,         ]AEdinburgh arrivalsG\3/4
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR THURSDAY 10DEC
-OL,6,BA1454FHeathrow    C1730B  landed 1752
-OL,7,BA6021FHelsinki    C1750B  landed 1751
-OL,8,BA1456FHeathrow    C1830B  expected 1847
-OL,9,BA8708FLondon City C1925B
-OL,10,BA8888FBelfast     C1930B
-OL,12,BA1460FHeathrow    C1950B
-OL,13,BA8952FDublin      C2010B
-OL,14,BA4068FKirkwall    C2010B
-OL,15,BA8710FLondon City C2030B
-OL,16,BA4096FSumburgh    C2050B
-OL,17,BA8714FLondon City C2100B
-OL,19,BA4108FSouthampton C2130B
-OL,20,BA1464FHeathrow    C2200B
-OL,21,G]A FLIGHT ARRIVALS FOR FRIDAY 11DEC
-OL,22,BA5801FDoha        C0600B  expected 0617
+OL,5,G]A FLIGHT ARRIVALS FOR FRIDAY 11DEC
+OL,6,BA5801FDoha        C0600B  expected 0617
+OL,7,BA1438FHeathrow    C0730B
+OL,8,BA8944FDublin      C0755B
+OL,9,BA8972FBelfast     C0755B
+OL,10,BA1440FHeathrow    C0900B
+OL,12,BA1563FPhiladelphiaC0905B
+OL,13,BA6020FHelsinki    C0910B
+OL,14,BA8102FBarcelona   C0930B
+OL,15,BA5809FDoha        C1235B
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff
 PN,41104
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F411A1796925321
+OL,0,        ECIMSBORACLE     F411A1796947735
 OL,1,]DBRITISH AIRWAYS  G]A Regional Airports
 OL,2,         ]AGlasgow arrivals  G\4/4
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR THURSDAY 10DEC
-OL,6,BA8724FLondon City C1820B  expected 1808
-OL,7,BA1488FHeathrow    C1825B  expected 1842
-OL,8,BA8928FDublin      C1900B  expected 1852
-OL,9,BA4028FILY         C1905B
-OL,10,BA8728FLondon City C1925B  expected 2104
-OL,12,BA1490FHeathrow    C1930B
-OL,13,BA4129FStornoway   C2020B
-OL,14,BA1494FHeathrow    C2030B
-OL,15,BA1496FHeathrow    C2120B
-OL,16,BA8730FLondon City C2150B
-OL,17,BA1498FHeathrow    C2225B
+OL,5,G]A FLIGHT ARRIVALS FOR FRIDAY 11DEC
+OL,6,BA8920FDublin      C0755B
+OL,7,BA1474FHeathrow    C0830B
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff

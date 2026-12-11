@@ -1,20 +1,19 @@
 PN,50200
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F502A1796861134
+OL,0,        ECIMSBORACLE     F502A1796947534
 OL,1,Qh7#}j5j5"c?  k7j5~kk41##############k
 OL,2,Q"-='"-.!/*-,  *%*%/**%/$S   CEVERY   Qj
 OL,3,Q5   C     A                 C DAY    Qj
 OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
 OL,5,FQuestion 2 of 10              CScore: 0
-OL,6,BArt
-OL,8,G What is a fundamental element of the
-OL,9,G Gothic style of architecture?
-OL,14,AAG pointed arch
-OL,16,BBG coffered ceilings
-OL,18,CCG internal frescoes
-OL,20,FDG facades surmounted by a pediment
+OL,6,BAnimals
+OL,8,G Which animal was part of an Russian
+OL,9,G domestication experiment in 1959?
+OL,14,AAG Bears
+OL,16,BBG Pigeons
+OL,18,CCG Foxes
+OL,20,FDG Alligators
 OL,22,F Press the colour of your answer
 OL,24,AA BB CC FD
-FL,505,504,504,504,8ff,500
-OL,26,@|D@F{q
+FL,504,504,505,504,8ff,500

@@ -2,22 +2,21 @@ PN,21601
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F216A1796925603
+OL,0,        ECIMSBORACLE     F216A1796947503
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DFRIDAY   QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSATURDAY QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,G                   G
-OL,5,F00.10 GThe Famous Finish     BX11.12.G
-OL,6,       GLine
-OL,7,F00.55 GThe Hit List
-OL,8,F01.40 GWeather for the Week Ahead
-OL,9,F01.45 GBBC News
-OL,10,F06.00 GBreakfast
-OL,11,F09.30 GMorning Live at Christmas
-OL,12,F10.45 GFarm 999
-OL,13,F11.15 GHomes Under the Hammer
+OL,5,F00.30 GThe Shallows FFILM    BX12.12.G
+OL,6,F01.50 GWeather for the Week Ahead
+OL,7,F01.55 GBBC News
+OL,8,F06.00 GBreakfast
+OL,9,F10.00 GSaturday Kitchen Live
+OL,10,       GCountdown to Christmas
+OL,11,F11.30 GNigel Slater's Christmas
+OL,12,       GSuppers
 OL,19,
-OL,20,X12.15G   FAfternoon programmes followH>
+OL,20,X12.00G   FAfternoon programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,G]AHave you talked toDTELEVOXAyet?Dp182
 OL,23,G]DVoice ControlAthis TV?HTry it!!Dp182
@@ -27,7 +26,7 @@ PN,21602
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F216A1796925603
+OL,0,        ECIMSBORACLE     F216A1796947503
 OL,1,B]ADADVERTISEMENT     BBC1 FOLLOWSH>>>>
 OL,2,D]Sx|t  `<<th4xl0|h4l<h<$
 OL,3,D]S/S  j55j5j5j5j5j= H G]A PRESS  D]
@@ -49,22 +48,21 @@ PN,21603
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F216A1796925603
+OL,0,        ECIMSBORACLE     F216A1796947503
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DFRIDAY   QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSATURDAY QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,                    G
-OL,5,F12.15 GBargain Hunt      B    X11.12.G
-OL,6,F13.00 GBBC News at One including Look
-OL,7,       GNorth (Yorkshire)
-OL,8,F14.00 GThe Northumbria Mysteries
-OL,9,F14.45 GEscape to the Country
-OL,10,F15.45 GThe Marvellous Miniature
-OL,11,       GWorkshop
-OL,12,F16.30 GThe Finish Line
-OL,13,F17.15 GPointless
+OL,5,F12.00 GBBC News          B    X12.12.G
+OL,6,F12.15 GLucy Bronze and Alexia...
+OL,7,F12.30 GMOTD Live: Women's Super...
+OL,8,F14.45 GBlue Planet III
+OL,9,F15.45 GFinal Score
+OL,10,F17.25 GBBC News
+OL,11,F17.35 GLook North (Yorkshire)
+OL,12,F17.45 GThe Famous Finish Line
 OL,19,
-OL,20,X18.00G   FEvening programmes followH>
+OL,20,X18.30G   FEvening programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DMUNSECURED LOANSAH48hr PAYOUTDIp191
 OL,23,C] APLAY WINNING COMBINATIONSDONAp193
@@ -74,24 +72,20 @@ PN,21604
 SC,0004
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F216A1796925603
+OL,0,        ECIMSBORACLE     F216A1796947503
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DFRIDAY   QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSATURDAY QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,                    G
-OL,5,F18.00 GBBC News          B    X11.12.G
-OL,6,F18.30 GLook North (Yorkshire)
-OL,7,F19.00 GThe One Show
-OL,8,F19.30 GPolicing Paradise
-OL,9,F20.00 GReturn to Paradise
-OL,10,F21.00 GHave I Got News for You
-OL,11,F21.30 GBill's Included
-OL,12,F22.00 GBBC News and Weather
-OL,13,F22.30 GLook North (Yorkshire)
-OL,14,F22.40 GThe Graham Norton Show
-OL,15,F23.30 GRivals: Fury v Joshua
+OL,5,F18.30 GStrictly Come     B    X12.12.G
+OL,6,       GDancing: Semi-Final
+OL,7,F20.25 GMichael McIntyre's The Wheel
+OL,8,F21.25 GHoney
+OL,9,F22.10 GBBC News
+OL,10,F22.30 GMatch of the Day
+OL,11,F23.30 GThe Meg FFILM
 OL,19,
-OL,20,X00.10G   FMorning programmes followH>
+OL,20,X00.30G   FMorning programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]AMCHERISHED NUMBER PLATES DPAGE 293
 OL,23,C] APLAY WINNING COMBINATIONSDONAp193

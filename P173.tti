@@ -1,7 +1,7 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796925186
+OL,0,        ECIMSBORACLE     F173A1796947608
 OL,1,Q~+${$h7-ju?jw"!#################G1/6
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G1st Test AUS 1st     BPerth        Qj
@@ -30,7 +30,7 @@ FL,387,388,399,351,8ff,380
 PN,17302
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796925186
+OL,0,        ECIMSBORACLE     F173A1796947608
 OL,1,Q~+${$h7-ju?jw"!#################G2/6
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G1st Test NZL 1st     BPerth        Qj
@@ -52,7 +52,7 @@ FL,387,388,399,351,8ff,380
 PN,17303
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796925186
+OL,0,        ECIMSBORACLE     F173A1796947608
 OL,1,Q~+${$h7-ju?jw"!#################G3/6
 OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
 OL,3,Q5GOnly Test SA 1st     BGqeberha     Qj
@@ -81,7 +81,7 @@ FL,387,388,399,351,8ff,380
 PN,17304
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796925186
+OL,0,        ECIMSBORACLE     F173A1796947608
 OL,1,Q~+${$h7-ju?jw"!#################G4/6
 OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
 OL,3,Q5GOnly Test IND 1st    BGqeberha     Qj
@@ -107,12 +107,12 @@ FL,387,388,399,351,8ff,380
 PN,17305
 SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796925186
+OL,0,        ECIMSBORACLE     F173A1796947608
 OL,1,Q~+${$h7-ju?jw"!#################G5/6
 OL,2,Q+.!/*%/"-'*%/*- / CSA-BAN            Qj
 OL,3,Q5G1st T20I BAN         BKimberley    Qj
 OL,4,Q#######################################
-OL,5,CSOUTH AFRICA 14-0
+OL,5,CSOUTH AFRICA 214-3
 OL,6,CBANGLADESH 208-4
 OL,7,BHassan   Fc Stubbs b Mokoena      G  23
 OL,8,BTamim    Fnot out                 G100*
@@ -124,25 +124,30 @@ OL,18,CExs 7  TOTAL (4 wkts, 20.0 ov)   G  208
 OL,19,FBosch     G4-0-32-0FSubrayen  G4-0-37-0
 OL,20,FMokoena   G4-0-39-2FVuuren    G4-0-50-0
 OL,21,FFortuin   G3-0-34-1FFerreira  G1-0-15-0
-OL,22,ESouth Africa need 195 runs to win from
+OL,22,ESouth Africa win by 7 wkts
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17306
 SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796925186
+OL,0,        ECIMSBORACLE     F173A1796947608
 OL,1,Q~+${$h7-ju?jw"!#################G6/6
 OL,2,Q+.!/*%/"-'*%/*- / CSA-BAN            Qj
 OL,3,Q5G1st T20I SA          BKimberley    Qj
 OL,4,Q#######################################
-OL,5,CSOUTH AFRICA 14-0
+OL,5,CSOUTH AFRICA 214-3
 OL,6,CBANGLADESH 208-4
-OL,7,BHermann  Fnot out                 G  7*
-OL,8,BQeshile  Fnot out                 G  7*
-OL,18,CExs 0  TOTAL (0 wkts, 1.0 ov)    G   14
-OL,19,FAhmed     G1-0-14-0
-OL,22,ESouth Africa need 195 runs to win from
+OL,7,BHermann  Fc Rishad b Mustafizur   G  82
+OL,8,BQeshile  Fc Das b Khaled          G  22
+OL,9,BEsterhuizFc Shamim b Nasum        G  26
+OL,10,BBrevis   Fnot out                 G 59*
+OL,11,BStubbs   Fnot out                 G 19*
+OL,18,CExs 6  TOTAL (3 wkts, 19.3 ov)   G  214
+OL,19,FAhmed   G3.3-0-47-1FAhmed     G4-0-49-1
+OL,20,FRahman    G4-0-27-1FMondol    G4-0-37-0
+OL,21,FHossain   G4-0-53-0
+OL,22,ESouth Africa win by 7 wkts
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
