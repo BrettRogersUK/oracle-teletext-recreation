@@ -1,12 +1,45 @@
-PN,40700
-SC,0000
+PN,40701
+SC,0001
+CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F407A1796947734
+OL,0,        ECIMSBORACLE     F407A1796970089
 OL,1,]DBRITISH AIRWAYS  G]A London Heathrow
-OL,2,         ]ADomestic arrivals G\
+OL,2,         ]ADomestic arrivals G\1/2
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
 OL,5,G]A FLIGHT ARRIVALS FOR FRIDAY 11DEC
-OL,8,FNo scheduled BA arrivals in window.
+OL,6,BA1383FManchester  C0625B  expected 0634
+OL,7,BA1323FAberdeen    C0745B  expected 0715
+OL,8,BA1341FNewcastle   C0750B  expected 0727
+OL,9,BA1461FEdinburgh   C0800B  expected 0737
+OL,10,BA1499FGlasgow     C0810B  expected 0753
+OL,12,BA1411FBelfast     C0820B  expected 0750
+OL,13,BA1357FJersey      C0820B  expected 0801
+OL,14,BA4003FIsle of Man C0900B
+OL,15,BA1465FEdinburgh   C0905B  expected 0840
+OL,16,BA1497FGlasgow     C0935B  expected 0913
+OL,17,BA1439FEdinburgh   C1000B
+OL,19,BA1391FBelfast     C1000B
+OL,20,BA1327FNewcastle   C1015B
+OL,21,BA1359FManchester  C1030B  expected 1006
+OL,22,BA1301FAberdeen    C1045B  expected 1014
+OL,23,BA1475FGlasgow     C1055B  expected 1027
+OL,24,AEuropean BGatwick CWorld Clock FTV Guide
+FL,408,410,298,210,8ff,8ff
+PN,40702
+SC,0002
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F407A1796970089
+OL,1,]DBRITISH AIRWAYS  G]A London Heathrow
+OL,2,         ]ADomestic arrivals G\2/2
+OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
+OL,4,D``````````````````````````````````````
+OL,5,G]A FLIGHT ARRIVALS FOR FRIDAY 11DEC
+OL,6,BA1329FNewcastle   C1110B  expected 1051
+OL,7,BA1441FEdinburgh   C1130B
+OL,8,BA1361FManchester  C1130B  expected 1104
+OL,9,BA1303FAberdeen    C1145B  expected 1114
+OL,10,BA1347FJersey      C1145B  expected 1132
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff

@@ -1,13 +1,13 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796947608
+OL,0,        ECIMSBORACLE     F173A1796969961
 OL,1,Q~+${$h7-ju?jw"!#################G1/6
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G1st Test AUS 1st     BPerth        Qj
 OL,4,Q#######################################
 OL,5,CAUSTRALIA 379
-OL,6,CNEW ZEALAND 148-2
+OL,6,CNEW ZEALAND 245-6
 OL,7,BHead     Fc Blundell b Henry      G   3
 OL,8,BRenshaw  Fc Blundell b Smith      G  25
 OL,9,BClayton  Fc Phillips b Smith      G 144
@@ -23,36 +23,40 @@ OL,18,CExs 20  TOTAL (all out, 112.5 ov)G  379
 OL,19,FHenry    G12-3-58-1FJamieson G21-4-74-2
 OL,20,FSmith  G25.5-5-72-3FO'Rourke G22-3-81-1
 OL,21,FPhillips G12-0-36-0FRavindra G20-6-44-3
-OL,22,ENew Zealand trail Australia by 231 runs
+OL,22,ENew Zealand trail Australia by 134 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17302
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796947608
+OL,0,        ECIMSBORACLE     F173A1796969961
 OL,1,Q~+${$h7-ju?jw"!#################G2/6
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G1st Test NZL 1st     BPerth        Qj
 OL,4,Q#######################################
 OL,5,CAUSTRALIA 379
-OL,6,CNEW ZEALAND 148-2
+OL,6,CNEW ZEALAND 245-6
 OL,7,BLatham   Fc Carey b Starc         G   2
 OL,8,BConway   Flbw b Rocchiccioli      G  68
-OL,9,BNicholls Fnot out                 G 74*
-OL,10,BO'Rourke Fnot out                 G  0*
-OL,18,CExs 4  TOTAL (2 wkts, 58.0 ov)   G  148
-OL,19,FStarc    G13-3-27-1FCummins  G13-3-39-0
-OL,20,FBoland   G11-2-35-0FRocchicciG17-2-41-1
-OL,21,FGreen      G4-2-6-0
-OL,22,ENew Zealand trail Australia by 231 runs
+OL,9,BNicholls Fc Cummins b RocchiccioliG 125
+OL,10,BO'Rourke Fc Green b Boland        G   3
+OL,11,BRavindra Fc Smith b Starc         G  12
+OL,12,BMitchell Fst Carey b Rocchiccioli G  24
+OL,13,BBlundell Fnot out                 G  1*
+OL,14,BPhillips Fnot out                 G  3*
+OL,18,CExs 7  TOTAL (6 wkts, 99.5 ov)   G  245
+OL,19,FStarc    G24-7-50-2FCummins  G23-5-65-0
+OL,20,FBoland   G22-4-62-1FRocchicG23.5-3-56-3
+OL,21,FGreen      G4-2-6-0FRenshaw    G3-1-3-0
+OL,22,ENew Zealand trail Australia by 134 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17303
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796947608
+OL,0,        ECIMSBORACLE     F173A1796969961
 OL,1,Q~+${$h7-ju?jw"!#################G3/6
 OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
 OL,3,Q5GOnly Test SA 1st     BGqeberha     Qj
@@ -81,7 +85,7 @@ FL,387,388,399,351,8ff,380
 PN,17304
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796947608
+OL,0,        ECIMSBORACLE     F173A1796969961
 OL,1,Q~+${$h7-ju?jw"!#################G4/6
 OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
 OL,3,Q5GOnly Test IND 1st    BGqeberha     Qj
@@ -107,7 +111,7 @@ FL,387,388,399,351,8ff,380
 PN,17305
 SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796947608
+OL,0,        ECIMSBORACLE     F173A1796969961
 OL,1,Q~+${$h7-ju?jw"!#################G5/6
 OL,2,Q+.!/*%/"-'*%/*- / CSA-BAN            Qj
 OL,3,Q5G1st T20I BAN         BKimberley    Qj
@@ -131,7 +135,7 @@ FL,387,388,399,351,8ff,380
 PN,17306
 SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796947608
+OL,0,        ECIMSBORACLE     F173A1796969961
 OL,1,Q~+${$h7-ju?jw"!#################G6/6
 OL,2,Q+.!/*%/"-'*%/*- / CSA-BAN            Qj
 OL,3,Q5G1st T20I SA          BKimberley    Qj
