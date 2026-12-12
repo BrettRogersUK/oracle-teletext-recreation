@@ -1,13 +1,13 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797033494
-OL,1,Q~+${$h7-ju?jw"!#################G1/7
+OL,0,        ECIMSBORACLE     F173A1797055888
+OL,1,Q~+${$h7-ju?jw"!#################G1/8
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G1st Test AUS 1st     BPerth        Qj
 OL,4,Q#######################################
-OL,5,CAUSTRALIA 379
-OL,6,CNEW ZEALAND 383-7
+OL,5,CAUSTRALIA 379 & 36-1
+OL,6,CNEW ZEALAND 480
 OL,7,BHead     Fc Blundell b Henry      G   3
 OL,8,BRenshaw  Fc Blundell b Smith      G  25
 OL,9,BClayton  Fc Phillips b Smith      G 144
@@ -23,42 +23,65 @@ OL,18,CExs 20  TOTAL (all out, 112.5 ov)G  379
 OL,19,FHenry    G12-3-58-1FJamieson G21-4-74-2
 OL,20,FSmith  G25.5-5-72-3FO'Rourke G22-3-81-1
 OL,21,FPhillips G12-0-36-0FRavindra G20-6-44-3
-OL,22,ENew Zealand lead Australia by 4 runs wi
+OL,22,EAustralia trail New Zealand by 65 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17302
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797033494
-OL,1,Q~+${$h7-ju?jw"!#################G2/7
+OL,0,        ECIMSBORACLE     F173A1797055888
+OL,1,Q~+${$h7-ju?jw"!#################G2/8
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G1st Test NZL 1st     BPerth        Qj
 OL,4,Q#######################################
-OL,5,CAUSTRALIA 379
-OL,6,CNEW ZEALAND 383-7
+OL,5,CAUSTRALIA 379 & 36-1
+OL,6,CNEW ZEALAND 480
 OL,7,BLatham   Fc Carey b Starc         G   2
 OL,8,BConway   Flbw b Rocchiccioli      G  68
 OL,9,BNicholls Fc Cummins b RocchiccioliG 125
 OL,10,BO'Rourke Fc Green b Boland        G   3
 OL,11,BRavindra Fc Smith b Starc         G  12
 OL,12,BMitchell Fst Carey b Rocchiccioli G  24
-OL,13,BBlundell Fnot out                 G 58*
+OL,13,BBlundell Fc Clayton b Boland      G 100
 OL,14,BPhillips Fb Rocchiccioli          G  79
-OL,15,BSmith    Fnot out                 G  0*
-OL,18,CExs 12  TOTAL (7 wkts, 144.0 ov) G  383
-OL,19,FStarc    G27-7-56-2FCummins  G28-5-83-0
-OL,20,FBoland   G27-5-72-1FRocchiccG38-4-108-4
-OL,21,FGreen    G14-2-36-0FRenshaw    G6-2-8-0
-OL,22,ENew Zealand lead Australia by 4 runs wi
+OL,15,BSmith    Fc Carey b Cummins       G  38
+OL,16,BJamieson Fc (Weatherald) b CumminsG  10
+OL,17,BHenry    Fnot out                 G  0*
+OL,18,CExs 19  TOTAL (all out, 168.2 ov)G  480
+OL,19,FStarc    G34-8-80-2FCummins G32-5-109-2
+OL,20,FBoland G29.2-5-81-2FRocchiccG43-4-125-4
+OL,21,FGreen    G14-2-36-0FRenshaw   G9-2-14-0
+OL,22,EAustralia trail New Zealand by 65 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
+OL,26,@xD@MpmxD@Xpn
 PN,17303
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797033494
-OL,1,Q~+${$h7-ju?jw"!#################G3/7
+OL,0,        ECIMSBORACLE     F173A1797055888
+OL,1,Q~+${$h7-ju?jw"!#################G3/8
+OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
+OL,3,Q5G1st Test AUS 2nd     BPerth        Qj
+OL,4,Q#######################################
+OL,5,CAUSTRALIA 379 & 36-1
+OL,6,CNEW ZEALAND 480
+OL,7,BRenshaw  Fnot out                 G  5*
+OL,8,BHead     Fc Latham b O'Rourke     G  24
+OL,9,BClayton  Fnot out                 G  1*
+OL,18,CExs 6  TOTAL (1 wkts, 15.5 ov)   G   36
+OL,19,FJamieson  G6-3-14-0FSmith     G5-1-12-0
+OL,20,FO'Rourke G4.5-2-4-1
+OL,22,EAustralia trail New Zealand by 65 runs
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17304
+SC,0004
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1797055888
+OL,1,Q~+${$h7-ju?jw"!#################G4/8
 OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
 OL,3,Q5GOnly Test SA 1st     BGqeberha     Qj
 OL,4,Q#######################################
@@ -83,11 +106,11 @@ OL,22,ESouth Africa Women trail India Women by
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17304
-SC,0004
+PN,17305
+SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797033494
-OL,1,Q~+${$h7-ju?jw"!#################G4/7
+OL,0,        ECIMSBORACLE     F173A1797055888
+OL,1,Q~+${$h7-ju?jw"!#################G5/8
 OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
 OL,3,Q5GOnly Test IND 1st    BGqeberha     Qj
 OL,4,Q#######################################
@@ -112,11 +135,11 @@ OL,22,ESouth Africa Women trail India Women by
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17305
-SC,0005
+PN,17306
+SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797033494
-OL,1,Q~+${$h7-ju?jw"!#################G5/7
+OL,0,        ECIMSBORACLE     F173A1797055888
+OL,1,Q~+${$h7-ju?jw"!#################G6/8
 OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
 OL,3,Q5GOnly Test SA 2nd     BGqeberha     Qj
 OL,4,Q#######################################
@@ -135,55 +158,53 @@ OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 OL,26,@pD@MpmpD@Tpn
-PN,17306
-SC,0006
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1797033494
-OL,1,Q~+${$h7-ju?jw"!#################G6/7
-OL,2,Q+.!/*%/"-'*%/*- / CSW-MIEMI          Qj
-OL,3,Q5GMIEmi                BSharjah      Qj
-OL,4,Q#######################################
-OL,5,CSHARJAH WARRIORZ 167-4
-OL,6,CMI EMIRATES 166-8
-OL,7,BPerera   Fc Nabi b Waqar          G  38
-OL,8,BWaseem   Fc Faisal b Waqar        G  49
-OL,9,BPooran   Fc Nabi b Rashid         G  19
-OL,10,BPollard  Fc & b Rashid            G   1
-OL,11,BKrishnamuFb Raza                  G  14
-OL,12,BRutherforFc Walter b Waqar        G   2
-OL,13,BThompson Fc Walter b Raza         G  16
-OL,14,BKhan     Fnot out                 G 15*
-OL,15,BJordan   Fc Seifert b Milne       G   2
-OL,16,BMotie    Fnot out                 G  2*
-OL,18,CExs 8  TOTAL (8 wkts, 20.0 ov)   G  166
-OL,19,FMilne     G4-0-25-1FKhan      G3-0-34-0
-OL,20,FWalter    G1-0-19-0FRaza      G4-0-38-2
-OL,21,FSalamkheilG4-0-25-3FRashid    G4-0-23-2
-OL,22,ESharjah Warriorz win by 6 wkts
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
 PN,17307
 SC,0007
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797033494
-OL,1,Q~+${$h7-ju?jw"!#################G7/7
-OL,2,Q+.!/*%/"-'*%/*- / CSW-MIEMI          Qj
-OL,3,Q5GSW                   BSharjah      Qj
+OL,0,        ECIMSBORACLE     F173A1797055888
+OL,1,Q~+${$h7-ju?jw"!#################G7/8
+OL,2,Q+.!/*%/"-'*%/*- / CNZL-BAN           Qj
+OL,3,Q5G2nd T20I NZL         BNelson       Qj
 OL,4,Q#######################################
-OL,5,CSHARJAH WARRIORZ 167-4
-OL,6,CMI EMIRATES 166-8
-OL,7,BSeifert  Fc Jordan b Motie        G  56
-OL,8,BWalter   Fc Rashid b Zahoor       G  49
-OL,9,BVince    Flbw b Rashid            G  16
-OL,10,BBanton   Fnot out                 G 27*
-OL,11,BRaza     Fc Rutherford b Motie    G   0
-OL,12,BMcMullen Fnot out                 G 16*
-OL,18,CExs 3  TOTAL (4 wkts, 19.2 ov)   G  167
-OL,19,FGhazanfar G4-0-58-0FThompson  G1-0-12-0
-OL,20,FJordan    G1-0-18-0FKhan      G4-0-28-1
-OL,21,FKhan      G2-0-19-1FMotie     G4-0-14-2
-OL,22,ESharjah Warriorz win by 6 wkts
+OL,5,CNEW ZEALAND WOMEN 169-3
+OL,6,CBANGLADESH WOMEN 104-7
+OL,7,BKerr     Fc Disha b Rabeya        G  35
+OL,8,BPlimmer  Fc Ritu b Era            G  47
+OL,9,BSharp    Fc Rabeya b Ritu         G  11
+OL,10,BGreen    Fnot out                 G 54*
+OL,11,BHalliday Fnot out                 G 21*
+OL,18,CExs 1  TOTAL (3 wkts, 20.0 ov)   G  169
+OL,19,FMaghla    G4-0-29-0FBiswas    G2-0-21-0
+OL,20,FKhan      G3-0-34-1FMoni      G4-0-39-1
+OL,21,FAkter     G4-0-28-0FEra       G3-0-17-1
+OL,22,ENew Zealand Women win by 65 runs
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17308
+SC,0008
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1797055888
+OL,1,Q~+${$h7-ju?jw"!#################G8/8
+OL,2,Q+.!/*%/"-'*%/*- / CNZL-BAN           Qj
+OL,3,Q5G2nd T20I BAN         BNelson       Qj
+OL,4,Q#######################################
+OL,5,CNEW ZEALAND WOMEN 169-3
+OL,6,CBANGLADESH WOMEN 104-7
+OL,7,BDola     Fc Plimmer b Patel       G   8
+OL,8,BFerdous  Fc & b Kerr              G   0
+OL,9,BRani     Frun out (Sharp)         G   8
+OL,10,BJoty     Flbw b Mair              G  22
+OL,11,BMostary  Fc Inglis b Kerr         G   3
+OL,12,BEra      Fnot out                 G 25*
+OL,13,BMoni     Fc Devonshire b Patel    G  11
+OL,14,BKhan     Fc Kerr b Mair           G  21
+OL,15,BAkter    Fnot out                 G  0*
+OL,18,CExs 6  TOTAL (7 wkts, 20.0 ov)   G  104
+OL,19,FIlling    G4-0-24-0FKerr      G4-1-14-2
+OL,20,FPatel     G4-0-21-2FMair      G4-0-19-2
+OL,21,FKerr      G4-0-25-0
+OL,22,ENew Zealand Women win by 65 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380

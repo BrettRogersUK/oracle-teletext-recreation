@@ -1,9 +1,8 @@
-PN,15301
-SC,0001
-CT,10,T
+PN,15300
+SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F153A1797033548
-OL,1,Q1~k4~k4k7jw=hw}j5j5###############G1/2
+OL,0,        ECIMSBORACLE     F153A1797055942
+OL,1,Q1~k4~k4k7jw=hw}j5j5##############G1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-   C LEAGUE ONE  Qj
 OL,3,Q5CFIXTURES & RESULTS                 Qj
 OL,4,Q#######################################
@@ -19,25 +18,6 @@ OL,13,F15.00G     MansfieldC  v  GWycombe
 OL,14,F15.00G      Notts CoC  v  GPlymouth
 OL,15,F15.00G      Oxford UC  v  GBlackpool
 OL,16,F15.00G  PeterboroughC  v  GBarnsley
-OL,18,CTUESDAY 15 DECEMBER
-OL,19,F19.45G      BarnsleyC  v  GMK Dons
-OL,20,F19.45G     DoncasterC  v  GOxford U
-OL,21,F19.45G  PeterboroughC  v  GNotts Co
-OL,22,CSource: BBC Sport
-OL,23,A] G Use 'HOLD' button if required
-OL,24,ANext League B Tables C News FSport Ind
-FL,154,160,140,130,8ff,100
-PN,15302
-SC,0002
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F153A1797033548
-OL,1,Q1~k4~k4k7jw=hw}j5j5###############G2/2
-OL,2,Q/ +.!+.!*%*-'*%/*-*-   C LEAGUE ONE  Qj
-OL,3,Q5CFIXTURES & RESULTS                 Qj
-OL,4,Q#######################################
-OL,5,CFRIDAY 18 DECEMBER
-OL,6,F19.45G   Cambridge UC  v  GStevenage
 OL,22,CSource: BBC Sport
 OL,23,A] G Use 'HOLD' button if required
 OL,24,ANext League B Tables C News FSport Ind
