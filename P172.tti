@@ -1,7 +1,7 @@
 PN,17201
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797055885
+OL,0,        ECIMSBORACLE     F172A1797078289
 OL,1,Q~+${$h7-ju?jw"!################G1/10
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSATURDAY 12 DECEMBER B             Qj
@@ -11,14 +11,14 @@ OL,6,F14.30 GDesert Vipers
 OL,7,G       v Abu Dhabi Knight Riders
 OL,8,CMen's International Test Match Series
 OL,9,FDay 4 GAustralia v New Zealand
-OL,10,B      Australia trail New Zealand by 65
-OL,11,B      runs with 9 wickets remaining
+OL,10,B      Australia lead New Zealand by 84
+OL,11,B      runs with 6 wickets remaining
 OL,12,CMen's International Twenty20 Match
 OL,13,F16.00 GSouth Africa v Bangladesh
 OL,14,CWomen's International Test Match Series
 OL,15,FDay 4 GSouth Africa Women v India Women
-OL,16,B      South Africa Women trail India
-OL,17,B      Women by 22 runs with 8 wickets
+OL,16,B      South Africa Women lead India
+OL,17,B      Women by 128 runs with 5 wickets
 OL,18,CWomen's International Twenty20 Match
 OL,19,FRes   GNew Zealand Women
 OL,20,G       v Bangladesh Women
@@ -30,7 +30,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17202
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797055885
+OL,0,        ECIMSBORACLE     F172A1797078289
 OL,1,Q~+${$h7-ju?jw"!################G2/10
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSATURDAY 12 DECEMBER B             Qj
@@ -41,14 +41,16 @@ OL,7,G       v Pakistan Women
 OL,8,CCSA 1st Class Series
 OL,9,FDay 4 GNorth West Dragons
 OL,10,G       v Western Province Cobras
-OL,11,B      North West Dragons require 416
-OL,12,B      runs to win with 10 wickets
+OL,11,B      North West Dragons require 295
+OL,12,B      runs to win with 7 wickets
 OL,13,FDay 3 GLions v Warriors
-OL,14,B      Warriors trail Lions by 302 runs
-OL,15,B      with 10 wickets remaining
+OL,14,B      Rain - Warriors trail Lions by
+OL,15,B      166 runs with 6 wickets remaining
 OL,16,CKFC Men's Big Bash League
-OL,17,F09.50 GMelbourne Renegades
+OL,17,FLive  GMelbourne Renegades
 OL,18,G       v Perth Scorchers
+OL,19,B      Perth Scorchers need 65 runs to
+OL,20,B      win from 10.4 overs with 6
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
@@ -56,25 +58,25 @@ FL,171,172,173,130,8ff,8ff
 PN,17203
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797055885
+OL,0,        ECIMSBORACLE     F172A1797078289
 OL,1,Q~+${$h7-ju?jw"!################G3/10
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSATURDAY 12 DECEMBER B             Qj
 OL,4,Q#######################################
 OL,5,CMen's First Class Match
 OL,6,FDay 3 GTuskers v Mpumalanga Rhinos
-OL,7,B      Mpumalanga Rhinos trail Tuskers
-OL,8,B      by 276 runs with 7 wickets
+OL,7,B      Bad Light - Mpumalanga Rhinos
+OL,8,B      trail Tuskers by 160 runs with 3
 OL,9,FDay 3 GSouth Africa A v England Lions
-OL,10,B      South Africa A trail England
-OL,11,B      Lions by 84 runs with 10 wickets
+OL,10,B      South Africa A lead England Lions
+OL,11,B      by 60 runs with 5 wickets
 OL,12,FDay 3 GGarden Route Badgers
 OL,13,G       v Northern Cape Heat
 OL,14,B      Northern Cape Heat trail Garden
-OL,15,B      Route Badgers by 233 runs with 5
+OL,15,B      Route Badgers by 130 runs with 2
 OL,16,FDay 3 GLimpopo Impalas v Eastern Storm
-OL,17,B      Limpopo Impalas lead Eastern
-OL,18,B      Storm by 179 runs with 8 wickets
+OL,17,B      Eastern Storm require 190 runs to
+OL,18,B      win with 10 wickets remaining
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
@@ -82,7 +84,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17204
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797055885
+OL,0,        ECIMSBORACLE     F172A1797078289
 OL,1,Q~+${$h7-ju?jw"!################G4/10
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSUNDAY 13 DECEMBER   B             Qj
@@ -104,7 +106,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17205
 SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797055885
+OL,0,        ECIMSBORACLE     F172A1797078289
 OL,1,Q~+${$h7-ju?jw"!################G5/10
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GMONDAY 14 DECEMBER   B             Qj
@@ -125,7 +127,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17206
 SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797055885
+OL,0,        ECIMSBORACLE     F172A1797078289
 OL,1,Q~+${$h7-ju?jw"!################G6/10
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTUESDAY 15 DECEMBER  B             Qj
@@ -146,7 +148,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17207
 SC,0007
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797055885
+OL,0,        ECIMSBORACLE     F172A1797078289
 OL,1,Q~+${$h7-ju?jw"!################G7/10
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GWEDNESDAY 16 DECEMBERB             Qj
@@ -165,7 +167,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17208
 SC,0008
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797055885
+OL,0,        ECIMSBORACLE     F172A1797078289
 OL,1,Q~+${$h7-ju?jw"!################G8/10
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTHURSDAY 17 DECEMBER B             Qj
@@ -194,7 +196,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17209
 SC,0009
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797055885
+OL,0,        ECIMSBORACLE     F172A1797078289
 OL,1,Q~+${$h7-ju?jw"!################G9/10
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTHURSDAY 17 DECEMBER B             Qj
@@ -212,7 +214,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17210
 SC,0010
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797055885
+OL,0,        ECIMSBORACLE     F172A1797078289
 OL,1,Q~+${$h7-ju?jw"!###############G10/10
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GFRIDAY 18 DECEMBER   B             Qj

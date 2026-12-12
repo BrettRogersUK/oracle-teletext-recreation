@@ -2,22 +2,22 @@ PN,41601
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F416A1797056032
+OL,0,        ECIMSBORACLE     F416A1797078431
 OL,1,Qjj51~{4k7jujwjw= ##############G1/8
 OL,2,Q+..!/$/*%*%*%/*-*%/
 OL,3,V~kk4~{4{$h7}jw jwh7}jw=jwh7-hw}hw1k7
 OL,4,V/**%/*%/*%/*%/*- *%"-'*%/*-"-'*%/(.!*%
-OL,5,Q,,,,,FFor 24 hours from 0100 Sat Q,,,
-OL,7,FHUMBER:GW 3, veering SSW 6, later WNW
-OL,8,G6. Fair. Good. Seas moderate.
+OL,5,Q,,,,,FFor 24 hours from 0700 Sat Q,,,
+OL,7,FHUMBER:GSW 4, becoming W 6. Fair. Good.
+OL,8,GSeas moderate.
 OL,9,G
 OL,10,G
-OL,12,FTHAMES, DOVER, WIGHT:GWNW 2, veering SW
-OL,13,G4, later WNW 4. Rain or drizzle. Good,
-OL,14,Gbecoming moderate. Seas smooth to
-OL,15,Gmoderate.
-OL,17,FPORTLAND, PLYMOUTH:GSSW 4, veering W 5,
-OL,18,Glater NW 4. Fair. Good. Seas slight to
+OL,12,FTHAMES, DOVER, WIGHT:GSW 4, veering W
+OL,13,G5, later WNW 4. Fair. Good. Seas smooth
+OL,14,Gto moderate.
+OL,15,G
+OL,17,FPORTLAND, PLYMOUTH:GW 4, veering W 6,
+OL,18,Glater WNW 4. Fair. Good. Seas slight to
 OL,19,Gmoderate.
 OL,20,G
 OL,22,C    Weather data by Open-Meteo.com
@@ -28,21 +28,21 @@ PN,41602
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F416A1797056032
+OL,0,        ECIMSBORACLE     F416A1797078431
 OL,1,Qjj51~{4k7jujwjw= ##############G2/8
 OL,2,Q+..!/$/*%*%*%/*-*%/
 OL,3,V~kk4~{4{$h7}jw jwh7}jw=jwh7-hw}hw1k7
 OL,4,V/**%/*%/*%/*%/*- *%"-'*%/*-"-'*%/(.!*%
-OL,5,Q,,,,,FFor 24 hours from 0100 Sat Q,,,
-OL,7,FBISCAY:GWSW 3, veering WNW 3, later W
-OL,8,G4. Rain or drizzle. Good, becoming
-OL,9,Gmoderate. Seas slight to moderate.
+OL,5,Q,,,,,FFor 24 hours from 0700 Sat Q,,,
+OL,7,FBISCAY:GWNW 3, veering WSW 3, later W
+OL,8,G4. Fair. Good. Seas slight to moderate.
+OL,9,G
 OL,10,G
-OL,12,FFINISTERRE:GNNE 3, veering NNE 3, later
-OL,13,GNE 1. Fair. Good. Seas slight to
-OL,14,Gmoderate.
+OL,12,FFINISTERRE:GNE 3, veering NNE 3, later
+OL,13,GSSE 1. Fair. Good. Seas slight.
+OL,14,G
 OL,15,G
-OL,17,FSOLE:GWSW 4, veering WSW 5, later N 4.
+OL,17,FSOLE:GWSW 4, veering N 4, later WSW 2.
 OL,18,GRain or drizzle. Good, becoming
 OL,19,Gmoderate. Seas moderate.
 OL,20,G
@@ -54,22 +54,22 @@ PN,41603
 SC,0003
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F416A1797056032
+OL,0,        ECIMSBORACLE     F416A1797078431
 OL,1,Qjj51~{4k7jujwjw= ##############G3/8
 OL,2,Q+..!/$/*%*%*%/*-*%/
 OL,3,V~kk4~{4{$h7}jw jwh7}jw=jwh7-hw}hw1k7
 OL,4,V/**%/*%/*%/*%/*- *%"-'*%/*-"-'*%/(.!*%
-OL,5,Q,,,,,FFor 24 hours from 0100 Sat Q,,,
-OL,7,FLUNDY, FASTNET:GWSW 3, veering W 5,
-OL,8,Glater WNW 4. Fair. Good. Seas moderate.
+OL,5,Q,,,,,FFor 24 hours from 0700 Sat Q,,,
+OL,7,FLUNDY, FASTNET:GWSW 4, veering NW 4,
+OL,8,Glater WSW 4. Fair. Good. Seas moderate.
 OL,9,G
 OL,10,G
-OL,12,FIRISH SEA:GS 5, becoming WNW 5. Rain or
-OL,13,Gdrizzle. Good, becoming moderate. Seas
-OL,14,Gslight to moderate.
+OL,12,FIRISH SEA:GSSW 6, veering WNW 6, later
+OL,13,GWSW 5. Fair. Good. Seas slight to
+OL,14,Gmoderate.
 OL,15,G
-OL,17,FSHANNON:GWSW 6, veering NW 5, later SW
-OL,18,G5. Fair. Good. Seas moderate to rough.
+OL,17,FSHANNON:GNW 5, veering W 4, later SW 6.
+OL,18,GFair. Good. Seas moderate to rough.
 OL,19,G
 OL,20,G
 OL,22,C    Weather data by Open-Meteo.com
@@ -80,23 +80,23 @@ PN,41604
 SC,0004
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F416A1797056032
+OL,0,        ECIMSBORACLE     F416A1797078431
 OL,1,Qjj51~{4k7jujwjw= ##############G4/8
 OL,2,Q+..!/$/*%*%*%/*-*%/
 OL,3,V~kk4~{4{$h7}jw jwh7}jw=jwh7-hw}hw1k7
 OL,4,V/**%/*%/*%/*%/*- *%"-'*%/*-"-'*%/(.!*%
-OL,5,Q,,,,,FFor 24 hours from 0100 Sat Q,,,
-OL,7,FROCKALL:GWSW 5, veering W 6, later SSW
-OL,8,G5. Fair. Good. Seas moderate to very
-OL,9,Grough.
+OL,5,Q,,,,,FFor 24 hours from 0700 Sat Q,,,
+OL,7,FROCKALL:GWNW 6, veering WSW 5, later SW
+OL,8,G8,Agale 8.GFair. Good. Seas rough.
+OL,9,G
 OL,10,G
-OL,12,FMALIN:GS 5, veering WNW 7, later W 5.
-OL,13,GRain or drizzle. Good, becoming
-OL,14,Gmoderate. Seas moderate to rough.
+OL,12,FMALIN:GWSW 5, veering WNW 6, later WSW
+OL,13,G6. Fair. Good. Seas moderate to rough.
+OL,14,G
 OL,15,G
-OL,17,FHEBRIDES, MINCHES:GSSE 5, becoming WNW
-OL,18,G5. Rain or drizzle. Good, becoming
-OL,19,Gmoderate. Seas slight to moderate.
+OL,17,FHEBRIDES, MINCHES:GWSW 4, veering WNW
+OL,18,G6, later SW 3. Fair. Good. Seas slight
+OL,19,Gto moderate.
 OL,20,G
 OL,22,C    Weather data by Open-Meteo.com
 OL,23,                         Fmore followsH>
@@ -106,23 +106,23 @@ PN,41605
 SC,0005
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F416A1797056032
+OL,0,        ECIMSBORACLE     F416A1797078431
 OL,1,Qjj51~{4k7jujwjw= ##############G5/8
 OL,2,Q+..!/$/*%*%*%/*-*%/
 OL,3,V~kk4~{4{$h7}jw jwh7}jw=jwh7-hw}hw1k7
 OL,4,V/**%/*%/*%/*%/*- *%"-'*%/*-"-'*%/(.!*%
-OL,5,Q,,,,,FFor 24 hours from 0100 Sat Q,,,
-OL,7,FBAILEY:GS 4, veering WNW 6, later W 5.
-OL,8,GRain or drizzle. Good, becoming
-OL,9,Gmoderate. Seas moderate to rough.
+OL,5,Q,,,,,FFor 24 hours from 0700 Sat Q,,,
+OL,7,FBAILEY:GW 3, veering W 5, later SSW 4.
+OL,8,GFair. Good. Seas moderate to rough.
+OL,9,G
 OL,10,G
-OL,12,FFAIR ISLE:GS 2, veering SE 6, later WNW
-OL,13,G7. Rain or drizzle. Good, becoming
+OL,12,FFAIR ISLE:GSSE 5, veering W 4, later
+OL,13,GWNW 5. Rain or drizzle. Good, becoming
 OL,14,Gmoderate. Seas slight to rough.
 OL,15,G
-OL,17,FFAEROES:GSSE 6, veering SE 6, later W
-OL,18,G5. Rain or drizzle. Good, becoming
-OL,19,Gmoderate. Seas moderate.
+OL,17,FFAEROES:GSSE 6, becoming W 5. Rain or
+OL,18,Gdrizzle. Good, becoming moderate. Seas
+OL,19,Gmoderate.
 OL,20,G
 OL,22,C    Weather data by Open-Meteo.com
 OL,23,                         Fmore followsH>
@@ -132,24 +132,24 @@ PN,41606
 SC,0006
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F416A1797056032
+OL,0,        ECIMSBORACLE     F416A1797078431
 OL,1,Qjj51~{4k7jujwjw= ##############G6/8
 OL,2,Q+..!/$/*%*%*%/*-*%/
 OL,3,V~kk4~{4{$h7}jw jwh7}jw=jwh7-hw}hw1k7
 OL,4,V/**%/*%/*%/*%/*- *%"-'*%/*-"-'*%/(.!*%
-OL,5,Q,,,,,FFor 24 hours from 0100 Sat Q,,,
-OL,7,FSE ICELAND:GSSE 4, veering NNW 4, later
-OL,8,GW 6. Fair. Good. Seas moderate to
-OL,9,Grough.
+OL,5,Q,,,,,FFor 24 hours from 0700 Sat Q,,,
+OL,7,FSE ICELAND:GESE 3, becoming WSW 4.
+OL,8,GFair. Good. Seas moderate to rough.
+OL,9,G
 OL,10,G
-OL,12,FVIKING:GN 3, becoming SE
-OL,13,G8,Agale 8.GRain or drizzle. Good,
-OL,14,Gbecoming moderate. Seas moderate to
-OL,15,Grough.
-OL,17,FN. UTSIRE, S. UTSIRE:GNNW 3, veering
-OL,18,GSSE 5, later SE 8,Agale 8.GRain or
-OL,19,Gdrizzle. Good, becoming moderate. Seas
-OL,20,Gslight to rough.
+OL,12,FVIKING:GS 2, veering SSE 7, later W 6.
+OL,13,GRain or drizzle. Good, becoming
+OL,14,Gmoderate. Seas moderate to very rough.
+OL,15,G
+OL,17,FN. UTSIRE, S. UTSIRE:GSSE 1 to 7. Rain
+OL,18,Gor drizzle. Good, becoming moderate.
+OL,19,GSeas slight to rough.
+OL,20,G
 OL,22,C    Weather data by Open-Meteo.com
 OL,23,                         Fmore followsH>
 OL,24,AEuropean Weather BRoads CTrainsFFlights
@@ -158,23 +158,23 @@ PN,41607
 SC,0007
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F416A1797056032
+OL,0,        ECIMSBORACLE     F416A1797078431
 OL,1,Qjj51~{4k7jujwjw= ##############G7/8
 OL,2,Q+..!/$/*%*%*%/*-*%/
 OL,3,V~kk4~{4{$h7}jw jwh7}jw=jwh7-hw}hw1k7
 OL,4,V/**%/*%/*%/*%/*- *%"-'*%/*-"-'*%/(.!*%
-OL,5,Q,,,,,FFor 24 hours from 0100 Sat Q,,,
-OL,7,FFORTIES:GNW 4, veering SSE 6, later WNW
-OL,8,G7. Rain or drizzle. Good, becoming
-OL,9,Gmoderate. Seas moderate.
+OL,5,Q,,,,,FFor 24 hours from 0700 Sat Q,,,
+OL,7,FFORTIES:GSW 3, veering W 4, later WNW
+OL,8,G5. Rain or drizzle. Good, becoming
+OL,9,Gmoderate. Seas moderate to rough.
 OL,10,G
-OL,12,FCROMARTY:GSE 3, veering SW 4, later W
-OL,13,G6. Rain or drizzle. Good, becoming
+OL,12,FCROMARTY:GSE 4, veering W 7, later WSW
+OL,13,G5. Rain or drizzle. Good, becoming
 OL,14,Gmoderate. Seas slight to moderate.
 OL,15,G
-OL,17,FFORTH:GSW 3, veering WSW 5, later W 6.
-OL,18,GRain or drizzle. Good, becoming
-OL,19,Gmoderate. Seas slight to moderate.
+OL,17,FFORTH:GSSE 5, becoming W 5. Rain or
+OL,18,Gdrizzle. Good, becoming moderate. Seas
+OL,19,Gslight to moderate.
 OL,20,G
 OL,22,C    Weather data by Open-Meteo.com
 OL,23,                         Fmore followsH>
@@ -184,22 +184,22 @@ PN,41608
 SC,0008
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F416A1797056032
+OL,0,        ECIMSBORACLE     F416A1797078431
 OL,1,Qjj51~{4k7jujwjw= ##############G8/8
 OL,2,Q+..!/$/*%*%*%/*-*%/
 OL,3,V~kk4~{4{$h7}jw jwh7}jw=jwh7-hw}hw1k7
 OL,4,V/**%/*%/*%/*%/*- *%"-'*%/*-"-'*%/(.!*%
-OL,5,Q,,,,,FFor 24 hours from 0100 Sat Q,,,
-OL,7,FTYNE:GWSW 3, veering SW 5, later W 5.
-OL,8,GRain or drizzle. Good, becoming
-OL,9,Gmoderate. Seas moderate.
+OL,5,Q,,,,,FFor 24 hours from 0700 Sat Q,,,
+OL,7,FTYNE:GS 4, becoming W 5. Rain or
+OL,8,Gdrizzle. Good, becoming moderate. Seas
+OL,9,Gmoderate.
 OL,10,G
-OL,12,FDOGGER:GWNW 4, veering SSW 5, later WNW
-OL,13,G6. Rain or drizzle. Good, becoming
+OL,12,FDOGGER:GSW 4, veering W 6, later WNW 5.
+OL,13,GRain or drizzle. Good, becoming
 OL,14,Gmoderate. Seas moderate.
 OL,15,G
-OL,17,FFISHER:GNW 5, veering SSE 4, later SE
-OL,18,G6. Rain or drizzle. Good, becoming
+OL,17,FFISHER:GSE 1, veering SSE 5, later ESE
+OL,18,G5. Rain or drizzle. Good, becoming
 OL,19,Gmoderate. Seas slight to moderate.
 OL,20,G
 OL,22,C    Weather data by Open-Meteo.com

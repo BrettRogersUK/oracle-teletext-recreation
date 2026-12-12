@@ -2,7 +2,7 @@ PN,41401
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F414A1797056032
+OL,0,        ECIMSBORACLE     F414A1797078431
 OL,1,T]W^   ~   ||%                    G1/2
 OL,2,T]W^  :! p{?     Q jj51~{4k7jujwjw=
 OL,3,T]W^ b(nb|4   Q+..!/$/*%*%*%/*-*%/
@@ -15,10 +15,10 @@ OL,9,T]R^   ??   B Cloudy, drizzle.
 OL,10,T]F10R         BMax 10c
 OL,11,T]R^h.   '  
 OL,12,T]R^"5      j0
-OL,13,T]R^ 5   `  jF10S   C Rain at times.
-OL,14,T]S^x% R b}~S     CMax 11c
-OL,15,T]S^5    !ju|t0  CW wind
-OL,16,T]S^      zF 9S7
+OL,13,T]R^ 5   `  jF10S   C Cloudy,
+OL,14,T]S^x% R b}~S     Cdrizzle.
+OL,15,T]S^5    !ju|t0  CMax 11c
+OL,16,T]S^      zF 9S7  CW wind
 OL,17,T]S^   (|?!
 OL,18,T]S^    ""+o#  G** Turning
 OL,19,T]S^      |F11S?     GMilder **
@@ -32,13 +32,13 @@ PN,41402
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F414A1797056032
+OL,0,        ECIMSBORACLE     F414A1797078431
 OL,1,Qjj51~{4k7jujwjw= #############C2/2Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/FCUK - TWO DAY    Qj
 OL,3,Q5C              R B CWEATHERWATCH    Qj
 OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
-OL,6,CSUNDAY:FCloudy with spells of rain at
-OL,7,Ftimes across southern and central
+OL,6,CSUNDAY:FDamp and cloudy with patchy
+OL,7,Fdrizzle across southern and central
 OL,8,Fareas, while Scotland and the north
 OL,9,Fwill be damp and cloudy with patchy
 OL,10,Fdrizzle. Expect a light to moderate W

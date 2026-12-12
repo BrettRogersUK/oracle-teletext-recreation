@@ -2,23 +2,23 @@ PN,41701
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1797056911
-OL,1,Qk7jw=hw}j5jwj5"##################G1/5
+OL,0,        ECIMSBORACLE     F417A1797078409
+OL,1,Qk7jw=hw}j5jwj5"##################G1/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      SAT 12 DEC 2026 06:28
-OL,7,  FCIRCLE LINE: Severe delays clockwise
-OL,8,  Fonly due to an earlier faulty train
-OL,9,  Fat Bromley-by-Bow. London Buses are
-OL,10,  Faccepting valid tickets via any
-OL,11,  Freasonable route. GOOD SERVICE on the
-OL,12,  Frest of the line.
+OL,5,BUNDERGROUND:      SAT 12 DEC 2026 12:26
+OL,7,  FCENTRAL LINE: Severe delays between
+OL,8,  FNorth Acton and Ealing Broadway/West
+OL,9,  FRuislip and between Leytonstone and
+OL,10,  FEpping/Hainault via Newbury Park due
+OL,11,  Fto train cancellations. MINOR DELAYS
+OL,12,  Fon the rest of the line.
 OL,13,  F
-OL,14,  FDISTRICT LINE: Minor delays between
-OL,15,  FTurnham Green and Richmond.
-OL,16,  F
-OL,17,  F
+OL,14,  FCIRCLE LINE: Severe delays due to
+OL,15,  Ftrain cancellations. Tickets accepted
+OL,16,  Fon London Buses via any reasonable
+OL,17,  Froute.
 OL,18,  F
 OL,20,                         Cmore followsH>
 OL,21,A]DTravel Index..160  World Clock..168
@@ -29,21 +29,21 @@ PN,41702
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1797056911
-OL,1,Qk7jw=hw}j5jwj5"##################G2/5
+OL,0,        ECIMSBORACLE     F417A1797078409
+OL,1,Qk7jw=hw}j5jwj5"##################G2/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      SAT 12 DEC 2026 06:28
-OL,7,  FHAMMERSMITH & CITY LINE: Hammersmith
-OL,8,  Fand City Line: Severe delays due to
-OL,9,  Fan earlier faulty train at Bromley-
-OL,10,  FBy-Bow. London Buses, Elizabeth line,
-OL,11,  FDLR and C2C are accepting valid
-OL,12,  Ftickets via any reasonable route.
-OL,13,  F
-OL,14,  F
-OL,15,  F
+OL,5,BUNDERGROUND:      SAT 12 DEC 2026 12:26
+OL,7,  FELIZABETH LINE: Severe delays between
+OL,8,  FPaddington and Heathrow Airport /
+OL,9,  FReading while we fix a signal system
+OL,10,  Ffailure. GOOD SERVICE on the rest of
+OL,11,  Fthe line.
+OL,12,  F
+OL,13,  FHAMMERSMITH & CITY LINE: Hammersmith
+OL,14,  Fand City Line: Minor delays due to
+OL,15,  Ftrain cancellations.
 OL,16,  F
 OL,17,  F
 OL,18,  F
@@ -56,24 +56,24 @@ PN,41703
 SC,0003
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1797056911
-OL,1,Qk7jw=hw}j5jwj5"##################G3/5
+OL,0,        ECIMSBORACLE     F417A1797078409
+OL,1,Qk7jw=hw}j5jwj5"##################G3/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      SAT 12 DEC 2026 06:28
-OL,7,  FWATERLOO & CITY LINE: service
-OL,8,  Foperates 0600 until 0030, Monday to
-OL,9,  FFriday only. There is no service on
-OL,10,  FSaturdays, Sundays and on bank/public
-OL,11,  Fholidays. Services finish at around
-OL,12,  F2320 Christmas Eve.
-OL,13,  F
-OL,14,  FNormal services on all other lines.
-OL,15,  F
-OL,16,  F
-OL,17,  F
-OL,18,  F
+OL,5,BUNDERGROUND:      SAT 12 DEC 2026 12:26
+OL,7,  FMETROPOLITAN LINE: Severe delays
+OL,8,  Fbetween Aldgate and Uxbridge / Moor
+OL,9,  FPark. MINOR DELAYS between Moor Park
+OL,10,  Fand Watford / Amersham due to train
+OL,11,  Fcancellations.
+OL,12,  F
+OL,13,  FWATERLOO & CITY LINE: service
+OL,14,  Foperates 0600 until 0030, Monday to
+OL,15,  FFriday only. There is no service on
+OL,16,  FSaturdays, Sundays and on bank/public
+OL,17,  Fholidays. Services finish at around
+OL,18,  F2320 Christmas Eve.
 OL,20,                         Cmore followsH>
 OL,21,A]DTravel Index..160  World Clock..168
 OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
@@ -83,22 +83,22 @@ PN,41704
 SC,0004
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1797056911
-OL,1,Qk7jw=hw}j5jwj5"##################G4/5
+OL,0,        ECIMSBORACLE     F417A1797078409
+OL,1,Qk7jw=hw}j5jwj5"##################G4/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     SAT 12 DEC 2026 06:28
-OL,7,  FROUTES 77, 87, 196, 452, N87:
-OL,8,  FWandsworth Road SW8 Closed due to
-OL,9,  Fresurfacing works from 21:00 12
-OL,10,  FDecember until 05:00 13 December.
+OL,5,BUNDERGROUND:      SAT 12 DEC 2026 12:26
+OL,7,  FNormal services on all other lines.
+OL,8,  F
+OL,9,  F
+OL,10,  F
 OL,11,  F
-OL,12,  FROUTES 105, 195, 482, H32: KING
-OL,13,  FSTREET, SOUTHALL, UB2 - ROUTES 105
-OL,14,  F195 482 H32 are on diversion
-OL,15,  Fsouthbound via Western Road due to a
-OL,16,  Fpolice incident.
+OL,12,  F
+OL,13,  F
+OL,14,  F
+OL,15,  F
+OL,16,  F
 OL,17,  F
 OL,18,  F
 OL,20,                         Cmore followsH>
@@ -110,17 +110,44 @@ PN,41705
 SC,0005
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1797056911
-OL,1,Qk7jw=hw}j5jwj5"##################G5/5
+OL,0,        ECIMSBORACLE     F417A1797078409
+OL,1,Qk7jw=hw}j5jwj5"##################G5/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     SAT 12 DEC 2026 06:28
-OL,7,  FROUTES 123, 217, 231, 444: WESTBURY
-OL,8,  FAVENUE, N22: Until 17:00 on Friday 8
-OL,9,  FJanuary, ROUTES 123 217 231 and 444
-OL,10,  Fare on diversion in both directions,
-OL,11,  Fdue to Thames Water works.
+OL,5,BLONDON BUSES:     SAT 12 DEC 2026 12:26
+OL,7,  FROUTES 12, 24, 26, 87, 88 +1:
+OL,8,  FWHITEHALL, SW1: 30 to 19:00. Buses
+OL,9,  Fare missing the stops Westminster Stn
+OL,10,  F/ Parliament Square 'A', 'C', 'G' &
+OL,11,  F'F', Horse Guards Parade, Whitehall.
+OL,12,  F
+OL,13,  FROUTES 77, 87, 196, 452, N87:
+OL,14,  FWandsworth Road SW8 Closed due to
+OL,15,  Fresurfacing works from 21:00 12
+OL,16,  FDecember until 05:00 13 December.
+OL,17,  F
+OL,18,  F
+OL,20,                         Cmore followsH>
+OL,21,A]DTravel Index..160  World Clock..168
+OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
+OL,24,ATrains  BRoads   CFlights  FWorld Clock
+FL,167,164,176,168,8ff,160
+PN,41706
+SC,0006
+CT,20,T
+PS,C008
+OL,0,        ECIMSBORACLE     F417A1797078409
+OL,1,Qk7jw=hw}j5jwj5"##################G6/6
+OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
+OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
+OL,4,Q########### LONDON REGIONAL TRANSPORT #
+OL,5,BLONDON BUSES:     SAT 12 DEC 2026 12:26
+OL,7,  FROUTES 105, 195, 482, H32: KING
+OL,8,  FSTREET, SOUTHALL, UB2 - ROUTES 105
+OL,9,  F195 482 H32 are on diversion
+OL,10,  Fsouthbound via Western Road due to a
+OL,11,  Fpolice incident.
 OL,12,  F
 OL,13,  F
 OL,14,  F

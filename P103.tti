@@ -1,21 +1,22 @@
 PN,10300
 SC,0000
 PS,8000
-OL,0,        ECIMSBORACLE     F103A1797056052
+OL,0,        ECIMSBORACLE     F103A1797078444
 OL,1,V7w3s7s35E
-OL,2,V55555555CMove over, James Bond: Canada
-OL,3,Vu5u5u5u5Cfinally gets its own real...
+OL,2,V55555555CRyanair and Jet2 hit by data
+OL,3,Vu5u5u5u5Cbreach on 575,000 passengers
 OL,4,G
-OL,5,GCanadians have long been adept at
-OL,6,Gspying, in the movies at least.
-OL,8,GThere was Dan Aykroyd in Spies Like
-OL,9,GUs, Leslie Nielsen in Spy Hard, and
-OL,10,Gperhaps most famously, Mike Myers as
-OL,11,GAustin Powers, the beloved
-OL,12,Ginternational man of mystery. A
-OL,13,GCanadian friend of Winston Churchill
-OL,14,Gwas reportedly an inspiration for
-OL,15,GJames Bond.
+OL,5,GRyanair and Jet2 are among the latest
+OL,6,Gcompanies to have been hit a cyber-
+OL,7,Gsecurity incident where customer data
+OL,8,Ghas been compromised.
+OL,10,GRyanair said on Friday a data breach
+OL,11,Gat third-party payment service Apexx
+OL,12,Ghad affected the personal information
+OL,13,Gof about 500,000 passengers, but no
+OL,14,Gpayment information had been accessed.
+OL,15,GVirgin Atlantic had about 100
+OL,16,Gcustomers affected.
 OL,19,C
 OL,20,C
 OL,21,FSource: BBC News
