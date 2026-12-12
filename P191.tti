@@ -1,25 +1,48 @@
-PN,19100
-SC,0000
+PN,19101
+SC,0001
+CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F191A1796970028
-OL,1,Qk4~{4{$k7hw1"#######################k
+OL,0,        ECIMSBORACLE     F191A1797033567
+OL,1,Qk4~{4{$k7hw1"###################G1/2
 OL,2,Q/.!/*%/*%*%(.!  CWORLD DARTS NEWS    Qj
 OL,3,Q5CTO DECEMBER 11                     Qj
 OL,4,Q#######################################
-OL,5,CMeet the Welsh quartet vying for
-OL,6,Cdarting glory
-OL,8,FAmong the 128-player field for the
-OL,9,F2027 World Darts Championship, four
-OL,10,FWelshmen will be vying for glory.
-OL,12,FGerwyn Price, Jonny Clayton, Rob Owen
-OL,13,Fand Derek Coulson will all feature at
-OL,14,FAlexandra Palace with the aim of
-OL,15,Ftaking home the #1m top prize and the
-OL,16,FSid Waddell Trophy.
-OL,18,FThe tournament gets under way on
-OL,19,FFriday, 11 December, with all players
-OL,20,Ffeaturing at least once before
-OL,21,FChristmas.
+OL,5,CWorld Darts Championship 2027: Dates,
+OL,6,Cformat & prize money
+OL,8,FThe 2027 PDC World Darts Championship
+OL,9,Fgets under way on Friday at Alexandra
+OL,10,FPalace in London.
+OL,12,FWorld number one Luke Littler, 19, is
+OL,13,Fthe defending champion after winning
+OL,14,Fthe competition in 2025 and 2026.
+OL,16,FFor a second year running, 128 players
+OL,17,Fhave entered this year's competition.
+OL,18,FThat total includes a record-equalling
+OL,19,Ffive players from the women's series.
+OL,22,CSource: BBC Sport
+OL,23,Q]G Sport headlines 130  Racing Ch4 470
+OL,24,ALatest BSchedule  CResults FIndex
+FL,191,192,193,130,8ff,8ff
+PN,19102
+SC,0002
+CT,20,T
+PS,c008
+OL,0,        ECIMSBORACLE     F191A1797033567
+OL,1,Qk4~{4{$k7hw1"###################G2/2
+OL,2,Q/.!/*%/*%*%(.!  CWORLD DARTS NEWS    Qj
+OL,3,Q5CTO DECEMBER 11                     Qj
+OL,4,Q#######################################
+OL,5,CWorld Darts Championship schedule and
+OL,6,Cresults
+OL,8,FThe 2027 PDC World Darts Championship
+OL,9,Fis under way at Alexandra Palace in
+OL,10,FLondon.
+OL,12,FWorld number one Luke Littler is the
+OL,13,Fdefending champion following his
+OL,14,Fvictory over Gian van Veen in the 2026
+OL,15,Ffinal.
+OL,17,FThe tournament will last until the
+OL,18,Ffinal on Sunday, 3 January 2026.
 OL,22,CSource: BBC Sport
 OL,23,Q]G Sport headlines 130  Racing Ch4 470
 OL,24,ALatest BSchedule  CResults FIndex

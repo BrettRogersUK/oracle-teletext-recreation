@@ -1,13 +1,13 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796969961
-OL,1,Q~+${$h7-ju?jw"!#################G1/6
+OL,0,        ECIMSBORACLE     F173A1797033494
+OL,1,Q~+${$h7-ju?jw"!#################G1/7
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G1st Test AUS 1st     BPerth        Qj
 OL,4,Q#######################################
 OL,5,CAUSTRALIA 379
-OL,6,CNEW ZEALAND 245-6
+OL,6,CNEW ZEALAND 383-7
 OL,7,BHead     Fc Blundell b Henry      G   3
 OL,8,BRenshaw  Fc Blundell b Smith      G  25
 OL,9,BClayton  Fc Phillips b Smith      G 144
@@ -23,46 +23,47 @@ OL,18,CExs 20  TOTAL (all out, 112.5 ov)G  379
 OL,19,FHenry    G12-3-58-1FJamieson G21-4-74-2
 OL,20,FSmith  G25.5-5-72-3FO'Rourke G22-3-81-1
 OL,21,FPhillips G12-0-36-0FRavindra G20-6-44-3
-OL,22,ENew Zealand trail Australia by 134 runs
+OL,22,ENew Zealand lead Australia by 4 runs wi
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17302
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796969961
-OL,1,Q~+${$h7-ju?jw"!#################G2/6
+OL,0,        ECIMSBORACLE     F173A1797033494
+OL,1,Q~+${$h7-ju?jw"!#################G2/7
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G1st Test NZL 1st     BPerth        Qj
 OL,4,Q#######################################
 OL,5,CAUSTRALIA 379
-OL,6,CNEW ZEALAND 245-6
+OL,6,CNEW ZEALAND 383-7
 OL,7,BLatham   Fc Carey b Starc         G   2
 OL,8,BConway   Flbw b Rocchiccioli      G  68
 OL,9,BNicholls Fc Cummins b RocchiccioliG 125
 OL,10,BO'Rourke Fc Green b Boland        G   3
 OL,11,BRavindra Fc Smith b Starc         G  12
 OL,12,BMitchell Fst Carey b Rocchiccioli G  24
-OL,13,BBlundell Fnot out                 G  1*
-OL,14,BPhillips Fnot out                 G  3*
-OL,18,CExs 7  TOTAL (6 wkts, 99.5 ov)   G  245
-OL,19,FStarc    G24-7-50-2FCummins  G23-5-65-0
-OL,20,FBoland   G22-4-62-1FRocchicG23.5-3-56-3
-OL,21,FGreen      G4-2-6-0FRenshaw    G3-1-3-0
-OL,22,ENew Zealand trail Australia by 134 runs
+OL,13,BBlundell Fnot out                 G 58*
+OL,14,BPhillips Fb Rocchiccioli          G  79
+OL,15,BSmith    Fnot out                 G  0*
+OL,18,CExs 12  TOTAL (7 wkts, 144.0 ov) G  383
+OL,19,FStarc    G27-7-56-2FCummins  G28-5-83-0
+OL,20,FBoland   G27-5-72-1FRocchiccG38-4-108-4
+OL,21,FGreen    G14-2-36-0FRenshaw    G6-2-8-0
+OL,22,ENew Zealand lead Australia by 4 runs wi
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17303
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796969961
-OL,1,Q~+${$h7-ju?jw"!#################G3/6
+OL,0,        ECIMSBORACLE     F173A1797033494
+OL,1,Q~+${$h7-ju?jw"!#################G3/7
 OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
 OL,3,Q5GOnly Test SA 1st     BGqeberha     Qj
 OL,4,Q#######################################
-OL,5,CSOUTH AFRICA WOMEN 276
-OL,6,CINDIA WOMEN 388-6
+OL,5,CSOUTH AFRICA WOMEN 276 & 159-2
+OL,6,CINDIA WOMEN 457
 OL,7,BWolvaardtFc Sharma b Rana         G  23
 OL,8,BCandler  Flbw b Satghare          G  41
 OL,9,BShangase Fc Verma b Rana          G   0
@@ -78,80 +79,111 @@ OL,18,CExs 15  TOTAL (all out, 98.5 ov) G  276
 OL,19,FSatghare G18-4-52-4FGaud     G19-3-53-0
 OL,20,FRana     G29-6-75-3FKalita   G14-3-36-1
 OL,21,FSharma G17.5-5-46-2FVerma      G1-1-0-0
-OL,22,EIndia Women lead South Africa Women by
+OL,22,ESouth Africa Women trail India Women by
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17304
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796969961
-OL,1,Q~+${$h7-ju?jw"!#################G4/6
+OL,0,        ECIMSBORACLE     F173A1797033494
+OL,1,Q~+${$h7-ju?jw"!#################G4/7
 OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
 OL,3,Q5GOnly Test IND 1st    BGqeberha     Qj
 OL,4,Q#######################################
-OL,5,CSOUTH AFRICA WOMEN 276
-OL,6,CINDIA WOMEN 388-6
+OL,5,CSOUTH AFRICA WOMEN 276 & 159-2
+OL,6,CINDIA WOMEN 457
 OL,7,BMandhana Fb Luus                  G  95
 OL,8,BVerma    Flbw b Kapp              G   7
 OL,9,BBhatia   Flbw b Wyngaard          G  46
 OL,10,BRodriguesFc Meso b Wyngaard       G   1
-OL,11,BKaur     Fnot out                 G122*
+OL,11,BKaur     Flbw b Wyngaard          G 131
 OL,12,BSharma   Flbw b Wyngaard          G   5
 OL,13,BGhosh    Fc Wolvaardt b Dercksen  G  88
-OL,14,BRana     Fnot out                 G  3*
-OL,18,CExs 21  TOTAL (6 wkts, 95.0 ov)  G  388
-OL,19,FKapp     G12-3-27-1FMarx    G5.1-1-14-0
-OL,20,FWyngaard G19-4-66-3FSiyo    G6.5-0-38-0
-OL,21,FMlaba    G24-2-95-0FDercksen  G7-0-43-1
-OL,22,EIndia Women lead South Africa Women by
+OL,14,BRana     Flbw b Wyngaard          G   3
+OL,15,BSatghare Fnot out                 G 35*
+OL,16,BKalita   Fc Wolvaardt b Luus      G  20
+OL,17,BGaud     Fst Meso b Mlaba         G   2
+OL,18,CExs 24  TOTAL (all out, 117.0 ov)G  457
+OL,19,FKapp     G16-4-36-1FMarx    G5.1-1-14-0
+OL,20,FWyngaard G25-7-77-5FSiyo   G10.5-1-51-0
+OL,21,FMlaba   G28-2-112-1FDercksen  G9-1-51-1
+OL,22,ESouth Africa Women trail India Women by
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17305
 SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796969961
-OL,1,Q~+${$h7-ju?jw"!#################G5/6
-OL,2,Q+.!/*%/"-'*%/*- / CSA-BAN            Qj
-OL,3,Q5G1st T20I BAN         BKimberley    Qj
+OL,0,        ECIMSBORACLE     F173A1797033494
+OL,1,Q~+${$h7-ju?jw"!#################G5/7
+OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
+OL,3,Q5GOnly Test SA 2nd     BGqeberha     Qj
 OL,4,Q#######################################
-OL,5,CSOUTH AFRICA 214-3
-OL,6,CBANGLADESH 208-4
-OL,7,BHassan   Fc Stubbs b Mokoena      G  23
-OL,8,BTamim    Fnot out                 G100*
-OL,9,BDas      Fc Stubbs b Mokoena      G   6
-OL,10,BHridoy   Fc Esterhuizen b Fortuin G  23
-OL,11,BEmon     Frun out (Hermann)       G  32
-OL,12,BHossain  Fnot out                 G 17*
-OL,18,CExs 7  TOTAL (4 wkts, 20.0 ov)   G  208
-OL,19,FBosch     G4-0-32-0FSubrayen  G4-0-37-0
-OL,20,FMokoena   G4-0-39-2FVuuren    G4-0-50-0
-OL,21,FFortuin   G3-0-34-1FFerreira  G1-0-15-0
-OL,22,ESouth Africa win by 7 wkts
+OL,5,CSOUTH AFRICA WOMEN 276 & 159-2
+OL,6,CINDIA WOMEN 457
+OL,7,BWolvaardtFc Bhatia b Sharma       G  70
+OL,8,BCandler  Fc (Sharma) b Rana       G  54
+OL,9,BShangase Fnot out                 G 19*
+OL,10,BLuus     Fnot out                 G 12*
+OL,18,CExs 4  TOTAL (2 wkts, 72.0 ov)   G  159
+OL,19,FRana     G21-7-36-1FGaud      G8-1-30-0
+OL,20,FSatghare G11-1-32-0FKalita   G10-5-16-0
+OL,21,FSharma   G20-5-30-1FVerma     G2-0-11-0
+OL,22,ESouth Africa Women trail India Women by
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
+OL,26,@pD@MpmpD@Tpn
 PN,17306
 SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1796969961
-OL,1,Q~+${$h7-ju?jw"!#################G6/6
-OL,2,Q+.!/*%/"-'*%/*- / CSA-BAN            Qj
-OL,3,Q5G1st T20I SA          BKimberley    Qj
+OL,0,        ECIMSBORACLE     F173A1797033494
+OL,1,Q~+${$h7-ju?jw"!#################G6/7
+OL,2,Q+.!/*%/"-'*%/*- / CSW-MIEMI          Qj
+OL,3,Q5GMIEmi                BSharjah      Qj
 OL,4,Q#######################################
-OL,5,CSOUTH AFRICA 214-3
-OL,6,CBANGLADESH 208-4
-OL,7,BHermann  Fc Rishad b Mustafizur   G  82
-OL,8,BQeshile  Fc Das b Khaled          G  22
-OL,9,BEsterhuizFc Shamim b Nasum        G  26
-OL,10,BBrevis   Fnot out                 G 59*
-OL,11,BStubbs   Fnot out                 G 19*
-OL,18,CExs 6  TOTAL (3 wkts, 19.3 ov)   G  214
-OL,19,FAhmed   G3.3-0-47-1FAhmed     G4-0-49-1
-OL,20,FRahman    G4-0-27-1FMondol    G4-0-37-0
-OL,21,FHossain   G4-0-53-0
-OL,22,ESouth Africa win by 7 wkts
+OL,5,CSHARJAH WARRIORZ 167-4
+OL,6,CMI EMIRATES 166-8
+OL,7,BPerera   Fc Nabi b Waqar          G  38
+OL,8,BWaseem   Fc Faisal b Waqar        G  49
+OL,9,BPooran   Fc Nabi b Rashid         G  19
+OL,10,BPollard  Fc & b Rashid            G   1
+OL,11,BKrishnamuFb Raza                  G  14
+OL,12,BRutherforFc Walter b Waqar        G   2
+OL,13,BThompson Fc Walter b Raza         G  16
+OL,14,BKhan     Fnot out                 G 15*
+OL,15,BJordan   Fc Seifert b Milne       G   2
+OL,16,BMotie    Fnot out                 G  2*
+OL,18,CExs 8  TOTAL (8 wkts, 20.0 ov)   G  166
+OL,19,FMilne     G4-0-25-1FKhan      G3-0-34-0
+OL,20,FWalter    G1-0-19-0FRaza      G4-0-38-2
+OL,21,FSalamkheilG4-0-25-3FRashid    G4-0-23-2
+OL,22,ESharjah Warriorz win by 6 wkts
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17307
+SC,0007
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1797033494
+OL,1,Q~+${$h7-ju?jw"!#################G7/7
+OL,2,Q+.!/*%/"-'*%/*- / CSW-MIEMI          Qj
+OL,3,Q5GSW                   BSharjah      Qj
+OL,4,Q#######################################
+OL,5,CSHARJAH WARRIORZ 167-4
+OL,6,CMI EMIRATES 166-8
+OL,7,BSeifert  Fc Jordan b Motie        G  56
+OL,8,BWalter   Fc Rashid b Zahoor       G  49
+OL,9,BVince    Flbw b Rashid            G  16
+OL,10,BBanton   Fnot out                 G 27*
+OL,11,BRaza     Fc Rutherford b Motie    G   0
+OL,12,BMcMullen Fnot out                 G 16*
+OL,18,CExs 3  TOTAL (4 wkts, 19.2 ov)   G  167
+OL,19,FGhazanfar G4-0-58-0FThompson  G1-0-12-0
+OL,20,FJordan    G1-0-18-0FKhan      G4-0-28-1
+OL,21,FKhan      G2-0-19-1FMotie     G4-0-14-2
+OL,22,ESharjah Warriorz win by 6 wkts
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380

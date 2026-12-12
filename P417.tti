@@ -2,23 +2,23 @@ PN,41701
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1796970076
+OL,0,        ECIMSBORACLE     F417A1797034521
 OL,1,Qk7jw=hw}j5jwj5"##################G1/4
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      FRI 11 DEC 2026 06:21
-OL,7,  FCENTRAL LINE: Minor delays between
-OL,8,  FNorth Acton and Ealing Broadway/West
-OL,9,  FRuislip and between Leytonstone and
-OL,10,  FEpping/Hainault via Newbury Park due
-OL,11,  Fto train cancellations. GOOD SERVICE
-OL,12,  Fon the rest of the line.
-OL,13,  F
-OL,14,  FMILDMAY: Minor delays between Clapham
-OL,15,  FJunction and Stratford due to train
-OL,16,  Fcancellations. GOOD SERVICE on the
-OL,17,  Frest of the line.
+OL,5,BUNDERGROUND:      SAT 12 DEC 2026 00:15
+OL,7,  FDISTRICT LINE: Minor delays between
+OL,8,  FEarl's Court and Wimbledon due to
+OL,9,  Ftrain cancellations. GOOD SERVICE on
+OL,10,  Fthe rest of the line.
+OL,11,  F
+OL,12,  FJUBILEE LINE: Minor delays due to
+OL,13,  Ftrain cancellations.
+OL,14,  F
+OL,15,  F
+OL,16,  F
+OL,17,  F
 OL,18,  F
 OL,20,                         Cmore followsH>
 OL,21,A]DTravel Index..160  World Clock..168
@@ -29,20 +29,20 @@ PN,41702
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1796970076
+OL,0,        ECIMSBORACLE     F417A1797034521
 OL,1,Qk7jw=hw}j5jwj5"##################G2/4
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      FRI 11 DEC 2026 06:21
-OL,7,  FNormal services on all other lines.
-OL,8,  F
-OL,9,  F
-OL,10,  F
-OL,11,  F
-OL,12,  F
+OL,5,BUNDERGROUND:      SAT 12 DEC 2026 00:15
+OL,7,  FMILDMAY: No service between Richmond
+OL,8,  Fand Stratford, and SEVERE DELAYS on
+OL,9,  Fthe rest of the line due to train
+OL,10,  Fcancellations. London Underground and
+OL,11,  FLondon Buses are accepting tickets
+OL,12,  Fvia any reasonable route.
 OL,13,  F
-OL,14,  F
+OL,14,  FNormal services on all other lines.
 OL,15,  F
 OL,16,  F
 OL,17,  F
@@ -56,23 +56,23 @@ PN,41703
 SC,0003
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1796970076
+OL,0,        ECIMSBORACLE     F417A1797034521
 OL,1,Qk7jw=hw}j5jwj5"##################G3/4
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     FRI 11 DEC 2026 06:21
-OL,7,  FROUTES 73, 390, N5, N20, N73 +1:
-OL,8,  FTOTTENHAM COURT ROAD, W1T: Until
-OL,9,  F17:30 Wednesday 16 December, routes
-OL,10,  F73 390 N5 N20 N73 N253 are on
-OL,11,  Fdiversion due to works.
+OL,5,BLONDON BUSES:     SAT 12 DEC 2026 00:15
+OL,7,  FROUTES 33, 65, 110, 190, 337 +5:
+OL,8,  FRICHMOND BUS STATION, TW9 - ROUTES 33
+OL,9,  F65 110 190 337 371 419 493 969 H37
+OL,10,  Fare on diversion via Red Lion Street
+OL,11,  Fdue to a broken down vehicle.
 OL,12,  F
-OL,13,  FROUTES 77, 87, 196, 452, N87:
-OL,14,  FWandsworth Road SW8 Closed due to
-OL,15,  Fresurfacing works from 21:00 12
-OL,16,  FDecember until 05:00 13 December.
-OL,17,  F
+OL,13,  FROUTES 101, 238, 300, 304, 325 +2:
+OL,14,  FHIGH STREET NORTH, E6: From Friday 11
+OL,15,  FDecember at 20:00 until Saturday 12
+OL,16,  FDecember at 05:00, ROUTES 101 238 300
+OL,17,  F304 325 376 474, towards East.
 OL,18,  F
 OL,20,                         Cmore followsH>
 OL,21,A]DTravel Index..160  World Clock..168
@@ -83,18 +83,18 @@ PN,41704
 SC,0004
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1796970076
+OL,0,        ECIMSBORACLE     F417A1797034521
 OL,1,Qk7jw=hw}j5jwj5"##################G4/4
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     FRI 11 DEC 2026 06:21
-OL,7,  FROUTES 123, 217, 231, 444: WESTBURY
-OL,8,  FAVENUE, N22: Until 17:00 on Friday 8
-OL,9,  FJanuary, ROUTES 123 217 231 and 444
-OL,10,  Fare on diversion in both directions,
-OL,11,  Fdue to Thames Water works.
-OL,12,  F
+OL,5,BLONDON BUSES:     SAT 12 DEC 2026 00:15
+OL,7,  FROUTES 161, 177, 180, N1, N472:
+OL,8,  FWOOLWICH CHURCH STREET, Woolwich: 00
+OL,9,  Fand 05:00 nightly from 21:00 on
+OL,10,  FMonday 07 December until 05:00 on
+OL,11,  FMonday 14 December (except for
+OL,12,  FSaturday.
 OL,13,  F
 OL,14,  F
 OL,15,  F

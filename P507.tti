@@ -1,21 +1,19 @@
 PN,50700
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F507A1796947534
+OL,0,        ECIMSBORACLE     F507A1797033934
 OL,1,Qh7#}j5j5"c?  k7j5~kk41##############k
 OL,2,Q"-='"-.!/*-,  *%*%/**%/$S   CEVERY   Qj
 OL,3,Q5   C     A                 C DAY    Qj
 OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
 OL,5,FQuestion 4 of 10              CScore: 0
-OL,6,BAnimals
-OL,8,G The Kakapo is a large, flightless,
-OL,9,G nocturnal parrot native to which
-OL,10,G country?
-OL,14,AAG South Africa
-OL,16,BBG New Zealand
-OL,18,CCG Madagascar
-OL,20,FDG Australia
+OL,6,BVehicles
+OL,8,G Complete the following analogy: Audi
+OL,9,G is to Volkswagen as Infiniti is to ?
+OL,14,AAG Nissan
+OL,16,BBG Hyundai
+OL,18,CCG Honda
+OL,20,FDG Subaru
 OL,22,F Press the colour of your answer
 OL,24,AA BB CC FD
-FL,511,512,511,511,8ff,500
-OL,26,@pD@GuppD@IuppD@Kuw
+FL,512,511,511,511,8ff,500

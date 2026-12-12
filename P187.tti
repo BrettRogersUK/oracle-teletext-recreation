@@ -2,7 +2,7 @@ PN,18701
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796969987
+OL,0,        ECIMSBORACLE     F187A1797033521
 OL,1,Q{$j5~c1{$z5##################G1/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
@@ -12,15 +12,16 @@ OL,6,EWRU Division One - East Central
 OL,7,FDowlais        C  0-0  FLlanishen
 OL,8,EWRU Division One - North
 OL,9,FNant Conwy     C  0-0  FBala
-OL,11,CTHURSDAY 10 DECEMBER          BResults
-OL,12,ESuper Rygbi Cymru Trophy
-OL,13,FNewport        G 52-24 FEbbw Vale
-OL,15,CSUNDAY 6 DECEMBER             BResults
+OL,11,CFRIDAY 11 DECEMBER            BResults
+OL,12,EInvestec Champions Cup - Pool 1
+OL,13,FGlasgow        G 43-12 FPau
+OL,14,EInvestec Champions Cup - Pool 4
+OL,15,FStade Franc    G 31-38 FNorthampton
 OL,16,EPremiership Women's Rugby
-OL,17,FLboro LightningG 57-40 FExeter Chiefs W
-OL,18,FHarlequins W   G 43-17 FLeicester Tiger
-OL,19,ETop 14
-OL,20,FToulon         G  20-6 FBordeaux
+OL,17,FBristol Bears WG 34-38 FGlos-Hartpury W
+OL,19,CTHURSDAY 10 DECEMBER          BResults
+OL,20,ESuper Rygbi Cymru Trophy
+OL,21,FNewport        G 52-24 FEbbw Vale
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
@@ -29,26 +30,27 @@ PN,18702
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796969987
+OL,0,        ECIMSBORACLE     F187A1797033521
 OL,1,Q{$j5~c1{$z5##################G2/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
 OL,5,CSUNDAY 6 DECEMBER             BResults
-OL,6,EEnglish Champ Rugby
-OL,7,FChinnor        G 21-12 FAmpthill
-OL,8,EEnglish Gallagher Prem
-OL,9,FSale           G 31-31 FExeter
-OL,11,CFRIDAY 11 DECEMBER            BFixtures
-OL,12,EInvestec Champions Cup - Pool 1
-OL,13,B20.00FGlasgow       G v FPau
-OL,14,EInvestec Champions Cup - Pool 4
-OL,15,B20.00FStade Franc   G v FNorthampton
-OL,16,EPremiership Women's Rugby
-OL,17,B19.45FBristol Bears G v FGlos-Hartpury
-OL,19,CSATURDAY 12 DECEMBER          BFixtures
-OL,20,EArnold Clark Men's Premiership
-OL,21,B14.00FEdin Accies   G v FGlas Hutcheson
+OL,6,EPremiership Women's Rugby
+OL,7,FLboro LightningG 57-40 FExeter Chiefs W
+OL,8,FHarlequins W   G 43-17 FLeicester Tiger
+OL,9,ETop 14
+OL,10,FToulon         G  20-6 FBordeaux
+OL,11,EEnglish Champ Rugby
+OL,12,FChinnor        G 21-12 FAmpthill
+OL,13,EEnglish Gallagher Prem
+OL,14,FSale           G 31-31 FExeter
+OL,16,CSATURDAY 12 DECEMBER          BFixtures
+OL,17,EArnold Clark Men's Premiership
+OL,18,B14.00FEdin Accies   G v FGlas Hutcheson
+OL,19,B15.00FHawick        G v FAyr
+OL,20,B15.00FKelso         G v FHeriots
+OL,21,B15.00FMelrose       G v FCurrie
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
@@ -57,28 +59,28 @@ PN,18703
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796969987
+OL,0,        ECIMSBORACLE     F187A1797033521
 OL,1,Q{$j5~c1{$z5##################G3/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
 OL,5,CSATURDAY 12 DECEMBER          BFixtures
-OL,6,B15.00FHawick        G v FAyr
-OL,7,B15.00FKelso         G v FHeriots
-OL,8,B15.00FMelrose       G v FCurrie
-OL,9,B15.00FWatsonians    G v FGlasgow Hawks
-OL,10,ECeltic Challenge
-OL,11,B12.00FBrython ThundeG v FClovers
-OL,12,B13.00FEdin Rugby    G v FGwalia Lightni
-OL,13,B17.00FWolfhounds    G v FGlas Warriors
-OL,14,EEuropean Challenge Cup - Pool 1
-OL,15,B13.00FUlster        G v FBayonne
-OL,16,EEuropean Challenge Cup - Pool 2
-OL,17,B17.30FBenetton      G v FLyon
-OL,18,B17.30FSharks        G v FScarlets
-OL,19,B20.00FNewcastle     G v FCastres
-OL,20,EEuropean Challenge Cup - Pool 3
-OL,21,B13.00FOspreys       G v FHarlequins
+OL,6,B15.00FWatsonians    G v FGlasgow Hawks
+OL,7,ECeltic Challenge
+OL,8,B12.00FBrython ThundeG v FClovers
+OL,9,B13.00FEdin Rugby    G v FGwalia Lightni
+OL,10,B17.00FWolfhounds    G v FGlas Warriors
+OL,11,EEuropean Challenge Cup - Pool 1
+OL,12,B13.00FUlster        G v FBayonne
+OL,13,EEuropean Challenge Cup - Pool 2
+OL,14,B17.30FBenetton      G v FLyon
+OL,15,B17.30FSharks        G v FScarlets
+OL,16,B20.00FNewcastle     G v FCastres
+OL,17,EEuropean Challenge Cup - Pool 3
+OL,18,B13.00FOspreys       G v FHarlequins
+OL,19,B20.00FToulon        G v FBlack Lion
+OL,20,EInvestec Champions Cup - Pool 1
+OL,21,B15.15FLeicester     G v FClermont
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
@@ -87,28 +89,28 @@ PN,18704
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796969987
+OL,0,        ECIMSBORACLE     F187A1797033521
 OL,1,Q{$j5~c1{$z5##################G4/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
 OL,5,CSATURDAY 12 DECEMBER          BFixtures
-OL,6,B20.00FToulon        G v FBlack Lion
-OL,7,EInvestec Champions Cup - Pool 1
-OL,8,B15.15FLeicester     G v FClermont
-OL,9,B17.30FLeinster      G v FSale
-OL,10,EInvestec Champions Cup - Pool 2
-OL,11,B13.00FLions         G v FToulouse
-OL,12,B17.30FSaracens      G v FLa Rochelle
-OL,13,EInvestec Champions Cup - Pool 3
-OL,14,B20.00FBristol       G v FMunster
-OL,15,EInvestec Champions Cup - Pool 4
-OL,16,B15.15FMontpellier   G v FBulls
-OL,17,B20.00FCardiff Rugby G v FBath
-OL,18,EPremiership Women's Rugby
-OL,19,B15.05FExeter Chiefs G v FHarlequins W
-OL,20,EWRU Championship - East
-OL,21,B14.30FAberdare      G v FSt. Joseph's
+OL,6,B17.30FLeinster      G v FSale
+OL,7,EInvestec Champions Cup - Pool 2
+OL,8,B13.00FLions         G v FToulouse
+OL,9,B17.30FSaracens      G v FLa Rochelle
+OL,10,EInvestec Champions Cup - Pool 3
+OL,11,B20.00FBristol       G v FMunster
+OL,12,EInvestec Champions Cup - Pool 4
+OL,13,B15.15FMontpellier   G v FBulls
+OL,14,B20.00FCardiff Rugby G v FBath
+OL,15,EPremiership Women's Rugby
+OL,16,B15.05FExeter Chiefs G v FHarlequins W
+OL,17,EWRU Championship - East
+OL,18,B14.30FAberdare      G v FSt. Joseph's
+OL,19,B14.30FBlaina        G v FSt Peters
+OL,20,B14.30FCardiff Met   G v FTalywain
+OL,21,B14.30FLlanharan     G v FTreorchy
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
@@ -117,28 +119,28 @@ PN,18705
 SC,0005
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796969987
+OL,0,        ECIMSBORACLE     F187A1797033521
 OL,1,Q{$j5~c1{$z5##################G5/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
 OL,5,CSATURDAY 12 DECEMBER          BFixtures
-OL,6,B14.30FBlaina        G v FSt Peters
-OL,7,B14.30FCardiff Met   G v FTalywain
-OL,8,B14.30FLlanharan     G v FTreorchy
-OL,9,B14.30FPenallta      G v FMountain Ash
-OL,10,B14.30FRumney        G v FBridgend Ath
-OL,11,EWRU Championship - West
-OL,12,B14.30FAbercrave     G v FDunvant
-OL,13,B14.30FAmmanford     G v FGowerton
-OL,14,B14.30FBrecon        G v FAberystwyth
-OL,15,B14.30FGlynneath     G v FKenfig Hill
-OL,16,B14.30FTata Steel    G v FNewcastle E
-OL,17,B14.30FTondu         G v FBurry Port
-OL,18,EWRU Premiership
-OL,19,B14.30FBedwas        G v FLlanelli Wdrs
-OL,20,B14.30FLlangennech   G v FBonymaen
-OL,21,B14.30FMerthyr RFC   G v FBargoed RFC
+OL,6,B14.30FPenallta      G v FMountain Ash
+OL,7,B14.30FRumney        G v FBridgend Ath
+OL,8,EWRU Championship - West
+OL,9,B14.30FAbercrave     G v FDunvant
+OL,10,B14.30FAmmanford     G v FGowerton
+OL,11,B14.30FBrecon        G v FAberystwyth
+OL,12,B14.30FGlynneath     G v FKenfig Hill
+OL,13,B14.30FTata Steel    G v FNewcastle E
+OL,14,B14.30FTondu         G v FBurry Port
+OL,15,EWRU Premiership
+OL,16,B14.30FBedwas        G v FLlanelli Wdrs
+OL,17,B14.30FLlangennech   G v FBonymaen
+OL,18,B14.30FMerthyr RFC   G v FBargoed RFC
+OL,19,B14.30FNarberth      G v FYstrad Rhondda
+OL,20,B14.30FNewbridge     G v FBeddau
+OL,21,B14.30FPontypridd RFCG v FCross Keys
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
@@ -147,27 +149,28 @@ PN,18706
 SC,0006
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796969987
+OL,0,        ECIMSBORACLE     F187A1797033521
 OL,1,Q{$j5~c1{$z5##################G6/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
 OL,5,CSATURDAY 12 DECEMBER          BFixtures
-OL,6,B14.30FNarberth      G v FYstrad Rhondda
-OL,7,B14.30FNewbridge     G v FBeddau
-OL,8,B14.30FPontypridd RFCG v FCross Keys
-OL,9,EArnold Clark Men's National League 3
-OL,10,B14.00FBerwick       G v FAberdn Gram Ru
-OL,11,B14.00FCartha Queens G v FDumfries Saint
-OL,12,B14.00FHillhead J'hilG v FOrkney
-OL,13,B14.00FStrathmore    G v FAllan Glen's
-OL,14,B14.00FWest of Scot  G v FLasswade
-OL,15,EArnold Clark Men's National League 1
-OL,16,B14.00FBiggar        G v FStirling Count
-OL,17,B14.00FGlasgow AcciesG v FSelkirk
-OL,18,B14.00FMarr          G v FJed-Forest
-OL,19,B15.00FBoroughmuir   G v FGala
-OL,20,B15.00FGlas High KelvG v FMusselburgh
+OL,6,EArnold Clark Men's National League 3
+OL,7,B14.00FBerwick       G v FAberdn Gram Ru
+OL,8,B14.00FCartha Queens G v FDumfries Saint
+OL,9,B14.00FHillhead J'hilG v FOrkney
+OL,10,B14.00FStrathmore    G v FAllan Glen's
+OL,11,B14.00FWest of Scot  G v FLasswade
+OL,12,EArnold Clark Men's National League 1
+OL,13,B14.00FBiggar        G v FStirling Count
+OL,14,B14.00FGlasgow AcciesG v FSelkirk
+OL,15,B14.00FMarr          G v FJed-Forest
+OL,16,B15.00FBoroughmuir   G v FGala
+OL,17,B15.00FGlas High KelvG v FMusselburgh
+OL,18,EArnold Clark Men's National League 2
+OL,19,B14.00FDundee        G v FGordonians
+OL,20,B14.00FFalkirk       G v FPreston Lodge
+OL,21,B14.00FNewton StewartG v FHowe of Fife
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
@@ -176,28 +179,28 @@ PN,18707
 SC,0007
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796969987
+OL,0,        ECIMSBORACLE     F187A1797033521
 OL,1,Q{$j5~c1{$z5##################G7/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
 OL,5,CSATURDAY 12 DECEMBER          BFixtures
-OL,6,EArnold Clark Men's National League 2
-OL,7,B14.00FDundee        G v FGordonians
-OL,8,B14.00FFalkirk       G v FPreston Lodge
-OL,9,B14.00FNewton StewartG v FHowe of Fife
-OL,10,B15.00FHighland      G v FStewart's Mel
-OL,11,B15.00FPeebles       G v FKirkcaldy
-OL,12,EEnglish Champ Rugby
-OL,13,B13.00FAmpthill      G v FRotherham
-OL,14,B13.00FCaldy         G v FWorcester
-OL,15,B15.00FDoncaster     G v FRichmond
-OL,16,B15.00FEaling TrailfiG v FBedford Blues
-OL,17,B15.00FHartpury RFC  G v FNottingham
-OL,18,B17.00FBlackheath    G v FCornish Pirate
-OL,19,EEnglish National League 1
-OL,20,B14.00FCamborne      G v FTonbridge Judd
-OL,21,B14.00FCambridge     G v FRams
+OL,6,B15.00FHighland      G v FStewart's Mel
+OL,7,B15.00FPeebles       G v FKirkcaldy
+OL,8,EEnglish Champ Rugby
+OL,9,B13.00FAmpthill      G v FRotherham
+OL,10,B13.00FCaldy         G v FWorcester
+OL,11,B15.00FDoncaster     G v FRichmond
+OL,12,B15.00FEaling TrailfiG v FBedford Blues
+OL,13,B15.00FHartpury RFC  G v FNottingham
+OL,14,B17.00FBlackheath    G v FCornish Pirate
+OL,15,EEnglish National League 1
+OL,16,B14.00FCamborne      G v FTonbridge Judd
+OL,17,B14.00FCambridge     G v FRams
+OL,18,B14.30FSale FC       G v FBishop's Stort
+OL,19,B15.00FLondon ScottisG v FBirmingham Mos
+OL,20,B15.00FPlymouth AlbioG v FLeeds Tykes
+OL,21,B15.00FRosslyn Park  G v FDings Crusader
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
@@ -206,28 +209,28 @@ PN,18708
 SC,0008
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796969987
+OL,0,        ECIMSBORACLE     F187A1797033521
 OL,1,Q{$j5~c1{$z5##################G8/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
 OL,5,CSATURDAY 12 DECEMBER          BFixtures
-OL,6,B14.30FSale FC       G v FBishop's Stort
-OL,7,B15.00FLondon ScottisG v FBirmingham Mos
-OL,8,B15.00FPlymouth AlbioG v FLeeds Tykes
-OL,9,B15.00FRosslyn Park  G v FDings Crusader
-OL,10,B15.00FSheffield RUFCG v FBury St Edmund
-OL,11,EEnglish National League 2 - East
-OL,12,B14.00FDorking       G v FOundle
-OL,13,B14.00FJersey RFC    G v FWestcombe Park
-OL,14,B14.00FLeicester LionG v FEsher
-OL,15,B15.00FColchester    G v FCanterbury
-OL,16,B15.00FGuernsey      G v FLondon Welsh
-OL,17,B15.00FHenley Hawks  G v FBarnes
-OL,18,B15.00FOld Albanian  G v FHavant
-OL,19,EEnglish National League 2 - North
-OL,20,B14.00FHarrogate RUFCG v FChester
-OL,21,B14.00FTynedale      G v FHull Ionians
+OL,6,B15.00FSheffield RUFCG v FBury St Edmund
+OL,7,EEnglish National League 2 - East
+OL,8,B14.00FDorking       G v FOundle
+OL,9,B14.00FJersey RFC    G v FWestcombe Park
+OL,10,B14.00FLeicester LionG v FEsher
+OL,11,B15.00FColchester    G v FCanterbury
+OL,12,B15.00FGuernsey      G v FLondon Welsh
+OL,13,B15.00FHenley Hawks  G v FBarnes
+OL,14,B15.00FOld Albanian  G v FHavant
+OL,15,EEnglish National League 2 - North
+OL,16,B14.00FHarrogate RUFCG v FChester
+OL,17,B14.00FTynedale      G v FHull Ionians
+OL,18,B14.15FHuddersfield  G v FPreston Grassh
+OL,19,B14.30FHeath         G v FBillingham
+OL,20,B14.30FSedgley Park  G v FWharfedale
+OL,21,B15.00FDarlington MowG v FSheffield Tige
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
@@ -236,28 +239,28 @@ PN,18709
 SC,0009
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796969987
+OL,0,        ECIMSBORACLE     F187A1797033521
 OL,1,Q{$j5~c1{$z5##################G9/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
 OL,5,CSATURDAY 12 DECEMBER          BFixtures
-OL,6,B14.15FHuddersfield  G v FPreston Grassh
-OL,7,B14.30FHeath         G v FBillingham
-OL,8,B14.30FSedgley Park  G v FWharfedale
-OL,9,B15.00FDarlington MowG v FSheffield Tige
-OL,10,B15.00FFylde         G v FOtley
-OL,11,EEnglish National League 2 - West
-OL,12,B14.00FLboro StudentsG v FRedruth
-OL,13,B14.00FOld RedcliffiaG v FCinderford
-OL,14,B14.15FLuctonians    G v FLymm
-OL,15,B14.30FDevonport ServG v FExeter Uni
-OL,16,B15.00FBournville RFCG v FTaunton Titans
-OL,17,B15.00FClifton       G v FHinckley
-OL,18,B15.00FHornets       G v FBarnstaple RFC
-OL,19,ESuper Rygbi Cymru Trophy
-OL,20,B14.30FAberavon      G v FCardiff RFC
-OL,21,B14.30FCarmarthen    G v FPontypool
+OL,6,B15.00FFylde         G v FOtley
+OL,7,EEnglish National League 2 - West
+OL,8,B14.00FLboro StudentsG v FRedruth
+OL,9,B14.00FOld RedcliffiaG v FCinderford
+OL,10,B14.15FLuctonians    G v FLymm
+OL,11,B14.30FDevonport ServG v FExeter Uni
+OL,12,B15.00FBournville RFCG v FTaunton Titans
+OL,13,B15.00FClifton       G v FHinckley
+OL,14,B15.00FHornets       G v FBarnstaple RFC
+OL,15,ESuper Rygbi Cymru Trophy
+OL,16,B14.30FAberavon      G v FCardiff RFC
+OL,17,B14.30FCarmarthen    G v FPontypool
+OL,18,B14.30FLlandovery    G v FSwansea
+OL,19,B14.30FRGC           G v FBridgend
+OL,20,EWRU Division One - East
+OL,21,B14.30FAbercarn      G v FAbertillery
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
@@ -266,28 +269,27 @@ PN,18710
 SC,0010
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1796969987
+OL,0,        ECIMSBORACLE     F187A1797033521
 OL,1,Q{$j5~c1{$z5#################G10/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
 OL,5,CSATURDAY 12 DECEMBER          BFixtures
-OL,6,B14.30FLlandovery    G v FSwansea
-OL,7,B14.30FRGC           G v FBridgend
-OL,8,EWRU Division One - East
-OL,9,B14.30FAbercarn      G v FAbertillery
-OL,10,B14.30FBedlinog      G v FNewport HSOB
-OL,11,B14.30FBlackwood     G v FYnysddu
-OL,12,B14.30FBrynmawr      G v FRhymney
-OL,13,B14.30FMonmouth      G v FNelson
-OL,14,EWRU Division One - East Central
-OL,15,B14.30FCaerphilly    G v FAbercwmboi
-OL,16,B14.30FCymry CaerdyddG v FCambrian Welfa
-OL,17,B14.30FSt Albans     G v FAbercynon
-OL,18,B14.30FWattstown     G v FPenarth
-OL,19,EWRU Division One - North
-OL,20,B14.30FBethesda      G v FLlandudno
-OL,21,B14.30FCaernarfon    G v FLlangefni
+OL,6,B14.30FBedlinog      G v FNewport HSOB
+OL,7,B14.30FBlackwood     G v FYnysddu
+OL,8,B14.30FBrynmawr      G v FRhymney
+OL,9,B14.30FMonmouth      G v FNelson
+OL,10,EWRU Division One - East Central
+OL,11,B14.30FCaerphilly    G v FAbercwmboi
+OL,12,B14.30FCymry CaerdyddG v FCambrian Welfa
+OL,13,B14.30FSt Albans     G v FAbercynon
+OL,14,B14.30FWattstown     G v FPenarth
+OL,15,EWRU Division One - North
+OL,16,B14.30FBethesda      G v FLlandudno
+OL,17,B14.30FCaernarfon    G v FLlangefni
+OL,18,B14.30FMold          G v FPwllheli
+OL,19,B14.30FNewtown       G v FWrexham
+OL,20,B14.30FRuthin        G v FCOBRA
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index

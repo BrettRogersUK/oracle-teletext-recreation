@@ -2,27 +2,27 @@ PN,22001
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F220A1796968803
+OL,0,        ECIMSBORACLE     F220A1797033903
 OL,1,Qws#s{pssk'3o7s{]]##############k
-OL,2,TQj 5*!x'z ?o=,j] G]DSATURDAY QA]
+OL,2,TQj 5*!x'z ?o=,j] G]DSUNDAY   QA]
 OL,3,TQ*,-,.!./////-,/-,//////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F00.00 GTraffic Cops:     B    X12.12.G
-OL,6,       GElite Squad One
-OL,7,F00.55 GEntertainment News on 5
-OL,8,F01.00 GMust Have Ideas
-OL,9,F03.00 GEntertainment News on 5
-OL,10,F03.05 GGPs: Behind Closed Doors
-OL,11,F04.00 GGPs: Behind Closed Doors
-OL,12,F04.55 GEntertainment News on 5
-OL,13,F05.05 GPeppa Pig
-OL,14,F05.10 GPeppa Pig
-OL,15,F05.15 GPeppa Pig
-OL,16,F05.25 GPeppa Pig
-OL,17,F05.30 GPeppa Pig
-OL,18,F05.35 GBen and Holly's Little Kingdom
+OL,5,F00.35 GWonderful World ofB    X13.12.G
+OL,6,       GChocolate
+OL,7,F01.00 GMust Have Ideas
+OL,8,F03.00 GHoliday Heritage
+OL,9,F04.30 GThe Wonderful..
+OL,10,F04.55 GEntertainment News on 5
+OL,11,F05.05 GPeppa Pig
+OL,12,F05.15 GPeppa Pig
+OL,13,F05.20 GPeppa Pig
+OL,14,F05.25 GPeppa Pig
+OL,15,F05.30 GPeppa Pig
+OL,16,F05.35 GBen and Holly's Little Kingdom
+OL,17,F05.45 GBen and Holly's Little Kingdom
+OL,18,F06.00 GPeppa Pig
 OL,19,G
-OL,20,X05.45G   FMore programmes followH>
+OL,20,X06.05G   FMore programmes followH>
 OL,21,A
 OL,22,C
 OL,23,A]
@@ -32,27 +32,27 @@ PN,22002
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F220A1796968803
+OL,0,        ECIMSBORACLE     F220A1797033903
 OL,1,Qws#s{pssk'3o7s{]]##############k
-OL,2,TQj 5*!x'z ?o=,j] G]DSATURDAY QA]
+OL,2,TQj 5*!x'z ?o=,j] G]DSUNDAY   QA]
 OL,3,TQ*,-,.!./////-,/-,//////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F05.45 GBen and Holly's   B    X12.12.G
-OL,6,       GLittle Kingdom
-OL,7,F06.00 GPeppa Pig
-OL,8,F06.05 GPeppa Pig
-OL,9,F06.10 GPeppa Pig
-OL,10,F06.15 GMilo
-OL,11,F06.25 GThomas & Friends
-OL,12,F06.35 GFireman Sam
-OL,13,F06.45 GThe Adventures of Paddington
-OL,14,F07.00 GTim Rex in Space
-OL,15,F07.10 GPip and Posy
-OL,16,F07.15 GPip and Posy
-OL,17,F07.25 GPeppa Pig
-OL,18,F07.30 GPeppa Pig
+OL,5,F06.05 GPeppa Pig         B    X13.12.G
+OL,6,F06.10 GPeppa Pig
+OL,7,F06.15 GMilo
+OL,8,F06.25 GThomas & Friends
+OL,9,F06.35 GFireman Sam
+OL,10,F06.45 GThe Adventures of Paddington
+OL,11,F07.00 GTim Rex in Space
+OL,12,F07.05 GPip and Posy
+OL,13,F07.15 GPip and Posy
+OL,14,F07.25 GPeppa Pig Christmas Special
+OL,15,F07.35 GPAW Patrol
+OL,16,F08.05 GMilkshake! Monkey's Morning at
+OL,17,       Gthe Museum
+OL,18,F08.15 GThe Creature Cases
 OL,19,G
-OL,20,X07.35G   FMore programmes followH>
+OL,20,X08.25G   FMore programmes followH>
 OL,21,A
 OL,22,C
 OL,23,A]
@@ -62,26 +62,23 @@ PN,22003
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F220A1796968803
+OL,0,        ECIMSBORACLE     F220A1797033903
 OL,1,Qws#s{pssk'3o7s{]]##############k
-OL,2,TQj 5*!x'z ?o=,j] G]DSATURDAY QA]
+OL,2,TQj 5*!x'z ?o=,j] G]DSUNDAY   QA]
 OL,3,TQ*,-,.!./////-,/-,//////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F07.35 GPAW Patrol        B    X12.12.G
-OL,6,F08.00 GNew: The Creature Cases
-OL,7,F08.15 GNew: The Smurfs
-OL,8,F08.25 GBen and Holly's Little Kingdom
-OL,9,F08.40 GNew: SpongeBob SquarePants
-OL,10,F08.50 GEntertainment News on 5
-OL,11,F09.05 GChristmas at Longleat
-OL,12,F10.05 GNew: Royal Puppies for
-OL,13,       GChristmas
-OL,14,F11.10 GEntertainment News on 5
-OL,15,F11.15 GNew: Royal Puppies for
-OL,16,       GChristmas
-OL,17,F11.55 GChristmas on Main Street
+OL,5,F08.25 GNew: The Smurfs   B    X13.12.G
+OL,6,F08.40 GBen and Holly's Little Kingdom
+OL,7,F08.50 GNew: The Patrick Star Show
+OL,8,F09.05 GEntertainment News on 5
+OL,9,F09.20 GWonderful World of Chocolate
+OL,10,F09.50 GJane McDonald: Cruising the
+OL,11,       GArctic
+OL,12,F10.50 GA Christmas Blessing
+OL,13,F11.50 GEntertainment News on 5
+OL,14,F11.55 GA Christmas Blessing
 OL,19,G
-OL,20,X12.55G   FAfternoon programmes followH>
+OL,20,X12.35G   FAfternoon programmes followH>
 OL,21,A
 OL,22,C
 OL,23,A]
@@ -91,23 +88,25 @@ PN,22004
 SC,0004
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F220A1796968803
+OL,0,        ECIMSBORACLE     F220A1797033903
 OL,1,Qws#s{pssk'3o7s{]]##############k
-OL,2,TQj 5*!x'z ?o=,j] G]DSATURDAY QA]
+OL,2,TQj 5*!x'z ?o=,j] G]DSUNDAY   QA]
 OL,3,TQ*,-,.!./////-,/-,//////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.55 GEntertainment NewsB    X12.12.G
-OL,6,       Gon 5
-OL,7,F13.00 GChristmas on Main Street
-OL,8,F13.40 GA Very English Christmas
-OL,9,F14.45 GEntertainment News on 5
-OL,10,F14.50 GA Very English Christmas
-OL,11,F15.30 GOne Christmas Eve
-OL,12,F16.30 GEntertainment News on 5
-OL,13,F16.35 GOne Christmas Eve
-OL,14,F17.20 GQueen Elizabeth's Last...
+OL,5,F12.35 GA Match Made for  B    X13.12.G
+OL,6,       GChristmas
+OL,7,F13.35 GEntertainment News on 5
+OL,8,F13.40 GA Match Made for Christmas
+OL,9,F14.20 GA Christmas Romance in the
+OL,10,       GHighlands
+OL,11,F15.20 GEntertainment News on 5
+OL,12,F15.25 GA Christmas Romance in the
+OL,13,       GHighlands
+OL,14,F16.10 GNew: A Welsh Christmas Wish
+OL,15,F17.10 GEntertainment News on 5
+OL,16,F17.15 GNew: A Welsh Christmas Wish
 OL,19,G
-OL,20,X18.50G   FEvening programmes followH>
+OL,20,X18.00G   FEvening programmes followH>
 OL,21,A
 OL,22,C
 OL,23,A]
@@ -117,21 +116,22 @@ PN,22005
 SC,0005
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F220A1796968803
+OL,0,        ECIMSBORACLE     F220A1797033903
 OL,1,Qws#s{pssk'3o7s{]]##############k
-OL,2,TQj 5*!x'z ?o=,j] G]DSATURDAY QA]
+OL,2,TQj 5*!x'z ?o=,j] G]DSUNDAY   QA]
 OL,3,TQ*,-,.!./////-,/-,//////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F18.50 G5 News Weekend    B    X12.12.G
-OL,6,F18.55 GThe Royal Popularity List 2026
-OL,7,F20.25 GNew: Christmas with the
-OL,8,       GKing:...
-OL,9,F21.25 GChristmas TV We Loved & Lost
-OL,10,F22.50 GThe Best Christmas Movies
-OL,11,       GEver!
+OL,5,F18.00 GChristmas at the  B    X13.12.G
+OL,6,       GCastle: A Winter Wonderland
+OL,7,F18.55 G5 News Weekend
+OL,8,F19.00 GWorld's Most Expensive
+OL,9,       GChristmas Dinner
+OL,10,F20.00 GNew: Waitrose vs M&S: Who
+OL,11,       GDoes...
+OL,12,F21.00 GLive: NFL on 5: Los Angeles...
 OL,18,G
 OL,19,G
-OL,20,X00.00G   FMorning programmes followH>
+OL,20,X00.35G   FMorning programmes followH>
 OL,21,A
 OL,22,C
 OL,23,A]
