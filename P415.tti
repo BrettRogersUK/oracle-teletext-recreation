@@ -2,27 +2,27 @@ PN,41500
 SC,0000
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F415A1797078431
+OL,0,        ECIMSBORACLE     F415A1797164249
 OL,1,Qjj51~{4k7jujwjw= Q#################k
 OL,2,Q+..!/$/*%*%*%/*-*%/ V1j5{$~k4{$1Qj
-OL,3,Q5CMidday Saturday   V/$+.!/*%+.!/  /$Qj
+OL,3,Q5CMidday Sunday     V/$+.!/*%+.!/  /$Qj
 OL,4,Q#######################################
-OL,5,FAmsterdam GCloudy  8FLisbon GSunny   12
-OL,6,FAthens    GFair   17FLONDON GCloudy   4
-OL,7,FBarcelona GBright 14FMadrid GSunny   10
-OL,8,FBerlin    GRain    2FMajorcaGBright  17
-OL,9,FBiarritz  GCloudy 14FMalaga GSunny   20
+OL,5,FAmsterdam GCloudy 10FLisbon GFair    11
+OL,6,FAthens    GSunny  11FLONDON GCloudy  10
+OL,7,FBarcelona GSunny  14FMadrid GSunny   10
+OL,8,FBerlin    GSnow    0FMajorcaGBright  17
+OL,9,FBiarritz  GCloudy 14FMalaga GFair    18
 OL,10,F
-OL,11,FBordeaux  GCloudy  9FMalta  GBright  17
-OL,12,FBrussels  GSunny   6FMoscow GSnow    -6
-OL,13,FCologne   GRain    6FMunich GCloudy   3
-OL,14,FCopenhagenGFair    1FNaples GSunny   14
-OL,15,FFlorence  GSunny  12FNice   GSunny   16
-OL,17,FGeneva    GFair    5FOslo   GBright  -1
-OL,18,FGibraltar GSunny  18FParis  GCloudy   6
-OL,19,FInnsbruck GSunny   5FRome   GSunny   14
-OL,20,FJersey    GCloudy 12FVenice GSunny    8
-OL,21,FLas PalmasGFair   23FVienna GBright   5
+OL,11,FBordeaux  GBright 15FMalta  GCloudy  18
+OL,12,FBrussels  GCloudy  9FMoscow GSnow    -4
+OL,13,FCologne   GCloudy  9FMunich GRain     6
+OL,14,FCopenhagenGFair   -1FNaples GBright  14
+OL,15,FFlorence  GCloudy  9FNice   GSunny   14
+OL,17,FGeneva    GCloudy  6FOslo   GSunny   -6
+OL,18,FGibraltar GSunny  17FParis  GCloudy  12
+OL,19,FInnsbruck GCloudy  4FRome   GCloudy  11
+OL,20,FJersey    GCloudy 12FVenice GCloudy   6
+OL,21,FLas PalmasGBright 21FVienna GRain     6
 OL,22,S]A         WEATHER DATA BY
 OL,23,S]A         OPEN-METEO.COM
 OL,24,A Nat Roads BWeather Map CFlightsDTube

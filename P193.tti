@@ -1,27 +1,51 @@
-PN,19300
-SC,0000
+PN,19301
+SC,0001
+CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F193A1797078356
-OL,1,Qk4~{4{$k7hw1"#######################k
+OL,0,        ECIMSBORACLE     F193A1797164173
+OL,1,Qk4~{4{$k7hw1"###################G1/2
 OL,2,Q/.!/*%/*%*%(.!  CWORLD DARTS         Qj
 OL,3,Q5CRESULTS                            Qj
 OL,4,Q#######################################
-OL,5,CFRIDAY 11 DECEMBER            BResults
+OL,5,CSATURDAY 12 DECEMBER          BResults
 OL,6,EPaddy Power World Championship
-OL,7,FJoe Cullen     G  3-1  FTommy Morris
-OL,8,FMax Hopp       G  3-2  FGreg Ritchie
-OL,9,FLuke Littler   G  3-0  FChristian Kist
-OL,10,FJ. de Graaf    G  3-0  FDavid Fidler
-OL,12,CSATURDAY 12 DECEMBER          BFixtures
-OL,13,EPaddy Power World Championship
-OL,14,B12.30FScott WilliamsG v FJ. de Zwaan
-OL,15,B13.30FCameron MenzieG v FJack Drayton
-OL,16,B14.30FCallan Rydz   G v FKaya Baysal
-OL,17,B15.30FWessel Nijman G v FJ. van den Her
-OL,18,B19.00FM. KuivenhovenG v FAdam Sevada
-OL,19,B20.00FNiels ZonnevelG v FGary Mawson
-OL,20,B21.00FJames Wade    G v FBeau Greaves
-OL,21,B22.00FGabriel ClemenG v FMal Cuming
+OL,7,FScott Williams G  3-0  FJ. de Zwaan
+OL,8,FCameron MenziesG  0-3  FJack Drayton
+OL,9,FCallan Rydz    G  3-0  FKaya Baysal
+OL,10,FWessel Nijman  G  3-2  FJ. van den Heri
+OL,11,FM. Kuivenhoven G  2-3  FAdam Sevada
+OL,12,FNiels ZonneveldG  3-0  FGary Mawson
+OL,13,FJames Wade     G  0-3  FBeau Greaves
+OL,14,FGabriel ClemensG  3-2  FMal Cuming
+OL,16,CFRIDAY 11 DECEMBER            BResults
+OL,17,EPaddy Power World Championship
+OL,18,FJoe Cullen     G  3-1  FTommy Morris
+OL,19,FMax Hopp       G  3-2  FGreg Ritchie
+OL,20,FLuke Littler   G  3-0  FChristian Kist
+OL,21,FJ. de Graaf    G  3-0  FDavid Fidler
+OL,22,CSource: BBC Sport
+OL,23,Q]G Sport headlines 130  Racing Ch4 470
+OL,24,ALatest BSchedule  CResults FIndex
+FL,191,192,193,130,8ff,8ff
+PN,19302
+SC,0002
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F193A1797164173
+OL,1,Qk4~{4{$k7hw1"###################G2/2
+OL,2,Q/.!/*%/*%*%(.!  CWORLD DARTS         Qj
+OL,3,Q5CRESULTS                            Qj
+OL,4,Q#######################################
+OL,5,CSUNDAY 13 DECEMBER            BFixtures
+OL,6,EPaddy Power World Championship
+OL,7,B12.30FIan White     G v FKam Weng Cheng
+OL,8,B13.30FConnor Scutt  G v FCarl Wilson
+OL,9,B14.30FAndrew GildingG v FLok Yin Lee
+OL,10,B15.30FChris Dobey   G v FCor Dekker
+OL,11,B19.00FMadars Razma  G v FPaolo Nebrida
+OL,12,B20.00FLukas Wenig   G v FVicky Pruim
+OL,13,B21.00FGian van Veen G v FFred Krueger
+OL,14,B22.00FGary Anderson G v FJ. van der Vel
 OL,22,CSource: BBC Sport
 OL,23,Q]G Sport headlines 130  Racing Ch4 470
 OL,24,ALatest BSchedule  CResults FIndex

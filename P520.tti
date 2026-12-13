@@ -1,18 +1,19 @@
 PN,52000
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F520A1797033934
+OL,0,        ECIMSBORACLE     F520A1797120334
 OL,1,Qh7#}j5j5"c?  k7j5~kk41##############k
 OL,2,Q"-='"-.!/*-,  *%*%/**%/$S   CEVERY   Qj
 OL,3,Q5   C     A                 C DAY    Qj
 OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
 OL,5,FQuestion 6 of 10              CScore: 4
-OL,6,BVehicles
-OL,8,G How many wheels does a unicycle have?
-OL,14,AAG 4
-OL,16,BBG 3
-OL,18,CCG 1
-OL,20,FDG 6
+OL,6,BEntertainment: Comics
+OL,8,G In "Sonic the Hedgehog" comic, who was
+OL,9,G the creator of Roboticizer?
+OL,14,AAG Professor Charles the Hedgehog
+OL,16,BBG Ivo Robotnik
+OL,18,CCG Snively Robotnik
+OL,20,FDG Julian Robotnik
 OL,22,F Press the colour of your answer
 OL,24,AA BB CC FD
-FL,526,526,527,526,8ff,500
+FL,527,526,526,526,8ff,500

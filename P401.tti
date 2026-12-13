@@ -2,20 +2,21 @@ PN,40101
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F401A1797078397
+OL,0,        ECIMSBORACLE     F401A1797164212
 OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,A1/12
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
 OL,4,Q#######################################
-OL,5,CNATIONAL HW NATIONAL REPORT SATURDAY
+OL,5,CNATIONAL HW NATIONAL REPORT SUNDAY
 OL,7,BThe North:
 OL,8,FA1(M)GCo DurhamCApproaching Jct 58
 OL,9, CNorthbound 24hr Hard Shoulder Closure
-OL,11,FM6GCumbriaCSouthbound Jct 39 to 38 lane
-OL,12, C1 closure with 50mph speed limit
-OL,13, C(458/3B to 455/8B)
-OL,15,FM6GLancashireCNorthbound Jct 36 Lane 3
-OL,16, Cclosure (399/5A to 407/0A)
+OL,11,FM6GCumbriaCNorthbound Jct 39 entry slip
+OL,12, Croad Lane 1 closure
+OL,14,FM6GLancashireCNorthbound Jct 34 to 35
+OL,15, CLane 1 closure (393/3A to 394/0A)
+OL,17,FM6GLancashireCNorthbound Jct 35 Exit
+OL,18, Cslip road lane 1 closure
 OL,20,                        Cmore follows G>
 OL,21, ]D   POWERED BY 'NATIONAL HIGHWAYS'
 OL,22,G]D       TRANSPORT DATA FEEDS
@@ -25,22 +26,22 @@ PN,40102
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F401A1797078397
+OL,0,        ECIMSBORACLE     F401A1797164212
 OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,A2/12
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
 OL,4,Q#######################################
-OL,5,CNATIONAL HW NATIONAL REPORT SATURDAY
+OL,5,CNATIONAL HW NATIONAL REPORT SUNDAY
 OL,7,BThe North:
-OL,8,FM6GCheshireCboth directions J18 to J16
-OL,9, C- narrow lanes for structure -
-OL,10, Cmaintenance on behalf of National
-OL,11, CHighways
-OL,13,FM6GGtr ManchesterCNorthbound and
-OL,14, CSouthbound mobile hardshoulder closure
-OL,15, C(MP 290/5 - 346/6)
-OL,17,FM6GCumbriaCNorthbound Jct 39 entry slip
-OL,18, Croad Lane 1 closure
+OL,8,FM6GCumbriaCSouthbound Jct 41 entry slip
+OL,9, Croad Lane 1 closure
+OL,11,FM6GCheshireCboth directions J18 to J16
+OL,12, C- narrow lanes for structure -
+OL,13, Cmaintenance on behalf of National
+OL,14, CHighways
+OL,16,FM6GGtr ManchesterCNorthbound and
+OL,17, CSouthbound mobile hardshoulder closure
+OL,18, C(MP 290/5 - 346/6)
 OL,20,                        Cmore follows G>
 OL,21, ]D   POWERED BY 'NATIONAL HIGHWAYS'
 OL,22,G]D       TRANSPORT DATA FEEDS
@@ -50,22 +51,22 @@ PN,40103
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F401A1797078397
+OL,0,        ECIMSBORACLE     F401A1797164212
 OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,A3/12
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
 OL,4,Q#######################################
-OL,5,CNATIONAL HW NATIONAL REPORT SATURDAY
+OL,5,CNATIONAL HW NATIONAL REPORT SUNDAY
 OL,7,BThe North:
-OL,8,FM6GCumbriaCSouthbound Jct 41 entry slip
-OL,9, Croad Lane 1 closure
-OL,11,FM53GCheshireCSouthbound lane 3 closure
-OL,13,FA19GCo DurhamCA19/A182 NB Lane 1
-OL,14, Cclosure
-OL,16,FA57GGtr ManchesterCM67 eastbound Back
-OL,17, CMoor to Gunn Inn - lane 1 closure for
-OL,18, Cconstruction - bypass/new on behalf of
-OL,19, CNational Highways
+OL,8,FM53GCheshireCSouthbound lane 3 closure
+OL,10,FA57GGtr ManchesterCM67 eastbound Back
+OL,11, CMoor to Gunn Inn - lane 1 closure for
+OL,12, Cconstruction - bypass/new on behalf of
+OL,13, CNational Highways
+OL,15,FA57GGtr ManchesterCwestbound Back Moor
+OL,16, Cto Gunn Inn lane 1 closure
+OL,18,FA66GCumbriaCEastbound High Gate to
+OL,19, CSlapestones roundabout Lane 2 closure
 OL,20,                        Cmore follows G>
 OL,21, ]D   POWERED BY 'NATIONAL HIGHWAYS'
 OL,22,G]D       TRANSPORT DATA FEEDS
@@ -75,21 +76,21 @@ PN,40104
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F401A1797078397
+OL,0,        ECIMSBORACLE     F401A1797164212
 OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,A4/12
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
 OL,4,Q#######################################
-OL,5,CNATIONAL HW NATIONAL REPORT SATURDAY
+OL,5,CNATIONAL HW NATIONAL REPORT SUNDAY
 OL,7,BThe North:
-OL,8,FA57GGtr ManchesterCwestbound Back Moor
-OL,9, Cto Gunn Inn lane 1 closure
-OL,11,FA66GCumbriaCEastbound High Gate to
-OL,12, CSlapestones roundabout Lane 2 closure
-OL,14,FA66GCumbriaCeastbound Kemplay to
-OL,15, CBrougham lane 2 closure
-OL,17,FA66GCumbriaCEastbound Greta Dual lane 2
-OL,18, Cclosure
+OL,8,FA66GCumbriaCWestbound Crow Wood Layby
+OL,9, CBrougham Layby closure
+OL,11,FA66GCumbriaCEastbound Flusco to
+OL,12, CStainton Layby closure
+OL,14,FA66GCumbriaCEastbound Greta Dual lane 2
+OL,15, Cclosure
+OL,17,FA66GCumbriaCeastbound Kemplay to
+OL,18, CBrougham lane 2 closure
 OL,21, ]D   POWERED BY 'NATIONAL HIGHWAYS'
 OL,22,G]D       TRANSPORT DATA FEEDS
 OL,23,G]D    www.nationalhighways.co.uk
@@ -98,12 +99,12 @@ PN,40105
 SC,0005
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F401A1797078397
+OL,0,        ECIMSBORACLE     F401A1797164212
 OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,A5/12
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
 OL,4,Q#######################################
-OL,5,CNATIONAL HW NATIONAL REPORT SATURDAY
+OL,5,CNATIONAL HW NATIONAL REPORT SUNDAY
 OL,7,BMidlands:
 OL,8,FM1GLeicestershireCHard shoulder closure
 OL,9, Csouthbound
@@ -122,21 +123,22 @@ PN,40106
 SC,0006
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F401A1797078397
+OL,0,        ECIMSBORACLE     F401A1797164212
 OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,A6/12
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
 OL,4,Q#######################################
-OL,5,CNATIONAL HW NATIONAL REPORT SATURDAY
+OL,5,CNATIONAL HW NATIONAL REPORT SUNDAY
 OL,7,BMidlands:
 OL,8,FM11GCambridgeshireCnorthbound Jct 11
 OL,9, Chard shoulder closure
 OL,11,FM11GCambridgeshireCsouthbound Jct 11
 OL,12, Chard shoulder closure
-OL,14,FM42GWarwickshireCLane 1 closure
-OL,15, Cnorthbound (closing ERA)
-OL,17,FA1GCambridgeshireCsouthbound Wansford
-OL,18, Cto Oundle Road carriageway closure
+OL,14,FM40GWarwickshireCNorthbound Jct 12 to
+OL,15, CJct 13 hardshoulder closure
+OL,17,FA1GCambridgeshireCnorthbound Black Cat
+OL,18, CRoundabout to Wyboston carriageway
+OL,19, Cclosure
 OL,20,                        Cmore follows G>
 OL,21, ]D   POWERED BY 'NATIONAL HIGHWAYS'
 OL,22,G]D       TRANSPORT DATA FEEDS
@@ -146,21 +148,20 @@ PN,40107
 SC,0007
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F401A1797078397
+OL,0,        ECIMSBORACLE     F401A1797164212
 OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,A7/12
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
 OL,4,Q#######################################
-OL,5,CNATIONAL HW NATIONAL REPORT SATURDAY
+OL,5,CNATIONAL HW NATIONAL REPORT SUNDAY
 OL,7,BMidlands:
 OL,8,FA1GCambridgeshireCsouthbound Wansford
-OL,9, Capproach lane 2 closure
-OL,11,FA1GCambridgeshireCnorthbound Black Cat
-OL,12, CRoundabout to Wyboston carriageway
-OL,13, Cclosure
-OL,15,FA1GCambridgeshireCsouthbound Water
-OL,16, CNewton narrow lanes with speed
-OL,17, Crestrictions
+OL,9, Cto Oundle Road carriageway closure
+OL,11,FA1GCambridgeshireCsouthbound Wansford
+OL,12, Capproach lane 2 closure
+OL,14,FA1GCambridgeshireCsouthbound
+OL,15, CStibbington to Water Newton 50mph
+OL,16, Cspeed restriction
 OL,20,                        Cmore follows G>
 OL,21, ]D   POWERED BY 'NATIONAL HIGHWAYS'
 OL,22,G]D       TRANSPORT DATA FEEDS
@@ -170,16 +171,16 @@ PN,40108
 SC,0008
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F401A1797078397
+OL,0,        ECIMSBORACLE     F401A1797164212
 OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,A8/12
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
 OL,4,Q#######################################
-OL,5,CNATIONAL HW NATIONAL REPORT SATURDAY
+OL,5,CNATIONAL HW NATIONAL REPORT SUNDAY
 OL,7,BMidlands:
-OL,8,FA1GCambridgeshireCsouthbound
-OL,9, CStibbington to Water Newton 50mph
-OL,10, Cspeed restriction
+OL,8,FA1GCambridgeshireCsouthbound Water
+OL,9, CNewton narrow lanes with speed
+OL,10, Crestrictions
 OL,12,FA5GWarwickshireCLane closure northbound
 OL,13, Cincluding roundabout
 OL,15,FA11GCambridgeshireCboth directions
@@ -194,20 +195,20 @@ PN,40109
 SC,0009
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F401A1797078397
+OL,0,        ECIMSBORACLE     F401A1797164212
 OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,A9/12
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
 OL,4,Q#######################################
-OL,5,CNATIONAL HW NATIONAL REPORT SATURDAY
+OL,5,CNATIONAL HW NATIONAL REPORT SUNDAY
 OL,7,BWales & The West:
-OL,8,FM4GWiltshireCHardshoulder closure
-OL,10,FM4GWiltshireCeastbound Jct 18 to Jct 17
-OL,11, Cspeed limit 50mph (166/0 to 161/4)
+OL,8,FM4GWiltshireCeastbound hard shoulder
+OL,9, Cclosure (142/6B to 135/2B)
+OL,11,FM4GWiltshireCHardshoulder closure
 OL,13,FM4GWiltshireCeastbound Jct 18 to Jct 17
-OL,14, Cnarrow lanes (165/3 to 161/4)
-OL,16,FM4GWiltshireCeastbound hard shoulder
-OL,17, Cclosure (142/6B to 135/2B)
+OL,14, Cspeed limit 50mph (166/0 to 161/4)
+OL,16,FM4GWiltshireCeastbound Jct 18 to Jct 17
+OL,17, Cnarrow lanes (165/3 to 161/4)
 OL,20,                        Cmore follows G>
 OL,21, ]D   POWERED BY 'NATIONAL HIGHWAYS'
 OL,22,G]D       TRANSPORT DATA FEEDS
@@ -217,15 +218,15 @@ PN,40110
 SC,0010
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F401A1797078397
+OL,0,        ECIMSBORACLE     F401A1797164212
 OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,A10/12
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
 OL,4,Q#######################################
-OL,5,CNATIONAL HW NATIONAL REPORT SATURDAY
+OL,5,CNATIONAL HW NATIONAL REPORT SUNDAY
 OL,7,BWales & The West:
-OL,8,FM5GSomersetCnorthbound Jct 21
-OL,9, CContraflow (165/8 to 162/4)
+OL,8,FM5GSomersetCnorthbound Jct 22 to Jct 21
+OL,9, Cnarrow lanes (166/3 to 161/9)
 OL,11,FM5GDevonCnorthbound Jct 26 to 25 - Lane
 OL,12, Cclosure including narrow lane (212/7
 OL,13, Cto 207/2)
@@ -241,12 +242,12 @@ PN,40111
 SC,0011
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F401A1797078397
+OL,0,        ECIMSBORACLE     F401A1797164212
 OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,A11/12
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
 OL,4,Q#######################################
-OL,5,CNATIONAL HW NATIONAL REPORT SATURDAY
+OL,5,CNATIONAL HW NATIONAL REPORT SUNDAY
 OL,7,BWales & The West:
 OL,8,FA30GCornwallCBoth Directions Penzance
 OL,9, Cto Exeter Mobile Lane Closures
@@ -267,12 +268,12 @@ PN,40112
 SC,0012
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F401A1797078397
+OL,0,        ECIMSBORACLE     F401A1797164212
 OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,A12/12
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
 OL,4,Q#######################################
-OL,5,CNATIONAL HW NATIONAL REPORT SATURDAY
+OL,5,CNATIONAL HW NATIONAL REPORT SUNDAY
 OL,7,BWales & The West:
 OL,8,FA38GCornwallCBoth directions mobile
 OL,9, Clane closures

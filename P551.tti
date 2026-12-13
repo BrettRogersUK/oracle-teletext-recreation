@@ -1,20 +1,19 @@
 PN,55100
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F551A1797033934
+OL,0,        ECIMSBORACLE     F551A1797120334
 OL,1,Qh7#}j5j5"c?  k7j5~kk41##############k
 OL,2,Q"-='"-.!/*-,  *%*%/**%/$S   CEVERY   Qj
 OL,3,Q5   C     A                 C DAY    Qj
 OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
 OL,5,FQuestion 10 of 10             CScore: 5
-OL,6,BVehicles
-OL,8,G What model was the sports car gifted
-OL,9,G to Yuri Gagarin by the French
-OL,10,G government in 1965?
-OL,14,AAG AC Cobra
-OL,16,BBG Alpine A110
-OL,18,CCG Matra Djet
-OL,20,FDG Porsche 911
+OL,6,BEntertainment: Comics
+OL,8,G What are the names of the two "Canon
+OL,9,G fan trolls" in "Homestuck"?
+OL,14,AAG Grekei Ceknux and Riya Camacho
+OL,16,BBG The Wrycrown and Voksea Olkido
+OL,18,CCG Mierfa Durgas and Nektan Whelan
+OL,20,FDG Aikter Frekik and Xagrai Ollomu
 OL,22,F Press the colour of your answer
 OL,24,AA BB CC FD
 FL,561,561,562,561,8ff,500

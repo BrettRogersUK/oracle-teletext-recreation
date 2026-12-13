@@ -1,218 +1,125 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797078293
-OL,1,Q~+${$h7-ju?jw"!#################G1/8
-OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
-OL,3,Q5G1st Test AUS 1st     BPerth        Qj
+OL,0,        ECIMSBORACLE     F173A1797164113
+OL,1,Q~+${$h7-ju?jw"!#################G1/5
+OL,2,Q+.!/*%/"-'*%/*- / CINDIA-SRI LANKA   Qj
+OL,3,Q5G1st ODI IND          BVisakhapatnamQj
 OL,4,Q#######################################
-OL,5,CAUSTRALIA 379 & 185-4
-OL,6,CNEW ZEALAND 480
-OL,7,BHead     Fc Blundell b Henry      G   3
-OL,8,BRenshaw  Fc Blundell b Smith      G  25
-OL,9,BClayton  Fc Phillips b Smith      G 144
-OL,10,BSmith    Fc Nicholls b Jamieson   G  28
-OL,11,BGreen    Fc Mitchell b Ravindra   G  59
-OL,12,BInglis   Fc Smith b Ravindra      G  14
-OL,13,BCarey    Fb O'Rourke              G   9
-OL,14,BCummins  Fc Phillips b Jamieson   G  51
-OL,15,BStarc    Fc Mitchell b Ravindra   G  17
-OL,16,BRocchicciFc Latham b Smith        G   9
-OL,17,BBoland   Fnot out                 G  0*
-OL,18,CExs 20  TOTAL (all out, 112.5 ov)G  379
-OL,19,FHenry    G12-3-58-1FJamieson G21-4-74-2
-OL,20,FSmith  G25.5-5-72-3FO'Rourke G22-3-81-1
-OL,21,FPhillips G12-0-36-0FRavindra G20-6-44-3
-OL,22,EAustralia lead New Zealand by 84 runs w
+OL,5,CINDIA 323-5
+OL,6,CSRI LANKA yet to bat
+OL,7,BSharma   Fb Madushanka            G 116
+OL,8,BGill     Fc Mendis b Madushanka   G   2
+OL,9,BKohli    Fc Fernando b Wellalage  G 136
+OL,10,BKishan   Fc Fernando b Fernando   G  26
+OL,11,BRahul    Fb Hasaranga             G  14
+OL,12,BJadeja   Fnot out                 G 20*
+OL,13,BReddy    Fnot out                 G  2*
+OL,18,CExs 7  TOTAL (5 wkts, 46.3 ov)   G  323
+OL,19,FFernando  G8-0-58-1FMadushankG10-0-74-2
+OL,20,FChameeraG6.3-0-58-0FWellalageG10-0-64-1
+OL,21,FSilva    G10-0-58-1FShanaka    G2-0-7-0
+OL,22,EIndia are 323 for 5 with 3.3 overs left
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17302
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797078293
-OL,1,Q~+${$h7-ju?jw"!#################G2/8
-OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
-OL,3,Q5G1st Test NZL 1st     BPerth        Qj
+OL,0,        ECIMSBORACLE     F173A1797164113
+OL,1,Q~+${$h7-ju?jw"!#################G2/5
+OL,2,Q+.!/*%/"-'*%/*- / CMIEMI-DUC         Qj
+OL,3,Q5GMIEmi                BAbu Dhabi    Qj
 OL,4,Q#######################################
-OL,5,CAUSTRALIA 379 & 185-4
-OL,6,CNEW ZEALAND 480
-OL,7,BLatham   Fc Carey b Starc         G   2
-OL,8,BConway   Flbw b Rocchiccioli      G  68
-OL,9,BNicholls Fc Cummins b RocchiccioliG 125
-OL,10,BO'Rourke Fc Green b Boland        G   3
-OL,11,BRavindra Fc Smith b Starc         G  12
-OL,12,BMitchell Fst Carey b Rocchiccioli G  24
-OL,13,BBlundell Fc Clayton b Boland      G 100
-OL,14,BPhillips Fb Rocchiccioli          G  79
-OL,15,BSmith    Fc Carey b Cummins       G  38
-OL,16,BJamieson Fc (Weatherald) b CumminsG  10
-OL,17,BHenry    Fnot out                 G  0*
-OL,18,CExs 19  TOTAL (all out, 168.2 ov)G  480
-OL,19,FStarc    G34-8-80-2FCummins G32-5-109-2
-OL,20,FBoland G29.2-5-81-2FRocchiccG43-4-125-4
-OL,21,FGreen    G14-2-36-0FRenshaw   G9-2-14-0
-OL,22,EAustralia lead New Zealand by 84 runs w
+OL,5,CMI EMIRATES 140-9
+OL,6,CDUBAI CAPITALS 24-0
+OL,7,BMayers   Fc Billings b Wood       G   0
+OL,8,BWaseem   Fc Hassan b Arfan        G  40
+OL,9,BPooran   Fc Billings b Wood       G  17
+OL,10,BKrishnamuFst Billings b Hassan    G  28
+OL,11,BPollard  Fb Hassan                G   0
+OL,12,BRutherforFc Billings b Noor       G   7
+OL,13,BKhan     Fc Salt b Hassan         G   6
+OL,14,BShepherd Fc Wood b Karim          G  22
+OL,15,BJordan   Fc Billings b Noor       G   3
+OL,16,BKhan     Fnot out                 G  2*
+OL,17,BMotie    Fnot out                 G  2*
+OL,18,CExs 13  TOTAL (9 wkts, 20.0 ov)  G  140
+OL,19,FWood      G3-0-26-2FJanat     G3-0-19-1
+OL,20,FKhan       G1-0-9-0FKhan      G4-0-15-3
+OL,21,FAhmad     G4-0-30-2FAhmed     G3-0-30-0
+OL,22,EDubai Capitals need 117 runs to win fro
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-OL,26,@xD@MpmxD@Xpn
 PN,17303
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797078293
-OL,1,Q~+${$h7-ju?jw"!#################G3/8
-OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
-OL,3,Q5G1st Test AUS 2nd     BPerth        Qj
+OL,0,        ECIMSBORACLE     F173A1797164113
+OL,1,Q~+${$h7-ju?jw"!#################G3/5
+OL,2,Q+.!/*%/"-'*%/*- / CMIEMI-DUC         Qj
+OL,3,Q5GDuC                  BAbu Dhabi    Qj
 OL,4,Q#######################################
-OL,5,CAUSTRALIA 379 & 185-4
-OL,6,CNEW ZEALAND 480
-OL,7,BRenshaw  Fb Jamieson              G  15
-OL,8,BHead     Fc Latham b O'Rourke     G  24
-OL,9,BClayton  Fc (Foxcroft) b O'Rourke G  65
-OL,10,BSmith    Fb O'Rourke              G  44
-OL,11,BGreen    Fnot out                 G 19*
-OL,12,BInglis   Fnot out                 G  6*
-OL,18,CExs 12  TOTAL (4 wkts, 63.0 ov)  G  185
-OL,19,FJamieson G12-4-44-1FSmith    G14-3-32-0
-OL,20,FO'Rourke G13-5-32-3FRavindra G12-1-37-0
-OL,21,FPhillips G12-2-33-0
-OL,22,EAustralia lead New Zealand by 84 runs w
+OL,5,CMI EMIRATES 140-9
+OL,6,CDUBAI CAPITALS 24-0
+OL,7,BSalt     Fnot out                 G 17*
+OL,8,BPlessis  Fnot out                 G  6*
+OL,18,CExs 1  TOTAL (0 wkts, 3.0 ov)    G   24
+OL,19,FFarooqi   G2-0-14-0FMayers    G1-0-10-0
+OL,22,EDubai Capitals need 117 runs to win fro
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-OL,26,@qD@MpmqD@Vpn
 PN,17304
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797078293
-OL,1,Q~+${$h7-ju?jw"!#################G4/8
-OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
-OL,3,Q5GOnly Test SA 1st     BGqeberha     Qj
+OL,0,        ECIMSBORACLE     F173A1797164113
+OL,1,Q~+${$h7-ju?jw"!#################G4/5
+OL,2,Q+.!/*%/"-'*%/*- / CPAK-ENG           Qj
+OL,3,Q5GOnly Test ENG 1st    BRawalpindi   Qj
 OL,4,Q#######################################
-OL,5,CSOUTH AFRICA WOMEN 276 & 309-5
-OL,6,CINDIA WOMEN 457
-OL,7,BWolvaardtFc Sharma b Rana         G  23
-OL,8,BCandler  Flbw b Satghare          G  41
-OL,9,BShangase Fc Verma b Rana          G   0
-OL,10,BLuus     Fc Verma b Sharma        G  51
-OL,11,BKapp     Fc Gaud b Satghare       G  60
-OL,12,BDercksen Flbw b Kalita            G  29
-OL,13,BMeso     Fb Satghare              G  10
-OL,14,BMarx     Fc & b Satghare          G   1
-OL,15,BWyngaard Fb Rana                  G  13
-OL,16,BSiyo     Fnot out                 G 14*
-OL,17,BMlaba    Fc Ghosh b Sharma        G  19
-OL,18,CExs 15  TOTAL (all out, 98.5 ov) G  276
-OL,19,FSatghare G18-4-52-4FGaud     G19-3-53-0
-OL,20,FRana     G29-6-75-3FKalita   G14-3-36-1
-OL,21,FSharma G17.5-5-46-2FVerma      G1-1-0-0
-OL,22,ESouth Africa Women lead India Women by
+OL,5,CPAKISTAN UNDER-19S 179-4
+OL,6,CENGLAND UNDER-19S 187
+OL,7,BMichael  Fc Hamza b Seyam         G   6
+OL,8,BSelvey-ClFc Hamza b Khan          G  53
+OL,9,BNelson   Flbw b Aziz              G   1
+OL,10,BMohammed Fb Seyam                 G   0
+OL,11,BAhmed    Fc Hamza b Umar          G  33
+OL,12,BMoores   Flbw b Khan              G   6
+OL,13,BBowman   Fb Hammad Aziz           G  16
+OL,14,BHands    Fc Farhan b Seyam        G  14
+OL,15,BAli      Fc Farhan b Khan         G  22
+OL,16,BSimpson  Fb Hammad Aziz           G  16
+OL,17,BEdwards  Fnot out                 G 16*
+OL,18,CExs 4  TOTAL (all out, 48.4 ov)  G  187
+OL,19,FSeyam     G9-2-50-3FAziz   G11.4-2-39-3
+OL,20,FUmar      G8-2-29-1FKhan     G13-1-37-3
+OL,21,FAzhar     G7-0-30-0
+OL,22,EPakistan Under-19s trail England Under-
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17305
 SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797078293
-OL,1,Q~+${$h7-ju?jw"!#################G5/8
-OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
-OL,3,Q5GOnly Test IND 1st    BGqeberha     Qj
+OL,0,        ECIMSBORACLE     F173A1797164113
+OL,1,Q~+${$h7-ju?jw"!#################G5/5
+OL,2,Q+.!/*%/"-'*%/*- / CPAK-ENG           Qj
+OL,3,Q5GOnly Test PAK 1st    BRawalpindi   Qj
 OL,4,Q#######################################
-OL,5,CSOUTH AFRICA WOMEN 276 & 309-5
-OL,6,CINDIA WOMEN 457
-OL,7,BMandhana Fb Luus                  G  95
-OL,8,BVerma    Flbw b Kapp              G   7
-OL,9,BBhatia   Flbw b Wyngaard          G  46
-OL,10,BRodriguesFc Meso b Wyngaard       G   1
-OL,11,BKaur     Flbw b Wyngaard          G 131
-OL,12,BSharma   Flbw b Wyngaard          G   5
-OL,13,BGhosh    Fc Wolvaardt b Dercksen  G  88
-OL,14,BRana     Flbw b Wyngaard          G   3
-OL,15,BSatghare Fnot out                 G 35*
-OL,16,BKalita   Fc Wolvaardt b Luus      G  20
-OL,17,BGaud     Fst Meso b Mlaba         G   2
-OL,18,CExs 24  TOTAL (all out, 117.0 ov)G  457
-OL,19,FKapp     G16-4-36-1FMarx    G5.1-1-14-0
-OL,20,FWyngaard G25-7-77-5FSiyo   G10.5-1-51-0
-OL,21,FMlaba   G28-2-112-1FDercksen  G9-1-51-1
-OL,22,ESouth Africa Women lead India Women by
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17306
-SC,0006
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1797078293
-OL,1,Q~+${$h7-ju?jw"!#################G6/8
-OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
-OL,3,Q5GOnly Test SA 2nd     BGqeberha     Qj
-OL,4,Q#######################################
-OL,5,CSOUTH AFRICA WOMEN 276 & 309-5
-OL,6,CINDIA WOMEN 457
-OL,7,BWolvaardtFc Bhatia b Sharma       G  70
-OL,8,BCandler  Fc (Sharma) b Rana       G  54
-OL,9,BShangase Flbw b Gaud              G  37
-OL,10,BLuus     Flbw b Kalita            G  71
-OL,11,BKapp     Flbw b Satghare          G  20
-OL,12,BDercksen Fnot out                 G 44*
-OL,13,BMeso     Fnot out                 G  6*
-OL,18,CExs 7  TOTAL (5 wkts, 126.2 ov)  G  309
-OL,19,FRana     G39-9-88-1FGaud     G15-1-61-1
-OL,20,FSatghare G21-3-50-1FKalita G16.2-5-42-1
-OL,21,FSharma   G33-9-51-1FVerma     G2-0-11-0
-OL,22,ESouth Africa Women lead India Women by
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-OL,26,@pD@MpmpD@Tpn
-PN,17307
-SC,0007
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1797078293
-OL,1,Q~+${$h7-ju?jw"!#################G7/8
-OL,2,Q+.!/*%/"-'*%/*- / CNZL-BAN           Qj
-OL,3,Q5G2nd T20I NZL         BNelson       Qj
-OL,4,Q#######################################
-OL,5,CNEW ZEALAND WOMEN 169-3
-OL,6,CBANGLADESH WOMEN 104-7
-OL,7,BKerr     Fc Disha b Rabeya        G  35
-OL,8,BPlimmer  Fc Ritu b Era            G  47
-OL,9,BSharp    Fc Rabeya b Ritu         G  11
-OL,10,BGreen    Fnot out                 G 54*
-OL,11,BHalliday Fnot out                 G 21*
-OL,18,CExs 1  TOTAL (3 wkts, 20.0 ov)   G  169
-OL,19,FMaghla    G4-0-29-0FBiswas    G2-0-21-0
-OL,20,FKhan      G3-0-34-1FMoni      G4-0-39-1
-OL,21,FAkter     G4-0-28-0FEra       G3-0-17-1
-OL,22,ENew Zealand Women win by 65 runs
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17308
-SC,0008
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1797078293
-OL,1,Q~+${$h7-ju?jw"!#################G8/8
-OL,2,Q+.!/*%/"-'*%/*- / CNZL-BAN           Qj
-OL,3,Q5G2nd T20I BAN         BNelson       Qj
-OL,4,Q#######################################
-OL,5,CNEW ZEALAND WOMEN 169-3
-OL,6,CBANGLADESH WOMEN 104-7
-OL,7,BDola     Fc Plimmer b Patel       G   8
-OL,8,BFerdous  Fc & b Kerr              G   0
-OL,9,BRani     Frun out (Sharp)         G   8
-OL,10,BJoty     Flbw b Mair              G  22
-OL,11,BMostary  Fc Inglis b Kerr         G   3
-OL,12,BEra      Fnot out                 G 25*
-OL,13,BMoni     Fc Devonshire b Patel    G  11
-OL,14,BKhan     Fc Kerr b Mair           G  21
-OL,15,BAkter    Fnot out                 G  0*
-OL,18,CExs 6  TOTAL (7 wkts, 20.0 ov)   G  104
-OL,19,FIlling    G4-0-24-0FKerr      G4-1-14-2
-OL,20,FPatel     G4-0-21-2FMair      G4-0-19-2
-OL,21,FKerr      G4-0-25-0
-OL,22,ENew Zealand Women win by 65 runs
+OL,5,CPAKISTAN UNDER-19S 179-4
+OL,6,CENGLAND UNDER-19S 187
+OL,7,BKhan     Flbw b Nelson            G  83
+OL,8,BQadir    Fc Moores b Edwards      G  15
+OL,9,BAsif     Fc Nelson b Edwards      G   0
+OL,10,BYousaf   Fc Ali b Ahmed           G  59
+OL,11,BDar      Fnot out                 G 20*
+OL,12,BKhan     Fnot out                 G  0*
+OL,18,CExs 2  TOTAL (4 wkts, 39.0 ov)   G  179
+OL,19,FAli       G9-2-32-0FEdwards   G7-2-26-2
+OL,20,FAhmed    G13-1-67-1FSimpson   G6-0-26-0
+OL,21,FHands     G2-0-21-0FNelson     G2-1-6-1
+OL,22,EPakistan Under-19s trail England Under-
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
