@@ -1,25 +1,26 @@
 PN,17201
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797164109
+OL,0,        ECIMSBORACLE     F172A1797186497
 OL,1,Q~+${$h7-ju?jw"!#################G1/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSUNDAY 13 DECEMBER   B             Qj
 OL,4,Q#######################################
 OL,5,CDP World International League T20
-OL,6,FLive  GMI Emirates v Dubai Capitals
-OL,7,B      Dubai Capitals need 117 runs to
-OL,8,B      win from 17.0 overs with 10
-OL,9,F14.30 GGulf Giants v Desert Vipers
+OL,6,FRes   GMI Emirates v Dubai Capitals
+OL,7,B      win by 6 wickets
+OL,8,FRes   GGulf Giants v Desert Vipers
+OL,9,B      win by 35 runs
 OL,10,CMen's International Test Match Series
 OL,11,FRes   GAustralia v New Zealand
 OL,12,B      Match Drawn
 OL,13,CMen's International Twenty20 Match
-OL,14,F16.00 GSouth Africa v Bangladesh
-OL,15,CMen's One Day International Series
-OL,16,FLive  GIndia v Sri Lanka
-OL,17,B      India are 322 for 5 with 3.4
-OL,18,B      overs remaining
+OL,14,FLive  GSouth Africa v Bangladesh
+OL,15,B      Rain - Bangladesh are 32 for 5
+OL,16,B      with 14.5 overs remaining
+OL,17,CMen's One Day International Series
+OL,18,FRes   GIndia v Sri Lanka
+OL,19,B      win by 6 wickets
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
@@ -27,7 +28,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17202
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797164109
+OL,0,        ECIMSBORACLE     F172A1797186497
 OL,1,Q~+${$h7-ju?jw"!#################G2/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSUNDAY 13 DECEMBER   B             Qj
@@ -38,13 +39,11 @@ OL,7,G       v England Under-19s
 OL,8,B      Pakistan Under-19s trail England
 OL,9,B      Under-19s by 8 runs with 6
 OL,10,CCSA 1st Class Series
-OL,11,FDay 4 GLions v Warriors
-OL,12,B      Warriors lead Lions by 125 runs
-OL,13,B      with 4 wickets remaining
-OL,14,CMen's First Class Match
-OL,15,FDay 4 GSouth Africa A v England Lions
-OL,16,B      England Lions lead South Africa A
-OL,17,B      by 93 runs with 5 wickets
+OL,11,FRes   GLions v Warriors
+OL,12,B      Match Drawn
+OL,13,CMen's First Class Match
+OL,14,FRes   GSouth Africa A v England Lions
+OL,15,B      Match Drawn
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
@@ -52,7 +51,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17203
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797164109
+OL,0,        ECIMSBORACLE     F172A1797186497
 OL,1,Q~+${$h7-ju?jw"!#################G3/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GMONDAY 14 DECEMBER   B             Qj
@@ -73,7 +72,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17204
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797164109
+OL,0,        ECIMSBORACLE     F172A1797186497
 OL,1,Q~+${$h7-ju?jw"!#################G4/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTUESDAY 15 DECEMBER  B             Qj
@@ -94,7 +93,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17205
 SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797164109
+OL,0,        ECIMSBORACLE     F172A1797186497
 OL,1,Q~+${$h7-ju?jw"!#################G5/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GWEDNESDAY 16 DECEMBERB             Qj
@@ -113,7 +112,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17206
 SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797164109
+OL,0,        ECIMSBORACLE     F172A1797186497
 OL,1,Q~+${$h7-ju?jw"!#################G6/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTHURSDAY 17 DECEMBER B             Qj
@@ -142,7 +141,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17207
 SC,0007
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797164109
+OL,0,        ECIMSBORACLE     F172A1797186497
 OL,1,Q~+${$h7-ju?jw"!#################G7/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTHURSDAY 17 DECEMBER B             Qj
@@ -160,7 +159,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17208
 SC,0008
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797164109
+OL,0,        ECIMSBORACLE     F172A1797186497
 OL,1,Q~+${$h7-ju?jw"!#################G8/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GFRIDAY 18 DECEMBER   B             Qj
@@ -179,7 +178,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17209
 SC,0009
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797164109
+OL,0,        ECIMSBORACLE     F172A1797186497
 OL,1,Q~+${$h7-ju?jw"!#################G9/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSATURDAY 19 DECEMBER B             Qj

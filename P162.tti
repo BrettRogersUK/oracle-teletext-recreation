@@ -1,7 +1,7 @@
 PN,16201
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F162A1797164159
+OL,0,        ECIMSBORACLE     F162A1797186547
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  CCHAMPIONSHIP  Qj
 OL,3,Q5G  TO DECEMBER 13                   Qj
@@ -18,7 +18,7 @@ OL,14,G 8FSheff Utd    B21  8  8  5 33 24G 32
 OL,15,G 9FQPR          B21  8  8  5 30 24G 32
 OL,16,G10FWest Ham     B21  8  7  6 42 28G 31
 OL,17,G11FBolton       B21  9  3  9 32 37G 30
-OL,18,G12FWrexham      B21  7  8  6 24 23G 29
+OL,18,G12FNorwich City B21  8  5  8 41 32G 29
 OL,21,                           C       >>>>>
 OL,22,W]A  Use 'HOLD' button if required
 OL,23,A] GSport headlines 130  Football 140
@@ -27,19 +27,19 @@ FL,213,219,250,269,8ff,100
 PN,16202
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F162A1797164159
+OL,0,        ECIMSBORACLE     F162A1797186547
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G2/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  CCHAMPIONSHIP  Qj
 OL,3,Q5G  TO DECEMBER 13                   Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
-OL,7,G13FPortsmouth   B21  8  5  8 23 23G 29
-OL,8,G14FBlackburn    B21  8  5  8 29 31G 29
-OL,9,G15FNorwich City B20  8  4  8 39 30G 28
+OL,7,G13FWrexham      B21  7  8  6 24 23G 29
+OL,8,G14FPortsmouth   B21  8  5  8 23 23G 29
+OL,9,G15FBlackburn    B21  8  5  8 29 31G 29
 OL,10,G16FCardiff City B21  6  7  8 36 40G 25
 OL,11,G17FCharlton     B21  6  6  9 21 30G 24
 OL,12,G18FMillwall     B21  6  5 10 29 35G 23
-OL,13,G19FLincoln      B20  5  4 11 19 34G 19
+OL,13,G19FLincoln      B21  5  5 11 21 36G 20
 OL,14,G20FBristol City B21  5  4 12 19 37G 19
 OL,15,G21FDerby County B21  4  6 11 19 36G 18
 OL,16,G22FWatford      B21  4  5 12 19 36G 17
