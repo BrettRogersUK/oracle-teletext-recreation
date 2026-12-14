@@ -1,13 +1,13 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797227540
-OL,1,Q~+${$h7-ju?jw"!#################G1/7
+OL,0,        ECIMSBORACLE     F173A1797249902
+OL,1,Q~+${$h7-ju?jw"!#################G1/8
 OL,2,Q+.!/*%/"-'*%/*- / CPAK-ENG           Qj
 OL,3,Q5GOnly Test ENG 1st    BRawalpindi   Qj
 OL,4,Q#######################################
-OL,5,CPAKISTAN UNDER-19S 266-4
-OL,6,CENGLAND UNDER-19S 187
+OL,5,CPAKISTAN UNDER-19S 411
+OL,6,CENGLAND UNDER-19S 187 & 69-2
 OL,7,BMichael  Fc Hamza b Seyam         G   6
 OL,8,BSelvey-ClFc Hamza b Khan          G  53
 OL,9,BNelson   Flbw b Aziz              G   1
@@ -23,39 +23,65 @@ OL,18,CExs 4  TOTAL (all out, 48.4 ov)  G  187
 OL,19,FSeyam     G9-2-50-3FAziz   G11.4-2-39-3
 OL,20,FUmar      G8-2-29-1FKhan     G13-1-37-3
 OL,21,FAzhar     G7-0-30-0
-OL,22,EPakistan Under-19s lead England Under-1
+OL,22,EEngland Under-19s trail Pakistan Under-
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17302
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797227540
-OL,1,Q~+${$h7-ju?jw"!#################G2/7
+OL,0,        ECIMSBORACLE     F173A1797249902
+OL,1,Q~+${$h7-ju?jw"!#################G2/8
 OL,2,Q+.!/*%/"-'*%/*- / CPAK-ENG           Qj
 OL,3,Q5GOnly Test PAK 1st    BRawalpindi   Qj
 OL,4,Q#######################################
-OL,5,CPAKISTAN UNDER-19S 266-4
-OL,6,CENGLAND UNDER-19S 187
+OL,5,CPAKISTAN UNDER-19S 411
+OL,6,CENGLAND UNDER-19S 187 & 69-2
 OL,7,BKhan     Flbw b Nelson            G  83
 OL,8,BQadir    Fc Moores b Edwards      G  15
 OL,9,BAsif     Fc Nelson b Edwards      G   0
 OL,10,BYousaf   Fc Ali b Ahmed           G  59
-OL,11,BDar      Fnot out                 G 79*
-OL,12,BKhan     Fnot out                 G 22*
-OL,18,CExs 8  TOTAL (4 wkts, 66.5 ov)   G  266
-OL,19,FAli      G12-4-38-0FEdwards  G10-3-38-2
-OL,20,FAhmed    G20-1-93-1FSimpson   G8-1-29-0
-OL,21,FHands   G3.5-0-23-0FNelson   G10-2-25-1
-OL,22,EPakistan Under-19s lead England Under-1
+OL,11,BDar      Flbw b Ali               G  98
+OL,12,BKhan     Fc Moores b Ali          G  32
+OL,13,BZahoor   Flbw b Edwards           G  46
+OL,14,BAzhar    Fc Michael b Nelson      G  38
+OL,15,BSeyam    Flbw b Edwards           G   0
+OL,16,BUmar     Fnot out                 G 16*
+OL,17,BAziz     Fc Moores b Edwards      G  12
+OL,18,CExs 12  TOTAL (all out, 110.5 ov)G  411
+OL,19,FAli      G18-6-58-2FEdwardsG17.5-4-63-5
+OL,20,FAhmed   G29-4-124-1FSimpson  G12-3-31-0
+OL,21,FHands     G8-0-43-0FNelson   G23-5-69-2
+OL,22,EEngland Under-19s trail Pakistan Under-
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17303
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797227540
-OL,1,Q~+${$h7-ju?jw"!#################G3/7
+OL,0,        ECIMSBORACLE     F173A1797249902
+OL,1,Q~+${$h7-ju?jw"!#################G3/8
+OL,2,Q+.!/*%/"-'*%/*- / CPAK-ENG           Qj
+OL,3,Q5GOnly Test ENG 2nd    BRawalpindi   Qj
+OL,4,Q#######################################
+OL,5,CPAKISTAN UNDER-19S 411
+OL,6,CENGLAND UNDER-19S 187 & 69-2
+OL,7,BMichael  Fc Seyam b Aziz          G  26
+OL,8,BSelvey-ClFc Hamza b Seyam         G   8
+OL,9,BNelson   Fnot out                 G 27*
+OL,10,BMohammed Fnot out                 G  4*
+OL,18,CExs 4  TOTAL (2 wkts, 16.0 ov)   G   69
+OL,19,FSeyam     G6-2-25-1FAziz      G6-0-24-1
+OL,20,FUmar       G2-1-5-0FKhan      G2-0-11-0
+OL,22,EEngland Under-19s trail Pakistan Under-
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17304
+SC,0004
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1797249902
+OL,1,Q~+${$h7-ju?jw"!#################G4/8
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G1st Test AUS 1st     BPerth        Qj
 OL,4,Q#######################################
@@ -80,11 +106,11 @@ OL,22,EMatch Drawn
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17304
-SC,0004
+PN,17305
+SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797227540
-OL,1,Q~+${$h7-ju?jw"!#################G4/7
+OL,0,        ECIMSBORACLE     F173A1797249902
+OL,1,Q~+${$h7-ju?jw"!#################G5/8
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G1st Test NZL 1st     BPerth        Qj
 OL,4,Q#######################################
@@ -110,11 +136,11 @@ OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 OL,26,@xD@MpmxD@Xpn
-PN,17305
-SC,0005
+PN,17306
+SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797227540
-OL,1,Q~+${$h7-ju?jw"!#################G5/7
+OL,0,        ECIMSBORACLE     F173A1797249902
+OL,1,Q~+${$h7-ju?jw"!#################G6/8
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G1st Test AUS 2nd     BPerth        Qj
 OL,4,Q#######################################
@@ -137,11 +163,11 @@ OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 OL,26,@qD@MpmqD@VpntD@MpmtD@Spn
-PN,17306
-SC,0006
+PN,17307
+SC,0007
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797227540
-OL,1,Q~+${$h7-ju?jw"!#################G6/7
+OL,0,        ECIMSBORACLE     F173A1797249902
+OL,1,Q~+${$h7-ju?jw"!#################G7/8
 OL,2,Q+.!/*%/"-'*%/*- / CINDIA-SRI LANKA   Qj
 OL,3,Q5G1st ODI IND          BVisakhapatnamQj
 OL,4,Q#######################################
@@ -166,11 +192,11 @@ OL,22,ESri Lanka win by 6 wkts
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17307
-SC,0007
+PN,17308
+SC,0008
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797227540
-OL,1,Q~+${$h7-ju?jw"!#################G7/7
+OL,0,        ECIMSBORACLE     F173A1797249902
+OL,1,Q~+${$h7-ju?jw"!#################G8/8
 OL,2,Q+.!/*%/"-'*%/*- / CINDIA-SRI LANKA   Qj
 OL,3,Q5G1st ODI SRI          BVisakhapatnamQj
 OL,4,Q#######################################

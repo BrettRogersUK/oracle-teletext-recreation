@@ -2,24 +2,24 @@ PN,41701
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1797229481
+OL,0,        ECIMSBORACLE     F417A1797250925
 OL,1,Qk7jw=hw}j5jwj5"##################G1/3
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      MON 14 DEC 2026 06:24
-OL,7,  FBAKERLOO LINE: Minor delays due to
+OL,5,BUNDERGROUND:      MON 14 DEC 2026 12:22
+OL,7,  FCENTRAL LINE: Minor delays due to
 OL,8,  Ftrain cancellations.
 OL,9,  F
-OL,10,  FCENTRAL LINE: Minor delays between
-OL,11,  FLeytonstone and Epping / Hainault via
-OL,12,  FNewbury Park due to train
-OL,13,  Fcancellations. GOOD SERVICE on the
-OL,14,  Frest of the line.
-OL,15,  F
-OL,16,  FNormal services on all other lines.
+OL,10,  FJUBILEE LINE: Minor delays due to an
+OL,11,  Fearlier track fire at Canary Wharf.
+OL,12,  F
+OL,13,  FMETROPOLITAN LINE: No service between
+OL,14,  FWembley Park and Aldgate while we fix
+OL,15,  Fa faulty train at Neasden. GOOD
+OL,16,  FSERVICE on the rest of the line.
 OL,17,  F
-OL,18,  F
+OL,18,  FNormal services on all other lines.
 OL,20,                         Cmore followsH>
 OL,21,A]DTravel Index..160  World Clock..168
 OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
@@ -29,12 +29,12 @@ PN,41702
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1797229481
+OL,0,        ECIMSBORACLE     F417A1797250925
 OL,1,Qk7jw=hw}j5jwj5"##################G2/3
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     MON 14 DEC 2026 06:24
+OL,5,BLONDON BUSES:     MON 14 DEC 2026 12:22
 OL,7,  FROUTES 123, 217, 231, 444: WESTBURY
 OL,8,  FAVENUE, N22: Until 17:00 on Friday 8
 OL,9,  FJanuary, ROUTES 123 217 231 and 444
@@ -56,12 +56,12 @@ PN,41703
 SC,0003
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1797229481
+OL,0,        ECIMSBORACLE     F417A1797250925
 OL,1,Qk7jw=hw}j5jwj5"##################G3/3
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     MON 14 DEC 2026 06:24
+OL,5,BLONDON BUSES:     MON 14 DEC 2026 12:22
 OL,7,  FROUTES 18, N18, N118: WILLESDEN
 OL,8,  FJUNCTION STATION, If travelling
 OL,9,  Ftowards Willesden Junction Station
