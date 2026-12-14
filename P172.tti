@@ -1,26 +1,25 @@
 PN,17201
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797186497
-OL,1,Q~+${$h7-ju?jw"!#################G1/9
+OL,0,        ECIMSBORACLE     F172A1797227536
+OL,1,Q~+${$h7-ju?jw"!#################G1/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
-OL,3,Q5GSUNDAY 13 DECEMBER   B             Qj
+OL,3,Q5GMONDAY 14 DECEMBER   B             Qj
 OL,4,Q#######################################
 OL,5,CDP World International League T20
-OL,6,FRes   GMI Emirates v Dubai Capitals
-OL,7,B      win by 6 wickets
-OL,8,FRes   GGulf Giants v Desert Vipers
-OL,9,B      win by 35 runs
-OL,10,CMen's International Test Match Series
-OL,11,FRes   GAustralia v New Zealand
-OL,12,B      Match Drawn
-OL,13,CMen's International Twenty20 Match
-OL,14,FLive  GSouth Africa v Bangladesh
-OL,15,B      Rain - Bangladesh are 32 for 5
-OL,16,B      with 14.5 overs remaining
-OL,17,CMen's One Day International Series
-OL,18,FRes   GIndia v Sri Lanka
-OL,19,B      win by 6 wickets
+OL,6,F14.30 GAbu Dhabi Knight Riders
+OL,7,G       v Dubai Capitals
+OL,8,CMen's Youth International Test Match
+OL,9,FDay 2 GPakistan Under-19s
+OL,10,G       v England Under-19s
+OL,11,B      Pakistan Under-19s lead England
+OL,12,B      Under-19s by 79 runs with 6
+OL,13,CNew Zealand Plunket Shield
+OL,14,F21.30 GCentral Stags v Auckland Aces
+OL,15,F21.30 GCanterbury v Wellington Firebird
+OL,16,F21.30 GOtago v Northern Districts
+OL,17,CWomen's One Day Match
+OL,18,F08.30 GIndia A Women v England A Women
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
@@ -28,52 +27,8 @@ FL,171,172,173,130,8ff,8ff
 PN,17202
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797186497
-OL,1,Q~+${$h7-ju?jw"!#################G2/9
-OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
-OL,3,Q5GSUNDAY 13 DECEMBER   B             Qj
-OL,4,Q#######################################
-OL,5,CMen's Youth International Test Match
-OL,6,FDay 1 GPakistan Under-19s
-OL,7,G       v England Under-19s
-OL,8,B      Pakistan Under-19s trail England
-OL,9,B      Under-19s by 8 runs with 6
-OL,10,CCSA 1st Class Series
-OL,11,FRes   GLions v Warriors
-OL,12,B      Match Drawn
-OL,13,CMen's First Class Match
-OL,14,FRes   GSouth Africa A v England Lions
-OL,15,B      Match Drawn
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,ALatest NewsB FixturesCScoresFSport Ind
-FL,171,172,173,130,8ff,8ff
-PN,17203
-SC,0003
-PS,8000
-OL,0,        ECIMSBORACLE     F172A1797186497
-OL,1,Q~+${$h7-ju?jw"!#################G3/9
-OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
-OL,3,Q5GMONDAY 14 DECEMBER   B             Qj
-OL,4,Q#######################################
-OL,5,CDP World International League T20
-OL,6,F14.30 GAbu Dhabi Knight Riders
-OL,7,G       v Dubai Capitals
-OL,8,CNew Zealand Plunket Shield
-OL,9,F21.30 GCentral Stags v Auckland Aces
-OL,10,F21.30 GCanterbury v Wellington Firebird
-OL,11,F21.30 GOtago v Northern Districts
-OL,12,CWomen's One Day Match
-OL,13,F08.30 GIndia A Women v England A Women
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,ALatest NewsB FixturesCScoresFSport Ind
-FL,171,172,173,130,8ff,8ff
-PN,17204
-SC,0004
-PS,8000
-OL,0,        ECIMSBORACLE     F172A1797186497
-OL,1,Q~+${$h7-ju?jw"!#################G4/9
+OL,0,        ECIMSBORACLE     F172A1797227536
+OL,1,Q~+${$h7-ju?jw"!#################G2/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTUESDAY 15 DECEMBER  B             Qj
 OL,4,Q#######################################
@@ -90,11 +45,11 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
 FL,171,172,173,130,8ff,8ff
-PN,17205
-SC,0005
+PN,17203
+SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797186497
-OL,1,Q~+${$h7-ju?jw"!#################G5/9
+OL,0,        ECIMSBORACLE     F172A1797227536
+OL,1,Q~+${$h7-ju?jw"!#################G3/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GWEDNESDAY 16 DECEMBERB             Qj
 OL,4,Q#######################################
@@ -109,11 +64,11 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
 FL,171,172,173,130,8ff,8ff
-PN,17206
-SC,0006
+PN,17204
+SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797186497
-OL,1,Q~+${$h7-ju?jw"!#################G6/9
+OL,0,        ECIMSBORACLE     F172A1797227536
+OL,1,Q~+${$h7-ju?jw"!#################G4/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTHURSDAY 17 DECEMBER B             Qj
 OL,4,Q#######################################
@@ -138,11 +93,11 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
 FL,171,172,173,130,8ff,8ff
-PN,17207
-SC,0007
+PN,17205
+SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797186497
-OL,1,Q~+${$h7-ju?jw"!#################G7/9
+OL,0,        ECIMSBORACLE     F172A1797227536
+OL,1,Q~+${$h7-ju?jw"!#################G5/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTHURSDAY 17 DECEMBER B             Qj
 OL,4,Q#######################################
@@ -156,11 +111,11 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
 FL,171,172,173,130,8ff,8ff
-PN,17208
-SC,0008
+PN,17206
+SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797186497
-OL,1,Q~+${$h7-ju?jw"!#################G8/9
+OL,0,        ECIMSBORACLE     F172A1797227536
+OL,1,Q~+${$h7-ju?jw"!#################G6/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GFRIDAY 18 DECEMBER   B             Qj
 OL,4,Q#######################################
@@ -175,11 +130,11 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
 FL,171,172,173,130,8ff,8ff
-PN,17209
-SC,0009
+PN,17207
+SC,0007
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797186497
-OL,1,Q~+${$h7-ju?jw"!#################G9/9
+OL,0,        ECIMSBORACLE     F172A1797227536
+OL,1,Q~+${$h7-ju?jw"!#################G7/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSATURDAY 19 DECEMBER B             Qj
 OL,4,Q#######################################
@@ -191,6 +146,27 @@ OL,9,CKFC Men's Big Bash League
 OL,10,F08.15 GSydney Thunder v Sydney Sixers
 OL,11,CWomen's Multi-Day Match
 OL,12,F04.00 GIndia A Women v England A Women
+OL,22,CSource: BBC Sport
+OL,23,A]
+OL,24,ALatest NewsB FixturesCScoresFSport Ind
+FL,171,172,173,130,8ff,8ff
+PN,17208
+SC,0008
+PS,8000
+OL,0,        ECIMSBORACLE     F172A1797227536
+OL,1,Q~+${$h7-ju?jw"!#################G8/8
+OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
+OL,3,Q5GSUNDAY 20 DECEMBER   B             Qj
+OL,4,Q#######################################
+OL,5,CWomen's One Day International Series
+OL,6,F04.00 GSri Lanka Women v Australia Wome
+OL,7,F18.00 GWest Indies Women
+OL,8,G       v Pakistan Women
+OL,9,F22.00 GNew Zealand Women
+OL,10,G       v Bangladesh Women
+OL,11,CKFC Men's Big Bash League
+OL,12,F08.15 GPerth Scorchers
+OL,13,G       v Hobart Hurricanes
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind

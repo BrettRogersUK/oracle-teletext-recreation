@@ -1,20 +1,19 @@
 PN,53900
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F539A1797120334
+OL,0,        ECIMSBORACLE     F539A1797206734
 OL,1,Qh7#}j5j5"c?  k7j5~kk41##############k
 OL,2,Q"-='"-.!/*-,  *%*%/**%/$S   CEVERY   Qj
 OL,3,Q5   C     A                 C DAY    Qj
 OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
 OL,5,FQuestion 9 of 10              CScore: 2
-OL,6,BEntertainment: Comics
-OL,8,G In Marvel comics, which of the
-OL,9,G following is not one of the infinity
-OL,10,G stones?
-OL,14,AAG Soul
-OL,16,BBG Power
-OL,18,CCG Time
-OL,20,FDG Energy
+OL,6,BJapanese Anime & Manga
+OL,8,G In "Highschool DxD", Koneko Toujou is
+OL,9,G from what race?
+OL,14,AAG Kitsune
+OL,16,BBG Human
+OL,18,CCG Kappa
+OL,20,FDG Nekomata
 OL,22,F Press the colour of your answer
 OL,24,AA BB CC FD
 FL,548,548,548,549,8ff,500

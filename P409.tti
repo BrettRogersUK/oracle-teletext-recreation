@@ -1,12 +1,12 @@
 PN,40900
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F409A1797182890
+OL,0,        ECIMSBORACLE     F409A1797227664
 OL,1,]DBRITISH AIRWAYS  G]A London Heathrow
 OL,2,         ]AIntercontinental  G\
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR SUNDAY 13DEC
+OL,5,G]A FLIGHT ARRIVALS FOR MONDAY 14DEC
 OL,8,FNo scheduled BA arrivals in window.
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff

@@ -1,20 +1,19 @@
 PN,50100
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F501A1797120334
+OL,0,        ECIMSBORACLE     F501A1797206734
 OL,1,Qh7#}j5j5"c?  k7j5~kk41##############k
 OL,2,Q"-='"-.!/*-,  *%*%/**%/$S   CEVERY   Qj
 OL,3,Q5   C     A                 C DAY    Qj
 OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
 OL,5,FQuestion 1 of 10              CScore: 0
-OL,6,BEntertainment: Comics
-OL,8,G In 1978, Superman teamed up with what
-OL,9,G celebrity, to defeat an alien
-OL,10,G invasion?
-OL,14,AAG Mike Tyson
-OL,16,BBG Muhammad Ali
-OL,18,CCG Sylvester Stallone
-OL,20,FDG Arnold Schwarzenegger
+OL,6,BJapanese Anime & Manga
+OL,8,G What is the name of the main character
+OL,9,G of the anime "One-Punch Man"?
+OL,14,AAG Saitama
+OL,16,BBG Genos
+OL,18,CCG King
+OL,20,FDG Sonic
 OL,22,F Press the colour of your answer
 OL,24,AA BB CC FD
-FL,502,503,502,502,8ff,500
+FL,503,502,502,502,8ff,500

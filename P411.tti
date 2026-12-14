@@ -2,12 +2,12 @@ PN,41101
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F411A1797182890
+OL,0,        ECIMSBORACLE     F411A1797227664
 OL,1,]DBRITISH AIRWAYS  G]A Regional Airports
 OL,2,         ]ABelfast arrivals  G\1/4
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR SUNDAY 13DEC
+OL,5,G]A FLIGHT ARRIVALS FOR MONDAY 14DEC
 OL,8,FNo scheduled BA arrivals in window.
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff
@@ -15,12 +15,12 @@ PN,41102
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F411A1797182890
+OL,0,        ECIMSBORACLE     F411A1797227664
 OL,1,]DBRITISH AIRWAYS  G]A Regional Airports
 OL,2,         ]AManchester arrivalsG\2/4
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR SUNDAY 13DEC
+OL,5,G]A FLIGHT ARRIVALS FOR MONDAY 14DEC
 OL,8,FNo scheduled BA arrivals in window.
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff
@@ -28,12 +28,12 @@ PN,41103
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F411A1797182890
+OL,0,        ECIMSBORACLE     F411A1797227664
 OL,1,]DBRITISH AIRWAYS  G]A Regional Airports
 OL,2,         ]AEdinburgh arrivalsG\3/4
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR SUNDAY 13DEC
+OL,5,G]A FLIGHT ARRIVALS FOR MONDAY 14DEC
 OL,8,FNo scheduled BA arrivals in window.
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff
@@ -41,12 +41,12 @@ PN,41104
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F411A1797182890
+OL,0,        ECIMSBORACLE     F411A1797227664
 OL,1,]DBRITISH AIRWAYS  G]A Regional Airports
 OL,2,         ]AGlasgow arrivals  G\4/4
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR SUNDAY 13DEC
+OL,5,G]A FLIGHT ARRIVALS FOR MONDAY 14DEC
 OL,8,FNo scheduled BA arrivals in window.
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff

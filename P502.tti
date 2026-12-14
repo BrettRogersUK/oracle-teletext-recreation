@@ -1,19 +1,21 @@
 PN,50200
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F502A1797120334
+OL,0,        ECIMSBORACLE     F502A1797206734
 OL,1,Qh7#}j5j5"c?  k7j5~kk41##############k
 OL,2,Q"-='"-.!/*-,  *%*%/**%/$S   CEVERY   Qj
 OL,3,Q5   C     A                 C DAY    Qj
 OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
 OL,5,FQuestion 2 of 10              CScore: 0
-OL,6,BEntertainment: Comics
-OL,8,G Which "Green Arrow" sidekick commonly
-OL,9,G wears a baseball cap?
-OL,14,AAG Dick Grayson
-OL,16,BBG Roy Harper
-OL,18,CCG Black Canary
-OL,20,FDG Emiko Queen
+OL,6,BJapanese Anime & Manga
+OL,8,G In the series JoJo's Bizarre
+OL,9,G Adventure, which main character makes
+OL,10,G the greatest number of recurring
+OL,11,G appearances?
+OL,14,AAG Jotaro Kujo
+OL,16,BBG Giorno Giovanna
+OL,18,CCG Josuke Higashikata
+OL,20,FDG Joseph Joestar
 OL,22,F Press the colour of your answer
 OL,24,AA BB CC FD
-FL,504,505,504,504,8ff,500
+FL,505,504,504,504,8ff,500
