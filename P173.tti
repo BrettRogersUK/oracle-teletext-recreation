@@ -1,7 +1,7 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797249902
+OL,0,        ECIMSBORACLE     F173A1797272286
 OL,1,Q~+${$h7-ju?jw"!#################G1/8
 OL,2,Q+.!/*%/"-'*%/*- / CPAK-ENG           Qj
 OL,3,Q5GOnly Test ENG 1st    BRawalpindi   Qj
@@ -30,7 +30,7 @@ FL,387,388,399,351,8ff,380
 PN,17302
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797249902
+OL,0,        ECIMSBORACLE     F173A1797272286
 OL,1,Q~+${$h7-ju?jw"!#################G2/8
 OL,2,Q+.!/*%/"-'*%/*- / CPAK-ENG           Qj
 OL,3,Q5GOnly Test PAK 1st    BRawalpindi   Qj
@@ -59,7 +59,7 @@ FL,387,388,399,351,8ff,380
 PN,17303
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797249902
+OL,0,        ECIMSBORACLE     F173A1797272286
 OL,1,Q~+${$h7-ju?jw"!#################G3/8
 OL,2,Q+.!/*%/"-'*%/*- / CPAK-ENG           Qj
 OL,3,Q5GOnly Test ENG 2nd    BRawalpindi   Qj
@@ -80,8 +80,59 @@ FL,387,388,399,351,8ff,380
 PN,17304
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797249902
+OL,0,        ECIMSBORACLE     F173A1797272286
 OL,1,Q~+${$h7-ju?jw"!#################G4/8
+OL,2,Q+.!/*%/"-'*%/*- / CADKR-DUC          Qj
+OL,3,Q5GDuC                  BAbu Dhabi    Qj
+OL,4,Q#######################################
+OL,5,CABU DHABI KNIGHT RIDERS 196-6
+OL,6,CDUBAI CAPITALS 194-5
+OL,7,BSalt     Fc Ahmad b Holder        G   4
+OL,8,BPlessis  Fc Gulbadin b Zaman      G 100
+OL,9,BAhmed    Fc & b Holder            G  11
+OL,10,BPowell   Fb Zaman                 G  29
+OL,11,BMoores   Fnot out                 G 23*
+OL,12,BKhan     Fc Ali b Russell         G  15
+OL,13,BJanat    Fnot out                 G  7*
+OL,18,CExs 5  TOTAL (5 wkts, 20.0 ov)   G  194
+OL,19,FHolder    G4-0-35-2FZaman     G4-0-36-2
+OL,20,FNarine    G4-0-24-0FRussell   G4-0-45-1
+OL,21,FAhmad     G2-0-18-0FAhmad     G2-0-35-0
+OL,22,EAbu Dhabi Knight Riders win by 4 wkts
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17305
+SC,0005
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1797272286
+OL,1,Q~+${$h7-ju?jw"!#################G5/8
+OL,2,Q+.!/*%/"-'*%/*- / CADKR-DUC          Qj
+OL,3,Q5GADKR                 BAbu Dhabi    Qj
+OL,4,Q#######################################
+OL,5,CABU DHABI KNIGHT RIDERS 196-6
+OL,6,CDUBAI CAPITALS 194-5
+OL,7,BFletcher Fc Ahmed b Hassan        G  32
+OL,8,BAllen    Fc Plessis b Noor        G 114
+OL,9,BMunro    Fc Moores b Noor         G   5
+OL,10,BAli      Fb Noor                  G   0
+OL,11,BTromp    Fc Plessis b Arfan       G   1
+OL,12,BRussell  Fnot out                 G 11*
+OL,13,BHolder   Fc Plessis b Arfan       G   2
+OL,14,BNaib     Fnot out                 G 17*
+OL,18,CExs 14  TOTAL (6 wkts, 19.5 ov)  G  196
+OL,19,FAdair     G1-0-16-0FWood      G2-0-15-0
+OL,20,FJanat   G3.5-0-50-0FKhan      G3-0-23-1
+OL,21,FAhmed     G2-0-29-0FArfan     G4-0-36-2
+OL,22,EAbu Dhabi Knight Riders win by 4 wkts
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17306
+SC,0006
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1797272286
+OL,1,Q~+${$h7-ju?jw"!#################G6/8
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G1st Test AUS 1st     BPerth        Qj
 OL,4,Q#######################################
@@ -106,11 +157,11 @@ OL,22,EMatch Drawn
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17305
-SC,0005
+PN,17307
+SC,0007
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797249902
-OL,1,Q~+${$h7-ju?jw"!#################G5/8
+OL,0,        ECIMSBORACLE     F173A1797272286
+OL,1,Q~+${$h7-ju?jw"!#################G7/8
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G1st Test NZL 1st     BPerth        Qj
 OL,4,Q#######################################
@@ -136,11 +187,11 @@ OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 OL,26,@xD@MpmxD@Xpn
-PN,17306
-SC,0006
+PN,17308
+SC,0008
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797249902
-OL,1,Q~+${$h7-ju?jw"!#################G6/8
+OL,0,        ECIMSBORACLE     F173A1797272286
+OL,1,Q~+${$h7-ju?jw"!#################G8/8
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G1st Test AUS 2nd     BPerth        Qj
 OL,4,Q#######################################
@@ -163,56 +214,3 @@ OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 OL,26,@qD@MpmqD@VpntD@MpmtD@Spn
-PN,17307
-SC,0007
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1797249902
-OL,1,Q~+${$h7-ju?jw"!#################G7/8
-OL,2,Q+.!/*%/"-'*%/*- / CINDIA-SRI LANKA   Qj
-OL,3,Q5G1st ODI IND          BVisakhapatnamQj
-OL,4,Q#######################################
-OL,5,CINDIA 340
-OL,6,CSRI LANKA 345-4
-OL,7,BSharma   Fb Madushanka            G 116
-OL,8,BGill     Fc Mendis b Madushanka   G   2
-OL,9,BKohli    Fc Fernando b Wellalage  G 136
-OL,10,BKishan   Fc Fernando b Fernando   G  26
-OL,11,BRahul    Fb Hasaranga             G  14
-OL,12,BJadeja   Fc Nissanka b Fernando   G  25
-OL,13,BReddy    Fc & b Chameera          G   2
-OL,14,BBrar     Fc Mendis b Chameera     G  11
-OL,15,BSingh    Fc & b Fernando          G   0
-OL,16,BYadav    Fnot out                 G  1*
-OL,17,BBumrah   Fc & b Fernando          G   0
-OL,18,CExs 7  TOTAL (all out, 49.5 ov)  G  340
-OL,19,FFernandoG9.5-0-72-4FMadushankG10-0-74-2
-OL,20,FChameera  G8-0-61-2FWellalageG10-0-64-1
-OL,21,FSilva    G10-0-58-1FShanaka    G2-0-7-0
-OL,22,ESri Lanka win by 6 wkts
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17308
-SC,0008
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1797249902
-OL,1,Q~+${$h7-ju?jw"!#################G8/8
-OL,2,Q+.!/*%/"-'*%/*- / CINDIA-SRI LANKA   Qj
-OL,3,Q5G1st ODI SRI          BVisakhapatnamQj
-OL,4,Q#######################################
-OL,5,CINDIA 340
-OL,6,CSRI LANKA 345-4
-OL,7,BSilva    Fc Rahul b Brar          G   9
-OL,8,BFernando Fb Brar                  G  39
-OL,9,BMendis   Frun out (Nitish)        G 123
-OL,10,BShenal   Fc Singh b Bumrah        G 119
-OL,11,BVimukthi Fnot out                 G 23*
-OL,12,BShanaka  Fnot out                 G 26*
-OL,18,CExs 6  TOTAL (4 wkts, 42.1 ov)   G  345
-OL,19,FBumrah    G9-0-49-1FSingh     G7-0-65-0
-OL,20,FBrar      G8-0-80-2FYadav    G10-1-79-0
-OL,21,FJadeja    G6-0-37-0FReddy   G2.1-0-34-0
-OL,22,ESri Lanka win by 6 wkts
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380

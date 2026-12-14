@@ -1,21 +1,22 @@
 PN,10300
 SC,0000
 PS,8000
-OL,0,        ECIMSBORACLE     F103A1797250058
+OL,0,        ECIMSBORACLE     F103A1797272446
 OL,1,V7w3s7s35E
-OL,2,V55555555CTwo found dead in static
-OL,3,Vu5u5u5u5Ccaravan which caught fire...
+OL,2,V55555555CInvestment firm AJ Bell
+OL,3,Vu5u5u5u5Clatest to be hit by...
 OL,4,G
-OL,5,GTwo people have died after a fire in a
-OL,6,Gstatic caravan in Newton Stewart.
-OL,8,GEmergency services were called at
-OL,9,G05:10 on Friday to Creebridge Caravan
-OL,10,GPark and firefighters extinguished the
-OL,11,Gblaze.
-OL,13,GPolice Scotland said the bodies of two
-OL,14,Gpeople, who have not yet been formally
-OL,15,Gidentified, were found inside the
-OL,16,Gcaravan.
+OL,5,GInvestment platform AJ Bell says it
+OL,6,Ghas been targeted in a suspected cyber-
+OL,7,Gattack, with the information of a
+OL,8,G"small number" of customers being
+OL,9,Gcompromised.
+OL,11,GThe firm said it had "identified a
+OL,12,Gsecurity incident" that started on
+OL,13,GFriday and was contacting those
+OL,14,Gaffected to explain what happened. It
+OL,15,Gadded that customer assets and
+OL,16,Ginvestments remained secure.
 OL,19,C
 OL,20,C
 OL,21,FSource: BBC News

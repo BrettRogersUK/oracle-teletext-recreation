@@ -1,27 +1,27 @@
 PN,17201
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797249898
+OL,0,        ECIMSBORACLE     F172A1797272282
 OL,1,Q~+${$h7-ju?jw"!#################G1/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GMONDAY 14 DECEMBER   B             Qj
 OL,4,Q#######################################
 OL,5,CDP World International League T20
-OL,6,F14.30 GAbu Dhabi Knight Riders
+OL,6,FRes   GAbu Dhabi Knight Riders
 OL,7,G       v Dubai Capitals
-OL,8,CMen's Youth International Test Match
-OL,9,FDay 2 GPakistan Under-19s
-OL,10,G       v England Under-19s
-OL,11,B      England Under-19s trail Pakistan
-OL,12,B      Under-19s by 155 runs with 8
-OL,13,CNew Zealand Plunket Shield
-OL,14,F21.30 GCentral Stags v Auckland Aces
-OL,15,F21.30 GCanterbury v Wellington Firebird
-OL,16,F21.30 GOtago v Northern Districts
-OL,17,CWomen's One Day Match
-OL,18,FLive  GIndia A Women v England A Women
-OL,19,B      England A Women need 369 runs to
-OL,20,B      win
+OL,8,B      win by 4 wickets
+OL,9,CMen's Youth International Test Match
+OL,10,FDay 2 GPakistan Under-19s
+OL,11,G       v England Under-19s
+OL,12,B      England Under-19s trail Pakistan
+OL,13,B      Under-19s by 155 runs with 8
+OL,14,CNew Zealand Plunket Shield
+OL,15,F21.30 GCentral Stags v Auckland Aces
+OL,16,F21.30 GCanterbury v Wellington Firebird
+OL,17,F21.30 GOtago v Northern Districts
+OL,18,CWomen's One Day Match
+OL,19,FRes   GIndia A Women v England A Women
+OL,20,B      win by 221 runs
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
@@ -29,7 +29,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17202
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797249898
+OL,0,        ECIMSBORACLE     F172A1797272282
 OL,1,Q~+${$h7-ju?jw"!#################G2/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTUESDAY 15 DECEMBER  B             Qj
@@ -50,7 +50,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17203
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797249898
+OL,0,        ECIMSBORACLE     F172A1797272282
 OL,1,Q~+${$h7-ju?jw"!#################G3/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GWEDNESDAY 16 DECEMBERB             Qj
@@ -69,7 +69,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17204
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797249898
+OL,0,        ECIMSBORACLE     F172A1797272282
 OL,1,Q~+${$h7-ju?jw"!#################G4/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTHURSDAY 17 DECEMBER B             Qj
@@ -98,7 +98,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17205
 SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797249898
+OL,0,        ECIMSBORACLE     F172A1797272282
 OL,1,Q~+${$h7-ju?jw"!#################G5/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTHURSDAY 17 DECEMBER B             Qj
@@ -116,7 +116,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17206
 SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797249898
+OL,0,        ECIMSBORACLE     F172A1797272282
 OL,1,Q~+${$h7-ju?jw"!#################G6/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GFRIDAY 18 DECEMBER   B             Qj
@@ -135,7 +135,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17207
 SC,0007
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797249898
+OL,0,        ECIMSBORACLE     F172A1797272282
 OL,1,Q~+${$h7-ju?jw"!#################G7/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSATURDAY 19 DECEMBER B             Qj
@@ -155,7 +155,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17208
 SC,0008
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797249898
+OL,0,        ECIMSBORACLE     F172A1797272282
 OL,1,Q~+${$h7-ju?jw"!#################G8/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSUNDAY 20 DECEMBER   B             Qj
