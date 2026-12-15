@@ -1,19 +1,19 @@
 PN,52400
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F524A1797206734
+OL,0,        ECIMSBORACLE     F524A1797293134
 OL,1,Qh7#}j5j5"c?  k7j5~kk41##############k
 OL,2,Q"-='"-.!/*-,  *%*%/**%/$S   CEVERY   Qj
 OL,3,Q5   C     A                 C DAY    Qj
 OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
 OL,5,FQuestion 7 of 10              CScore: 2
-OL,6,BJapanese Anime & Manga
-OL,8,G Who was the Author of the manga
-OL,9,G Uzumaki?
-OL,14,AAG Akira Toriyama
-OL,16,BBG Junji Ito
-OL,18,CCG Masashi Kishimoto
-OL,20,FDG Noboru Takahashi
+OL,6,BCartoon & Animations
+OL,8,G Which one of these cartoon characters
+OL,9,G is NOT voiced by Rob Paulsen?
+OL,14,AAG The Mask (The Mask, TV Series)
+OL,16,BBG Yakko Warner (Animaniacs)
+OL,18,CCG Max Tennyson (Ben 10)
+OL,20,FDG Carl Wheezer (Jimmy Neutron)
 OL,22,F Press the colour of your answer
 OL,24,AA BB CC FD
-FL,531,532,531,531,8ff,500
+FL,531,531,532,531,8ff,500

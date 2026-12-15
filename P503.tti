@@ -1,21 +1,19 @@
 PN,50300
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F503A1797206734
+OL,0,        ECIMSBORACLE     F503A1797293134
 OL,1,Qh7#}j5j5"c?  k7j5~kk41##############k
 OL,2,Q"-='"-.!/*-,  *%*%/**%/$S   CEVERY   Qj
 OL,3,Q5   C     A                 C DAY    Qj
 OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
 OL,5,FQuestion 2 of 10              CScore: 1
-OL,6,BJapanese Anime & Manga
-OL,8,G In the series JoJo's Bizarre
-OL,9,G Adventure, which main character makes
-OL,10,G the greatest number of recurring
-OL,11,G appearances?
-OL,14,AAG Jotaro Kujo
-OL,16,BBG Giorno Giovanna
-OL,18,CCG Josuke Higashikata
-OL,20,FDG Joseph Joestar
+OL,6,BCartoon & Animations
+OL,8,G In the web-comic Homestuck, what is
+OL,9,G the name of the game the 4 kids play?
+OL,14,AAG Homesick
+OL,16,BBG Sburb
+OL,18,CCG Husslie
+OL,20,FDG Hiveswap
 OL,22,F Press the colour of your answer
 OL,24,AA BB CC FD
-FL,506,505,505,505,8ff,500
+FL,505,506,505,505,8ff,500

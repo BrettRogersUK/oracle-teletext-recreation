@@ -2,8 +2,8 @@ PN,18501
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F185A1797272299
-OL,1,Q{$j5~c1{$z5###################G1/8
+OL,0,        ECIMSBORACLE     F185A1797313273
+OL,1,Q{$j5~c1{$z5###################G1/5
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -25,8 +25,8 @@ PN,18502
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F185A1797272299
-OL,1,Q{$j5~c1{$z5###################G2/8
+OL,0,        ECIMSBORACLE     F185A1797313273
+OL,1,Q{$j5~c1{$z5###################G2/5
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -52,8 +52,8 @@ PN,18503
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F185A1797272299
-OL,1,Q{$j5~c1{$z5###################G3/8
+OL,0,        ECIMSBORACLE     F185A1797313273
+OL,1,Q{$j5~c1{$z5###################G3/5
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -77,8 +77,8 @@ PN,18504
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F185A1797272299
-OL,1,Q{$j5~c1{$z5###################G4/8
+OL,0,        ECIMSBORACLE     F185A1797313273
+OL,1,Q{$j5~c1{$z5###################G4/5
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -103,8 +103,8 @@ PN,18505
 SC,0005
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F185A1797272299
-OL,1,Q{$j5~c1{$z5###################G5/8
+OL,0,        ECIMSBORACLE     F185A1797313273
+OL,1,Q{$j5~c1{$z5###################G5/5
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -122,82 +122,6 @@ OL,18,FMax Llewellyn and Eddie James were
 OL,19,Fpaired together four times, against
 OL,20,Fthe All Blacks and Australia either
 OL,21,Fside of games against Japan.
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,A Latest  B Fixtures C  Tables  F Index
-FL,185,187,189,130,8ff,8ff
-PN,18506
-SC,0006
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F185A1797272299
-OL,1,Q{$j5~c1{$z5###################G6/8
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CCampbell scores hat-trick in Sarries
-OL,6,Cwin - PWR round-up
-OL,8,FSaracens produced an impressive
-OL,9,Fattacking display at StoneX Stadium to
-OL,10,Fbeat Loughborough Lightning 52-26 in
-OL,11,Fthe Premiership Women's Rugby.
-OL,13,FEngland forward May Campbell scored a
-OL,14,Fhat-trick and was named player of the
-OL,15,Fmatch.
-OL,17,FLeaders Trailfinders, who have played
-OL,18,Fan extra game than Saracens and are
-OL,19,Falso unbeaten, continued their
-OL,20,Fconvincing form by beating Leicester
-OL,21,FTigers 48-12.
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,A Latest  B Fixtures C  Tables  F Index
-FL,185,187,189,130,8ff,8ff
-PN,18507
-SC,0007
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F185A1797272299
-OL,1,Q{$j5~c1{$z5###################G7/8
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CRacing hammer youthful Gloucester in
-OL,6,CParis
-OL,8,FRacing 92 hammered a youthful
-OL,9,FGloucester side in Paris to leave the
-OL,10,FPrem club with work to do in order to
-OL,11,Freach the Champions Cup knockout stage.
-OL,13,FDespite an impressive draw against
-OL,14,Fback-to-back champions Bordeaux Begles
-OL,15,Fin round one, George Skivington made
-OL,16,Fwholesale changes for the trip to
-OL,17,FParis, with six players aged 20 or
-OL,18,Funder in the matchday squad.
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,A Latest  B Fixtures C  Tables  F Index
-FL,185,187,189,130,8ff,8ff
-PN,18508
-SC,0008
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F185A1797272299
-OL,1,Q{$j5~c1{$z5###################G8/8
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CGraham mistake gives Vannes victory
-OL,6,Cover Edinburgh in Challenge Cup
-OL,8,FEdinburgh failed to hold on to a late
-OL,9,Flead at Pro 14 strugglers Vannes as
-OL,10,Fthey succumbed to a second successive
-OL,11,Fdefeat in the Challenge Cup.
-OL,13,FBoth sides scored three tries and a
-OL,14,Fpenalty, but James Grayson's two
-OL,15,Fmissed conversions in the first half
-OL,16,Fproved to be costly as Vannes were
-OL,17,Fmore clinical from the tee.
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index

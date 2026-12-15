@@ -1,13 +1,61 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797272286
-OL,1,Q~+${$h7-ju?jw"!#################G1/8
+OL,0,        ECIMSBORACLE     F173A1797313262
+OL,1,Q~+${$h7-ju?jw"!#################G1/7
+OL,2,Q+.!/*%/"-'*%/*- / CNZL-BAN           Qj
+OL,3,Q5G3rd T20I NZL         BWellington (BQj
+OL,4,Q#######################################
+OL,5,CNEW ZEALAND WOMEN 177-4
+OL,6,CBANGLADESH WOMEN 68-4
+OL,7,BKerr     Fc Rabeya b Disha        G   3
+OL,8,BPlimmer  Fc Nahida b Disha        G   3
+OL,9,BSharp    Fc Shorna b Ritu         G  53
+OL,10,BGreen    Flbw b Rabeya            G  32
+OL,11,BHalliday Fnot out                 G 49*
+OL,12,BDevonshirFnot out                 G 32*
+OL,18,CExs 5  TOTAL (4 wkts, 20.0 ov)   G  177
+OL,19,FMaghla    G4-0-30-0FBiswas    G4-0-30-2
+OL,20,FMoni      G4-0-39-1FKhan      G4-0-31-1
+OL,21,FAkter     G2-0-22-0FAkter     G1-0-12-0
+OL,22,EBangladesh Women need 110 runs to win f
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17302
+SC,0002
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1797313262
+OL,1,Q~+${$h7-ju?jw"!#################G2/7
+OL,2,Q+.!/*%/"-'*%/*- / CNZL-BAN           Qj
+OL,3,Q5G3rd T20I BAN         BWellington (BQj
+OL,4,Q#######################################
+OL,5,CNEW ZEALAND WOMEN 177-4
+OL,6,CBANGLADESH WOMEN 68-4
+OL,7,BRani     Fb J Kerr                G   0
+OL,8,BDola     Fc sub b Green           G  39
+OL,9,BEra      Fc Green b Carson        G  10
+OL,10,BJoty     Fc Kerr b Mair           G  10
+OL,11,BMostary  Fnot out                 G  2*
+OL,12,BAkter    Fnot out                 G  1*
+OL,18,CExs 6  TOTAL (4 wkts, 13.0 ov)   G   68
+OL,19,FKerr       G3-0-9-1FIlling    G2-0-14-0
+OL,20,FCarson    G3-0-20-1FMair       G2-0-9-1
+OL,21,FKerr      G2-0-12-0FGreen      G1-0-2-1
+OL,22,EBangladesh Women need 110 runs to win f
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17303
+SC,0003
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1797313262
+OL,1,Q~+${$h7-ju?jw"!#################G3/7
 OL,2,Q+.!/*%/"-'*%/*- / CPAK-ENG           Qj
 OL,3,Q5GOnly Test ENG 1st    BRawalpindi   Qj
 OL,4,Q#######################################
 OL,5,CPAKISTAN UNDER-19S 411
-OL,6,CENGLAND UNDER-19S 187 & 69-2
+OL,6,CENGLAND UNDER-19S 187 & 182-7
 OL,7,BMichael  Fc Hamza b Seyam         G   6
 OL,8,BSelvey-ClFc Hamza b Khan          G  53
 OL,9,BNelson   Flbw b Aziz              G   1
@@ -27,16 +75,16 @@ OL,22,EEngland Under-19s trail Pakistan Under-
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17302
-SC,0002
+PN,17304
+SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797272286
-OL,1,Q~+${$h7-ju?jw"!#################G2/8
+OL,0,        ECIMSBORACLE     F173A1797313262
+OL,1,Q~+${$h7-ju?jw"!#################G4/7
 OL,2,Q+.!/*%/"-'*%/*- / CPAK-ENG           Qj
 OL,3,Q5GOnly Test PAK 1st    BRawalpindi   Qj
 OL,4,Q#######################################
 OL,5,CPAKISTAN UNDER-19S 411
-OL,6,CENGLAND UNDER-19S 187 & 69-2
+OL,6,CENGLAND UNDER-19S 187 & 182-7
 OL,7,BKhan     Flbw b Nelson            G  83
 OL,8,BQadir    Fc Moores b Edwards      G  15
 OL,9,BAsif     Fc Nelson b Edwards      G   0
@@ -56,32 +104,38 @@ OL,22,EEngland Under-19s trail Pakistan Under-
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17303
-SC,0003
+PN,17305
+SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797272286
-OL,1,Q~+${$h7-ju?jw"!#################G3/8
+OL,0,        ECIMSBORACLE     F173A1797313262
+OL,1,Q~+${$h7-ju?jw"!#################G5/7
 OL,2,Q+.!/*%/"-'*%/*- / CPAK-ENG           Qj
 OL,3,Q5GOnly Test ENG 2nd    BRawalpindi   Qj
 OL,4,Q#######################################
 OL,5,CPAKISTAN UNDER-19S 411
-OL,6,CENGLAND UNDER-19S 187 & 69-2
+OL,6,CENGLAND UNDER-19S 187 & 182-7
 OL,7,BMichael  Fc Seyam b Aziz          G  26
 OL,8,BSelvey-ClFc Hamza b Seyam         G   8
-OL,9,BNelson   Fnot out                 G 27*
-OL,10,BMohammed Fnot out                 G  4*
-OL,18,CExs 4  TOTAL (2 wkts, 16.0 ov)   G   69
-OL,19,FSeyam     G6-2-25-1FAziz      G6-0-24-1
-OL,20,FUmar       G2-1-5-0FKhan      G2-0-11-0
+OL,9,BNelson   Flbw b Khan              G  91
+OL,10,BMohammed Fc Hamza b Aziz          G   4
+OL,11,BAhmed    Fc Hamza b Aziz          G   1
+OL,12,BMoores   Flbw b Azhar             G   6
+OL,13,BBowman   Fb Ibtisam Azhar         G   0
+OL,14,BHands    Fnot out                 G 34*
+OL,15,BAli      Fnot out                 G  4*
+OL,18,CExs 8  TOTAL (7 wkts, 37.0 ov)   G  182
+OL,19,FSeyam     G9-2-45-1FAziz     G11-2-35-3
+OL,20,FUmar      G5-2-23-0FKhan      G6-0-39-1
+OL,21,FAzhar     G6-2-32-2
 OL,22,EEngland Under-19s trail Pakistan Under-
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17304
-SC,0004
+PN,17306
+SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797272286
-OL,1,Q~+${$h7-ju?jw"!#################G4/8
+OL,0,        ECIMSBORACLE     F173A1797313262
+OL,1,Q~+${$h7-ju?jw"!#################G6/7
 OL,2,Q+.!/*%/"-'*%/*- / CADKR-DUC          Qj
 OL,3,Q5GDuC                  BAbu Dhabi    Qj
 OL,4,Q#######################################
@@ -102,11 +156,11 @@ OL,22,EAbu Dhabi Knight Riders win by 4 wkts
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17305
-SC,0005
+PN,17307
+SC,0007
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797272286
-OL,1,Q~+${$h7-ju?jw"!#################G5/8
+OL,0,        ECIMSBORACLE     F173A1797313262
+OL,1,Q~+${$h7-ju?jw"!#################G7/7
 OL,2,Q+.!/*%/"-'*%/*- / CADKR-DUC          Qj
 OL,3,Q5GADKR                 BAbu Dhabi    Qj
 OL,4,Q#######################################
@@ -128,89 +182,3 @@ OL,22,EAbu Dhabi Knight Riders win by 4 wkts
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17306
-SC,0006
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1797272286
-OL,1,Q~+${$h7-ju?jw"!#################G6/8
-OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
-OL,3,Q5G1st Test AUS 1st     BPerth        Qj
-OL,4,Q#######################################
-OL,5,CAUSTRALIA 379 & 307-6d
-OL,6,CNEW ZEALAND 480
-OL,7,BHead     Fc Blundell b Henry      G   3
-OL,8,BRenshaw  Fc Blundell b Smith      G  25
-OL,9,BClayton  Fc Phillips b Smith      G 144
-OL,10,BSmith    Fc Nicholls b Jamieson   G  28
-OL,11,BGreen    Fc Mitchell b Ravindra   G  59
-OL,12,BInglis   Fc Smith b Ravindra      G  14
-OL,13,BCarey    Fb O'Rourke              G   9
-OL,14,BCummins  Fc Phillips b Jamieson   G  51
-OL,15,BStarc    Fc Mitchell b Ravindra   G  17
-OL,16,BRocchicciFc Latham b Smith        G   9
-OL,17,BBoland   Fnot out                 G  0*
-OL,18,CExs 20  TOTAL (all out, 112.5 ov)G  379
-OL,19,FHenry    G12-3-58-1FJamieson G21-4-74-2
-OL,20,FSmith  G25.5-5-72-3FO'Rourke G22-3-81-1
-OL,21,FPhillips G12-0-36-0FRavindra G20-6-44-3
-OL,22,EMatch Drawn
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17307
-SC,0007
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1797272286
-OL,1,Q~+${$h7-ju?jw"!#################G7/8
-OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
-OL,3,Q5G1st Test NZL 1st     BPerth        Qj
-OL,4,Q#######################################
-OL,5,CAUSTRALIA 379 & 307-6d
-OL,6,CNEW ZEALAND 480
-OL,7,BLatham   Fc Carey b Starc         G   2
-OL,8,BConway   Flbw b Rocchiccioli      G  68
-OL,9,BNicholls Fc Cummins b RocchiccioliG 125
-OL,10,BO'Rourke Fc Green b Boland        G   3
-OL,11,BRavindra Fc Smith b Starc         G  12
-OL,12,BMitchell Fst Carey b Rocchiccioli G  24
-OL,13,BBlundell Fc Clayton b Boland      G 100
-OL,14,BPhillips Fb Rocchiccioli          G  79
-OL,15,BSmith    Fc Carey b Cummins       G  38
-OL,16,BJamieson Fc (Weatherald) b CumminsG  10
-OL,17,BHenry    Fnot out                 G  0*
-OL,18,CExs 19  TOTAL (all out, 168.2 ov)G  480
-OL,19,FStarc    G34-8-80-2FCummins G32-5-109-2
-OL,20,FBoland G29.2-5-81-2FRocchiccG43-4-125-4
-OL,21,FGreen    G14-2-36-0FRenshaw   G9-2-14-0
-OL,22,EMatch Drawn
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-OL,26,@xD@MpmxD@Xpn
-PN,17308
-SC,0008
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1797272286
-OL,1,Q~+${$h7-ju?jw"!#################G8/8
-OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
-OL,3,Q5G1st Test AUS 2nd     BPerth        Qj
-OL,4,Q#######################################
-OL,5,CAUSTRALIA 379 & 307-6d
-OL,6,CNEW ZEALAND 480
-OL,7,BRenshaw  Fb Jamieson              G  15
-OL,8,BHead     Fc Latham b O'Rourke     G  24
-OL,9,BClayton  Fc (Foxcroft) b O'Rourke G  65
-OL,10,BSmith    Fb O'Rourke              G  44
-OL,11,BGreen    Fc Latham b O'Rourke     G  48
-OL,12,BInglis   Fc (Young) b O'Rourke    G  11
-OL,13,BCarey    Fnot out                 G 60*
-OL,14,BCummins  Fnot out                 G 16*
-OL,18,CExs 24  TOTAL (6 dec, 135.1 ov)  G  307
-OL,19,FJamieson G22-5-64-1FSmith    G25-5-59-0
-OL,20,FO'Rourke G22-9-44-5FRavindra G26-4-62-0
-OL,21,FPhillipsG37-15-62-0FMitchell G3.1-3-0-0
-OL,22,EMatch Drawn
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-OL,26,@qD@MpmqD@VpntD@MpmtD@Spn
