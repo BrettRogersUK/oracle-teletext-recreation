@@ -1,10 +1,10 @@
 PN,16401
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F164A1797313308
+OL,0,        ECIMSBORACLE     F164A1797380622
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-   CLEAGUE TWO   Qj
-OL,3,Q5G  TO DECEMBER 15                   Qj
+OL,3,Q5G  TO DECEMBER 16                   Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
 OL,7,G 1FBarnet       B18 10  6  2 35 21G 36
@@ -13,7 +13,7 @@ OL,9,G 3FChesterfield B19 10  4  5 34 22G 34
 OL,10,G 4FTranmere     B19  8  7  4 29 22G 31
 OL,11,G 5FWalsall      B18  7  9  2 28 16G 30
 OL,12,G 6FGrimsby Town B19  8  6  5 33 23G 30
-OL,13,G 7FPort Vale    B18  8  4  6 25 23G 28
+OL,13,G 7FPort Vale    B19  8  4  7 26 25G 28
 OL,14,G 8FYork City    B19  7  6  6 31 27G 27
 OL,15,G 9FFleetwood    B19  7  6  6 24 21G 27
 OL,16,G10FExeter City  B19  7  6  6 16 13G 27
@@ -27,22 +27,22 @@ FL,213,219,250,269,8ff,100
 PN,16402
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F164A1797313308
+OL,0,        ECIMSBORACLE     F164A1797380622
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G2/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-   CLEAGUE TWO   Qj
-OL,3,Q5G  TO DECEMBER 15                   Qj
+OL,3,Q5G  TO DECEMBER 16                   Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
 OL,7,G13FCheltenham   B19  8  3  8 31 34G 27
 OL,8,G14FNewport      B19  5  9  5 30 26G 24
 OL,9,G15FAcc Stanley  B19  5  9  5 29 25G 24
-OL,10,G16FRochdale     B19  6  3 10 25 35G 21
-OL,11,G17FShrewsbury   B19  6  3 10 24 37G 21
-OL,12,G18FOldham       B19  5  5  9 20 28G 20
-OL,13,G19FBristol      B19  6  2 11 21 30G 20
-OL,14,G20FNorthampton  B19  4  7  8 14 19G 19
-OL,15,G21FSwindon Town B19  5  4 10 16 28G 19
-OL,16,G22FColchester   B18  4  6  8 18 25G 18
+OL,10,G16FColchester   B19  5  6  8 20 26G 21
+OL,11,G17FRochdale     B19  6  3 10 25 35G 21
+OL,12,G18FShrewsbury   B19  6  3 10 24 37G 21
+OL,13,G19FOldham       B19  5  5  9 20 28G 20
+OL,14,G20FBristol      B19  6  2 11 21 30G 20
+OL,15,G21FNorthampton  B19  4  7  8 14 19G 19
+OL,16,G22FSwindon Town B19  5  4 10 16 28G 19
 OL,17,G23FCrawley Town B18  4  6  8 19 27G 18
 OL,18,G24FRotherham    B18  3  7  8 23 30G 16
 OL,21,                           C       >>>>>
