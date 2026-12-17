@@ -1,7 +1,7 @@
 PN,17201
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797466628
+OL,0,        ECIMSBORACLE     F172A1797485299
 OL,1,Q~+${$h7-ju?jw"!#################G1/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTHURSDAY 17 DECEMBER B             Qj
@@ -9,20 +9,19 @@ OL,4,Q#######################################
 OL,5,CDP World International League T20
 OL,6,F14.30 GMI Emirates v Dubai Capitals
 OL,7,CMen's International Test Match Series
-OL,8,F00.30 GAustralia v New Zealand
-OL,9,F08.00 GSouth Africa v England
-OL,10,CWomen's One Day International Series
-OL,11,F18.00 GWest Indies Women
-OL,12,G       v Pakistan Women
-OL,13,F22.00 GNew Zealand Women
-OL,14,G       v Bangladesh Women
-OL,15,CCSA 1st Class Series - Group A
-OL,16,F08.00 GBoland v Lions
-OL,17,F08.00 GNorth West Dragons v Knights
-OL,18,CCSA 1st Class Series - Group B
-OL,19,F07.00 GDolphins v Titans
-OL,20,F08.00 GWarriors
-OL,21,G       v Western Province Cobras
+OL,8,FDay 1 GAustralia v New Zealand
+OL,9,B      New Zealand are 161 for 1
+OL,10,F08.00 GSouth Africa v England
+OL,11,CWomen's One Day International Series
+OL,12,F18.00 GWest Indies Women
+OL,13,G       v Pakistan Women
+OL,14,F22.00 GNew Zealand Women
+OL,15,G       v Bangladesh Women
+OL,16,CCSA 1st Class Series - Group A
+OL,17,F08.00 GBoland v Lions
+OL,18,F08.00 GNorth West Dragons v Knights
+OL,19,CCSA 1st Class Series - Group B
+OL,20,F07.00 GDolphins v Titans
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
@@ -30,26 +29,28 @@ FL,171,172,173,130,8ff,8ff
 PN,17202
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797466628
+OL,0,        ECIMSBORACLE     F172A1797485299
 OL,1,Q~+${$h7-ju?jw"!#################G2/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTHURSDAY 17 DECEMBER B             Qj
 OL,4,Q#######################################
-OL,5,CKFC Men's Big Bash League
-OL,6,F08.15 GHobart Hurricanes v Brisbane Hea
-OL,7,CMen's First Class Match
-OL,8,F07.00 GMpumalanga Rhinos
-OL,9,G       v Limpopo Impalas
-OL,10,F08.00 GEastern Cape Iinyathi
-OL,11,G       v Eastern Storm
-OL,12,F08.00 GNorthern Cape Heat v Tuskers
-OL,13,CNew Zealand Plunket Shield
-OL,14,FDay 3 GCentral Stags v Auckland Aces
-OL,15,B      Central Stags require 204 runs to
-OL,16,B      win with 10 wickets remaining
-OL,17,FDay 3 GCanterbury v Wellington Firebird
-OL,18,B      Wellington Firebirds lead
-OL,19,B      Canterbury by 30 runs with 4
+OL,5,CCSA 1st Class Series - Group B
+OL,6,F08.00 GWarriors
+OL,7,G       v Western Province Cobras
+OL,8,CKFC Men's Big Bash League
+OL,9,F08.15 GHobart Hurricanes v Brisbane Hea
+OL,10,CMen's First Class Match
+OL,11,F07.00 GMpumalanga Rhinos
+OL,12,G       v Limpopo Impalas
+OL,13,F08.00 GEastern Cape Iinyathi
+OL,14,G       v Eastern Storm
+OL,15,F08.00 GNorthern Cape Heat v Tuskers
+OL,16,CNew Zealand Plunket Shield
+OL,17,FDay 4 GCentral Stags v Auckland Aces
+OL,18,B      Central Stags require 29 runs to
+OL,19,B      win with 3 wickets remaining
+OL,20,FRes   GCanterbury v Wellington Firebird
+OL,21,B      win by 9 wickets
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
@@ -57,15 +58,14 @@ FL,171,172,173,130,8ff,8ff
 PN,17203
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797466628
+OL,0,        ECIMSBORACLE     F172A1797485299
 OL,1,Q~+${$h7-ju?jw"!#################G3/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTHURSDAY 17 DECEMBER B             Qj
 OL,4,Q#######################################
 OL,5,CNew Zealand Plunket Shield
-OL,6,FDay 3 GOtago v Northern Districts
-OL,7,B      Otago trail Northern Districts by
-OL,8,B      8 runs with 4 wickets remaining
+OL,6,FRes   GOtago v Northern Districts
+OL,7,B      win by 10 wickets
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
@@ -73,7 +73,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17204
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797466628
+OL,0,        ECIMSBORACLE     F172A1797485299
 OL,1,Q~+${$h7-ju?jw"!#################G4/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GFRIDAY 18 DECEMBER   B             Qj
@@ -92,7 +92,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17205
 SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797466628
+OL,0,        ECIMSBORACLE     F172A1797485299
 OL,1,Q~+${$h7-ju?jw"!#################G5/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSATURDAY 19 DECEMBER B             Qj
@@ -112,7 +112,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17206
 SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797466628
+OL,0,        ECIMSBORACLE     F172A1797485299
 OL,1,Q~+${$h7-ju?jw"!#################G6/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSUNDAY 20 DECEMBER   B             Qj
@@ -133,7 +133,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17207
 SC,0007
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797466628
+OL,0,        ECIMSBORACLE     F172A1797485299
 OL,1,Q~+${$h7-ju?jw"!#################G7/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GMONDAY 21 DECEMBER   B             Qj
@@ -147,7 +147,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17208
 SC,0008
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797466628
+OL,0,        ECIMSBORACLE     F172A1797485299
 OL,1,Q~+${$h7-ju?jw"!#################G8/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTUESDAY 22 DECEMBER  B             Qj
@@ -168,7 +168,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17209
 SC,0009
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1797466628
+OL,0,        ECIMSBORACLE     F172A1797485299
 OL,1,Q~+${$h7-ju?jw"!#################G9/9
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GWEDNESDAY 23 DECEMBERB             Qj

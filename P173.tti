@@ -1,8 +1,29 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797466632
-OL,1,Q~+${$h7-ju?jw"!#################G1/6
+OL,0,        ECIMSBORACLE     F173A1797485303
+OL,1,Q~+${$h7-ju?jw"!#################G1/5
+OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
+OL,3,Q5G2nd Test NZL 1st     BAdelaide     Qj
+OL,4,Q#######################################
+OL,5,CAUSTRALIA yet to bat
+OL,6,CNEW ZEALAND 161-1
+OL,7,BLatham   Fnot out                 G 82*
+OL,8,BConway   Fc Carey b Boland        G  61
+OL,9,BNicholls Fnot out                 G 12*
+OL,18,CExs 6  TOTAL (1 wkts, 55.0 ov)   G  161
+OL,19,FStarc    G11-2-32-0FBoland   G13-4-27-1
+OL,20,FNeser     G9-2-26-0FSwepson  G10-2-35-0
+OL,21,FGreen     G4-0-13-0FRenshaw   G8-1-24-0
+OL,22,ENew Zealand are 161 for 1
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17302
+SC,0002
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1797485303
+OL,1,Q~+${$h7-ju?jw"!#################G2/5
 OL,2,Q+.!/*%/"-'*%/*- / CINDIA-SRI LANKA   Qj
 OL,3,Q5G2nd ODI IND          BBengaluru    Qj
 OL,4,Q#######################################
@@ -26,11 +47,11 @@ OL,22,EIndia win by 96 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17302
-SC,0002
+PN,17303
+SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797466632
-OL,1,Q~+${$h7-ju?jw"!#################G2/6
+OL,0,        ECIMSBORACLE     F173A1797485303
+OL,1,Q~+${$h7-ju?jw"!#################G3/5
 OL,2,Q+.!/*%/"-'*%/*- / CINDIA-SRI LANKA   Qj
 OL,3,Q5G2nd ODI SRI          BBengaluru    Qj
 OL,4,Q#######################################
@@ -55,11 +76,11 @@ OL,22,EIndia win by 96 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17303
-SC,0003
+PN,17304
+SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797466632
-OL,1,Q~+${$h7-ju?jw"!#################G3/6
+OL,0,        ECIMSBORACLE     F173A1797485303
+OL,1,Q~+${$h7-ju?jw"!#################G4/5
 OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
 OL,3,Q5G1st ODI IND          BPaarl        Qj
 OL,4,Q#######################################
@@ -84,11 +105,11 @@ OL,22,EIndia Women win by 80 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17304
-SC,0004
+PN,17305
+SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797466632
-OL,1,Q~+${$h7-ju?jw"!#################G4/6
+OL,0,        ECIMSBORACLE     F173A1797485303
+OL,1,Q~+${$h7-ju?jw"!#################G5/5
 OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
 OL,3,Q5G1st ODI SA           BPaarl        Qj
 OL,4,Q#######################################
@@ -114,54 +135,3 @@ OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 OL,26,@sD@MpmsD@RpnuD@MpmuD@Rpn
-PN,17305
-SC,0005
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1797466632
-OL,1,Q~+${$h7-ju?jw"!#################G5/6
-OL,2,Q+.!/*%/"-'*%/*- / CGG-ADKR           Qj
-OL,3,Q5GQualifier 1 ADKR     BAbu Dhabi    Qj
-OL,4,Q#######################################
-OL,5,CGULF GIANTS 182-5
-OL,6,CABU DHABI KNIGHT RIDERS 220-6
-OL,7,BFletcher Fst Kalyan b Wahidullah  G  16
-OL,8,BAllen    Fb Shamsi                G  51
-OL,9,BPepper   Fc Ranjane b Wahidullah  G  10
-OL,10,BTromp    Fc Joseph b Wahidullah   G  32
-OL,11,BAli      Fc Mir b Azmatullah      G  53
-OL,12,BRussell  Fc Klaasen b Wahidullah  G   6
-OL,13,BHolder   Fnot out                 G 35*
-OL,14,BNaib     Fnot out                 G  6*
-OL,18,CExs 11  TOTAL (6 wkts, 20.0 ov)  G  220
-OL,19,FOmarzai   G4-0-55-1FZadran    G4-0-21-4
-OL,20,FJoseph    G4-0-59-0FRazzaq    G3-0-32-0
-OL,21,FShamsi    G4-0-31-1FLivingstonG1-0-15-0
-OL,22,EAbu Dhabi Knight Riders win by 38 runs
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17306
-SC,0006
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1797466632
-OL,1,Q~+${$h7-ju?jw"!#################G6/6
-OL,2,Q+.!/*%/"-'*%/*- / CGG-ADKR           Qj
-OL,3,Q5GQualifier 1 GG       BAbu Dhabi    Qj
-OL,4,Q#######################################
-OL,5,CGULF GIANTS 182-5
-OL,6,CABU DHABI KNIGHT RIDERS 220-6
-OL,7,BMir      Fb Narine                G  13
-OL,8,BZadran   Fc Fletcher b Zaman      G  10
-OL,9,BKalyan   Fc Ahmad b Russell       G  10
-OL,10,BOmarzai  Fnot out                 G 84*
-OL,11,BKlaasen  Fc Gulbadin b Zaman      G   6
-OL,12,BMiller   Fc Fletcher b Narine     G  30
-OL,13,BRanjane  Fnot out                 G 22*
-OL,18,CExs 7  TOTAL (5 wkts, 20.0 ov)   G  182
-OL,19,FAhmad     G3-0-20-0FHolder    G4-0-41-0
-OL,20,FZaman     G4-0-49-2FNarine    G4-1-15-2
-OL,21,FRussell   G4-0-51-1FAli        G1-0-3-0
-OL,22,EAbu Dhabi Knight Riders win by 38 runs
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
