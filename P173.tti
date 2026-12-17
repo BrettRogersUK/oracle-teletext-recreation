@@ -1,194 +1,167 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797380574
-OL,1,Q~+${$h7-ju?jw"!#################G1/7
-OL,2,Q+.!/*%/"-'*%/*- / CSRI-AUS           Qj
-OL,3,Q5G1st ODI SRI          BDambulla     Qj
+OL,0,        ECIMSBORACLE     F173A1797466632
+OL,1,Q~+${$h7-ju?jw"!#################G1/6
+OL,2,Q+.!/*%/"-'*%/*- / CINDIA-SRI LANKA   Qj
+OL,3,Q5G2nd ODI IND          BBengaluru    Qj
 OL,4,Q#######################################
-OL,5,CSRI LANKA WOMEN 192
-OL,6,CAUSTRALIA WOMEN 195-5
-OL,7,BGunaratneFc Perry b McGrath       G  87
-OL,8,BAthapathtFc Gardner b Molineux    G  18
-OL,9,BSamarawicFb Molineux              G   1
-OL,10,BWitharanaFc Molineux b Gardner    G   0
-OL,11,BDilhari  Fc Wareham b King        G  11
-OL,12,BSilva    Fc Schutt b Gardner      G   2
-OL,13,BSenaviratFc Wareham b McGrath     G  50
-OL,14,BKavindi  Fc Voll b McGrath        G   6
-OL,15,BKumari   Fc King b McGrath        G   8
-OL,16,BVimukthi Fc Gardner b McGrath     G   0
-OL,17,BMeepage  Fnot out                 G  1*
-OL,18,CExs 8  TOTAL (all out, 43.5 ov)  G  192
-OL,19,FSchutt    G4-0-21-0FGarth     G6-0-37-0
-OL,20,FGardner   G9-1-32-2FMolineux  G8-2-22-2
-OL,21,FKing      G4-0-25-1FWareham   G7-0-36-0
-OL,22,EAustralia Women win by 5 wkts
+OL,5,CINDIA 397-8
+OL,6,CSRI LANKA 301
+OL,7,BSharma   Fc Rathnayake b Chameera G 179
+OL,8,BGill     Fc Hasaranga b Wellalage G  52
+OL,9,BKohli    Fc Wellalage b MadushankaG  11
+OL,10,BKishan   Fc Shanaka b Madushanka  G  64
+OL,11,BRahul    Fb A Fernando            G  34
+OL,12,BSundar   Fc Nissanka b Fernando   G  12
+OL,13,BReddy    Fc Madushanka b Shanaka  G  29
+OL,14,BJadeja   Fnot out                 G  6*
+OL,15,BBrar     Fb Shanaka               G   0
+OL,16,BSiraj    Fnot out                 G  0*
+OL,18,CExs 10  TOTAL (8 wkts, 50.0 ov)  G  397
+OL,19,FFernando G10-0-73-2FMadushankG10-0-78-2
+OL,20,FWellalage G5-0-38-1FChameera G10-0-86-1
+OL,21,FSilva     G9-0-79-0FShanaka   G6-1-41-2
+OL,22,EIndia win by 96 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17302
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797380574
-OL,1,Q~+${$h7-ju?jw"!#################G2/7
-OL,2,Q+.!/*%/"-'*%/*- / CSRI-AUS           Qj
-OL,3,Q5G1st ODI AUS          BDambulla     Qj
+OL,0,        ECIMSBORACLE     F173A1797466632
+OL,1,Q~+${$h7-ju?jw"!#################G2/6
+OL,2,Q+.!/*%/"-'*%/*- / CINDIA-SRI LANKA   Qj
+OL,3,Q5G2nd ODI SRI          BBengaluru    Qj
 OL,4,Q#######################################
-OL,5,CSRI LANKA WOMEN 192
-OL,6,CAUSTRALIA WOMEN 195-5
-OL,7,BLitchfielFc Dulani b Athapaththu  G  59
-OL,8,BVoll     Fst Nuthayangana b MeepagG  29
-OL,9,BPerry    Fnot out                 G 42*
-OL,10,BMooney   Fc Nuthayangana b AthapatG  10
-OL,11,BGardner  Fc Gunaratne b Dilhari   G  12
-OL,12,BMcGrath  Fb Meepage               G  30
-OL,13,BMolineux Fnot out                 G  4*
-OL,18,CExs 9  TOTAL (5 wkts, 30.3 ov)   G  195
-OL,19,FVimukthi  G3-0-26-0FKumari    G5-0-37-0
-OL,20,FDilhari   G7-0-45-1FMeepage G8.3-0-41-2
-OL,21,FAthapaththG6-0-39-2FKavindi    G1-0-6-0
-OL,22,EAustralia Women win by 5 wkts
+OL,5,CINDIA 397-8
+OL,6,CSRI LANKA 301
+OL,7,BSilva    Fc Jadeja b Brar         G  43
+OL,8,BFernando Fc Kishan b Siraj        G  23
+OL,9,BMendis   Flbw b Brar              G  10
+OL,10,BShenal   Fc Rahul b Nitish        G   8
+OL,11,BVimukthi Fc Rahul b Bumrah        G  29
+OL,12,BShanaka  Fc Kishan b Jadeja       G  20
+OL,13,BSilva    Fc Jadeja b Siraj        G  58
+OL,14,BWellalageFc Rahul b Bumrah        G  94
+OL,15,BChameera Fhit wicket b Siraj      G   0
+OL,16,BFernando Fc & b Nitish            G   0
+OL,17,BMadushankFnot out                 G  0*
+OL,18,CExs 16  TOTAL (all out, 39.4 ov) G  301
+OL,19,FBumrah  G8.4-0-37-2FSiraj     G9-0-83-3
+OL,20,FBrar      G6-0-65-2FJadeja    G7-0-44-1
+OL,21,FReddy     G7-0-51-2FSundar    G2-0-21-0
+OL,22,EIndia win by 96 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17303
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797380574
-OL,1,Q~+${$h7-ju?jw"!#################G3/7
-OL,2,Q+.!/*%/"-'*%/*- / CNZL-BAN           Qj
-OL,3,Q5G3rd T20I NZL         BWellington (BQj
+OL,0,        ECIMSBORACLE     F173A1797466632
+OL,1,Q~+${$h7-ju?jw"!#################G3/6
+OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
+OL,3,Q5G1st ODI IND          BPaarl        Qj
 OL,4,Q#######################################
-OL,5,CNEW ZEALAND WOMEN 177-4
-OL,6,CBANGLADESH WOMEN 117-9
-OL,7,BKerr     Fc Rabeya b Disha        G   3
-OL,8,BPlimmer  Fc Nahida b Disha        G   3
-OL,9,BSharp    Fc Shorna b Ritu         G  53
-OL,10,BGreen    Flbw b Rabeya            G  32
-OL,11,BHalliday Fnot out                 G 49*
-OL,12,BDevonshirFnot out                 G 32*
-OL,18,CExs 5  TOTAL (4 wkts, 20.0 ov)   G  177
-OL,19,FMaghla    G4-0-30-0FBiswas    G4-0-30-2
-OL,20,FMoni      G4-0-39-1FKhan      G4-0-31-1
-OL,21,FAkter     G2-0-22-0FAkter     G1-0-12-0
-OL,22,ENew Zealand Women win by 60 runs
+OL,5,CSOUTH AFRICA WOMEN 206
+OL,6,CINDIA WOMEN 286
+OL,7,BRawal    Fb Kapp                  G   0
+OL,8,BMandhana Fc Bosch b Wyngaard      G  40
+OL,9,BVerma    Fb Khaka                 G  31
+OL,10,BKaur     Fc Dercksen b Klerk      G 110
+OL,11,BRodriguesFc Jafta b Luus          G  48
+OL,12,BSharma   Fb Wyngaard              G  32
+OL,13,BGhosh    Fc Bosch b Kapp          G   3
+OL,14,BRawat    Fb de Klerk              G   1
+OL,15,BSatghare Frun out (Kapp)          G   5
+OL,16,BCharani  Fc Dercksen b Kapp       G   4
+OL,17,BGaud     Fnot out                 G  1*
+OL,18,CExs 11  TOTAL (all out, 48.2 ov) G  286
+OL,19,FKapp     G10-2-46-3FWyngaard  G9-0-42-2
+OL,20,FKhaka     G7-0-47-1FMlaba     G6-0-48-0
+OL,21,FKlerk   G6.2-0-47-2FLuus      G6-0-34-1
+OL,22,EIndia Women win by 80 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17304
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797380574
-OL,1,Q~+${$h7-ju?jw"!#################G4/7
-OL,2,Q+.!/*%/"-'*%/*- / CNZL-BAN           Qj
-OL,3,Q5G3rd T20I BAN         BWellington (BQj
+OL,0,        ECIMSBORACLE     F173A1797466632
+OL,1,Q~+${$h7-ju?jw"!#################G4/6
+OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
+OL,3,Q5G1st ODI SA           BPaarl        Qj
 OL,4,Q#######################################
-OL,5,CNEW ZEALAND WOMEN 177-4
-OL,6,CBANGLADESH WOMEN 117-9
-OL,7,BRani     Fb J Kerr                G   0
-OL,8,BDola     Fc (Rowe) b Green        G  39
-OL,9,BEra      Fc Green b Carson        G  10
-OL,10,BJoty     Fc Kerr b Mair           G  10
-OL,11,BMostary  Flbw b Kerr              G  18
-OL,12,BAkter    Fb M Kerr                G  14
-OL,13,BMoni     Fc Carson b Mair         G   5
-OL,14,BKhan     Fc Halliday b Carson     G   8
-OL,15,BAkter    Fnot out                 G  3*
-OL,16,BBiswas   Fst Inglis b Carson      G   2
-OL,18,CExs 8  TOTAL (9 wkts, 20.0 ov)   G  117
-OL,19,FKerr      G4-0-16-1FIlling    G2-0-14-0
-OL,20,FCarson    G4-0-26-3FMair      G4-0-20-2
-OL,21,FKerr      G4-0-26-2FGreen     G2-0-13-1
-OL,22,ENew Zealand Women win by 60 runs
+OL,5,CSOUTH AFRICA WOMEN 206
+OL,6,CINDIA WOMEN 286
+OL,7,BWolvaardtFb Satghare              G   8
+OL,8,BBrits    Flbw b Charani           G  15
+OL,9,BBosch    Flbw b Charani           G  42
+OL,10,BLuus     Fc Gaud b Verma          G  55
+OL,11,BKapp     Fc (Deol) b Gaud         G   7
+OL,12,BJafta    Fc Kaur b Satghare       G   9
+OL,13,BDercksen Fc (Deol) b Rawat        G   0
+OL,14,BKlerk    Fb Satghare              G   4
+OL,15,BWyngaard Fc Gaud b Charani        G  44
+OL,16,BKhaka    Fnot out                 G 10*
+OL,17,BMlaba    Frun out (Satghare)      G   4
+OL,18,CExs 8  TOTAL (all out, 44.5 ov)  G  206
+OL,19,FSatghare G10-0-52-3FGaud      G9-0-44-1
+OL,20,FCharani   G9-2-27-3FSharma    G5-0-37-0
+OL,21,FRawat   G8.5-0-30-1FVerma     G3-0-14-1
+OL,22,EIndia Women win by 80 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-OL,26,@pD@MpmpD@Rpn
+OL,26,@sD@MpmsD@RpnuD@MpmuD@Rpn
 PN,17305
 SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797380574
-OL,1,Q~+${$h7-ju?jw"!#################G5/7
-OL,2,Q+.!/*%/"-'*%/*- / CPAK-ENG           Qj
-OL,3,Q5GOnly Test ENG 1st    BRawalpindi   Qj
+OL,0,        ECIMSBORACLE     F173A1797466632
+OL,1,Q~+${$h7-ju?jw"!#################G5/6
+OL,2,Q+.!/*%/"-'*%/*- / CGG-ADKR           Qj
+OL,3,Q5GQualifier 1 ADKR     BAbu Dhabi    Qj
 OL,4,Q#######################################
-OL,5,CPAKISTAN UNDER-19S 411
-OL,6,CENGLAND UNDER-19S 187 & 215
-OL,7,BMichael  Fc Hamza b Seyam         G   6
-OL,8,BSelvey-ClFc Hamza b Khan          G  53
-OL,9,BNelson   Flbw b Aziz              G   1
-OL,10,BMohammed Fb Seyam                 G   0
-OL,11,BAhmed    Fc Hamza b Umar          G  33
-OL,12,BMoores   Flbw b Khan              G   6
-OL,13,BBowman   Fb Hammad Aziz           G  16
-OL,14,BHands    Fc Farhan b Seyam        G  14
-OL,15,BAli      Fc Farhan b Khan         G  22
-OL,16,BSimpson  Fb Hammad Aziz           G  16
-OL,17,BEdwards  Fnot out                 G 16*
-OL,18,CExs 4  TOTAL (all out, 48.4 ov)  G  187
-OL,19,FSeyam     G9-2-50-3FAziz   G11.4-2-39-3
-OL,20,FUmar      G8-2-29-1FKhan     G13-1-37-3
-OL,21,FAzhar     G7-0-30-0
-OL,22,EPakistan Under-19s win by an innings an
+OL,5,CGULF GIANTS 182-5
+OL,6,CABU DHABI KNIGHT RIDERS 220-6
+OL,7,BFletcher Fst Kalyan b Wahidullah  G  16
+OL,8,BAllen    Fb Shamsi                G  51
+OL,9,BPepper   Fc Ranjane b Wahidullah  G  10
+OL,10,BTromp    Fc Joseph b Wahidullah   G  32
+OL,11,BAli      Fc Mir b Azmatullah      G  53
+OL,12,BRussell  Fc Klaasen b Wahidullah  G   6
+OL,13,BHolder   Fnot out                 G 35*
+OL,14,BNaib     Fnot out                 G  6*
+OL,18,CExs 11  TOTAL (6 wkts, 20.0 ov)  G  220
+OL,19,FOmarzai   G4-0-55-1FZadran    G4-0-21-4
+OL,20,FJoseph    G4-0-59-0FRazzaq    G3-0-32-0
+OL,21,FShamsi    G4-0-31-1FLivingstonG1-0-15-0
+OL,22,EAbu Dhabi Knight Riders win by 38 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17306
 SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797380574
-OL,1,Q~+${$h7-ju?jw"!#################G6/7
-OL,2,Q+.!/*%/"-'*%/*- / CPAK-ENG           Qj
-OL,3,Q5GOnly Test PAK 1st    BRawalpindi   Qj
+OL,0,        ECIMSBORACLE     F173A1797466632
+OL,1,Q~+${$h7-ju?jw"!#################G6/6
+OL,2,Q+.!/*%/"-'*%/*- / CGG-ADKR           Qj
+OL,3,Q5GQualifier 1 GG       BAbu Dhabi    Qj
 OL,4,Q#######################################
-OL,5,CPAKISTAN UNDER-19S 411
-OL,6,CENGLAND UNDER-19S 187 & 215
-OL,7,BKhan     Flbw b Nelson            G  83
-OL,8,BQadir    Fc Moores b Edwards      G  15
-OL,9,BAsif     Fc Nelson b Edwards      G   0
-OL,10,BYousaf   Fc Ali b Ahmed           G  59
-OL,11,BDar      Flbw b Ali               G  98
-OL,12,BKhan     Fc Moores b Ali          G  32
-OL,13,BZahoor   Flbw b Edwards           G  46
-OL,14,BAzhar    Fc Michael b Nelson      G  38
-OL,15,BSeyam    Flbw b Edwards           G   0
-OL,16,BUmar     Fnot out                 G 16*
-OL,17,BAziz     Fc Moores b Edwards      G  12
-OL,18,CExs 12  TOTAL (all out, 110.5 ov)G  411
-OL,19,FAli      G18-6-58-2FEdwardsG17.5-4-63-5
-OL,20,FAhmed   G29-4-124-1FSimpson  G12-3-31-0
-OL,21,FHands     G8-0-43-0FNelson   G23-5-69-2
-OL,22,EPakistan Under-19s win by an innings an
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17307
-SC,0007
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1797380574
-OL,1,Q~+${$h7-ju?jw"!#################G7/7
-OL,2,Q+.!/*%/"-'*%/*- / CPAK-ENG           Qj
-OL,3,Q5GOnly Test ENG 2nd    BRawalpindi   Qj
-OL,4,Q#######################################
-OL,5,CPAKISTAN UNDER-19S 411
-OL,6,CENGLAND UNDER-19S 187 & 215
-OL,7,BMichael  Fc Seyam b Aziz          G  26
-OL,8,BSelvey-ClFc Hamza b Seyam         G   8
-OL,9,BNelson   Flbw b Khan              G  91
-OL,10,BMohammed Fc Hamza b Aziz          G   4
-OL,11,BAhmed    Fc Hamza b Aziz          G   1
-OL,12,BMoores   Flbw b Azhar             G   6
-OL,13,BBowman   Fb Ibtisam Azhar         G   0
-OL,14,BHands    Fc Farhan b Aziz         G  64
-OL,15,BAli      Fc Husnain b Khan        G   4
-OL,16,BSimpson  Flbw b Aziz              G   1
-OL,17,BEdwards  Fnot out                 G  1*
-OL,18,CExs 9  TOTAL (all out, 42.1 ov)  G  215
-OL,19,FSeyam     G9-2-45-1FAziz   G12.1-2-37-5
-OL,20,FUmar      G5-2-23-0FKhan      G9-1-57-2
-OL,21,FAzhar     G7-2-45-2
-OL,22,EPakistan Under-19s win by an innings an
+OL,5,CGULF GIANTS 182-5
+OL,6,CABU DHABI KNIGHT RIDERS 220-6
+OL,7,BMir      Fb Narine                G  13
+OL,8,BZadran   Fc Fletcher b Zaman      G  10
+OL,9,BKalyan   Fc Ahmad b Russell       G  10
+OL,10,BOmarzai  Fnot out                 G 84*
+OL,11,BKlaasen  Fc Gulbadin b Zaman      G   6
+OL,12,BMiller   Fc Fletcher b Narine     G  30
+OL,13,BRanjane  Fnot out                 G 22*
+OL,18,CExs 7  TOTAL (5 wkts, 20.0 ov)   G  182
+OL,19,FAhmad     G3-0-20-0FHolder    G4-0-41-0
+OL,20,FZaman     G4-0-49-2FNarine    G4-1-15-2
+OL,21,FRussell   G4-0-51-1FAli        G1-0-3-0
+OL,22,EAbu Dhabi Knight Riders win by 38 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380

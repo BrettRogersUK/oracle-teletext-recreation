@@ -1,19 +1,21 @@
 PN,52900
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F529A1797293134
+OL,0,        ECIMSBORACLE     F529A1797465934
 OL,1,Qh7#}j5j5"c?  k7j5~kk41##############k
 OL,2,Q"-='"-.!/*-,  *%*%/**%/$S   CEVERY   Qj
 OL,3,Q5   C     A                 C DAY    Qj
 OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
 OL,5,FQuestion 8 of 10              CScore: 0
-OL,6,BCartoon & Animations
-OL,8,G What was the number on Gerald's shirt
-OL,9,G in "Hey Arnold!"?
-OL,14,AAG 88
-OL,16,BBG 38
-OL,18,CCG 83
-OL,20,FDG 33
+OL,6,BBoard Games
+OL,8,G What was the development code name for
+OL,9,G the "Weatherlight" expansion for
+OL,10,G "Magic: The Gathering", released in
+OL,11,G 1997?
+OL,14,AAG Decaf
+OL,16,BBG Mocha Latte
+OL,18,CCG Macchiato
+OL,20,FDG Frappuccino
 OL,22,F Press the colour of your answer
 OL,24,AA BB CC FD
-FL,537,537,537,538,8ff,500
+FL,537,538,537,537,8ff,500

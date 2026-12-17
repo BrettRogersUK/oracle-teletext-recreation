@@ -1,19 +1,21 @@
 PN,50100
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F501A1797293134
+OL,0,        ECIMSBORACLE     F501A1797465934
 OL,1,Qh7#}j5j5"c?  k7j5~kk41##############k
 OL,2,Q"-='"-.!/*-,  *%*%/**%/$S   CEVERY   Qj
 OL,3,Q5   C     A                 C DAY    Qj
 OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
 OL,5,FQuestion 1 of 10              CScore: 0
-OL,6,BCartoon & Animations
-OL,8,G Nickelodeon is owned by what parent
-OL,9,G company?
-OL,14,AAG Viacom
-OL,16,BBG ABC
-OL,18,CCG FOX
-OL,20,FDG CBS
+OL,6,BBoard Games
+OL,8,G In board games, an additional or
+OL,9,G ammended rule that applies to a
+OL,10,G certain group or place is informally
+OL,11,G known as a "what" rule?
+OL,14,AAG Extra
+OL,16,BBG Change
+OL,18,CCG Custom
+OL,20,FDG House
 OL,22,F Press the colour of your answer
 OL,24,AA BB CC FD
-FL,503,502,502,502,8ff,500
+FL,502,502,502,503,8ff,500

@@ -2,20 +2,20 @@ PN,41701
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1797380699
-OL,1,Qk7jw=hw}j5jwj5"##################G1/4
+OL,0,        ECIMSBORACLE     F417A1797466755
+OL,1,Qk7jw=hw}j5jwj5"##################G1/5
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      WED 16 DEC 2026 00:24
-OL,7,  FBAKERLOO LINE: Minor delays due to
+OL,5,BUNDERGROUND:      THU 17 DEC 2026 00:19
+OL,7,  FCENTRAL LINE: Minor delays due to
 OL,8,  Ftrain cancellations.
 OL,9,  F
-OL,10,  FLIONESS: Monday 14, Tuesday 15,
-OL,11,  FWednesday 16 and Thursday 17
-OL,12,  FDecember, the 2345 train from Euston
-OL,13,  Fto Watford Junction will terminate at
-OL,14,  FWillesden Junction at 2359.
+OL,10,  FDISTRICT LINE: Minor delays between
+OL,11,  FEarl's Court and Wimbledon due to
+OL,12,  Ftrain cancellations. GOOD SERVICE on
+OL,13,  Fthe rest of the line.
+OL,14,  F
 OL,15,  F
 OL,16,  F
 OL,17,  F
@@ -29,23 +29,23 @@ PN,41702
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1797380699
-OL,1,Qk7jw=hw}j5jwj5"##################G2/4
+OL,0,        ECIMSBORACLE     F417A1797466755
+OL,1,Qk7jw=hw}j5jwj5"##################G2/5
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      WED 16 DEC 2026 00:24
-OL,7,  FMILDMAY: Monday 14, Tuesday 15,
+OL,5,BUNDERGROUND:      THU 17 DEC 2026 00:19
+OL,7,  FLIONESS: Monday 14, Tuesday 15,
 OL,8,  FWednesday 16 and Thursday 17
-OL,9,  FDecember, after 2345 each evening, no
-OL,10,  Fwestbound service from Camden Road to
-OL,11,  FWillesden Junction.
+OL,9,  FDecember, the 2345 train from Euston
+OL,10,  Fto Watford Junction will terminate at
+OL,11,  FWillesden Junction at 2359.
 OL,12,  F
-OL,13,  FNormal services on all other lines.
-OL,14,  F
-OL,15,  F
-OL,16,  F
-OL,17,  F
+OL,13,  FMILDMAY: Monday 14, Tuesday 15,
+OL,14,  FWednesday 16 and Thursday 17
+OL,15,  FDecember, after 2345 each evening, no
+OL,16,  Fwestbound service from Camden Road to
+OL,17,  FWillesden Junction.
 OL,18,  F
 OL,20,                         Cmore followsH>
 OL,21,A]DTravel Index..160  World Clock..168
@@ -56,23 +56,23 @@ PN,41703
 SC,0003
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1797380699
-OL,1,Qk7jw=hw}j5jwj5"##################G3/4
+OL,0,        ECIMSBORACLE     F417A1797466755
+OL,1,Qk7jw=hw}j5jwj5"##################G3/5
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     WED 16 DEC 2026 00:24
-OL,7,  FROUTES 161, 177, 180, N1, N472 +1:
-OL,8,  FWOOLWICH ROAD, SE7: From Monday 14
-OL,9,  FDecember until Thursday 17 December,
-OL,10,  Fbetween the hours of 21:00 and 05:00
-OL,11,  Feach night, ROUTES 161 177 180 N1.
+OL,5,BUNDERGROUND:      THU 17 DEC 2026 00:19
+OL,7,  FNormal services on all other lines.
+OL,8,  F
+OL,9,  F
+OL,10,  F
+OL,11,  F
 OL,12,  F
-OL,13,  FROUTES 123, 217, 231, 444: WESTBURY
-OL,14,  FAVENUE, N22: Until 17:00 on Friday 8
-OL,15,  FJanuary, ROUTES 123 217 231 and 444
-OL,16,  Fare on diversion in both directions,
-OL,17,  Fdue to Thames Water works.
+OL,13,  F
+OL,14,  F
+OL,15,  F
+OL,16,  F
+OL,17,  F
 OL,18,  F
 OL,20,                         Cmore followsH>
 OL,21,A]DTravel Index..160  World Clock..168
@@ -83,17 +83,44 @@ PN,41704
 SC,0004
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1797380699
-OL,1,Qk7jw=hw}j5jwj5"##################G4/4
+OL,0,        ECIMSBORACLE     F417A1797466755
+OL,1,Qk7jw=hw}j5jwj5"##################G4/5
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     WED 16 DEC 2026 00:24
-OL,7,  FROUTES 73, 390, N20, N73: TOTTENHAM
-OL,8,  FCOURT ROAD, W1T: Until 17:30
-OL,9,  FWednesday 16 December, routes 73 390
-OL,10,  FN20 N73 are on diversion due to
-OL,11,  Fworks.
+OL,5,BLONDON BUSES:     THU 17 DEC 2026 00:19
+OL,7,  FROUTES 110, 190, 267, H91, N9 +1:
+OL,8,  FKING STREET, W6: From Wednesday 16
+OL,9,  FDecember at 20:00 until Thursday 17
+OL,10,  FDecember at 05:00, ROUTES 110 190 267
+OL,11,  FH91 N9 N11, towards Hounslow.
+OL,12,  F
+OL,13,  FROUTES 110, 190, 267, H91, N9 +1:
+OL,14,  FKING STREET W6: Left turn into
+OL,15,  FStudland Street blocked.
+OL,16,  F
+OL,17,  F
+OL,18,  F
+OL,20,                         Cmore followsH>
+OL,21,A]DTravel Index..160  World Clock..168
+OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
+OL,24,ATrains  BRoads   CFlights  FWorld Clock
+FL,167,164,176,168,8ff,160
+PN,41705
+SC,0005
+CT,20,T
+PS,C008
+OL,0,        ECIMSBORACLE     F417A1797466755
+OL,1,Qk7jw=hw}j5jwj5"##################G5/5
+OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
+OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
+OL,4,Q########### LONDON REGIONAL TRANSPORT #
+OL,5,BLONDON BUSES:     THU 17 DEC 2026 00:19
+OL,7,  FROUTES 161, 177, 180, N1, N472 +1:
+OL,8,  FWOOLWICH ROAD, SE7: From Monday 14
+OL,9,  FDecember until Thursday 17 December,
+OL,10,  Fbetween the hours of 21:00 and 05:00
+OL,11,  Feach night, ROUTES 161 177 180 N1.
 OL,12,  F
 OL,13,  F
 OL,14,  F
