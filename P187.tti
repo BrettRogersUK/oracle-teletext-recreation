@@ -2,7 +2,7 @@ PN,18701
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1797485331
+OL,0,        ECIMSBORACLE     F187A1797530191
 OL,1,Q{$j5~c1{$z5##################G1/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
@@ -31,7 +31,7 @@ PN,18702
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1797485331
+OL,0,        ECIMSBORACLE     F187A1797530191
 OL,1,Q{$j5~c1{$z5##################G2/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
@@ -61,7 +61,7 @@ PN,18703
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1797485331
+OL,0,        ECIMSBORACLE     F187A1797530191
 OL,1,Q{$j5~c1{$z5##################G3/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
@@ -91,7 +91,7 @@ PN,18704
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1797485331
+OL,0,        ECIMSBORACLE     F187A1797530191
 OL,1,Q{$j5~c1{$z5##################G4/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
@@ -121,7 +121,7 @@ PN,18705
 SC,0005
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1797485331
+OL,0,        ECIMSBORACLE     F187A1797530191
 OL,1,Q{$j5~c1{$z5##################G5/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
@@ -136,13 +136,13 @@ OL,11,EArnold Clark Men's National League 3
 OL,12,FBerwick        G 42-31 FAberdn Gram Rug
 OL,13,FCartha Queens PG 18-23 FDumfries Saints
 OL,14,FHillhead J'hillG 34-28 FOrkney
-OL,15,FStrathmore     C  0-0  FAllan Glen's
-OL,16,FWest of Scot   G 50-24 FLasswade
-OL,17,EArnold Clark Men's National League 1
-OL,18,FBiggar         G  7-48 FStirling County
-OL,19,FGlasgow Accies G 17-24 FSelkirk
-OL,20,FMarr           G  54-7 FJed-Forest
-OL,21,FBoroughmuir    G  5-29 FGala
+OL,15,FWest of Scot   G 50-24 FLasswade
+OL,16,EArnold Clark Men's National League 1
+OL,17,FBiggar         G  7-48 FStirling County
+OL,18,FGlasgow Accies G 17-24 FSelkirk
+OL,19,FMarr           G  54-7 FJed-Forest
+OL,20,FBoroughmuir    G  5-29 FGala
+OL,21,FGlas High KelviG 33-17 FMusselburgh
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
@@ -151,28 +151,28 @@ PN,18706
 SC,0006
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1797485331
+OL,0,        ECIMSBORACLE     F187A1797530191
 OL,1,Q{$j5~c1{$z5##################G6/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
 OL,5,CSATURDAY 12 DECEMBER          BResults
-OL,6,FGlas High KelviG 33-17 FMusselburgh
-OL,7,EArnold Clark Men's National League 2
-OL,8,FDundee         G 47-28 FGordonians
-OL,9,FFalkirk        G 55-14 FPreston Lodge
-OL,10,FNewton Stewart G  50-6 FHowe of Fife
-OL,11,FHighland       G 43-29 FStewart's Mel
-OL,12,FPeebles        G 60-22 FKirkcaldy
-OL,13,EEnglish Champ Rugby
-OL,14,FAmpthill       G 26-32 FRotherham
-OL,15,FCaldy          G 26-45 FWorcester
-OL,16,FDoncaster      G  17-0 FRichmond
-OL,17,FEaling TrailfinG 41-28 FBedford Blues
-OL,18,FHartpury RFC   G 33-28 FNottingham
-OL,19,FBlackheath     G 29-34 FCornish Pirates
-OL,20,EEnglish National League 1
-OL,21,FCamborne       G 40-36 FTonbridge Juddi
+OL,6,EArnold Clark Men's National League 2
+OL,7,FDundee         G 47-28 FGordonians
+OL,8,FFalkirk        G 55-14 FPreston Lodge
+OL,9,FNewton Stewart G  50-6 FHowe of Fife
+OL,10,FHighland       G 43-29 FStewart's Mel
+OL,11,FPeebles        G 60-22 FKirkcaldy
+OL,12,EEnglish Champ Rugby
+OL,13,FAmpthill       G 26-32 FRotherham
+OL,14,FCaldy          G 26-45 FWorcester
+OL,15,FDoncaster      G  17-0 FRichmond
+OL,16,FEaling TrailfinG 41-28 FBedford Blues
+OL,17,FHartpury RFC   G 33-28 FNottingham
+OL,18,FBlackheath     G 29-34 FCornish Pirates
+OL,19,EEnglish National League 1
+OL,20,FCamborne       G 40-36 FTonbridge Juddi
+OL,21,FCambridge      G 26-52 FRams
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
@@ -181,28 +181,28 @@ PN,18707
 SC,0007
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1797485331
+OL,0,        ECIMSBORACLE     F187A1797530191
 OL,1,Q{$j5~c1{$z5##################G7/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
 OL,5,CSATURDAY 12 DECEMBER          BResults
-OL,6,FCambridge      G 26-52 FRams
-OL,7,FSale FC        G 22-26 FBishop's Stortf
-OL,8,FLondon ScottishG 48-38 FBirmingham Mose
-OL,9,FPlymouth AlbionG 36-17 FLeeds Tykes
-OL,10,FRosslyn Park   G 59-21 FDings Crusaders
-OL,11,FSheffield RUFC G 41-26 FBury St Edmunds
-OL,12,EEnglish National League 2 - East
-OL,13,FDorking        G 36-36 FOundle
-OL,14,FJersey RFC     G 32-14 FWestcombe Park
-OL,15,FLeicester LionsG  0-31 FEsher
-OL,16,FColchester     G 48-47 FCanterbury
-OL,17,FGuernsey       G 49-26 FLondon Welsh
-OL,18,FHenley Hawks   G 31-33 FBarnes
-OL,19,FOld Albanian   G 31-17 FHavant
-OL,20,EEnglish National League 2 - North
-OL,21,FHarrogate RUFC G 32-38 FChester
+OL,6,FSale FC        G 22-26 FBishop's Stortf
+OL,7,FLondon ScottishG 48-38 FBirmingham Mose
+OL,8,FPlymouth AlbionG 36-17 FLeeds Tykes
+OL,9,FRosslyn Park   G 59-21 FDings Crusaders
+OL,10,FSheffield RUFC G 41-26 FBury St Edmunds
+OL,11,EEnglish National League 2 - East
+OL,12,FDorking        G 36-36 FOundle
+OL,13,FJersey RFC     G 32-14 FWestcombe Park
+OL,14,FLeicester LionsG  0-31 FEsher
+OL,15,FColchester     G 48-47 FCanterbury
+OL,16,FGuernsey       G 49-26 FLondon Welsh
+OL,17,FHenley Hawks   G 31-33 FBarnes
+OL,18,FOld Albanian   G 31-17 FHavant
+OL,19,EEnglish National League 2 - North
+OL,20,FHarrogate RUFC G 32-38 FChester
+OL,21,FTynedale       G 64-19 FHull Ionians
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
@@ -211,28 +211,28 @@ PN,18708
 SC,0008
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1797485331
+OL,0,        ECIMSBORACLE     F187A1797530191
 OL,1,Q{$j5~c1{$z5##################G8/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
 OL,5,CSATURDAY 12 DECEMBER          BResults
-OL,6,FTynedale       G 64-19 FHull Ionians
-OL,7,FHuddersfield   G 28-52 FPreston Grassho
-OL,8,FHeath          G 31-14 FBillingham
-OL,9,FSedgley Park   G 50-12 FWharfedale
-OL,10,FDarlington MowdG 21-24 FSheffield Tiger
-OL,11,FFylde          G  21-7 FOtley
-OL,12,EEnglish National League 2 - West
-OL,13,FLboro Students G 19-40 FRedruth
-OL,14,FOld RedcliffianG 15-19 FCinderford
-OL,15,FLuctonians     G  33-7 FLymm
-OL,16,FDevonport ServiG 19-34 FExeter Uni
-OL,17,FBournville RFC G 27-54 FTaunton Titans
-OL,18,FClifton        G 21-32 FHinckley
-OL,19,FHornets        G 38-33 FBarnstaple RFC
-OL,20,ESuper Rygbi Cymru Trophy
-OL,21,FAberavon       G 12-25 FCardiff RFC
+OL,6,FHuddersfield   G 28-52 FPreston Grassho
+OL,7,FHeath          G 31-14 FBillingham
+OL,8,FSedgley Park   G 50-12 FWharfedale
+OL,9,FDarlington MowdG 21-24 FSheffield Tiger
+OL,10,FFylde          G  21-7 FOtley
+OL,11,EEnglish National League 2 - West
+OL,12,FLboro Students G 19-40 FRedruth
+OL,13,FOld RedcliffianG 15-19 FCinderford
+OL,14,FLuctonians     G  33-7 FLymm
+OL,15,FDevonport ServiG 19-34 FExeter Uni
+OL,16,FBournville RFC G 27-54 FTaunton Titans
+OL,17,FClifton        G 21-32 FHinckley
+OL,18,FHornets        G 38-33 FBarnstaple RFC
+OL,19,ESuper Rygbi Cymru Trophy
+OL,20,FAberavon       G 12-25 FCardiff RFC
+OL,21,FCarmarthen     G  26-7 FPontypool
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
@@ -241,27 +241,28 @@ PN,18709
 SC,0009
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1797485331
+OL,0,        ECIMSBORACLE     F187A1797530191
 OL,1,Q{$j5~c1{$z5##################G9/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
 OL,5,CSATURDAY 12 DECEMBER          BResults
-OL,6,FCarmarthen     G  26-7 FPontypool
-OL,7,FLlandovery     G 33-28 FSwansea
-OL,8,FRGC            G  31-7 FBridgend
-OL,9,EWRU Division One - East
-OL,10,FAbercarn       G 17-18 FAbertillery
-OL,11,FBedlinog       G 30-18 FNewport HSOB
-OL,12,FBlackwood      G 24-21 FYnysddu
-OL,13,FBrynmawr       G 26-19 FRhymney
-OL,14,FMonmouth       G  0-42 FNelson
-OL,15,EWRU Division One - East Central
-OL,16,FCaerphilly     G 34-14 FAbercwmboi
-OL,17,FCymry Caerdydd G 22-30 FCambrian Welfar
-OL,18,FDowlais        C  0-0  FLlanishen
-OL,19,FSt Albans      G  34-5 FAbercynon
-OL,20,FWattstown      G 42-15 FPenarth
+OL,6,FLlandovery     G 33-28 FSwansea
+OL,7,FRGC            G  31-7 FBridgend
+OL,8,EWRU Division One - East
+OL,9,FAbercarn       G 17-18 FAbertillery
+OL,10,FBedlinog       G 30-18 FNewport HSOB
+OL,11,FBlackwood      G 24-21 FYnysddu
+OL,12,FBrynmawr       G 26-19 FRhymney
+OL,13,FMonmouth       G  0-42 FNelson
+OL,14,EWRU Division One - East Central
+OL,15,FCaerphilly     G 34-14 FAbercwmboi
+OL,16,FCymry Caerdydd G 22-30 FCambrian Welfar
+OL,17,FDowlais        C  0-0  FLlanishen
+OL,18,FSt Albans      G  34-5 FAbercynon
+OL,19,FWattstown      G 42-15 FPenarth
+OL,20,EWRU Division One - North
+OL,21,FBethesda       G  62-7 FLlandudno
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
@@ -270,28 +271,28 @@ PN,18710
 SC,0010
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1797485331
+OL,0,        ECIMSBORACLE     F187A1797530191
 OL,1,Q{$j5~c1{$z5#################G10/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
 OL,5,CSATURDAY 12 DECEMBER          BResults
-OL,6,EWRU Division One - North
-OL,7,FBethesda       G  62-7 FLlandudno
-OL,8,FCaernarfon     G  26-3 FLlangefni
-OL,9,FMold           G  5-47 FPwllheli
-OL,10,FNant Conwy     C  0-0  FBala
-OL,11,FNewtown        G 15-55 FWrexham
-OL,12,FRuthin         G  7-0  FCOBRA
-OL,13,EWRU Division One - West
-OL,14,FCrymych        G  10-7 FFelinfoel
-OL,15,FHendy          G 38-17 FAberaeron
-OL,16,FLampeter Town  G 29-14 FGorseinon
-OL,17,FSwansea UplandsG  28-7 FSt. Clears
-OL,18,FTenby United   G  19-8 FCarmarthen Ath
-OL,19,EWRU Division One - West Central
-OL,20,FAberavon Quins G 19-19 FYstradgynlais
-OL,21,FBuilth Wells   C  0-0  FNantyffyllon
+OL,6,FCaernarfon     G  26-3 FLlangefni
+OL,7,FMold           G  5-47 FPwllheli
+OL,8,FNant Conwy     C  0-0  FBala
+OL,9,FNewtown        G 15-55 FWrexham
+OL,10,FRuthin         G  7-0  FCOBRA
+OL,11,EWRU Division One - West
+OL,12,FCrymych        G  10-7 FFelinfoel
+OL,13,FHendy          G 38-17 FAberaeron
+OL,14,FLampeter Town  G 29-14 FGorseinon
+OL,15,FSwansea UplandsG  28-7 FSt. Clears
+OL,16,FTenby United   G  19-8 FCarmarthen Ath
+OL,17,EWRU Division One - West Central
+OL,18,FAberavon Quins G 19-19 FYstradgynlais
+OL,19,FBuilth Wells   C  0-0  FNantyffyllon
+OL,20,FSkewen         G 33-31 FHeol y Cyw
+OL,21,FWaunarlwydd    G 16-19 FAberavon Green
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
