@@ -1,23 +1,24 @@
 PN,40700
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F407A1797593880
+OL,0,        ECIMSBORACLE     F407A1797616321
 OL,1,]DBRITISH AIRWAYS  G]A London Heathrow
 OL,2,         ]ADomestic arrivals G\
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
 OL,5,G]A FLIGHT ARRIVALS FOR FRIDAY 18DEC
-OL,6,BA1475FGlasgow     C1055B  expected 1034
-OL,7,BA1329FNewcastle   C1110B  expected 1055
-OL,8,BA1441FEdinburgh   C1130B  expected 1115
-OL,9,BA1361FManchester  C1130B  expected 1109
-OL,10,BA1303FAberdeen    C1145B  expected 1119
-OL,12,BA1347FJersey      C1145B  expected 1130
-OL,13,BA1477FGlasgow     C1230B  expected 1207
-OL,14,BA1421FInverness   C1245B
-OL,15,BA1443FEdinburgh   C1305B
-OL,16,BA1365FManchester  C1310B
-OL,17,BA1479FGlasgow     C1315B
-OL,19,BA1395FBelfast     C1315B
+OL,6,BA1483FGlasgow     C1725B  expected 1713
+OL,7,BA7829FIsle of Man C1745B
+OL,8,BA1353FJersey      C1750B  expected 1741
+OL,9,BA1333FNewcastle   C1800B
+OL,10,BA1311FAberdeen    C1810B  expected 1755
+OL,12,BA1373FManchester  C1825B  expected 1813
+OL,13,BA1453FEdinburgh   C1845B  expected 1848
+OL,14,BA1403FBelfast     C1900B
+OL,15,BA1485FGlasgow     C1900B  expected 1906
+OL,16,BA1355FJersey      C1935B
+OL,17,BA1315FAberdeen    C1940B
+OL,19,BA1455FEdinburgh   C2000B
+OL,20,BA1487FGlasgow     C2005B
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff

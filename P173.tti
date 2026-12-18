@@ -1,8 +1,8 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797593749
-OL,1,Q~+${$h7-ju?jw"!#################G1/6
+OL,0,        ECIMSBORACLE     F173A1797616185
+OL,1,Q~+${$h7-ju?jw"!#################G1/7
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G2nd Test NZL 1st     BAdelaide     Qj
 OL,4,Q#######################################
@@ -30,8 +30,8 @@ FL,387,388,399,351,8ff,380
 PN,17302
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797593749
-OL,1,Q~+${$h7-ju?jw"!#################G2/6
+OL,0,        ECIMSBORACLE     F173A1797616185
+OL,1,Q~+${$h7-ju?jw"!#################G2/7
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G2nd Test AUS 1st     BAdelaide     Qj
 OL,4,Q#######################################
@@ -52,13 +52,13 @@ FL,387,388,399,351,8ff,380
 PN,17303
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797593749
-OL,1,Q~+${$h7-ju?jw"!#################G3/6
+OL,0,        ECIMSBORACLE     F173A1797616185
+OL,1,Q~+${$h7-ju?jw"!#################G3/7
 OL,2,Q+.!/*%/"-'*%/*- / CSA-ENG            Qj
 OL,3,Q5G1st Test ENG 1st     BJohannesburg Qj
 OL,4,Q#######################################
-OL,5,CSOUTH AFRICA 86-5
-OL,6,CENGLAND 372
+OL,5,CSOUTH AFRICA 150
+OL,6,CENGLAND 372 & 88-2
 OL,7,BGay      Fc Markram b Harmer      G  84
 OL,8,BDuckett  Fc Rickelton b Nortje    G  94
 OL,9,BTribe    Fc Markram b Nortje      G  56
@@ -74,75 +74,113 @@ OL,18,CExs 7  TOTAL (all out, 93.2 ov)  G  372
 OL,19,FRabada   G21-0-94-0FJansen G16.2-4-51-1
 OL,20,FMulder   G12-0-46-0FNortje   G21-2-96-6
 OL,21,FHarmer   G23-1-80-3
-OL,22,ESouth Africa trail England by 286 runs
+OL,22,EEngland lead South Africa by 310 runs w
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17304
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797593749
-OL,1,Q~+${$h7-ju?jw"!#################G4/6
+OL,0,        ECIMSBORACLE     F173A1797616185
+OL,1,Q~+${$h7-ju?jw"!#################G4/7
 OL,2,Q+.!/*%/"-'*%/*- / CSA-ENG            Qj
 OL,3,Q5G1st Test SA 1st      BJohannesburg Qj
 OL,4,Q#######################################
-OL,5,CSOUTH AFRICA 86-5
-OL,6,CENGLAND 372
+OL,5,CSOUTH AFRICA 150
+OL,6,CENGLAND 372 & 88-2
 OL,7,BMarkram  Fc Tribe b Atkinson      G  17
 OL,8,BAckerman Fc Cox b Robinson        G   2
 OL,9,BHamza    Fc Cox b Atkinson        G   1
 OL,10,BBavuma   Fc Cox b Baker           G  19
 OL,11,BPretoriusFc Brook b Archer        G  15
-OL,12,BRickeltonFnot out                 G 28*
-OL,13,BMulder   Fnot out                 G  0*
-OL,18,CExs 4  TOTAL (5 wkts, 28.2 ov)   G   86
-OL,19,FRobinson G10-5-19-1FAtkinson  G8-3-29-2
-OL,20,FLawrence   G2-0-8-0FArcher    G7-2-22-1
-OL,21,FBaker    G1.2-1-4-1
-OL,22,ESouth Africa trail England by 286 runs
+OL,12,BRickeltonFc Lawrence b Baker      G  40
+OL,13,BMulder   Fc Atkinson b Robinson   G   7
+OL,14,BJansen   Fc Cox b Baker           G   0
+OL,15,BHarmer   Fc Brook b Lawrence      G  18
+OL,16,BRabada   Fnot out                 G 25*
+OL,17,BNortje   Frun out (Gay)           G   0
+OL,18,CExs 6  TOTAL (all out, 50.5 ov)  G  150
+OL,19,FRobinson G13-5-33-2FAtkinson G14-5-47-2
+OL,20,FLawrence  G4-1-13-1FArcher G13.5-5-33-1
+OL,21,FBaker     G6-1-18-3
+OL,22,EEngland lead South Africa by 310 runs w
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17305
 SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797593749
-OL,1,Q~+${$h7-ju?jw"!#################G5/6
-OL,2,Q+.!/*%/"-'*%/*- / CSRI-AUS           Qj
-OL,3,Q5G2nd ODI AUS          BDambulla     Qj
+OL,0,        ECIMSBORACLE     F173A1797616185
+OL,1,Q~+${$h7-ju?jw"!#################G5/7
+OL,2,Q+.!/*%/"-'*%/*- / CSA-ENG            Qj
+OL,3,Q5G1st Test ENG 2nd     BJohannesburg Qj
 OL,4,Q#######################################
-OL,5,CSRI LANKA WOMEN 40-3
-OL,6,CAUSTRALIA WOMEN 170-1
-OL,7,BLitchfielFrun out (Dulani)        G  87
-OL,8,BVoll     Fnot out                 G 73*
-OL,9,BPerry    Fnot out                 G  4*
-OL,18,CExs 6  TOTAL (1 wkts, 27.2 ov)   G  170
-OL,19,FVimukthi  G6-0-36-0FAthapaththG5-0-28-0
-OL,20,FDilhari   G4-0-22-0FMeepage G5.2-0-27-0
-OL,21,FVithanawasG4-0-27-0FKumari    G3-0-27-0
-OL,22,ENo result
+OL,5,CSOUTH AFRICA 150
+OL,6,CENGLAND 372 & 88-2
+OL,7,BGay      Fc Pretorius b Jansen    G   6
+OL,8,BDuckett  Fb Nortje                G  21
+OL,9,BTribe    Fnot out                 G 35*
+OL,10,BRoot     Fnot out                 G 20*
+OL,18,CExs 6  TOTAL (2 wkts, 20.0 ov)   G   88
+OL,19,FRabada    G7-0-22-0FJansen    G4-0-16-1
+OL,20,FMulder    G3-0-14-0FNortje    G3-0-15-1
+OL,21,FHarmer    G3-0-17-0
+OL,22,EEngland lead South Africa by 310 runs w
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17306
 SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797593749
-OL,1,Q~+${$h7-ju?jw"!#################G6/6
-OL,2,Q+.!/*%/"-'*%/*- / CSRI-AUS           Qj
-OL,3,Q5G2nd ODI SRI          BDambulla     Qj
+OL,0,        ECIMSBORACLE     F173A1797616185
+OL,1,Q~+${$h7-ju?jw"!#################G6/7
+OL,2,Q+.!/*%/"-'*%/*- / CGG-DUC            Qj
+OL,3,Q5GQualifier 2 GG       BSharjah      Qj
 OL,4,Q#######################################
-OL,5,CSRI LANKA WOMEN 40-3
-OL,6,CAUSTRALIA WOMEN 170-1
-OL,7,BGunaratneFc Wareham b Gardner     G   0
-OL,8,BAthapathtFc Molineux b Gardner    G   4
-OL,9,BWitharanaFnot out                 G 28*
-OL,10,BSamarawicFb Hamilton              G   7
-OL,11,BSilva    Fnot out                 G  0*
-OL,18,CExs 1  TOTAL (3 wkts, 5.4 ov)    G   40
-OL,19,FGardner   G2-0-11-2FSchutt    G2-0-16-0
-OL,20,FMolineux  G1-0-11-0FHamilton G0.4-0-1-1
-OL,22,ENo result
+OL,5,CGULF GIANTS 164
+OL,6,CDUBAI CAPITALS 100-6
+OL,7,BGurbaz   Frun out (Plessis)       G  30
+OL,8,BZadran   Fc Moores b Karim        G  15
+OL,9,BKalyan   Fc Hassan b Mustafizur   G   9
+OL,10,BOmarzai  Fc Ahmed b Arfan         G  50
+OL,11,BKlaasen  Fc Zubair b Wood         G  20
+OL,12,BMiller   Fc Hassan b Karim        G  29
+OL,13,BWiese    Fc Ahmed b Mustafizur    G   5
+OL,14,BHosein   Flbw b Mustafizur        G   0
+OL,15,BJoseph   Fc Hassan b Arfan        G   1
+OL,16,BKhan     Fnot out                 G  2*
+OL,17,BZadran   Frun out (Hassan)        G   1
+OL,18,CExs 2  TOTAL (all out, 20.0 ov)  G  164
+OL,19,FWood      G4-0-26-1FJanat     G4-0-39-2
+OL,20,FKhan      G1-0-13-0FRahman    G4-0-27-3
+OL,21,FAhmad     G3-0-22-0FZubair    G1-0-12-0
+OL,22,EDubai Capitals need 65 runs to win from
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17307
+SC,0007
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1797616185
+OL,1,Q~+${$h7-ju?jw"!#################G7/7
+OL,2,Q+.!/*%/"-'*%/*- / CGG-DUC            Qj
+OL,3,Q5GQualifier 2 DuC      BSharjah      Qj
+OL,4,Q#######################################
+OL,5,CGULF GIANTS 164
+OL,6,CDUBAI CAPITALS 100-6
+OL,7,BSalt     Fc Gurbaz b Azmatullah   G  23
+OL,8,BPlessis  Fc Klaasen b Joseph      G  18
+OL,9,BAhmed    Flbw b Hosein            G   1
+OL,10,BMoores   Fb Hosein                G  15
+OL,11,BKhan     Fc Gurbaz b Joseph       G  20
+OL,12,BPowell   Fnot out                 G  8*
+OL,13,BJanat    Fc Shamsi b Joseph       G   2
+OL,14,BArfan    Fnot out                 G  8*
+OL,18,CExs 5  TOTAL (6 wkts, 15.4 ov)   G  100
+OL,19,FOmarzai   G2-0-12-1FZadran    G4-0-22-0
+OL,20,FJoseph    G3-0-27-3FHosein  G3.4-0-13-2
+OL,21,FShamsi    G1-0-13-0FWiese     G2-0-13-0
+OL,22,EDubai Capitals need 65 runs to win from
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
