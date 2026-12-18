@@ -2,19 +2,18 @@ PN,21101
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F211A1797530402
+OL,0,        ECIMSBORACLE     F211A1797595203
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DTHURSDAY QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DFRIDAY   QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F00.20 GThe Famous Finish B    X17.12.G
-OL,6,       GLine
-OL,7,F01.05 GWeather for the Week Ahead
-OL,8,F01.10 GBBC News
-OL,9,F06.00 GBreakfast
-OL,10,F09.30 GMorning Live at Christmas
-OL,11,F10.45 GAnimal Park: Christmas Special
-OL,12,F11.30 GHomes Under the Hammer
+OL,5,F01.00 GWeather for the   B    X18.12.G
+OL,6,       GWeek Ahead
+OL,7,F01.05 GBBC News
+OL,8,F06.00 GBreakfast
+OL,9,F09.30 GMorning Live at Christmas
+OL,10,F10.45 GAnimal Park: Christmas Special
+OL,11,F11.30 GHomes Under the Hammer
 OL,20,X12.15G   FAfternoon programmes followH>
 OL,22,
 OL,23,A]
@@ -24,17 +23,17 @@ PN,21102
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F211A1797530402
+OL,0,        ECIMSBORACLE     F211A1797595203
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DTHURSDAY QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DFRIDAY   QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.15 GBargain Hunt:     B    X17.12.G
+OL,5,F12.15 GBargain Hunt:     B    X18.12.G
 OL,6,       GChristmas Special
 OL,7,F13.00 GBBC News at One including Look
 OL,8,       GNorth (Yorkshire)
-OL,9,F14.00 GHamza's Hidden Wild Isles
-OL,10,F15.00 GEscape to the Country
+OL,9,F14.00 GHope Street - One of Our Own
+OL,10,F15.30 GPlanet Earth: A Meerkat's Tale
 OL,11,F15.45 GThe Marvellous Miniature
 OL,12,       GWorkshop
 OL,13,F16.30 GThe Festive Finish Line
@@ -48,21 +47,25 @@ PN,21103
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F211A1797530402
+OL,0,        ECIMSBORACLE     F211A1797595203
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DTHURSDAY QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DFRIDAY   QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F18.00 GBBC News          B    X17.12.G
+OL,5,F18.00 GBBC News          B    X18.12.G
 OL,6,F18.30 GLook North (Yorkshire)
 OL,7,F19.00 GThe One Show
-OL,8,F19.30 GEastEnders
-OL,9,F20.00 GMasterChef: The Professionals
-OL,10,F21.00 GShetland
-OL,11,F22.00 GBBC News and Weather
-OL,12,F22.30 GLook North (Yorkshire)
-OL,13,F22.40 GThe Departed FFILM
-OL,20,X00.20G   FMorning programmes followH>
+OL,8,F19.30 GWould I Lie to You? At
+OL,9,       GChristmas
+OL,10,F20.00 GMasterChef: The Professionals
+OL,11,       GFinal
+OL,12,F21.00 GHave I Got 2026 for You
+OL,13,F21.30 GBill's Included
+OL,14,F22.00 GBBC News and Weather
+OL,15,F22.30 GLook North (Yorkshire)
+OL,16,F22.40 GThe Graham Norton Show
+OL,17,F23.30 GThelma FFILM
+OL,20,X01.00G   FMorning programmes followH>
 OL,22,
 OL,23,A]
 OL,24,AToday - BBC2  BITV    CCH4 FTmrw - BBC1

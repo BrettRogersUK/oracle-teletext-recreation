@@ -1,19 +1,20 @@
 PN,50800
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F508A1797465934
+OL,0,        ECIMSBORACLE     F508A1797552334
 OL,1,Qh7#}j5j5"c?  k7j5~kk41##############k
 OL,2,Q"-='"-.!/*-,  *%*%/**%/$S   CEVERY   Qj
 OL,3,Q5   C     A                 C DAY    Qj
 OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
 OL,5,FQuestion 4 of 10              CScore: 1
-OL,6,BBoard Games
-OL,8,G What type is "Magic Drain" in Yugioh!
-OL,9,G Trading Card Game?
-OL,14,AAG Normal Trap
-OL,16,BBG Quick-Play Spell
-OL,18,CCG Field Spell
-OL,20,FDG Counter Trap
+OL,6,BMathematics
+OL,8,G What is the plane curve proposed by
+OL,9,G Descartes to challenge Fermat's
+OL,10,G extremum-finding techniques called?
+OL,14,AAG Elliptic Paraboloid of Descartes
+OL,16,BBG Cartesian Coordinates
+OL,18,CCG Folium of Descartes
+OL,20,FDG Descarte's Helicoid
 OL,22,F Press the colour of your answer
 OL,24,AA BB CC FD
-FL,512,512,512,513,8ff,500
+FL,512,512,513,512,8ff,500

@@ -2,8 +2,8 @@ PN,18501
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F185A1797530174
-OL,1,Q{$j5~c1{$z5###################G1/8
+OL,0,        ECIMSBORACLE     F185A1797593760
+OL,1,Q{$j5~c1{$z5###################G1/7
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -25,8 +25,8 @@ PN,18502
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F185A1797530174
-OL,1,Q{$j5~c1{$z5###################G2/8
+OL,0,        ECIMSBORACLE     F185A1797593760
+OL,1,Q{$j5~c1{$z5###################G2/7
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -52,8 +52,8 @@ PN,18503
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F185A1797530174
-OL,1,Q{$j5~c1{$z5###################G3/8
+OL,0,        ECIMSBORACLE     F185A1797593760
+OL,1,Q{$j5~c1{$z5###################G3/7
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -80,23 +80,23 @@ PN,18504
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F185A1797530174
-OL,1,Q{$j5~c1{$z5###################G4/8
+OL,0,        ECIMSBORACLE     F185A1797593760
+OL,1,Q{$j5~c1{$z5###################G4/7
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
-OL,5,CSmith poised to join Hearn's expanding
-OL,6,Crugby stable
+OL,5,CSmith joins Hearn's expanding rugby
+OL,6,Cstable
 OL,8,FNorthampton and England fly-half Fin
-OL,9,FSmith is poised to become the latest
+OL,9,FSmith has been confirmed as the latest
 OL,10,Faddition to promoter Eddie Hearn's
-OL,11,FMatchroom roster.
+OL,11,FMatchroom Talent Agency.
 OL,13,FThe 24-year-old, who has reclaimed his
 OL,14,Frole as his nation's first-choice 10
-OL,15,Fover the past year, would join Saints
-OL,16,Fteam-mate Henry Pollock and Scotland
-OL,17,Fand Bath fly-half Finn Russell in
-OL,18,Fbeing advised by Hearn.
+OL,15,Fover the past year, joins Saints team-
+OL,16,Fmate Henry Pollock and Scotland and
+OL,17,FBath fly-half Finn Russell in being
+OL,18,Fadvised by Hearn.
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
@@ -105,8 +105,8 @@ PN,18505
 SC,0005
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F185A1797530174
-OL,1,Q{$j5~c1{$z5###################G5/8
+OL,0,        ECIMSBORACLE     F185A1797593760
+OL,1,Q{$j5~c1{$z5###################G5/7
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -132,8 +132,8 @@ PN,18506
 SC,0006
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F185A1797530174
-OL,1,Q{$j5~c1{$z5###################G6/8
+OL,0,        ECIMSBORACLE     F185A1797593760
+OL,1,Q{$j5~c1{$z5###################G6/7
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -159,8 +159,8 @@ PN,18507
 SC,0007
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F185A1797530174
-OL,1,Q{$j5~c1{$z5###################G7/8
+OL,0,        ECIMSBORACLE     F185A1797593760
+OL,1,Q{$j5~c1{$z5###################G7/7
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -175,32 +175,6 @@ OL,14,FRichmond Council opted to grant the
 OL,15,FRFU's planning application to increase
 OL,16,Fthe number of non-sport event days at
 OL,17,Fthe Allianz Stadium from three to 15.
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,A Latest  B Fixtures C  Tables  F Index
-FL,185,187,189,130,8ff,8ff
-PN,18508
-SC,0008
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F185A1797530174
-OL,1,Q{$j5~c1{$z5###################G8/8
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CThomas signs new Cardiff deal and
-OL,6,Ctargets Wales recall
-OL,8,FCardiff centre Ben Thomas has signed a
-OL,9,Fnew contract as he targets a Wales
-OL,10,Frecall.
-OL,12,FThomas, who has made 118 Cardiff
-OL,13,Fappearances and won 19 Test caps, has
-OL,14,Fagreed new terms to stay at the Arms
-OL,15,FPark and is hoping to be called up by
-OL,16,FWales in 2027.
-OL,18,FThe 28-year-old missed the Nations
-OL,19,FChampionships in November because of a
-OL,20,Fcalf injury.
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index

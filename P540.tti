@@ -1,20 +1,20 @@
 PN,54000
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F540A1797465934
+OL,0,        ECIMSBORACLE     F540A1797552334
 OL,1,Qh7#}j5j5"c?  k7j5~kk41##############k
 OL,2,Q"-='"-.!/*-,  *%*%/**%/$S   CEVERY   Qj
 OL,3,Q5   C     A                 C DAY    Qj
 OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
 OL,5,FQuestion 9 of 10              CScore: 3
-OL,6,BBoard Games
-OL,8,G How many rooms are there, not
-OL,9,G including the hallways and the set of
-OL,10,G stairs, in the board game "Clue"?
-OL,14,AAG 9
-OL,16,BBG 6
-OL,18,CCG 1
-OL,20,FDG 10
+OL,6,BMathematics
+OL,8,G Which of the following mathematicians
+OL,9,G made major contributions to game
+OL,10,G theory?
+OL,14,AAG John Von Neumann
+OL,16,BBG Carl Friedrich Gauss
+OL,18,CCG Stefan Banach
+OL,20,FDG Leonhard Euler
 OL,22,F Press the colour of your answer
 OL,24,AA BB CC FD
 FL,550,549,549,549,8ff,500
