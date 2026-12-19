@@ -63,7 +63,7 @@ The pages contain data from third parties. Each source remains the property of i
 | London transport status (P417) | [TfL Unified API](https://api.tfl.gov.uk/) | [TfL open data licence](https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service): free, may be redistributed and adapted with attribution; must not imply TfL endorsement | "Powered by TfL Open Data" |
 | Flight arrivals (P406-P412) | [AirLabs](https://airlabs.co/) | Provider terms apply; check before redistributing | Schedule data from AirLabs |
 | National Lottery results (P299) | National Lottery published results | Results are factual and published by the operator; no reuse licence has been confirmed | Results published by the National Lottery |
-|Daily Quiz (P500) | OpenTDB - Open Trivia Database | CC BY-SA 4.0 | Questions: Open Trivia Database opentdb.com CC BY-SA 4.0|
+|Breaktime (P450) (Coming Soon) | OpenTDB - Open Trivia Database | CC BY-SA 4.0 | Questions: Open Trivia Database opentdb.com CC BY-SA 4.0|
 | News, sport, scores, fixtures and tables (P101-P119, P130-P194) | BBC News and BBC Sport | **Copyright BBC.** No licence to redistribute has been granted to this project | Each story page is credited "Source: BBC Sport" / BBC News |
 
 ### Notes for anyone reusing the pages
