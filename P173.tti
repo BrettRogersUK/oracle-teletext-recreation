@@ -1,13 +1,13 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797660897
+OL,0,        ECIMSBORACLE     F173A1797683216
 OL,1,Q~+${$h7-ju?jw"!#################G1/7
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G2nd Test NZL 1st     BAdelaide     Qj
 OL,4,Q#######################################
-OL,5,CAUSTRALIA 319-8
-OL,6,CNEW ZEALAND 384
+OL,5,CAUSTRALIA 363
+OL,6,CNEW ZEALAND 384 & 25-0
 OL,7,BLatham   Flbw b Starc             G  82
 OL,8,BConway   Fc Carey b Boland        G  61
 OL,9,BNicholls Fc Carey b Starc         G  12
@@ -23,48 +23,67 @@ OL,18,CExs 12  TOTAL (all out, 131.3 ov)G  384
 OL,19,FStarc    G28-7-73-3FBoland   G24-8-47-2
 OL,20,FNeser    G23-6-63-1FSwepsonG28.3-6-93-3
 OL,21,FGreen    G16-1-56-1FRenshaw  G11-1-40-0
-OL,22,EAustralia trail New Zealand by 65 runs
+OL,22,ENew Zealand lead Australia by 46 runs w
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17302
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797660897
+OL,0,        ECIMSBORACLE     F173A1797683216
 OL,1,Q~+${$h7-ju?jw"!#################G2/7
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G2nd Test AUS 1st     BAdelaide     Qj
 OL,4,Q#######################################
-OL,5,CAUSTRALIA 319-8
-OL,6,CNEW ZEALAND 384
+OL,5,CAUSTRALIA 363
+OL,6,CNEW ZEALAND 384 & 25-0
 OL,7,BRenshaw  Fc Mitchell b Smith      G   3
 OL,8,BHead     Fb Smith                 G 151
 OL,9,BClayton  Fc Latham b Smith        G  11
 OL,10,BSmith    Fc Blundell b Fisher     G  42
 OL,11,BGreen    Fc Mitchell b Smith      G  24
-OL,12,BInglis   Fnot out                 G 64*
+OL,12,BInglis   Fc Smith b Rae           G  99
 OL,13,BCarey    Fc Blundell b Smith      G   0
 OL,14,BNeser    Fc Mitchell b Rae        G   5
 OL,15,BStarc    Fc Mitchell b Rae        G   7
-OL,16,BBoland   Fnot out                 G  0*
-OL,18,CExs 12  TOTAL (8 wkts, 104.5 ov) G  319
-OL,19,FDuffy    G17-1-84-0FSmith  G21.5-8-40-5
-OL,20,FFisher   G18-3-72-1FRae      G25-8-63-2
-OL,21,FPhillips G18-2-43-0FRavindra   G5-0-9-0
-OL,22,EAustralia trail New Zealand by 65 runs
+OL,16,BBoland   Fnot out                 G  8*
+OL,17,BSwepson  Fc Blundell b Rae        G   0
+OL,18,CExs 13  TOTAL (all out, 116.5 ov)G  363
+OL,19,FDuffy    G18-1-89-0FSmith    G23-8-45-5
+OL,20,FFisher   G21-3-97-1FRae    G26.5-8-64-4
+OL,21,FPhillips G18-2-43-0FRavindra G10-0-17-0
+OL,22,ENew Zealand lead Australia by 46 runs w
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17303
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797660897
+OL,0,        ECIMSBORACLE     F173A1797683216
 OL,1,Q~+${$h7-ju?jw"!#################G3/7
+OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
+OL,3,Q5G2nd Test NZL 2nd     BAdelaide     Qj
+OL,4,Q#######################################
+OL,5,CAUSTRALIA 363
+OL,6,CNEW ZEALAND 384 & 25-0
+OL,7,BLatham   Fnot out                 G 14*
+OL,8,BConway   Fnot out                 G 10*
+OL,18,CExs 1  TOTAL (0 wkts, 9.0 ov)    G   25
+OL,19,FStarc     G5-1-13-0FBoland    G4-1-11-0
+OL,22,ENew Zealand lead Australia by 46 runs w
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17304
+SC,0004
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1797683216
+OL,1,Q~+${$h7-ju?jw"!#################G4/7
 OL,2,Q+.!/*%/"-'*%/*- / CSA-ENG            Qj
 OL,3,Q5G1st Test ENG 1st     BJohannesburg Qj
 OL,4,Q#######################################
 OL,5,CSOUTH AFRICA 150
-OL,6,CENGLAND 372 & 88-2
+OL,6,CENGLAND 372 & 299-8
 OL,7,BGay      Fc Markram b Harmer      G  84
 OL,8,BDuckett  Fc Rickelton b Nortje    G  94
 OL,9,BTribe    Fc Markram b Nortje      G  56
@@ -80,20 +99,20 @@ OL,18,CExs 7  TOTAL (all out, 93.2 ov)  G  372
 OL,19,FRabada   G21-0-94-0FJansen G16.2-4-51-1
 OL,20,FMulder   G12-0-46-0FNortje   G21-2-96-6
 OL,21,FHarmer   G23-1-80-3
-OL,22,EEngland lead South Africa by 310 runs w
+OL,22,EEngland lead South Africa by 521 runs w
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17304
-SC,0004
+PN,17305
+SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797660897
-OL,1,Q~+${$h7-ju?jw"!#################G4/7
+OL,0,        ECIMSBORACLE     F173A1797683216
+OL,1,Q~+${$h7-ju?jw"!#################G5/7
 OL,2,Q+.!/*%/"-'*%/*- / CSA-ENG            Qj
 OL,3,Q5G1st Test SA 1st      BJohannesburg Qj
 OL,4,Q#######################################
 OL,5,CSOUTH AFRICA 150
-OL,6,CENGLAND 372 & 88-2
+OL,6,CENGLAND 372 & 299-8
 OL,7,BMarkram  Fc Tribe b Atkinson      G  17
 OL,8,BAckerman Fc Cox b Robinson        G   2
 OL,9,BHamza    Fc Cox b Atkinson        G   1
@@ -109,72 +128,60 @@ OL,18,CExs 6  TOTAL (all out, 50.5 ov)  G  150
 OL,19,FRobinson G13-5-33-2FAtkinson G14-5-47-2
 OL,20,FLawrence  G4-1-13-1FArcher G13.5-5-33-1
 OL,21,FBaker     G6-1-18-3
-OL,22,EEngland lead South Africa by 310 runs w
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17305
-SC,0005
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1797660897
-OL,1,Q~+${$h7-ju?jw"!#################G5/7
-OL,2,Q+.!/*%/"-'*%/*- / CSA-ENG            Qj
-OL,3,Q5G1st Test ENG 2nd     BJohannesburg Qj
-OL,4,Q#######################################
-OL,5,CSOUTH AFRICA 150
-OL,6,CENGLAND 372 & 88-2
-OL,7,BGay      Fc Pretorius b Jansen    G   6
-OL,8,BDuckett  Fb Nortje                G  21
-OL,9,BTribe    Fnot out                 G 35*
-OL,10,BRoot     Fnot out                 G 20*
-OL,18,CExs 6  TOTAL (2 wkts, 20.0 ov)   G   88
-OL,19,FRabada    G7-0-22-0FJansen    G4-0-16-1
-OL,20,FMulder    G3-0-14-0FNortje    G3-0-15-1
-OL,21,FHarmer    G3-0-17-0
-OL,22,EEngland lead South Africa by 310 runs w
+OL,22,EEngland lead South Africa by 521 runs w
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17306
 SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797660897
+OL,0,        ECIMSBORACLE     F173A1797683216
 OL,1,Q~+${$h7-ju?jw"!#################G6/7
-OL,2,Q+.!/*%/"-'*%/*- / CSRI-AUS           Qj
-OL,3,Q5G2nd ODI AUS          BDambulla     Qj
+OL,2,Q+.!/*%/"-'*%/*- / CSA-ENG            Qj
+OL,3,Q5G1st Test ENG 2nd     BJohannesburg Qj
 OL,4,Q#######################################
-OL,5,CSRI LANKA WOMEN 40-3
-OL,6,CAUSTRALIA WOMEN 170-1
-OL,7,BLitchfielFrun out (Dulani)        G  87
-OL,8,BVoll     Fnot out                 G 73*
-OL,9,BPerry    Fnot out                 G  4*
-OL,18,CExs 6  TOTAL (1 wkts, 27.2 ov)   G  170
-OL,19,FVimukthi  G6-0-36-0FAthapaththG5-0-28-0
-OL,20,FDilhari   G4-0-22-0FMeepage G5.2-0-27-0
-OL,21,FVithanawasG4-0-27-0FKumari    G3-0-27-0
-OL,22,ENo result
+OL,5,CSOUTH AFRICA 150
+OL,6,CENGLAND 372 & 299-8
+OL,7,BGay      Fc Pretorius b Jansen    G   6
+OL,8,BDuckett  Fb Nortje                G  21
+OL,9,BTribe    Fc Rickelton b Jansen    G  36
+OL,10,BRoot     Fnot out                 G130*
+OL,11,BBrook    Fc Rickelton b Rabada    G   9
+OL,12,BLawrence Fc Ackerman b Harmer     G  24
+OL,13,BCox      Fc Bavuma b Nortje       G  30
+OL,14,BAtkinson Fc Rickelton b Nortje    G  12
+OL,15,BArcher   Fc Hamza b Harmer        G   0
+OL,16,BRobinson Fnot out                 G 10*
+OL,18,CExs 21  TOTAL (8 wkts, 69.0 ov)  G  299
+OL,19,FRabada   G16-5-38-1FJansen   G13-2-58-2
+OL,20,FMulder    G8-2-20-0FNortje   G14-0-85-3
+OL,21,FHarmer   G18-0-82-2
+OL,22,EEngland lead South Africa by 521 runs w
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17307
 SC,0007
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797660897
+OL,0,        ECIMSBORACLE     F173A1797683216
 OL,1,Q~+${$h7-ju?jw"!#################G7/7
-OL,2,Q+.!/*%/"-'*%/*- / CSRI-AUS           Qj
-OL,3,Q5G2nd ODI SRI          BDambulla     Qj
+OL,2,Q+.!/*%/"-'*%/*- / CINDIA-SRI LANKA   Qj
+OL,3,Q5G3rd ODI SRI          BAhmedabad    Qj
 OL,4,Q#######################################
-OL,5,CSRI LANKA WOMEN 40-3
-OL,6,CAUSTRALIA WOMEN 170-1
-OL,7,BGunaratneFc Wareham b Gardner     G   0
-OL,8,BAthapathtFc Molineux b Gardner    G   4
-OL,9,BWitharanaFnot out                 G 28*
-OL,10,BSamarawicFb Hamilton              G   7
-OL,11,BSilva    Fnot out                 G  0*
-OL,18,CExs 1  TOTAL (3 wkts, 5.4 ov)    G   40
-OL,19,FGardner   G2-0-11-2FSchutt    G2-0-16-0
-OL,20,FMolineux  G1-0-11-0FHamilton G0.4-0-1-1
-OL,22,ENo result
+OL,5,CINDIA yet to bat
+OL,6,CSRI LANKA 311-5
+OL,7,BSilva    Fc Brar b Bumrah         G  63
+OL,8,BMendis   Fc & b Jadeja            G  20
+OL,9,BMendis   Fc Washington b Nitish   G 108
+OL,10,BShenal   Fc Gill b Bumrah         G   0
+OL,11,BVimukthi Fb Washington            G  14
+OL,12,BShanaka  Fnot out                 G 79*
+OL,13,BSilva    Fnot out                 G 12*
+OL,18,CExs 15  TOTAL (5 wkts, 50.0 ov)  G  311
+OL,19,FBumrah   G10-1-63-2FSiraj    G10-0-87-0
+OL,20,FJadeja   G10-1-30-1FSundar    G9-0-46-1
+OL,21,FBrar      G9-0-61-0FReddy     G2-0-18-1
+OL,22,EIndia need 312 runs to win
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380

@@ -1,8 +1,8 @@
 PN,11901
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F119A1797661069
-OL,1,V7w3s7s35E                         G1/11
+OL,0,        ECIMSBORACLE     F119A1797683376
+OL,1,V7w3s7s35E                         G1/13
 OL,2,V55555555CCambridge chancellor denies
 OL,3,Vu5u5u5u5Cmisconduct towards students...
 OL,4,G
@@ -11,11 +11,11 @@ OL,6,Gchancellor, the Labour peer Lord Chris
 OL,7,GSmith, has temporarily stepped back
 OL,8,Gfrom some official duties following
 OL,9,Gallegations of serious misconduct.
-OL,11,GThe university confirmed it has been
+OL,11,GThe university confirmed it had been
 OL,12,Ginvestigating allegations "involving
 OL,13,Ginappropriate staff-student
 OL,14,Grelationships" during the ex-cabinet
-OL,15,Gminister's time as Master of Pembroke
+OL,15,Gminister's time as master of Pembroke
 OL,16,GCollege, and said he has stepped back
 OL,17,Gon an "interim basis".
 OL,19,C
@@ -28,20 +28,20 @@ FL,209,302,306,310,8ff,300
 PN,11902
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F119A1797661069
-OL,1,V7w3s7s35E                         G2/11
-OL,2,V55555555CChurchill's last surviving
-OL,3,Vu5u5u5u5Cfemale spy tells how she...
+OL,0,        ECIMSBORACLE     F119A1797683376
+OL,1,V7w3s7s35E                         G2/13
+OL,2,V55555555CThree dead in Londonderry
+OL,3,Vu5u5u5u5Chouse fire
 OL,4,G
-OL,5,GOn a summer night in 1944, in Nazi-
-OL,6,Goccupied Italy, a young woman is
-OL,7,Gtrying to fend off the drunken
-OL,8,Gadvances of an SS officer.
-OL,10,GShe has flagged a lift in a German
-OL,11,Garmy staff car, after telling soldiers
-OL,12,Gshe is trying to reach her gravely ill
-OL,13,Gmother in nearby Florence.
-OL,14,C
+OL,5,GThree people have died following a
+OL,6,Ghouse fire in Londonderry.
+OL,8,GThe incident happened in a property on
+OL,9,GMarlborough Avenue shortly after 01:55
+OL,10,GGMT on Saturday morning.
+OL,12,GPolice said three adults died at the
+OL,13,Gscene, with two more taken to hospital
+OL,14,Gfor treatment for the effects of smoke
+OL,15,Ginhalation.
 OL,19,C
 OL,20,C
 OL,21,FSource: BBC News
@@ -52,23 +52,21 @@ FL,209,302,306,310,8ff,300
 PN,11903
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F119A1797661069
-OL,1,V7w3s7s35E                         G3/11
-OL,2,V55555555CThe Papers: 'Museum state'
-OL,3,Vu5u5u5u5Cand 'In the bleak Mid-Windsor'
+OL,0,        ECIMSBORACLE     F119A1797683376
+OL,1,V7w3s7s35E                         G3/13
+OL,2,V55555555CDune apologises for costume
+OL,3,Vu5u5u5u5Cdesigner's comments after...
 OL,4,G
-OL,5,GThe rift between No 10 and Buckingham
-OL,6,GPalace over the prime minister's
-OL,7,Gintention to scrap the House of Lords
-OL,8,Gis growing, according to the Times,
-OL,9,Gexternal. It says King Charles felt it
-OL,10,Gwas his "constitutional duty" to voice
-OL,11,Ghis "significant reservations". But
-OL,12,Gone senior government source is quoted
-OL,13,Gas saying people would not feel a
-OL,14,G"huge amount of sympathy" for an
-OL,15,G"unelected monarch" defending
-OL,16,G"unelected peers".
+OL,5,GThe Chinese distributor of Dune: Part
+OL,6,GThree has apologised for comments made
+OL,7,Gby the film's costume designer, after
+OL,8,Gthe premiere in Beijing was cancelled.
+OL,10,GIn an interview published last week,
+OL,11,GJacqueline West said an outfit worn by
+OL,12,GTimothee Chalamet had been inspired by
+OL,13,Gthe Dalai Lama, the exiled Tibetan
+OL,14,Gleader condemned by Beijing as a
+OL,15,Gseparatist.
 OL,19,C
 OL,20,C
 OL,21,FSource: BBC News
@@ -76,28 +74,30 @@ OL,22,C]MDE/DISNEY - KIDS GO FREE A p370/379
 OL,23,F]D   News headlines 101  Sport 130
 OL,24,ANext Story  BNewsfile  CSport FTV Guide
 FL,209,302,306,310,8ff,300
+OL,26,@tD@Grr
 PN,11904
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F119A1797661069
-OL,1,V7w3s7s35E                         G4/11
-OL,2,V55555555CUkraine strikes Russian
-OL,3,Vu5u5u5u5Cbridge to Crimea, Russia says
+OL,0,        ECIMSBORACLE     F119A1797683376
+OL,1,V7w3s7s35E                         G4/13
+OL,2,V55555555CDesigns sought for new public
+OL,3,Vu5u5u5u5Cart trail
 OL,4,G
-OL,5,GUkraine has attacked a key bridge
-OL,6,Gconnecting Russia to occupied Crimea,
-OL,7,Gthe Russian-installed head of the
-OL,8,Gregion has said.
-OL,10,GSergei Aksyonov said train services
-OL,11,Ghad been halted after the overnight
-OL,12,Gstrikes on the Crimean Bridge, though
-OL,13,GRussia's transport ministry said these
-OL,14,Ghad now resumed. It said the bridge
-OL,15,Ghad been attacked by "enemy drones".
-OL,17,GRussia's Deputy Prime Minister Marat
-OL,18,GKhusnullin said "no critical damage
-OL,19,Gwas caused". No injuries have been
-OL,20,Greported.
+OL,5,GArtists are being invited to submit
+OL,6,Gdesigns for a new public art trail
+OL,7,Ghonouring wildlife.
+OL,9,GJersey Zoo said the trail featuring
+OL,10,Gbears and bees celebrated the return
+OL,11,Gof Asiatic black bears to the zoo,
+OL,12,Gwhile the bees represented
+OL,13,Gconservation efforts around the world.
+OL,14,C
+OL,15,GArtists have until until 30 January to
+OL,16,Gsubmit their designs, with up to three
+OL,17,Gdesigns for each type of sculpture and
+OL,18,Ga maximum of four submissions in total.
+OL,19,C
+OL,20,C
 OL,21,FSource: BBC News
 OL,22,C]MDE/DISNEY - KIDS GO FREE A p370/379
 OL,23,F]D   News headlines 101  Sport 130
@@ -106,22 +106,21 @@ FL,209,302,306,310,8ff,300
 PN,11905
 SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F119A1797661069
-OL,1,V7w3s7s35E                         G5/11
-OL,2,V55555555CSir Ranulph Fiennes' sister-
-OL,3,Vu5u5u5u5Cin-law says power of...
+OL,0,        ECIMSBORACLE     F119A1797683376
+OL,1,V7w3s7s35E                         G5/13
+OL,2,V55555555CThree teens arrested after
+OL,3,Vu5u5u5u5Cshopping centre disorder
 OL,4,G
-OL,5,GSir Ranulph Fiennes' sister-in-law has
-OL,6,Gsaid a judge's decision to suspend his
-OL,7,Gwife's power of attorney came as a
-OL,8,G"massive relief" and raised hopes
-OL,9,Grelatives would be able to visit him
-OL,10,Gbefore Christmas.
-OL,12,GOn Friday, the Court of Protection
-OL,13,Gruled there were sufficient grounds to
-OL,14,Gintervene after the 82-year-old's
-OL,15,Gfamily raised concerns about his
-OL,16,Gwelfare.
+OL,5,GAn increased police presence will
+OL,6,Gremain at a Kent shopping centre over
+OL,7,Gthe weekend after three teenagers were
+OL,8,Garrested following disorder.
+OL,10,GKent Police said a "significant
+OL,11,Gnumber" of officers were sent to
+OL,12,GBluewater Shopping Centre, near
+OL,13,GDartford, following reports of groups
+OL,14,Gcausing disorder at about 16:00 GMT on
+OL,15,GFriday.
 OL,19,C
 OL,20,C
 OL,21,FSource: BBC News
@@ -132,21 +131,24 @@ FL,209,302,306,310,8ff,300
 PN,11906
 SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F119A1797661069
-OL,1,V7w3s7s35E                         G6/11
-OL,2,V55555555CJapan approves major defence
-OL,3,Vu5u5u5u5Cspending boost in response...
+OL,0,        ECIMSBORACLE     F119A1797683376
+OL,1,V7w3s7s35E                         G6/13
+OL,2,V55555555CSunshine and rain for UK this
+OL,3,Vu5u5u5u5Cweekend as Storm Diane...
 OL,4,G
-OL,5,GJapan's government has approved a
-OL,6,Grecord defence spending boost, in
-OL,7,Gresponse to an increasingly "complex
-OL,8,Gand severe" regional environment.
-OL,10,GThe new five-year plan, which is part
-OL,11,Gof a major national security strategy
-OL,12,Goverhaul, includes 66.3 trillion yen
-OL,13,G(#321bn) in military spending, a 54%
-OL,14,Gincrease on the current 2022 budget.
-OL,19,C
+OL,5,GIt will be a weekend of sunshine and
+OL,6,Gshowers for most of us as the UK
+OL,7,Gavoids the worst impacts of Storm
+OL,8,GDiane.
+OL,10,GThis large Atlantic storm, named by
+OL,11,GSpain's meteorological agency AEMET,
+OL,12,Gis set to bring rough weather
+OL,13,Gconditions to many part of western
+OL,14,GEurope.
+OL,16,GThe effects of the storm will be
+OL,17,Gminimal in the UK as the heaviest of
+OL,18,Gthe rain and strongest winds are
+OL,19,Gexpected to sweep to the south.
 OL,20,C
 OL,21,FSource: BBC News
 OL,22,C]MDE/DISNEY - KIDS GO FREE A p370/379
@@ -156,25 +158,24 @@ FL,209,302,306,310,8ff,300
 PN,11907
 SC,0007
 PS,8000
-OL,0,        ECIMSBORACLE     F119A1797661069
-OL,1,V7w3s7s35E                         G7/11
-OL,2,V55555555CHow Tulum's 'barefoot-luxury'
-OL,3,Vu5u5u5u5Ctourism boom went bust
+OL,0,        ECIMSBORACLE     F119A1797683376
+OL,1,V7w3s7s35E                         G7/13
+OL,2,V55555555CLate Christmas shopping surge
+OL,3,Vu5u5u5u5C'essential' says retail...
 OL,4,G
-OL,5,GThere have been no major hurricanes in
-OL,6,GTulum lately, yet the phrase "perfect
-OL,7,Gstorm" comes up again and again when
-OL,8,Glocals talk about the economic crisis
-OL,9,Ggripping this resort town on Mexico's
-OL,10,GCaribbean coast.
-OL,12,GDuring the pandemic, tourism to the
-OL,13,Gregion exploded, driven by millennials
-OL,14,Glooking for a different, more
-OL,15,Gauthentic Mexican vacation than the
-OL,16,Gbright lights of Cancun. With its aqua-
-OL,17,Gblue beaches and proximity to Maya
-OL,18,Gruins, the region provided the perfect
-OL,19,GInstagram backdrop.
+OL,5,GScottish retailers are hoping for a
+OL,6,Glate surge in festive shopping amid
+OL,7,Gfears they are facing their toughest
+OL,8,GChristmas since the Covid pandemic.
+OL,10,GThe Scottish Retail Consortium said
+OL,11,Gtrading had been hit by the cost of
+OL,12,Gliving crisis and rising business
+OL,13,Gcosts.
+OL,14,C
+OL,15,GSales have fallen in October and
+OL,16,GNovember and footfall ` the number of
+OL,17,Gpeople visiting shops ` is also down.
+OL,19,C
 OL,20,C
 OL,21,FSource: BBC News
 OL,22,C]MDE/DISNEY - KIDS GO FREE A p370/379
@@ -184,22 +185,24 @@ FL,209,302,306,310,8ff,300
 PN,11908
 SC,0008
 PS,8000
-OL,0,        ECIMSBORACLE     F119A1797661069
-OL,1,V7w3s7s35E                         G8/11
-OL,2,V55555555C'Check on your mates' - the
-OL,3,Vu5u5u5u5Cparents calling for change...
+OL,0,        ECIMSBORACLE     F119A1797683376
+OL,1,V7w3s7s35E                         G8/13
+OL,2,V55555555CChurch gave 'cult' priest
+OL,3,Vu5u5u5u5Clicence to abuse, says victim
 OL,4,G
-OL,5,G"It was just awful," says Alan
-OL,6,GCorlett, recalling the moment he found
-OL,7,Gout his son had died, after more than
-OL,8,G100 people had spent a day searching
-OL,9,Gfor him.
-OL,11,GJames Corlett, 18, had not returned
-OL,12,Ghome following a night out, and
-OL,13,Gwithout anyone knowing, he had scaled
-OL,14,Ga roof while drunk and then slipped
-OL,15,Goff.
-OL,19,C
+OL,5,GA former priest who sexually abused
+OL,6,Gwomen in a Christian "cult" was
+OL,7,G"enabled" by the Church of England,
+OL,8,Gone of his victims has said.
+OL,10,GSuzanna, 61, accused church leaders of
+OL,11,Ggiving Chris Brain "licence to do what
+OL,12,Ghe wanted" to members of his
+OL,13,Gcongregation in the Nine O'Clock
+OL,14,GService (NOS) in Sheffield.
+OL,16,GShe waived her right to anonymity to
+OL,17,Gspeak to the BBC after Brain, 69, was
+OL,18,Gjailed on Friday for 16 years for the
+OL,19,Grape and indecent assault of 11 women.
 OL,20,C
 OL,21,FSource: BBC News
 OL,22,C]MDE/DISNEY - KIDS GO FREE A p370/379
@@ -209,23 +212,23 @@ FL,209,302,306,310,8ff,300
 PN,11909
 SC,0009
 PS,8000
-OL,0,        ECIMSBORACLE     F119A1797661069
-OL,1,V7w3s7s35E                         G9/11
-OL,2,V55555555CI make unsettling, spiky
-OL,3,Vu5u5u5u5Coutfits out of the tools I...
+OL,0,        ECIMSBORACLE     F119A1797683376
+OL,1,V7w3s7s35E                         G9/13
+OL,2,V55555555CUS says thousands of Somali
+OL,3,Vu5u5u5u5Crefugees could be deported
 OL,4,G
-OL,5,GAbbas Mandegar was a young boy when he
-OL,6,Gfled war and had to start working in
-OL,7,Ggarment factories.
-OL,9,GNow 27, he is a fashion designer in
-OL,10,GSweden. He uses his experience as a
-OL,11,Gchild labourer to make bold, in-your-
-OL,12,Gface garments to highlight the
-OL,13,Gexploitation of children in global
-OL,14,Gfast fashion.
-OL,16,GA crucial part of Mandegar's designs
-OL,17,Gare the sewing tools he grew up
-OL,18,Gworking with in factories in Pakistan.
+OL,5,GThousands of Somali refugees living in
+OL,6,Gthe United States who lack permanent
+OL,7,Gresident status could be deported
+OL,8,Gbecause they "present serious adverse
+OL,9,Gforeign policy consequences", the US
+OL,10,GState Department has said.
+OL,12,GSecretary of State Marco Rubio issued
+OL,13,Gthe order on Friday, clearing the way
+OL,14,Gfor Somali refugees who have been
+OL,15,Gadmitted under special humanitarian
+OL,16,Gstatus but have not acquired green-
+OL,17,Gcard status to be removed.
 OL,19,C
 OL,20,C
 OL,21,FSource: BBC News
@@ -236,26 +239,25 @@ FL,209,302,306,310,8ff,300
 PN,11910
 SC,0010
 PS,8000
-OL,0,        ECIMSBORACLE     F119A1797661069
-OL,1,V7w3s7s35E                        G10/11
-OL,2,V55555555CYou love your partner, but
-OL,3,Vu5u5u5u5Cwho wins the fight over...
+OL,0,        ECIMSBORACLE     F119A1797683376
+OL,1,V7w3s7s35E                        G10/13
+OL,2,V55555555CIs it still affordable to
+OL,3,Vu5u5u5u5Cstudy in Bristol?
 OL,4,G
-OL,5,GWhen Corrine agreed to spend Christmas
-OL,6,GEve with her husband's family, she
-OL,7,Gwasn't prepared for the relationship-
-OL,8,Gshaking argument that followed.
-OL,10,GThe newly married couple had never
-OL,11,Gbeen together over the festive period,
-OL,12,Gand Corrine's spouse, Neil, had asked
-OL,13,Gif they could spend the 24th with his
-OL,14,Gfamily. His relatives had a
-OL,15,Glongstanding tradition of putting on a
-OL,16,Gvariety show and acting out scenes
-OL,17,Gfrom the nativity - over the years, it
-OL,18,Ghad become their favourite day of the
-OL,19,Gyear.
-OL,20,C
+OL,5,GRising rent and living costs mean
+OL,6,Gstudents at the two universities in
+OL,7,GBristol feel the financial challenges
+OL,8,Gmore than their counterparts in other
+OL,9,Gcities.
+OL,11,GThe Office for National Statistics
+OL,12,G(ONS) ranks the city as the most
+OL,13,Gunaffordable for rental costs in the
+OL,14,GUK, and one of the most expensive
+OL,15,Gplaces in live in England.
+OL,17,GAbout 70,000 students come to Bristol
+OL,18,Gevery year and pay the highest costing
+OL,19,Gstudent accommodation outside of
+OL,20,GLondon - ranging up to #385 a week.
 OL,21,FSource: BBC News
 OL,22,C]MDE/DISNEY - KIDS GO FREE A p370/379
 OL,23,F]D   News headlines 101  Sport 130
@@ -264,21 +266,77 @@ FL,209,302,306,310,8ff,300
 PN,11911
 SC,0011
 PS,8000
-OL,0,        ECIMSBORACLE     F119A1797661069
-OL,1,V7w3s7s35E                        G11/11
-OL,2,V55555555C'I feel like a beggar' - the
-OL,3,Vu5u5u5u5Cfinancial burden cancer...
+OL,0,        ECIMSBORACLE     F119A1797683376
+OL,1,V7w3s7s35E                        G11/13
+OL,2,V55555555CThe growing appeal of a
+OL,3,Vu5u5u5u5Chandmade Christmas
 OL,4,G
-OL,5,GCancer patients in Kenya can sometimes
-OL,6,Gfeel they have entered a lottery when
-OL,7,Git comes to their treatment,
-OL,8,Gdetermined by how long it takes to get
-OL,9,Ga diagnosis, the cost of drugs and the
-OL,10,Gavailability of therapies.
-OL,12,G"I have become a beggar," Selpheranne
-OL,13,GOmukami tells the BBC, saying she now
-OL,14,Grelies on relatives to support her and
-OL,15,Gher son.
+OL,5,GChristmas is traditionally a time for
+OL,6,Ggiving. But for some people the most
+OL,7,Gmeaningful presents are ones made with
+OL,8,Glove.
+OL,10,GFrom handmade decorations and upcycled
+OL,11,Gpresents, to pre-loved gifts and
+OL,12,Gexperience days, people are finding
+OL,13,Gnew ways to make Christmas more
+OL,14,Gsustainable.
+OL,16,GFor Anna Chapman-Andrews, who runs the
+OL,17,GLove Makers Craft Cafe in Bath,
+OL,18,GSomerset, the appeal of handmade gifts
+OL,19,Gis all about the human touch.
+OL,20,C
+OL,21,FSource: BBC News
+OL,22,C]MDE/DISNEY - KIDS GO FREE A p370/379
+OL,23,F]D   News headlines 101  Sport 130
+OL,24,ANext Story  BNewsfile  CSport FTV Guide
+FL,209,302,306,310,8ff,300
+PN,11912
+SC,0012
+PS,8000
+OL,0,        ECIMSBORACLE     F119A1797683376
+OL,1,V7w3s7s35E                        G12/13
+OL,2,V55555555CFamily of boy, 12, who died
+OL,3,Vu5u5u5u5Cafter cardiac arrests say...
+OL,4,G
+OL,5,GThe family of a 12-year-old who died
+OL,6,Gafter having multiple cardiac arrests
+OL,7,Gsay they feel like they have been "let
+OL,8,Gdown at every point".
+OL,10,GHarrison Angell-Chapman's mother was
+OL,11,Gtold by a GP that children his age
+OL,12,G"don't get heart problems" just days
+OL,13,Gbefore his death on 6 May 2024, an
+OL,14,Ginquest heard.
+OL,16,GHe collapsed in his home and was
+OL,17,Grushed to hospital by his family after
+OL,18,Gbeing told they faced an almost two-
+OL,19,Ghour wait for an ambulance.
+OL,20,C
+OL,21,FSource: BBC News
+OL,22,C]MDE/DISNEY - KIDS GO FREE A p370/379
+OL,23,F]D   News headlines 101  Sport 130
+OL,24,ANext Story  BNewsfile  CSport FTV Guide
+FL,209,302,306,310,8ff,300
+PN,11913
+SC,0013
+PS,8000
+OL,0,        ECIMSBORACLE     F119A1797683376
+OL,1,V7w3s7s35E                        G13/13
+OL,2,V55555555CFlat owners complain about
+OL,3,Vu5u5u5u5C'unfair' service charges
+OL,4,G
+OL,5,GA group of flat owners are warning
+OL,6,Gabout the danger of buying leasehold
+OL,7,Gproperties after they received
+OL,8,Gbackdated service charge bills for
+OL,9,Gthousands of pounds.
+OL,11,GResidents of the Heart Building at
+OL,12,GMedia City in Salford also have to pay
+OL,13,Gestate fees which have built up over
+OL,14,Gthe last five years for things like
+OL,15,Gthe provision of security guards and
+OL,16,Gthe maintenance of a footbridge over
+OL,17,Gthe nearby Manchester Ship Canal.
 OL,19,C
 OL,20,C
 OL,21,FSource: BBC News
