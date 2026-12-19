@@ -2,50 +2,21 @@ PN,18701
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1797616213
+OL,0,        ECIMSBORACLE     F187A1797660922
 OL,1,Q{$j5~c1{$z5##################G1/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
-OL,5,CSUNDAY 13 DECEMBER            BResults
-OL,6,EEuropean Challenge Cup - Pool 1
-OL,7,FCheetahs       G 26-29 FDragons
-OL,8,FPerpignan      G 54-19 FZebre
-OL,9,EEuropean Challenge Cup - Pool 3
-OL,10,FRC Vannes      G 22-20 FEdinburgh
-OL,11,EInvestec Champions Cup - Pool 2
-OL,12,FExeter         G 19-28 FConnacht
-OL,13,EInvestec Champions Cup - Pool 3
-OL,14,FBordeaux       G 31-17 FStormers
-OL,15,FRacing 92      G 52-24 FGloucester
-OL,16,EPremiership Women's Rugby
-OL,17,FLeicester TigerG 12-48 FTrailfinders W
-OL,18,FSaracens Women G 52-26 FLboro Lightning
-OL,19,EEnglish Champ Rugby
-OL,20,FCoventry       G 52-43 FChinnor
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,A Latest  B Fixtures C  Tables  F Index
-FL,185,187,189,130,8ff,8ff
-PN,18702
-SC,0002
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F187A1797616213
-OL,1,Q{$j5~c1{$z5##################G2/10
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CFRIDAY 18 DECEMBER            BFixtures
+OL,5,CFRIDAY 18 DECEMBER            BResults
 OL,6,EUnited Rugby Championship
-OL,7,B19.45FMunster       G v FScarlets
-OL,8,B19.45FUlster        G v FOspreys
+OL,7,FMunster        G  10-0 FScarlets
+OL,8,FUlster         G 50-14 FOspreys
 OL,9,EEnglish Champ Rugby
-OL,10,B19.45FCornish PirateG v FAmpthill
-OL,11,B19.45FHartpury RFC  G v FBlackheath
-OL,12,B19.45FNottingham    G v FDoncaster
+OL,10,FCornish PiratesG  50-7 FAmpthill
+OL,11,FHartpury RFC   G 24-21 FBlackheath
+OL,12,FNottingham     G 24-45 FDoncaster
 OL,13,EEnglish Gallagher Prem
-OL,14,B19.45FNewcastle     G v FBath
+OL,14,FNewcastle      G 17-77 FBath
 OL,16,CSATURDAY 19 DECEMBER          BFixtures
 OL,17,EUnited Rugby Championship
 OL,18,B13.30FZebre         G v FBenetton
@@ -56,12 +27,12 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
 FL,185,187,189,130,8ff,8ff
-PN,18703
-SC,0003
+PN,18702
+SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1797616213
-OL,1,Q{$j5~c1{$z5##################G3/10
+OL,0,        ECIMSBORACLE     F187A1797660922
+OL,1,Q{$j5~c1{$z5##################G2/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -86,12 +57,12 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
 FL,185,187,189,130,8ff,8ff
-PN,18704
-SC,0004
+PN,18703
+SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1797616213
-OL,1,Q{$j5~c1{$z5##################G4/10
+OL,0,        ECIMSBORACLE     F187A1797660922
+OL,1,Q{$j5~c1{$z5##################G3/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -116,12 +87,12 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
 FL,185,187,189,130,8ff,8ff
-PN,18705
-SC,0005
+PN,18704
+SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1797616213
-OL,1,Q{$j5~c1{$z5##################G5/10
+OL,0,        ECIMSBORACLE     F187A1797660922
+OL,1,Q{$j5~c1{$z5##################G4/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -146,12 +117,12 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
 FL,185,187,189,130,8ff,8ff
-PN,18706
-SC,0006
+PN,18705
+SC,0005
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1797616213
-OL,1,Q{$j5~c1{$z5##################G6/10
+OL,0,        ECIMSBORACLE     F187A1797660922
+OL,1,Q{$j5~c1{$z5##################G5/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -176,12 +147,12 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
 FL,185,187,189,130,8ff,8ff
-PN,18707
-SC,0007
+PN,18706
+SC,0006
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1797616213
-OL,1,Q{$j5~c1{$z5##################G7/10
+OL,0,        ECIMSBORACLE     F187A1797660922
+OL,1,Q{$j5~c1{$z5##################G6/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -206,12 +177,12 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
 FL,185,187,189,130,8ff,8ff
-PN,18708
-SC,0008
+PN,18707
+SC,0007
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1797616213
-OL,1,Q{$j5~c1{$z5##################G8/10
+OL,0,        ECIMSBORACLE     F187A1797660922
+OL,1,Q{$j5~c1{$z5##################G7/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -235,12 +206,12 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
 FL,185,187,189,130,8ff,8ff
-PN,18709
-SC,0009
+PN,18708
+SC,0008
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1797616213
-OL,1,Q{$j5~c1{$z5##################G9/10
+OL,0,        ECIMSBORACLE     F187A1797660922
+OL,1,Q{$j5~c1{$z5##################G8/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -265,12 +236,12 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
 FL,185,187,189,130,8ff,8ff
-PN,18710
-SC,0010
+PN,18709
+SC,0009
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1797616213
-OL,1,Q{$j5~c1{$z5#################G10/10
+OL,0,        ECIMSBORACLE     F187A1797660922
+OL,1,Q{$j5~c1{$z5##################G9/10
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -290,6 +261,29 @@ OL,18,B15.00FClovers       G v FWolfhounds
 OL,19,B15.00FGwalia LightniG v FBrython Thunde
 OL,20,EPremiership Women's Rugby
 OL,21,B14.00FLeicester TigeG v FBristol Bears
+OL,22,CSource: BBC Sport
+OL,23,A]
+OL,24,A Latest  B Fixtures C  Tables  F Index
+FL,185,187,189,130,8ff,8ff
+PN,18710
+SC,0010
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F187A1797660922
+OL,1,Q{$j5~c1{$z5#################G10/10
+OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
+OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
+OL,4,Q#######################################
+OL,5,CSUNDAY 20 DECEMBER            BFixtures
+OL,6,B15.00FSaracens WomenG v FGlos-Hartpury
+OL,7,ETop 14
+OL,8,B20.05FBordeaux      G v FPau
+OL,9,EEnglish Champ Rugby
+OL,10,B16.00FBedford Blues G v FCaldy
+OL,11,EEnglish Gallagher Prem
+OL,12,B15.00FBristol       G v FHarlequins
+OL,13,ESuper Rygbi Cymru Trophy
+OL,14,B14.30FCardiff RFC   G v FRGC
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index

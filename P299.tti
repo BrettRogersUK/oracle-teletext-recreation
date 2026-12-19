@@ -2,7 +2,7 @@ PN,29901
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F299A1797548405
+OL,0,        ECIMSBORACLE     F299A1797634804
 OL,1,Q ~k4k7"!1{$z5###############G1/4Qk
 OL,2,Q/$+.!*% / /$/*%,.!  CNATIONAL LOTTERYQj
 OL,3,Q5                       CRESULTS     Qj
@@ -22,17 +22,17 @@ PN,29902
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F299A1797548405
+OL,0,        ECIMSBORACLE     F299A1797634804
 OL,1,Q ~k4k7"!1{$z5###############G2/4Qk
 OL,2,Q/$+.!*% / /$/*%,.!  CNATIONAL LOTTERYQj
 OL,3,Q5                       CRESULTS     Qj
 OL,4,Q#######################################
 OL,5,             MCEUROMILLIONS
-OL,7,       GTUESDAY 15 DECEMBER 2026
-OL,9,          MF11  19  25  43  50
+OL,7,        GFRIDAY 18 DECEMBER 2026
+OL,9,          MF34  36  42  44  48
 OL,11,         MCLUCKY STARS: G02  06
-OL,14,       BNEXT JACKPOT: G24,000,000
-OL,16,     CMILLIONAIRE MAKER: GVKRZ39415
+OL,14,       BNEXT JACKPOT: G32,000,000
+OL,16,     CMILLIONAIRE MAKER: GHLXS96507
 OL,18,    BJACKPOT WINNERS: G0 (Rollover)
 OL,22,C]D     National Lottery Results
 OL,23,C]A    www.national-lottery.co.uk
@@ -42,17 +42,17 @@ PN,29903
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F299A1797548405
+OL,0,        ECIMSBORACLE     F299A1797634804
 OL,1,Q ~k4k7"!1{$z5###############G3/4Qk
 OL,2,Q/$+.!*% / /$/*%,.!  CNATIONAL LOTTERYQj
 OL,3,Q5                       CRESULTS     Qj
 OL,4,Q#######################################
 OL,5,             MCTHUNDERBALL
-OL,7,      GWEDNESDAY 16 DECEMBER 2026
-OL,9,          MF05  07  29  36  39
-OL,11,           MCTHUNDERBALL: G13
+OL,7,        GFRIDAY 18 DECEMBER 2026
+OL,9,          MF02  06  07  24  37
+OL,11,           MCTHUNDERBALL: G07
 OL,14,        BNEXT JACKPOT: G500,000
-OL,16,   FDraw _4027 - Excalibur5 - Set T2
+OL,16,   FDraw _4028 - Excalibur5 - Set T2
 OL,18,    BJACKPOT WINNERS: G0 (Rollover)
 OL,22,C]D     National Lottery Results
 OL,23,C]A    www.national-lottery.co.uk
@@ -62,7 +62,7 @@ PN,29904
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F299A1797548405
+OL,0,        ECIMSBORACLE     F299A1797634804
 OL,1,Q ~k4k7"!1{$z5###############G4/4Qk
 OL,2,Q/$+.!*% / /$/*%,.!  CNATIONAL LOTTERYQj
 OL,3,Q5                       CRESULTS     Qj

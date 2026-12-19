@@ -1,20 +1,20 @@
 PN,16201
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F162A1797616233
+OL,0,        ECIMSBORACLE     F162A1797660941
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  CCHAMPIONSHIP  Qj
-OL,3,Q5G  TO DECEMBER 18                   Qj
+OL,3,Q5G  TO DECEMBER 19                   Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
 OL,7,G 1FMiddlesbroughB21 12  6  3 40 24G 42
 OL,8,G 2FWolves       B21 12  6  3 37 21G 42
-OL,9,G 3FStoke City   B21 13  2  6 29 22G 41
-OL,10,G 4FWest Brom    B21 11  6  4 32 20G 39
+OL,9,G 3FWest Brom    B22 12  6  4 34 20G 42
+OL,10,G 4FStoke City   B21 13  2  6 29 22G 41
 OL,11,G 5FBirmingham   B21 10  6  5 37 24G 36
 OL,12,G 6FSwansea City B21 10  4  7 34 27G 34
 OL,13,G 7FSouthampton  B21 10  6  5 37 25G 32
-OL,14,G 8FSheff Utd    B21  8  8  5 33 24G 32
+OL,14,G 8FSheff Utd    B22  8  8  6 33 26G 32
 OL,15,G 9FQPR          B21  8  8  5 30 24G 32
 OL,16,G10FWest Ham     B21  8  7  6 42 28G 31
 OL,17,G11FBolton       B21  9  3  9 32 37G 30
@@ -27,10 +27,10 @@ FL,213,219,250,269,8ff,100
 PN,16202
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F162A1797616233
+OL,0,        ECIMSBORACLE     F162A1797660941
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G2/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  CCHAMPIONSHIP  Qj
-OL,3,Q5G  TO DECEMBER 18                   Qj
+OL,3,Q5G  TO DECEMBER 19                   Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
 OL,7,G13FWrexham      B21  7  8  6 24 23G 29
