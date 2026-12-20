@@ -1,19 +1,45 @@
-PN,13900
-SC,0000
+PN,13901
+SC,0001
+CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F139A1797747244
-OL,1,Q~s1{$~k4{$k7"#######################k
+OL,0,        ECIMSBORACLE     F139A1797769601
+OL,1,Q~s1{$~k4{$k7"###################G1/2
 OL,2,Q,.!/  +.!/*%*%    Wh7} W{${$jwjw Qj
 OL,3,Q5CNews.. News..  W /*%/ W/.!/*%/*-*%WQj
 OL,4,Q#######################################
-OL,5,CFOOTBALLFGianluigi Donnarumma's latest
-OL,6,Fhowler for Manchester City was met
-OL,7,Fwith sheer disbelief at Etihad Stadium
-OL,8,Fon Saturday.
-OL,10,CFOOTBALLFTottenham Hotspur desperately
-OL,11,Fneed a goalscorer, with Dominic
-OL,12,FSolanke missing a sitter in the defeat
-OL,13,Fat Liverpool and penalties proving...
+OL,5,CBOXINGFDevin Haney says a welterweight
+OL,6,Funification bout with Ryan Garcia is
+OL,7,Fthe "biggest fight in boxing" after
+OL,8,Fbeating Liam Paro by unanimous...
+OL,10,CFOOTBALLFTony Pulis explains what
+OL,11,FManchester United boss Mauricio
+OL,12,FPochettino needs from any January
+OL,13,Fsignings, and why a tweak in playin...
+OL,15,CFOOTBALLFGianluigi Donnarumma's latest
+OL,16,Fhowler for Manchester City was met
+OL,17,Fwith sheer disbelief at Etihad Stadium
+OL,18,Fon Saturday.
+OL,22,CSource: BBC Sport
+OL,23,A]
+OL,24,AFootball B Rugby  CCricket  FSport Ind
+FL,140,184,170,130,8ff,8ff
+PN,13902
+SC,0002
+CT,20,T
+PS,c008
+OL,0,        ECIMSBORACLE     F139A1797769601
+OL,1,Q~s1{$~k4{$k7"###################G2/2
+OL,2,Q,.!/  +.!/*%*%    Wh7} W{${$jwjw Qj
+OL,3,Q5CNews.. News..  W /*%/ W/.!/*%/*-*%WQj
+OL,4,Q#######################################
+OL,5,CBOXINGFAnthony Cacace retains the WBA
+OL,6,Fsuper-featherweight title with a
+OL,7,Funanimous points win over Nick Ball
+OL,8,Ffollowing a gruelling battle in...
+OL,10,CCRICKETFEmilio Gay defends Harry Brook
+OL,11,Fafter the England vice-captain
+OL,12,Fsuccumbs to an ugly dismissal on day
+OL,13,Fthree of the first Test against Sou...
 OL,15,CCRICKETFJoe Root's emotional century
 OL,16,Fpushes his England team closer to a
 OL,17,Fsignificant win in the first Test

@@ -2,24 +2,24 @@ PN,41701
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1797748184
-OL,1,Qk7jw=hw}j5jwj5"##################G1/3
+OL,0,        ECIMSBORACLE     F417A1797769635
+OL,1,Qk7jw=hw}j5jwj5"##################G1/4
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      SUN 20 DEC 2026 06:29
-OL,7,  FWATERLOO & CITY LINE: service
-OL,8,  Foperates 0600 until 0030, Monday to
-OL,9,  FFriday only. There is no service on
-OL,10,  FSaturdays, Sundays and on bank/public
-OL,11,  Fholidays. Services finish at around
-OL,12,  F2320 Christmas Eve.
-OL,13,  F
-OL,14,  FNormal services on all other lines.
-OL,15,  F
-OL,16,  F
-OL,17,  F
-OL,18,  F
+OL,5,BUNDERGROUND:      SUN 20 DEC 2026 12:27
+OL,7,  FDISTRICT LINE: Minor delays between
+OL,8,  FEarl's Court and Kensington (Olympia)
+OL,9,  Fdue to a train being damaged by
+OL,10,  Fvandalism. GOOD SERVICE on the rest
+OL,11,  Fof the line.
+OL,12,  F
+OL,13,  FWATERLOO & CITY LINE: service
+OL,14,  Foperates 0600 until 0030, Monday to
+OL,15,  FFriday only. There is no service on
+OL,16,  FSaturdays, Sundays and on bank/public
+OL,17,  Fholidays. Services finish at around
+OL,18,  F2320 Christmas Eve.
 OL,20,                         Cmore followsH>
 OL,21,A]DTravel Index..160  World Clock..168
 OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
@@ -29,12 +29,39 @@ PN,41702
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1797748184
-OL,1,Qk7jw=hw}j5jwj5"##################G2/3
+OL,0,        ECIMSBORACLE     F417A1797769635
+OL,1,Qk7jw=hw}j5jwj5"##################G2/4
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     SUN 20 DEC 2026 06:29
+OL,5,BUNDERGROUND:      SUN 20 DEC 2026 12:27
+OL,7,  FNormal services on all other lines.
+OL,8,  F
+OL,9,  F
+OL,10,  F
+OL,11,  F
+OL,12,  F
+OL,13,  F
+OL,14,  F
+OL,15,  F
+OL,16,  F
+OL,17,  F
+OL,18,  F
+OL,20,                         Cmore followsH>
+OL,21,A]DTravel Index..160  World Clock..168
+OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
+OL,24,ATrains  BRoads   CFlights  FWorld Clock
+FL,167,164,176,168,8ff,160
+PN,41703
+SC,0003
+CT,20,T
+PS,C008
+OL,0,        ECIMSBORACLE     F417A1797769635
+OL,1,Qk7jw=hw}j5jwj5"##################G3/4
+OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
+OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
+OL,4,Q########### LONDON REGIONAL TRANSPORT #
+OL,5,BLONDON BUSES:     SUN 20 DEC 2026 12:27
 OL,7,  FROUTES 110, 190, 267, H91, N9 +1:
 OL,8,  FKING STREET W6: Left turn into
 OL,9,  FStudland Street blocked.
@@ -52,16 +79,16 @@ OL,21,A]DTravel Index..160  World Clock..168
 OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
 OL,24,ATrains  BRoads   CFlights  FWorld Clock
 FL,167,164,176,168,8ff,160
-PN,41703
-SC,0003
+PN,41704
+SC,0004
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1797748184
-OL,1,Qk7jw=hw}j5jwj5"##################G3/3
+OL,0,        ECIMSBORACLE     F417A1797769635
+OL,1,Qk7jw=hw}j5jwj5"##################G4/4
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     SUN 20 DEC 2026 06:29
+OL,5,BLONDON BUSES:     SUN 20 DEC 2026 12:27
 OL,7,  FROUTES 123, 217, 231, 444: WESTBURY
 OL,8,  FAVENUE, N22: Until 17:00 on Friday 8
 OL,9,  FJanuary, ROUTES 123 217 231 and 444

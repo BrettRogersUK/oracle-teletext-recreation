@@ -2,26 +2,26 @@ PN,41401
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F414A1797747306
+OL,0,        ECIMSBORACLE     F414A1797769657
 OL,1,T]W^   ~   ||%                    G1/2
 OL,2,T]W^  :! p{?     Q jj51~{4k7jujwjw=
 OL,3,T]W^ b(nb|4   Q+..!/$/*%*%*%/*-*%/
 OL,4,T]W^ $ 0hF 5W         S]D  MONDAY T
 OL,5,T]W^  &h?{%
-OL,6,T]R^    z,  G Rain at times.
+OL,6,T]R^    z,  G Cloudy, drizzle.
 OL,7,T]R^  "%59t G  Max 5c
-OL,8,T]R^up  %hF 7R
-OL,9,T]R^   ??   B Rain at times.
+OL,8,T]R^up  %hF 6R
+OL,9,T]R^   ??   B Cloudy, drizzle.
 OL,10,T]F 8R         BMax 6c
 OL,11,T]R^h.   '  
 OL,12,T]R^"5      j0
-OL,13,T]R^ 5   `  jF 6S   C Rain at times.
-OL,14,T]S^x% R b}~S     CMax 9c
-OL,15,T]S^5    !ju|t0  CWSW wind
-OL,16,T]S^      zF 7S7
+OL,13,T]R^ 5   `  jF 6S   C Cloudy,
+OL,14,T]S^x% R b}~S     Cdrizzle.
+OL,15,T]S^5    !ju|t0  CMax 8c
+OL,16,T]S^      zF 6S7  CWSW wind
 OL,17,T]S^   (|?!
 OL,18,T]S^    ""+o#  G** Little
-OL,19,T]S^      |F 9S?     GChange **
+OL,19,T]S^      |F 8S?     GChange **
 OL,20,T]S^    xF 9S?;?
 OL,21,T]S^   n'#'         S]DIndex on 400T]]
 OL,22,C]D          WEATHER DATA BY
@@ -32,17 +32,17 @@ PN,41402
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F414A1797747306
+OL,0,        ECIMSBORACLE     F414A1797769657
 OL,1,Qjj51~{4k7jujwjw= #############C2/2Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/FCUK - TWO DAY    Qj
 OL,3,Q5C              R B CWEATHERWATCH    Qj
 OL,4,Q-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.
-OL,6,CMONDAY:FCloudy with spells of rain at
-OL,7,Ftimes across southern and central
+OL,6,CMONDAY:FDamp and cloudy with patchy
+OL,7,Fdrizzle across southern and central
 OL,8,Fareas, while Scotland and the north
-OL,9,Fwill be cloudy with spells of rain at
-OL,10,Ftimes. Expect a light to moderate WSW
-OL,11,Fwind with highs of 9c.
+OL,9,Fwill be damp and cloudy with patchy
+OL,10,Fdrizzle. Expect a light to moderate WSW
+OL,11,Fwind with highs of 10c.
 OL,12,F
 OL,14,CTUESDAY:FRather cloudy and dry in
 OL,15,FEngland and Wales, though parts of
