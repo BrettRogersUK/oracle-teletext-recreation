@@ -2,95 +2,98 @@ PN,41001
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F410A1797683333
+OL,0,        ECIMSBORACLE     F410A1797747295
 OL,1,]DBRITISH AIRWAYS  G]AGatwick/Birmingham
 OL,2,         ]AGatwick arrivals  G\1/4
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR SATURDAY 19DEC
-OL,6,BA2583FLyon        C1155B  expected 1137
-OL,7,BA2551FGeneva      C1155B  expected 1136
-OL,8,BA8088FBIO         C1200B
-OL,9,BA2581FLyon        C1210B  expected 1238
-OL,10,BA8060FBarcelona   C1220B  expected 1227
-OL,12,BA2595FTRN         C1225B  expected 1213
-OL,13,BA2591FVerona      C1255B  expected 1241
-OL,14,BA2619FINN         C1310B  expected 1300
-OL,15,BA2585FGNB         C1315B  expected 1312
-OL,16,BA2671FPalma       C1320B  expected 1308
-OL,17,BA2553FGeneva      C1330B  expected 1313
-OL,19,BA2661FFaro        C1340B  expected 1326
-OL,20,BA2625FSZG         C1350B  expected 1340
-OL,21,BA2641FMalaga      C1405B  expected 1346
-OL,22,BA8044FFLR         C1410B
-OL,23,BA2811FMarrakech   C1430B  expected 1441
+OL,5,G]A FLIGHT ARRIVALS FOR SUNDAY 20DEC
+OL,6,BA2305FDoha        C0555B  landed 0607
+OL,7,BA2204FPUJ         C0705B  expected 0655
+OL,8,BA2036FOrlando     C0730B  expected 0744
+OL,9,BA2156FANU         C0740B  expected 0736
+OL,10,BA2158FUVF         C0800B  expected 0809
+OL,12,BA2241FRIX         C0815B  expected 0802
+OL,13,BA8086FBIO         C0840B
+OL,14,BA1481FGlasgow     C0840B  expected 0837
+OL,15,BA8053FSeville     C0850B  expected 0857
+OL,16,BA2202FCUN         C0900B  expected 0852
+OL,17,BA2152FBGI         C0905B  expected 1040
+OL,19,BA8058FBarcelona   C0920B
+OL,20,BA2262FKIN         C1015B  expected 1052
+OL,21,BA4225FMadrid      C1050B
+OL,22,BA2583FLyon        C1100B  expected 1052
+OL,23,BA2581FLyon        C1135B  expected 1123
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff
 PN,41002
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F410A1797683333
+OL,0,        ECIMSBORACLE     F410A1797747295
 OL,1,]DBRITISH AIRWAYS  G]AGatwick/Birmingham
 OL,2,         ]AGatwick arrivals  G\2/4
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR SATURDAY 19DEC
-OL,6,BA8066FBarcelona   C1445B
-OL,7,BA2635FINN         C1450B  expected 1442
-OL,8,BA3274FCMF         C1535B  expected 1520
-OL,9,BA2557FGeneva      C1540B
-OL,10,BA2809FAGA         C1550B  expected 1537
-OL,12,BA8072FBarcelona   C1610B
-OL,13,BA2627FSZG         C1650B
-OL,14,BA2044FCMB         C1700B  expected 1658
-OL,15,BA2621FINN         C1730B
-OL,16,BA2701FTenerife    C1835B  expected 1834
-OL,17,BA8074FBarcelona   C1845B
-OL,19,BA4238FMadrid      C1900B  expected 1841
-OL,20,BA2597FTRN         C1905B
-OL,21,BA8090FBIO         C1905B
-OL,22,BA2559FGeneva      C1910B
-OL,23,BA8046FFLR         C1915B
+OL,5,G]A FLIGHT ARRIVALS FOR SUNDAY 20DEC
+OL,6,BA2521FJersey      C1135B  expected 1141
+OL,7,BA2625FSZG         C1155B  expected 1140
+OL,8,BA2551FGeneva      C1200B  expected 1158
+OL,9,BA8060FBarcelona   C1220B
+OL,10,BA2619FINN         C1220B  expected 1208
+OL,12,BA8062FBarcelona   C1250B
+OL,13,BA2595FTRN         C1300B  expected 1250
+OL,14,BA2621FINN         C1325B  expected 1311
+OL,15,BA2587FGNB         C1340B  expected 1325
+OL,16,BA2817FALG         C1355B  expected 1337
+OL,17,BA2661FFaro        C1400B  expected 1418
+OL,19,BA2641FMalaga      C1400B  expected 1408
+OL,20,BA2615FMalta       C1425B  expected 1410
+OL,21,BA8044FFLR         C1425B
+OL,22,BA2553FGeneva      C1435B  expected 1415
+OL,23,BA8066FBarcelona   C1445B
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff
 PN,41003
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F410A1797683333
+OL,0,        ECIMSBORACLE     F410A1797747295
 OL,1,]DBRITISH AIRWAYS  G]AGatwick/Birmingham
 OL,2,         ]AGatwick arrivals  G\3/4
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR SATURDAY 19DEC
-OL,6,BA8098FSCQ         C1920B
-OL,7,BA2623FINN         C1930B
-OL,8,BA2617FMalta       C2015B
-OL,9,BA2719FFNC         C2035B
-OL,10,BA2629FSZG         C2035B
-OL,12,BA2643FMalaga      C2115B
-OL,13,BA2663FFaro        C2145B
-OL,14,BA2813FMarrakech   C2215B
-OL,15,BA2713FGran CanariaC2255B
-OL,16,BA2703FTenerife    C2325B
+OL,5,G]A FLIGHT ARRIVALS FOR SUNDAY 20DEC
+OL,6,BA2811FMarrakech   C1450B  expected 1503
+OL,7,BA8068FBarcelona   C1515B
+OL,8,BA2705FLanzarote   C1525B  expected 1559
+OL,9,BA2555FGeneva      C1530B  expected 1510
+OL,10,BA2523FJersey      C1555B
+OL,12,BA2701FTenerife    C1610B  expected 1629
+OL,13,BA2717FFNC         C1630B  expected 1640
+OL,14,BA2243FRIX         C1645B
+OL,15,BA2627FSZG         C1745B
+OL,16,BA8096FMalaga      C1850B
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff
 PN,41004
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F410A1797683333
+OL,0,        ECIMSBORACLE     F410A1797747295
 OL,1,]DBRITISH AIRWAYS  G]AGatwick/Birmingham
 OL,2,         ]ABirmingham arrivalsG\4/4
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
-OL,5,G]A FLIGHT ARRIVALS FOR SATURDAY 19DEC
-OL,6,BA4109FIsle of Man C1525B
-OL,7,BA8894FBelfast     C1615B
-OL,8,BA2112FDublin      C1630B
-OL,9,BA8932FDublin      C1830B
-OL,10,BA8896FBelfast     C1910B
-OL,12,BA8858FDublin      C1930B
+OL,5,G]A FLIGHT ARRIVALS FOR SUNDAY 20DEC
+OL,6,BA2102FDublin      C0750B  expected 0726
+OL,7,BA8892FBelfast     C0805B
+OL,8,BA8930FDublin      C0840B
+OL,9,BA2126FDublin      C1050B
+OL,10,BA8998FBelfast     C1125B
+OL,12,BA4109FIsle of Man C1155B
+OL,13,BA4482FDoha        C1240B  expected 1251
+OL,14,BA8886FBelfast     C1455B
+OL,15,BA8894FBelfast     C1615B
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff

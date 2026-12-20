@@ -1,24 +1,24 @@
 PN,16401
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F164A1797683263
+OL,0,        ECIMSBORACLE     F164A1797747219
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-   CLEAGUE TWO   Qj
-OL,3,Q5G  TO DECEMBER 19                   Qj
+OL,3,Q5G  TO DECEMBER 20                   Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
-OL,7,G 1FSalford City B20 11  4  5 31 22G 37
-OL,8,G 2FBarnet       B18 10  6  2 35 21G 36
-OL,9,G 3FChesterfield B19 10  4  5 34 22G 34
-OL,10,G 4FTranmere     B19  8  7  4 29 22G 31
-OL,11,G 5FWalsall      B18  7  9  2 28 16G 30
-OL,12,G 6FGrimsby Town B19  8  6  5 33 23G 30
-OL,13,G 7FPort Vale    B19  8  4  7 26 25G 28
-OL,14,G 8FCrewe AlexandB20  6 10  4 29 30G 28
-OL,15,G 9FYork City    B19  7  6  6 31 27G 27
-OL,16,G10FFleetwood    B19  7  6  6 24 21G 27
-OL,17,G11FExeter City  B19  7  6  6 16 13G 27
-OL,18,G12FGillingham   B19  7  6  6 27 28G 27
+OL,7,G 1FBarnet       B19 10  7  2 36 22G 37
+OL,8,G 2FSalford City B20 11  4  5 31 22G 37
+OL,9,G 3FChesterfield B20 10  4  6 35 25G 34
+OL,10,G 4FTranmere     B20  8  8  4 30 23G 32
+OL,11,G 5FGrimsby Town B20  8  7  5 34 24G 31
+OL,12,G 6FPort Vale    B20  9  4  7 29 26G 31
+OL,13,G 7FWalsall      B19  7  9  3 29 18G 30
+OL,14,G 8FYork City    B20  8  6  6 35 28G 30
+OL,15,G 9FGillingham   B20  8  6  6 28 28G 30
+OL,16,G10FExeter City  B20  7  7  6 18 15G 28
+OL,17,G11FCrewe AlexandB20  6 10  4 29 30G 28
+OL,18,G12FAcc Stanley  B20  6  9  5 32 26G 27
 OL,21,                           C       >>>>>
 OL,22,W]A  Use 'HOLD' button if required
 OL,23,A] GSport headlines 130  Football 140
@@ -27,24 +27,24 @@ FL,213,219,250,269,8ff,100
 PN,16402
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F164A1797683263
+OL,0,        ECIMSBORACLE     F164A1797747219
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G2/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-   CLEAGUE TWO   Qj
-OL,3,Q5G  TO DECEMBER 19                   Qj
+OL,3,Q5G  TO DECEMBER 20                   Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
-OL,7,G13FCheltenham   B19  8  3  8 31 34G 27
-OL,8,G14FNewport      B19  5  9  5 30 26G 24
-OL,9,G15FAcc Stanley  B19  5  9  5 29 25G 24
-OL,10,G16FColchester   B19  5  6  8 20 26G 21
-OL,11,G17FRochdale     B19  6  3 10 25 35G 21
-OL,12,G18FShrewsbury   B19  6  3 10 24 37G 21
-OL,13,G19FOldham       B19  5  5  9 20 28G 20
-OL,14,G20FBristol      B19  6  2 11 21 30G 20
-OL,15,G21FNorthampton  B19  4  7  8 14 19G 19
-OL,16,G22FSwindon Town B19  5  4 10 16 28G 19
-OL,17,G23FCrawley Town B18  4  6  8 19 27G 18
-OL,18,G24FRotherham    B18  3  7  8 23 30G 16
+OL,7,G13FFleetwood    B19  7  6  6 24 21G 27
+OL,8,G14FCheltenham   B20  8  3  9 31 35G 27
+OL,9,G15FNewport      B20  5 10  5 30 26G 25
+OL,10,G16FRochdale     B20  7  3 10 26 35G 24
+OL,11,G17FShrewsbury   B20  7  3 10 26 38G 24
+OL,12,G18FColchester   B19  5  6  8 20 26G 21
+OL,13,G19FOldham       B20  5  6  9 20 28G 21
+OL,14,G20FNorthampton  B20  4  8  8 16 21G 20
+OL,15,G21FBristol      B20  6  2 12 21 31G 20
+OL,16,G22FSwindon Town B20  5  5 10 17 29G 20
+OL,17,G23FCrawley Town B19  4  6  9 20 31G 18
+OL,18,G24FRotherham    B19  3  7  9 24 33G 16
 OL,21,                           C       >>>>>
 OL,22,W]A  Use 'HOLD' button if required
 OL,23,A] GSport headlines 130  Football 140

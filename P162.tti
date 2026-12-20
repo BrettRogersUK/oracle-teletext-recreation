@@ -1,24 +1,24 @@
 PN,16201
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F162A1797683262
+OL,0,        ECIMSBORACLE     F162A1797747218
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  CCHAMPIONSHIP  Qj
-OL,3,Q5G  TO DECEMBER 19                   Qj
+OL,3,Q5G  TO DECEMBER 20                   Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
-OL,7,G 1FMiddlesbroughB21 12  6  3 40 24G 42
-OL,8,G 2FWolves       B21 12  6  3 37 21G 42
+OL,7,G 1FMiddlesbroughB22 13  6  3 41 24G 45
+OL,8,G 2FWolves       B22 12  6  4 38 24G 42
 OL,9,G 3FWest Brom    B22 12  6  4 34 20G 42
-OL,10,G 4FStoke City   B21 13  2  6 29 22G 41
-OL,11,G 5FBirmingham   B21 10  6  5 37 24G 36
-OL,12,G 6FSwansea City B21 10  4  7 34 27G 34
-OL,13,G 7FSouthampton  B21 10  6  5 37 25G 32
-OL,14,G 8FSheff Utd    B22  8  8  6 33 26G 32
-OL,15,G 9FQPR          B21  8  8  5 30 24G 32
-OL,16,G10FWest Ham     B21  8  7  6 42 28G 31
-OL,17,G11FBolton       B21  9  3  9 32 37G 30
-OL,18,G12FNorwich City B21  8  5  8 41 32G 29
+OL,10,G 4FStoke City   B22 13  3  6 32 25G 42
+OL,11,G 5FBirmingham   B22 10  6  6 37 26G 36
+OL,12,G 6FSouthampton  B22 11  6  5 40 27G 35
+OL,13,G 7FSwansea City B22 10  5  7 35 28G 35
+OL,14,G 8FWest Ham     B22  9  7  6 44 28G 34
+OL,15,G 9FNorwich City B22  9  5  8 44 33G 32
+OL,16,G10FSheff Utd    B22  8  8  6 33 26G 32
+OL,17,G11FQPR          B22  8  8  6 31 26G 32
+OL,18,G12FWrexham      B22  8  8  6 26 24G 32
 OL,21,                           C       >>>>>
 OL,22,W]A  Use 'HOLD' button if required
 OL,23,A] GSport headlines 130  Football 140
@@ -27,24 +27,24 @@ FL,213,219,250,269,8ff,100
 PN,16202
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F162A1797683262
+OL,0,        ECIMSBORACLE     F162A1797747218
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G2/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  CCHAMPIONSHIP  Qj
-OL,3,Q5G  TO DECEMBER 19                   Qj
+OL,3,Q5G  TO DECEMBER 20                   Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
-OL,7,G13FWrexham      B21  7  8  6 24 23G 29
-OL,8,G14FPortsmouth   B21  8  5  8 23 23G 29
-OL,9,G15FBlackburn    B21  8  5  8 29 31G 29
-OL,10,G16FCardiff City B21  6  7  8 36 40G 25
-OL,11,G17FCharlton     B21  6  6  9 21 30G 24
-OL,12,G18FMillwall     B21  6  5 10 29 35G 23
-OL,13,G19FLincoln      B21  5  5 11 21 36G 20
-OL,14,G20FBristol City B21  5  4 12 19 37G 19
-OL,15,G21FDerby County B21  4  6 11 19 36G 18
-OL,16,G22FWatford      B21  4  5 12 19 36G 17
-OL,17,G23FBurnley      B21  2 10  9 27 40G 16
-OL,18,G24FPreston NE   B21  3  5 13 21 37G 14
+OL,7,G13FBolton       B22  9  3 10 34 40G 30
+OL,8,G14FPortsmouth   B22  8  5  9 23 24G 29
+OL,9,G15FBlackburn    B22  8  5  9 31 34G 29
+OL,10,G16FCardiff City B22  7  7  8 40 41G 28
+OL,11,G17FCharlton     B22  6  7  9 22 31G 25
+OL,12,G18FMillwall     B22  6  6 10 30 36G 24
+OL,13,G19FLincoln      B22  5  6 11 22 37G 21
+OL,14,G20FWatford      B22  5  5 12 22 38G 20
+OL,15,G21FDerby County B22  4  7 11 20 37G 19
+OL,16,G22FBristol City B22  5  4 13 20 41G 19
+OL,17,G23FBurnley      B22  2 11  9 30 43G 17
+OL,18,G24FPreston NE   B22  3  6 13 22 38G 15
 OL,21,                           C       >>>>>
 OL,22,W]A  Use 'HOLD' button if required
 OL,23,A] GSport headlines 130  Football 140

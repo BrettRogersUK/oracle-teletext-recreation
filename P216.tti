@@ -2,19 +2,19 @@ PN,21601
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F216A1797681603
+OL,0,        ECIMSBORACLE     F216A1797725103
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSUNDAY   QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DMONDAY   QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,G                   G
-OL,5,F01.10 GWeather for the       BX20.12.G
-OL,6,       GWeek Ahead
-OL,7,F01.15 GBBC News
-OL,8,F06.00 GBBC News
-OL,9,F08.20 GMatch of the Day
-OL,10,F09.30 GAnimal Park: Christmas Special
-OL,11,F10.15 GMy Life at Christmas with
-OL,12,       GAnita Rani: Charlene White
+OL,5,F00.50 GThe Graham Norton     BX21.12.G
+OL,6,       GShow
+OL,7,F01.40 GWeather for the Week Ahead
+OL,8,F01.45 GBBC News
+OL,9,F06.00 GBreakfast
+OL,10,F09.30 GMorning Live Christmas Best
+OL,11,       GBits
+OL,12,F10.30 GAnimal Park: Christmas Special
 OL,13,F11.15 GHomes Under the Hammer
 OL,19,
 OL,20,X12.15G   FAfternoon programmes followH>
@@ -27,7 +27,7 @@ PN,21602
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F216A1797681603
+OL,0,        ECIMSBORACLE     F216A1797725103
 OL,1,B]ADADVERTISEMENT     BBC1 FOLLOWSH>>>>
 OL,2,D]Sx|t  `<<th4xl0|h4l<h<$
 OL,3,D]S/S  j55j5j5j5j5j= H G]A PRESS  D]
@@ -49,27 +49,20 @@ PN,21603
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F216A1797681603
+OL,0,        ECIMSBORACLE     F216A1797725103
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSUNDAY   QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DMONDAY   QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,                    G
-OL,5,F12.15 GBargain Hunt:     B    X20.12.G
-OL,6,       GChristmas Special
-OL,7,F13.00 GBBC News
-OL,8,F13.10 GWeather for the Week Ahead
-OL,9,F13.15 GSongs of Praise: A
-OL,10,       GChristmas...
-OL,11,F13.50 GThe Great British Sewing
-OL,12,       GBee...
-OL,13,F14.50 GWild London
-OL,14,F15.50 GCountryfile, including Weather
-OL,15,       Gfor the Week Ahead
-OL,16,F16.50 GBBC News
-OL,17,F17.05 GLook North (Yorkshire)
-OL,18,F17.15 GGhostbusters: Frozen Empire
+OL,5,F12.15 GBargain Hunt      B    X21.12.G
+OL,6,F13.00 GBBC News at One including Look
+OL,7,       GNorth (Yorkshire)
+OL,8,F14.00 GKung Fu Panda FFILM
+OL,9,F15.30 GNativity Rocks! FFILM
+OL,10,F17.05 GPointless Celebrities:
+OL,11,       GChristmas Special
 OL,19,
-OL,20,X19.00G   FEvening programmes followH>
+OL,20,X18.00G   FEvening programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DMUNSECURED LOANSAH48hr PAYOUTDIp191
 OL,23,C] APLAY WINNING COMBINATIONSDONAp193
@@ -79,24 +72,26 @@ PN,21604
 SC,0004
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F216A1797681603
+OL,0,        ECIMSBORACLE     F216A1797725103
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSUNDAY   QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DMONDAY   QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,                    G
-OL,5,F19.00 GAntiques Roadshow:B    X20.12.G
-OL,6,       GUnseen Treasures
-OL,7,F20.00 GThe Other Bennet Sister:
-OL,8,       GBecoming Mrs Hayward
-OL,9,F20.30 GThe Other Bennet Sister:
-OL,10,       GBecoming Mrs Hayward
-OL,11,F21.00 GDeath in Paradise: Christmas
-OL,12,       GSpecial
-OL,13,F22.30 GBBC News and Weather
-OL,14,F22.55 GLook North (Yorkshire)
-OL,15,F23.00 GThe Idea of You FFILM
+OL,5,F18.00 GBBC News          B    X21.12.G
+OL,6,F18.20 GLook North (Yorkshire)
+OL,7,F18.30 GCelebrity Escape to the
+OL,8,       GCountry
+OL,9,F19.30 GEastEnders
+OL,10,F20.00 GThe Other Bennet Sister:
+OL,11,       GBecoming Mrs Hayward
+OL,12,F20.30 GCreature Comforts: Merry
+OL,13,       GChristmas Everybody!
+OL,14,F21.00 GCracking Job Gromit: Aardman
+OL,15,       Gat 50
+OL,16,F22.00 GBBC News and Weather
+OL,17,F22.30 GLook North (Yorkshire)
 OL,19,
-OL,20,X01.10G   FMorning programmes followH>
+OL,20,X00.50G   FMorning programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]AMCHERISHED NUMBER PLATES DPAGE 293
 OL,23,C] APLAY WINNING COMBINATIONSDONAp193
