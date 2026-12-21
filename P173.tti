@@ -1,12 +1,12 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797832977
+OL,0,        ECIMSBORACLE     F173A1797877752
 OL,1,Q~+${$h7-ju?jw"!#################G1/8
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G2nd Test NZL 1st     BAdelaide     Qj
 OL,4,Q#######################################
-OL,5,CAUSTRALIA 363 & 223-4
+OL,5,CAUSTRALIA 363 & 273
 OL,6,CNEW ZEALAND 384 & 329-8d
 OL,7,BLatham   Flbw b Starc             G  82
 OL,8,BConway   Fc Carey b Boland        G  61
@@ -23,19 +23,19 @@ OL,18,CExs 12  TOTAL (all out, 131.3 ov)G  384
 OL,19,FStarc    G28-7-73-3FBoland   G24-8-47-2
 OL,20,FNeser    G23-6-63-1FSwepsonG28.3-6-93-3
 OL,21,FGreen    G16-1-56-1FRenshaw  G11-1-40-0
-OL,22,EAustralia require 128 runs to win with
+OL,22,ENew Zealand win by 77 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17302
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797832977
+OL,0,        ECIMSBORACLE     F173A1797877752
 OL,1,Q~+${$h7-ju?jw"!#################G2/8
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G2nd Test AUS 1st     BAdelaide     Qj
 OL,4,Q#######################################
-OL,5,CAUSTRALIA 363 & 223-4
+OL,5,CAUSTRALIA 363 & 273
 OL,6,CNEW ZEALAND 384 & 329-8d
 OL,7,BRenshaw  Fc Mitchell b Smith      G   3
 OL,8,BHead     Fb Smith                 G 151
@@ -52,19 +52,19 @@ OL,18,CExs 13  TOTAL (all out, 116.5 ov)G  363
 OL,19,FDuffy    G18-1-89-0FSmith    G23-8-45-5
 OL,20,FFisher   G21-3-97-1FRae    G26.5-8-64-4
 OL,21,FPhillips G18-2-43-0FRavindra G10-0-17-0
-OL,22,EAustralia require 128 runs to win with
+OL,22,ENew Zealand win by 77 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17303
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797832977
+OL,0,        ECIMSBORACLE     F173A1797877752
 OL,1,Q~+${$h7-ju?jw"!#################G3/8
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G2nd Test NZL 2nd     BAdelaide     Qj
 OL,4,Q#######################################
-OL,5,CAUSTRALIA 363 & 223-4
+OL,5,CAUSTRALIA 363 & 273
 OL,6,CNEW ZEALAND 384 & 329-8d
 OL,7,BLatham   Fc Carey b Neser         G  16
 OL,8,BConway   Fc Renshaw b Green       G  86
@@ -80,7 +80,7 @@ OL,18,CExs 10  TOTAL (8 dec, 90.5 ov)   G  329
 OL,19,FStarc    G10-1-40-0FBoland   G20-5-54-3
 OL,20,FRenshaw  G10-1-27-0FNeser    G18-1-60-3
 OL,21,FSwepsonG24.5-1-93-0FGreen     G8-0-49-1
-OL,22,EAustralia require 128 runs to win with
+OL,22,ENew Zealand win by 77 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
@@ -88,30 +88,37 @@ OL,26,@rD@MpmrD@XpnsD@TpmsD@_pn
 PN,17304
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797832977
+OL,0,        ECIMSBORACLE     F173A1797877752
 OL,1,Q~+${$h7-ju?jw"!#################G4/8
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G2nd Test AUS 2nd     BAdelaide     Qj
 OL,4,Q#######################################
-OL,5,CAUSTRALIA 363 & 223-4
+OL,5,CAUSTRALIA 363 & 273
 OL,6,CNEW ZEALAND 384 & 329-8d
 OL,7,BHead     Fb Fisher                G  55
 OL,8,BRenshaw  Fc Fisher b Ravindra     G  47
 OL,9,BClayton  Flbw b Fisher            G   3
-OL,10,BSmith    Fnot out                 G 61*
+OL,10,BSmith    Fb Rae                   G  61
 OL,11,BGreen    Frun out (Phillips)      G  40
-OL,18,CExs 17  TOTAL (4 wkts, 62.2 ov)  G  223
-OL,19,FSmith    G15-1-53-0FRae    G10.2-0-42-0
-OL,20,FDuffy    G10-3-22-0FRavindra  G9-2-24-1
-OL,21,FFisher   G12-0-45-2FPhillips  G6-0-30-0
-OL,22,EAustralia require 128 runs to win with
+OL,12,BInglis   Fc Blundell b Fisher     G  23
+OL,13,BCarey    Fc (Young) b Ravindra    G  13
+OL,14,BNeser    Fnot out                 G  8*
+OL,15,BBoland   Fb Fisher                G   0
+OL,16,BStarc    Fc Conway b Rae          G   0
+OL,17,BSwepson  Fc Latham b Ravindra     G   0
+OL,18,CExs 23  TOTAL (all out, 88.1 ov) G  273
+OL,19,FSmith    G20-3-63-0FRae      G17-3-52-2
+OL,20,FDuffy    G13-3-40-0FRavindrG13.1-3-28-3
+OL,21,FFisher   G18-4-48-4FPhillips  G7-1-30-0
+OL,22,ENew Zealand win by 77 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
+OL,26,@uD@MpmuD@Spn
 PN,17305
 SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797832977
+OL,0,        ECIMSBORACLE     F173A1797877752
 OL,1,Q~+${$h7-ju?jw"!#################G5/8
 OL,2,Q+.!/*%/"-'*%/*- / CSA-ENG            Qj
 OL,3,Q5G1st Test ENG 1st     BJohannesburg Qj
@@ -140,7 +147,7 @@ FL,387,388,399,351,8ff,380
 PN,17306
 SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797832977
+OL,0,        ECIMSBORACLE     F173A1797877752
 OL,1,Q~+${$h7-ju?jw"!#################G6/8
 OL,2,Q+.!/*%/"-'*%/*- / CSA-ENG            Qj
 OL,3,Q5G1st Test SA 1st      BJohannesburg Qj
@@ -169,7 +176,7 @@ FL,387,388,399,351,8ff,380
 PN,17307
 SC,0007
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797832977
+OL,0,        ECIMSBORACLE     F173A1797877752
 OL,1,Q~+${$h7-ju?jw"!#################G7/8
 OL,2,Q+.!/*%/"-'*%/*- / CSA-ENG            Qj
 OL,3,Q5G1st Test ENG 2nd     BJohannesburg Qj
@@ -197,7 +204,7 @@ FL,387,388,399,351,8ff,380
 PN,17308
 SC,0008
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1797832977
+OL,0,        ECIMSBORACLE     F173A1797877752
 OL,1,Q~+${$h7-ju?jw"!#################G8/8
 OL,2,Q+.!/*%/"-'*%/*- / CSA-ENG            Qj
 OL,3,Q5G1st Test SA 2nd      BJohannesburg Qj
