@@ -2,26 +2,20 @@ PN,21301
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F213A1797725102
+OL,0,        ECIMSBORACLE     F213A1797811502
 OL,1,Qws#s{pssk#w#{#7k]]##############k
-OL,2,TQj 5*!x'z  0%z]G]DSUNDAY   QA]j
+OL,2,TQj 5*!x'z  0%z]G]DMONDAY   QA]j
 OL,3,TQ*,-,.!./////,/,//./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F00.20 GShop on TV        B    X20.12.G
-OL,6,F03.00 GGrantchester
-OL,7,F03.50 GThe Last to Disappear
-OL,8,F04.45 GUnwind with ITV
-OL,9,F06.00 GJames Martin's French
-OL,10,       GAdventure
-OL,11,F06.30 GSanta Claus: The Movie
-OL,12,F08.20 GNew: Ainsley's Festive
-OL,13,       GFlavours 2026
-OL,14,F09.25 GITV News
-OL,15,F09.30 GNew: Love Your Christmas with
-OL,16,       GAlan Titchmarsh
-OL,17,F11.30 GAinsley's Taste of the Bahamas
+OL,5,F00.30 GMistletoe Murders B    X21.12.G
+OL,6,F01.15 GShop on TV
+OL,7,F03.00 GMotorsport UK
+OL,8,F03.50 GUnwind with ITV
+OL,9,F05.05 GMistletoe Murders
+OL,10,F06.00 GGood Morning Britain
+OL,11,F10.00 GThis Morning
 OL,19,
-OL,20,X12.00G   FAfternoon programmes followH>
+OL,20,X12.30G   FAfternoon programmes followH>
 OL,21,A
 OL,22,G
 OL,23,A]
@@ -31,21 +25,21 @@ PN,21302
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F213A1797725102
+OL,0,        ECIMSBORACLE     F213A1797811502
 OL,1,Qws#s{pssk#w#{#7k]]##############k
-OL,2,TQj 5*!x'z  0%z]G]DSUNDAY   QA]j
+OL,2,TQj 5*!x'z  0%z]G]DMONDAY   QA]j
 OL,3,TQ*,-,.!./////,/,//./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.00 GInside M&S at     B    X20.12.G
-OL,6,       GChristmas
-OL,7,F13.00 GITV News
-OL,8,F13.15 GThe Grinch
-OL,9,F14.55 GFred Claus
-OL,10,F17.10 GITV News
-OL,11,F17.30 GThe Chase Celebrity Christmas
+OL,5,F12.30 GLoose Women       B    X21.12.G
+OL,6,F13.30 GITV Lunchtime News
+OL,7,F13.35 GITV News Calendar
+OL,8,F13.40 GChitty Chitty Bang Bang
+OL,9,F16.25 GTipping Point: Best Ever
+OL,10,       GFinals
+OL,11,F17.00 GThe Chase Celebrity Christmas
 OL,12,       GSpecial
 OL,19,
-OL,20,X18.30G   FEvening programmes followH>
+OL,20,X18.00G   FEvening programmes followH>
 OL,21,A
 OL,22,G
 OL,23,A]
@@ -55,19 +49,26 @@ PN,21303
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F213A1797725102
+OL,0,        ECIMSBORACLE     F213A1797811502
 OL,1,Qws#s{pssk#w#{#7k]]##############k
-OL,2,TQj 5*!x'z  0%z]G]DSUNDAY   QA]j
+OL,2,TQj 5*!x'z  0%z]G]DMONDAY   QA]j
 OL,3,TQ*,-,.!./////,/,//./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F18.30 GNew: The Royal    B    X20.12.G
-OL,6,       GVariety Performance 2026
-OL,7,F21.10 GITV News
-OL,8,F21.25 GThe Fall Guy
-OL,9,F23.45 GMistletoe Murders
+OL,5,F18.00 GFletchers' Family B    X21.12.G
+OL,6,       GFarm at Christmas
+OL,7,F19.00 GITV News Calendar
+OL,8,F19.15 GITV Evening News
+OL,9,F19.30 GMillionaire Hot Seat
+OL,10,F20.00 GEmmerdale
+OL,11,F20.30 GCoronation Street
+OL,12,F21.00 GNew: Accidental Tourist
+OL,13,F22.00 GITV News at Ten
+OL,14,F22.10 GITV News Calendar
+OL,15,F22.15 GMistletoe Murders
+OL,16,F23.10 GMistletoe Murders
 OL,18,
 OL,19,
-OL,20,X00.20G   FMorning programmes followH>
+OL,20,X00.30G   FMorning programmes followH>
 OL,21,A
 OL,22,G
 OL,23,A]

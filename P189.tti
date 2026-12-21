@@ -2,7 +2,7 @@ PN,18901
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F189A1797769573
+OL,0,        ECIMSBORACLE     F189A1797833015
 OL,1,Q{$j5~c1{$z5###################G1/4
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CPREMIERSHIP TABLE    W+.!/*%/"-'*%/Qj
@@ -10,15 +10,15 @@ OL,4,Q#######################################
 OL,5,G  F           B P  W  D  L   PD  BPGPts
 OL,6,G 1FLeicester  B 7  5  0  2  +34  7G 27
 OL,7,G 2FSaracens   B 7  5  0  2  +27  6G 26
-OL,8,G 3FBath       B 7  4  0  3  +37  6G 22
-OL,9,G 4FGloucester B 7  4  0  3  +85  5G 21
-OL,10,G 5FBristol    B 6  4  0  2  +21  4G 20
+OL,8,G 3FBristol    B 7  5  0  2  +33  5G 25
+OL,9,G 4FBath       B 7  4  0  3  +37  6G 22
+OL,10,G 5FGloucester B 7  4  0  3  +85  5G 21
 OL,11,G 6FNorthamptonB 7  3  1  3  +31  6G 20
 OL,12,G 7FSale       B 7  3  1  3  -17  3G 17
 OL,13,G 8FExeter     B 7  1  2  4  -37  7G 15
-OL,14,G 9FHarlequins B 6  2  0  4  -51  6G 14
+OL,14,G 9FHarlequins B 7  2  0  5  -63  6G 14
 OL,15,G10FNewcastle  B 7  1  0  6 -130  5G  9
-OL,22,CSource: BBC Sport, updated 19.12
+OL,22,CSource: BBC Sport, updated 20.12
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
 FL,185,187,189,130,8ff,8ff
@@ -26,7 +26,7 @@ PN,18902
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F189A1797769573
+OL,0,        ECIMSBORACLE     F189A1797833015
 OL,1,Q{$j5~c1{$z5###################G2/4
 OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
 OL,3,Q5CSUPER LEAGUE TABLE W/$/$/*%+.!+.!/$Qj
@@ -55,7 +55,7 @@ PN,18903
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F189A1797769573
+OL,0,        ECIMSBORACLE     F189A1797833015
 OL,1,Q{$j5~c1{$z5###################G3/4
 OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
 OL,3,Q5CWORLD CUP POOL A   W/$/$/*%+.!+.!/$Qj
@@ -73,7 +73,7 @@ PN,18904
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F189A1797769573
+OL,0,        ECIMSBORACLE     F189A1797833015
 OL,1,Q{$j5~c1{$z5###################G4/4
 OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
 OL,3,Q5CWORLD CUP POOL B+C W/$/$/*%+.!+.!/$Qj

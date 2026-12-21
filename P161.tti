@@ -1,16 +1,16 @@
 PN,16101
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F161A1797769574
+OL,0,        ECIMSBORACLE     F161A1797833016
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  CPREMIER LEAGUEQj
-OL,3,Q5G  TO DECEMBER 20                   Qj
+OL,3,Q5G  TO DECEMBER 21                   Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
-OL,7,G 1FArsenal      B15 10  4  1 25 12G 34
+OL,7,G 1FArsenal      B16 11  4  1 28 14G 37
 OL,8,G 2FMan City     B16  9  4  3 32 21G 31
-OL,9,G 3FLiverpool    B16  8  5  3 23 16G 29
-OL,10,G 4FBrighton     B15  8  3  4 28 11G 27
+OL,9,G 3FBrighton     B16  9  3  4 32 11G 30
+OL,10,G 4FLiverpool    B16  8  5  3 23 16G 29
 OL,11,G 5FLeeds United B16  7  6  3 22 12G 27
 OL,12,G 6FBrentford    B16  6  7  3 29 17G 25
 OL,13,G 7FNewcastle    B16  7  4  5 25 21G 25
@@ -25,22 +25,22 @@ FL,213,219,250,269,8ff,100
 PN,16102
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F161A1797769574
+OL,0,        ECIMSBORACLE     F161A1797833016
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G2/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  CPREMIER LEAGUEQj
-OL,3,Q5G  TO DECEMBER 20                   Qj
+OL,3,Q5G  TO DECEMBER 21                   Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
 OL,7,G11FAston Villa  B15  5  7  3 27 23G 22
 OL,8,G12FTottenham    B16  5  5  6 17 17G 20
-OL,9,G13FEverton      B15  4  6  5 17 21G 18
-OL,10,G14FCoventry     B16  5  1 10 17 34G 16
-OL,11,G15FNottm Forest B15  3  6  6 15 20G 15
-OL,12,G16FFulham       B16  2  7  7 15 23G 13
-OL,13,G17FSunderland   B15  3  4  8 12 23G 13
-OL,14,G18FIpswich      B15  3  3  9 18 31G 12
-OL,15,G19FMan United   B15  2  5  8 19 32G 11
-OL,16,G20FC Palace     B15  3  2 10 20 36G 11
+OL,9,G13FNottm Forest B16  4  6  6 17 21G 18
+OL,10,G14FEverton      B16  4  6  6 18 23G 18
+OL,11,G15FCoventry     B16  5  1 10 17 34G 16
+OL,12,G16FSunderland   B16  3  5  8 14 25G 14
+OL,13,G17FFulham       B16  2  7  7 15 23G 13
+OL,14,G18FC Palace     B16  3  3 10 22 38G 12
+OL,15,G19FIpswich      B16  3  3 10 18 35G 12
+OL,16,G20FMan United   B16  2  5  9 21 35G 11
 OL,21,                           C       >>>>>
 OL,22,W]A  Use 'HOLD' button if required
 OL,23,A] GSport headlines 130  Football 140
