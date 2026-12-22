@@ -1,23 +1,21 @@
 PN,10800
 SC,0000
 PS,8000
-OL,0,        ECIMSBORACLE     F108A1797920028
+OL,0,        ECIMSBORACLE     F108A1797962879
 OL,1,V7w3s7s35E
-OL,2,V55555555CRain and wind forecast ahead
-OL,3,Vu5u5u5u5Cof mild Christmas Day
+OL,2,V55555555CMajor Xbox outage resolved
+OL,3,Vu5u5u5u5Cafter gamers were unable to...
 OL,4,G
-OL,5,GThe weather will continue to be very
-OL,6,Gchangeable ahead of Christmas Day with
-OL,7,Gwettest and windiest conditions in
-OL,8,Gnorthern parts of the UK.
-OL,10,GAfter a chilly start to the week,
-OL,11,Gwhich brought snow to the Scottish
-OL,12,Ghills, it will turn much milder by
-OL,13,GChristmas Eve.
-OL,14,C
-OL,15,GThe higher temperatures will be
-OL,16,Gaccompanied by strong winds, with
-OL,17,Ggusts as high as 60mph in some places.
+OL,5,GA major Xbox outage which left some
+OL,6,Ggamers unable to sign in to their Xbox
+OL,7,GLive account and play digital games
+OL,8,Ghas now been resolved.
+OL,10,GAccording to outage tracker
+OL,11,GDowndetector, thousands of people
+OL,12,Greported problems with the service
+OL,13,Gfrom 1030 GMT on Tuesday -
+OL,14,Gparticularly with launching games and
+OL,15,Glogging in.
 OL,19,C
 OL,20,C
 OL,21,FSource: BBC News

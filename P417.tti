@@ -2,21 +2,21 @@ PN,41701
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1797920875
+OL,0,        ECIMSBORACLE     F417A1797963692
 OL,1,Qk7jw=hw}j5jwj5"##################G1/3
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      TUE 22 DEC 2026 06:27
-OL,7,  FLIBERTY: No service while we fix a
-OL,8,  Ffaulty train.
+OL,5,BUNDERGROUND:      TUE 22 DEC 2026 18:21
+OL,7,  FCENTRAL LINE: Minor delays due to
+OL,8,  Ftrain cancellations.
 OL,9,  F
-OL,10,  FNORTHERN LINE: Severe delays between
-OL,11,  FFinchley Central and High Barnet
-OL,12,  Fwhile we respond to a fire alert at
-OL,13,  FWoodside Park. Tickets will be
-OL,14,  Faccepted on London Buses. GOOD
-OL,15,  FSERVICE on the rest of the line.
+OL,10,  FELIZABETH LINE: Severe delays between
+OL,11,  FAbbey Wood and Reading / Heathrow
+OL,12,  Fterminals and MINOR DELAYS between
+OL,13,  FWhitechapel and Shenfield due to an
+OL,14,  Fearlier trespasser on the track at
+OL,15,  FWest Ealing.
 OL,16,  F
 OL,17,  FNormal services on all other lines.
 OL,18,  F
@@ -29,21 +29,21 @@ PN,41702
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1797920875
+OL,0,        ECIMSBORACLE     F417A1797963692
 OL,1,Qk7jw=hw}j5jwj5"##################G2/3
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     TUE 22 DEC 2026 06:27
-OL,7,  FROUTES 110, 190, 267, H91, N9 +1:
-OL,8,  FKING STREET W6: Left turn into
-OL,9,  FStudland Street blocked.
-OL,10,  F
-OL,11,  FROUTES 123, 217, 231, 444: WESTBURY
-OL,12,  FAVENUE, N22: Until 17:00 on Friday 8
-OL,13,  FJanuary, ROUTES 123 217 231 and 444
-OL,14,  Fare on diversion in both directions,
-OL,15,  Fdue to Thames Water works.
+OL,5,BLONDON BUSES:     TUE 22 DEC 2026 18:21
+OL,7,  FROUTES 21, 35, 133, 343, N21 +2:
+OL,8,  FBOROUGH HIGH STREET, SE1: ROUTES 21
+OL,9,  F35 133 343 N21 N133 and N343 heading
+OL,10,  Fsouthbound, are on diversion due to
+OL,11,  FThames Water works taking place on.
+OL,12,  F
+OL,13,  FROUTES 110, 190, 267, H91, N9 +1:
+OL,14,  FKING STREET W6: Left turn into
+OL,15,  FStudland Street blocked.
 OL,16,  F
 OL,17,  F
 OL,18,  F
@@ -56,17 +56,17 @@ PN,41703
 SC,0003
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1797920875
+OL,0,        ECIMSBORACLE     F417A1797963692
 OL,1,Qk7jw=hw}j5jwj5"##################G3/3
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     TUE 22 DEC 2026 06:27
-OL,7,  FROUTES 108, 205, 425: BOW ROAD, E3:
-OL,8,  FROUTES 108, 205, 425 towards
-OL,9,  FLewisham, Marble Arch, Lower Clapton
-OL,10,  Fare on diversion via Bow Flyover due
-OL,11,  Fto works taking place.
+OL,5,BLONDON BUSES:     TUE 22 DEC 2026 18:21
+OL,7,  FROUTES 123, 217, 231, 444: WESTBURY
+OL,8,  FAVENUE, N22: Until 17:00 on Friday 8
+OL,9,  FJanuary, ROUTES 123 217 231 and 444
+OL,10,  Fare on diversion in both directions,
+OL,11,  Fdue to Thames Water works.
 OL,12,  F
 OL,13,  F
 OL,14,  F
