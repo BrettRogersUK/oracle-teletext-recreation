@@ -2,7 +2,7 @@ PN,15501
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F155A1797897599
+OL,0,        ECIMSBORACLE     F155A1797919922
 OL,1,Q1~k4~k4k7jw=hw}j5j5#############GG1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  C   NATIONAL   Qj
 OL,3,Q5CFIXTURES & RESULTS   C   LEAGUE    Qj
@@ -31,7 +31,7 @@ PN,15502
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F155A1797897599
+OL,0,        ECIMSBORACLE     F155A1797919922
 OL,1,Q1~k4~k4k7jw=hw}j5j5#############GG2/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  C   NATIONAL   Qj
 OL,3,Q5CFIXTURES & RESULTS   C   LEAGUE    Qj
@@ -44,6 +44,10 @@ OL,9,F15.00G        SuttonC  v  GSouthend
 OL,10,F15.00G      TamworthC  v  GKidderminste
 OL,11,F15.00G        WokingC  v  GYeovil
 OL,12,F15.00G      WorthingC  v  GAldershot
+OL,14,CTUESDAY 29 DECEMBER
+OL,15,F19.00G  Forest GreenC  v  GSolihull
+OL,16,F19.45G        BostonC  v  GHarrogate
+OL,17,F19.45G    WealdstoneC  v  GEastleigh
 OL,22,CSource: BBC Sport
 OL,23,A] G Use 'HOLD' button if required
 OL,24,ANext League B Tables C News FSport Ind

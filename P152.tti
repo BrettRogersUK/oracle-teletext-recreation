@@ -1,8 +1,9 @@
-PN,15200
-SC,0000
+PN,15201
+SC,0001
+CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F152A1797897595
-OL,1,Q1~k4~k4k7jw=hw}j5j5#############G1/2Qk
+OL,0,        ECIMSBORACLE     F152A1797919918
+OL,1,Q1~k4~k4k7jw=hw}j5j5#############GG1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  C CHAMPIONSHIP Qj
 OL,3,Q5CFIXTURES & RESULTS                 Qj
 OL,4,Q#######################################
@@ -19,6 +20,33 @@ OL,14,F15.00G           QPRC  v  GBristol C
 OL,15,F15.00G         StokeC  v  GWrexham
 OL,16,F15.00G      West HamC  v  GNorwich
 OL,17,F15.00G        WolvesC  v  GSwansea
+OL,19,CTUESDAY 29 DECEMBER
+OL,20,F18.00G       WrexhamC  v  GBlackburn
+OL,21,F19.45G     Bristol CC  v  GStoke
+OL,22,CSource: BBC Sport
+OL,23,A] G Use 'HOLD' button if required
+OL,24,ANext League B Tables C News FSport Ind
+FL,153,160,140,130,8ff,100
+PN,15202
+SC,0002
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F152A1797919918
+OL,1,Q1~k4~k4k7jw=hw}j5j5#############GG2/2
+OL,2,Q/ +.!+.!*%*-'*%/*-*-  C CHAMPIONSHIP Qj
+OL,3,Q5CFIXTURES & RESULTS                 Qj
+OL,4,Q#######################################
+OL,5,CTUESDAY 29 DECEMBER
+OL,6,F19.45G       BurnleyC  v  GLincoln
+OL,7,F19.45G         DerbyC  v  GSheff Utd
+OL,8,F19.45G MiddlesbroughC  v  GBolton
+OL,9,F19.45G      MillwallC  v  GPortsmouth
+OL,10,F19.45G       NorwichC  v  GCharlton
+OL,11,F19.45G       SwanseaC  v  GQPR
+OL,12,F19.45G       WatfordC  v  GWolves
+OL,13,F19.45G     West BromC  v  GPreston
+OL,14,F20.00G    BirminghamC  v  GCardiff
+OL,15,F20.15G   SouthamptonC  v  GWest Ham
 OL,22,CSource: BBC Sport
 OL,23,A] G Use 'HOLD' button if required
 OL,24,ANext League B Tables C News FSport Ind
