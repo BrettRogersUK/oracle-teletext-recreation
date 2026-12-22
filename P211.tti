@@ -2,15 +2,15 @@ PN,21101
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F211A1797811502
+OL,0,        ECIMSBORACLE     F211A1797897902
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DMONDAY   QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DTUESDAY  QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F00.50 GThe Graham Norton B    X21.12.G
-OL,6,       GShow
-OL,7,F01.40 GWeather for the Week Ahead
-OL,8,F01.45 GBBC News
+OL,5,F00.15 GHave I Got 2026   B    X22.12.G
+OL,6,       Gfor You
+OL,7,F00.45 GWeather for the Week Ahead
+OL,8,F00.50 GBBC News
 OL,9,F06.00 GBreakfast
 OL,10,F09.30 GMorning Live Christmas Best
 OL,11,       GBits
@@ -25,18 +25,19 @@ PN,21102
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F211A1797811502
+OL,0,        ECIMSBORACLE     F211A1797897902
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DMONDAY   QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DTUESDAY  QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.15 GBargain Hunt      B    X21.12.G
+OL,5,F12.15 GBargain Hunt      B    X22.12.G
 OL,6,F13.00 GBBC News at One including Look
 OL,7,       GNorth (Yorkshire)
-OL,8,F14.00 GKung Fu Panda FFILM
-OL,9,F15.30 GNativity Rocks! FFILM
-OL,10,F17.05 GPointless Celebrities:
-OL,11,       GChristmas Special
+OL,8,F14.00 GThe Repair Shop: Christmas
+OL,9,       GSpecial
+OL,10,F14.55 GKung Fu Panda 2 FFILM
+OL,11,F16.20 GShaun the Sheep: Shirleyverse
+OL,12,F16.35 GPaddington FFILM
 OL,20,X18.00G   FEvening programmes followH>
 OL,22,
 OL,23,A]
@@ -46,25 +47,25 @@ PN,21103
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F211A1797811502
+OL,0,        ECIMSBORACLE     F211A1797897902
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DMONDAY   QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DTUESDAY  QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F18.00 GBBC News          B    X21.12.G
+OL,5,F18.00 GBBC News          B    X22.12.G
 OL,6,F18.20 GLook North (Yorkshire)
 OL,7,F18.30 GCelebrity Escape to the
 OL,8,       GCountry
 OL,9,F19.30 GEastEnders
-OL,10,F20.00 GThe Other Bennet Sister:
-OL,11,       GBecoming Mrs Hayward
-OL,12,F20.30 GCreature Comforts: Merry
-OL,13,       GChristmas Everybody!
-OL,14,F21.00 GCracking Job Gromit: Aardman
-OL,15,       Gat 50
+OL,10,F20.00 GThe Secret Diary of Adrian
+OL,11,       GMole Aged 13 3/4
+OL,12,F20.30 GThe Secret Diary of Adrian
+OL,13,       GMole Aged 13 3/4
+OL,14,F21.00 GThe Cleaner: Death in the
+OL,15,       GDolomites
 OL,16,F22.00 GBBC News and Weather
-OL,17,F22.30 GLook North (Yorkshire)
-OL,20,X00.50G   FMorning programmes followH>
+OL,17,F22.35 GLook North (Yorkshire)
+OL,20,X00.15G   FMorning programmes followH>
 OL,22,
 OL,23,A]
 OL,24,AToday - BBC2  BITV    CCH4 FTmrw - BBC1

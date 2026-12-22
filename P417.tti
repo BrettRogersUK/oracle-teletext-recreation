@@ -2,24 +2,24 @@ PN,41701
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1797876839
+OL,0,        ECIMSBORACLE     F417A1797898554
 OL,1,Qk7jw=hw}j5jwj5"##################G1/3
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      MON 21 DEC 2026 18:13
-OL,7,  FCENTRAL LINE: Minor delays due to
-OL,8,  Ftrain cancellations.
-OL,9,  F
-OL,10,  FCIRCLE LINE: Minor delays due to
-OL,11,  Ftrain cancellations.
-OL,12,  F
-OL,13,  FNormal services on all other lines.
-OL,14,  F
-OL,15,  F
-OL,16,  F
+OL,5,BUNDERGROUND:      TUE 22 DEC 2026 00:15
+OL,7,  FHAMMERSMITH & CITY LINE: Hammersmith
+OL,8,  Fand City Line: Minor delays due to
+OL,9,  Ftrain cancellations.
+OL,10,  F
+OL,11,  FWEAVER: Monday 21 and Tuesday 22
+OL,12,  FDecember, after 2245 each evening, no
+OL,13,  Fservice between Hackney Downs and
+OL,14,  FChingford. Last through trains
+OL,15,  Foperate at 2231 from Liverpool Street
+OL,16,  Fand at 2253 from Chingford.
 OL,17,  F
-OL,18,  F
+OL,18,  FNormal services on all other lines.
 OL,20,                         Cmore followsH>
 OL,21,A]DTravel Index..160  World Clock..168
 OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
@@ -29,21 +29,21 @@ PN,41702
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1797876839
+OL,0,        ECIMSBORACLE     F417A1797898554
 OL,1,Qk7jw=hw}j5jwj5"##################G2/3
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     MON 21 DEC 2026 18:13
-OL,7,  FROUTES 110, 190, 267, H91, N9 +1:
-OL,8,  FKING STREET W6: Left turn into
-OL,9,  FStudland Street blocked.
-OL,10,  F
-OL,11,  FROUTES 123, 217, 231, 444: WESTBURY
-OL,12,  FAVENUE, N22: Until 17:00 on Friday 8
-OL,13,  FJanuary, ROUTES 123 217 231 and 444
-OL,14,  Fare on diversion in both directions,
-OL,15,  Fdue to Thames Water works.
+OL,5,BLONDON BUSES:     TUE 22 DEC 2026 00:15
+OL,7,  FROUTES 21, 35, 133, 343, N21 +2:
+OL,8,  FBOROUGH HIGH STREET, SE1: Routes 21,
+OL,9,  F35, 133, 343, N21, N133 and N343 are
+OL,10,  Fon diversion southbound due to
+OL,11,  Froadworks.
+OL,12,  F
+OL,13,  FROUTES 110, 190, 267, H91, N9 +1:
+OL,14,  FKING STREET W6: Left turn into
+OL,15,  FStudland Street blocked.
 OL,16,  F
 OL,17,  F
 OL,18,  F
@@ -56,17 +56,17 @@ PN,41703
 SC,0003
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1797876839
+OL,0,        ECIMSBORACLE     F417A1797898554
 OL,1,Qk7jw=hw}j5jwj5"##################G3/3
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     MON 21 DEC 2026 18:13
-OL,7,  FROUTES 108, 205, 425: BOW ROAD, E3:
-OL,8,  FROUTES 108, 205, 425 towards
-OL,9,  FLewisham, Marble Arch, Lower Clapton
-OL,10,  Fare on diversion via Bow Flyover due
-OL,11,  Fto works taking place.
+OL,5,BLONDON BUSES:     TUE 22 DEC 2026 00:15
+OL,7,  FROUTES 135, 277, D7, N277, N550:
+OL,8,  FSOUTH COLONNADE, E14: Between 00:00
+OL,9,  Fand 05:00 nightly on Tuesday 22 and
+OL,10,  FWednesday 23 December, routes 135 277
+OL,11,  FD7 N277 N550 are on diversion due.
 OL,12,  F
 OL,13,  F
 OL,14,  F

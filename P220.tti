@@ -2,25 +2,25 @@ PN,22001
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F220A1797811503
+OL,0,        ECIMSBORACLE     F220A1797897903
 OL,1,Qws#s{pssk'3o7s{]]##############k
-OL,2,TQj 5*!x'z ?o=,j] G]DTUESDAY  QA]
+OL,2,TQj 5*!x'z ?o=,j] G]DWEDNESDAYQA]
 OL,3,TQ*,-,.!./////-,/-,//////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F00.05 GSecrets of HarrodsB    X22.12.G
-OL,6,       Gat Christmas
-OL,7,F00.55 GEntertainment News on 5
-OL,8,F01.10 GMust Have Ideas
-OL,9,F03.10 GThe Holiday Stocking
-OL,10,F04.40 GYorkshire with Jane McDonald
-OL,11,F05.25 GEntertainment News on 5
-OL,12,F05.35 GMixmups
-OL,13,F05.50 GMixmups
-OL,14,F06.00 GPeppa Pig
-OL,15,F06.05 GPeppa Pig
-OL,16,F06.10 GTweedy & Fluff
-OL,17,F06.15 GOdo
-OL,18,F06.20 GThomas & Friends
+OL,5,F01.20 GEntertainment NewsB    X23.12.G
+OL,6,       Gon 5
+OL,7,F01.25 GMust Have Ideas
+OL,8,F03.25 GCruising with Jane McDonald
+OL,9,F03.40 GMy Perfect Christmas Family
+OL,10,F05.10 GThe Wonderful..
+OL,11,F05.35 GEntertainment News on 5
+OL,12,F05.50 GMixmups
+OL,13,F06.00 GPeppa Pig
+OL,14,F06.05 GPeppa Pig
+OL,15,F06.10 GTweedy & Fluff
+OL,16,F06.15 GOdo
+OL,17,F06.20 GThomas & Friends: Big
+OL,18,       GWorld!...
 OL,19,G
 OL,20,X06.35G   FMore programmes followH>
 OL,21,A
@@ -32,27 +32,27 @@ PN,22002
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F220A1797811503
+OL,0,        ECIMSBORACLE     F220A1797897903
 OL,1,Qws#s{pssk'3o7s{]]##############k
-OL,2,TQj 5*!x'z ?o=,j] G]DTUESDAY  QA]
+OL,2,TQj 5*!x'z ?o=,j] G]DWEDNESDAYQA]
 OL,3,TQ*,-,.!./////-,/-,//////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F06.35 GFireman Sam       B    X22.12.G
-OL,6,F06.45 GPeppa Pig
-OL,7,F06.50 GPip and Posy
-OL,8,F07.00 GThe Adventures of Paddington
-OL,9,F07.10 GPAW Patrol
-OL,10,F07.20 GRubble & Crew
-OL,11,F07.35 GPeppa Pig
-OL,12,F07.40 GTim Rex in Space
-OL,13,F07.50 GPeppa Pig
-OL,14,F08.00 GStan & Gran
-OL,15,F08.15 GPAW Patrol
-OL,16,F08.30 GPaw Patrol
-OL,17,F08.40 GThe Adventures of Paddington
-OL,18,F08.50 GBen and Holly's Little Kingdom
+OL,5,F06.35 GFireman Sam       B    X23.12.G
+OL,6,F06.45 GPip and Posy
+OL,7,F06.50 GThe Adventures of Paddington
+OL,8,F07.05 GPAW Patrol
+OL,9,F07.15 GRubble & Crew
+OL,10,F07.30 GPeppa Pig
+OL,11,F07.35 GTim Rex in Space
+OL,12,F07.45 GPeppa Pig
+OL,13,F07.55 GStan & Gran
+OL,14,F08.10 GThomas & Friends: Christmas
+OL,15,       GLetter Express
+OL,16,F09.10 GMilkshake! Singalong Christmas
+OL,17,F09.15 GJeremy Vine
+OL,18,F11.30 GStorm & Alexis
 OL,19,G
-OL,20,X09.05G   FMore programmes followH>
+OL,20,X12.30G   FAfternoon programmes followH>
 OL,21,A
 OL,22,C
 OL,23,A]
@@ -62,17 +62,21 @@ PN,22003
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F220A1797811503
+OL,0,        ECIMSBORACLE     F220A1797897903
 OL,1,Qws#s{pssk'3o7s{]]##############k
-OL,2,TQj 5*!x'z ?o=,j] G]DTUESDAY  QA]
+OL,2,TQj 5*!x'z ?o=,j] G]DWEDNESDAYQA]
 OL,3,TQ*,-,.!./////-,/-,//////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F09.05 GPeppa Pig         B    X22.12.G
-OL,6,F09.10 GMilkshake! Singalong Christmas
-OL,7,F09.15 GJeremy Vine
-OL,8,F11.30 GStorm & Alexis
+OL,5,F12.30 GMatt Allwright    B    X23.12.G
+OL,6,F13.30 G5 News at Lunchtime
+OL,7,F13.40 GChristmas with the Coopers
+OL,8,F14.40 GEntertainment News on 5
+OL,9,F14.45 GChristmas with the Coopers
+OL,10,F15.50 GThe Family Stone
+OL,11,F16.55 GEntertainment News on 5
+OL,12,F17.00 GThe Family Stone
 OL,19,G
-OL,20,X12.30G   FAfternoon programmes followH>
+OL,20,X18.00G   FEvening programmes followH>
 OL,21,A
 OL,22,C
 OL,23,A]
@@ -82,46 +86,22 @@ PN,22004
 SC,0004
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F220A1797811503
+OL,0,        ECIMSBORACLE     F220A1797897903
 OL,1,Qws#s{pssk'3o7s{]]##############k
-OL,2,TQj 5*!x'z ?o=,j] G]DTUESDAY  QA]
+OL,2,TQj 5*!x'z ?o=,j] G]DWEDNESDAYQA]
 OL,3,TQ*,-,.!./////-,/-,//////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.30 GMatt Allwright    B    X22.12.G
-OL,6,F13.30 G5 News at Lunchtime
-OL,7,F13.40 GThree Wishes for Christmas
-OL,8,F15.20 GChristmas at the Holly Day Inn
-OL,9,F16.30 GEntertainment News on 5
-OL,10,F16.35 GChristmas at the Holly Day Inn
-OL,11,F17.10 GScrooged
-OL,19,G
-OL,20,X19.00G   FEvening programmes followH>
-OL,21,A
-OL,22,C
-OL,23,A]
-OL,24,AToday - BBC1    BBBC2   CITV   FC4
-FL,211,212,213,214,8ff,101
-PN,22005
-SC,0005
-CT,20,T
-PS,c008
-OL,0,        ECIMSBORACLE     F220A1797811503
-OL,1,Qws#s{pssk'3o7s{]]##############k
-OL,2,TQj 5*!x'z ?o=,j] G]DTUESDAY  QA]
-OL,3,TQ*,-,.!./////-,/-,//////,,,,,,,,,,,,,//
-OL,4,G
-OL,5,F19.00 GNew: World's      B    X22.12.G
-OL,6,       GStrongest Man 2026
-OL,7,F20.00 GNew: Reuben Owen: Life in The
-OL,8,       GDales
-OL,9,F21.00 GNew: The Revenge Club
-OL,10,F22.00 GNew: Wentworth Prison: Beyond
-OL,11,       GBars
-OL,12,F23.05 GWilliam Shakespeare's Romeo &
-OL,13,       GJuliet
+OL,5,F18.00 GCadbury at        B    X23.12.G
+OL,6,       GChristmas: Secrets of the Choc
+OL,7,F19.00 GNew: World's Strongest Man
+OL,8,       G2026
+OL,9,F20.00 GNew: Gavin & Stacey: Funniest
+OL,10,       GChristmas Moments
+OL,11,F21.00 GNew: The Revenge Club
+OL,12,F22.00 GNotting Hill
 OL,18,G
 OL,19,G
-OL,20,X00.05G   FMorning programmes followH>
+OL,20,X01.20G   FMorning programmes followH>
 OL,21,A
 OL,22,C
 OL,23,A]

@@ -1,7 +1,7 @@
 PN,16101
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F161A1797877797
+OL,0,        ECIMSBORACLE     F161A1797897590
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  CPREMIER LEAGUEQj
 OL,3,Q5G  TO DECEMBER 21                   Qj
@@ -13,10 +13,10 @@ OL,9,G 3FBrighton     B16  9  3  4 32 11G 30
 OL,10,G 4FLiverpool    B16  8  5  3 23 16G 29
 OL,11,G 5FLeeds United B16  7  6  3 22 12G 27
 OL,12,G 6FBrentford    B16  6  7  3 29 17G 25
-OL,13,G 7FNewcastle    B16  7  4  5 25 21G 25
-OL,14,G 8FHull City    B16  6  6  4 22 16G 24
-OL,15,G 9FChelsea      B15  7  2  6 30 27G 23
-OL,16,G10FBournemouth  B16  6  5  5 22 22G 23
+OL,13,G 7FAston Villa  B16  6  7  3 29 23G 25
+OL,14,G 8FNewcastle    B16  7  4  5 25 21G 25
+OL,15,G 9FHull City    B16  6  6  4 22 16G 24
+OL,16,G10FChelsea      B16  7  2  7 30 29G 23
 OL,21,                           C       >>>>>
 OL,22,W]A  Use 'HOLD' button if required
 OL,23,A] GSport headlines 130  Football 140
@@ -25,13 +25,13 @@ FL,213,219,250,269,8ff,100
 PN,16102
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F161A1797877797
+OL,0,        ECIMSBORACLE     F161A1797897590
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G2/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  CPREMIER LEAGUEQj
 OL,3,Q5G  TO DECEMBER 21                   Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
-OL,7,G11FAston Villa  B15  5  7  3 27 23G 22
+OL,7,G11FBournemouth  B16  6  5  5 22 22G 23
 OL,8,G12FTottenham    B16  5  5  6 17 17G 20
 OL,9,G13FNottm Forest B16  4  6  6 17 21G 18
 OL,10,G14FEverton      B16  4  6  6 18 23G 18
