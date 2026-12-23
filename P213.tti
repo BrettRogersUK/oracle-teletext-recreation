@@ -2,14 +2,14 @@ PN,21301
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F213A1797897902
+OL,0,        ECIMSBORACLE     F213A1797984302
 OL,1,Qws#s{pssk#w#{#7k]]##############k
-OL,2,TQj 5*!x'z  0%z]G]DTUESDAY  QA]j
+OL,2,TQj 5*!x'z  0%z]G]DWEDNESDAYQA]j
 OL,3,TQ*,-,.!./////,/,//./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F00.00 GShop on TV        B    X22.12.G
-OL,6,F03.00 GThe Last to Disappear
-OL,7,F03.50 GUnwind with ITV
+OL,5,F00.10 GShop on TV        B    X23.12.G
+OL,6,F03.00 GUnwind with ITV
+OL,7,F04.15 GMistletoe Murders
 OL,8,F05.05 GMistletoe Murders
 OL,9,F06.00 GGood Morning Britain
 OL,10,F10.00 GThis Morning
@@ -24,21 +24,22 @@ PN,21302
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F213A1797897902
+OL,0,        ECIMSBORACLE     F213A1797984302
 OL,1,Qws#s{pssk#w#{#7k]]##############k
-OL,2,TQj 5*!x'z  0%z]G]DTUESDAY  QA]j
+OL,2,TQj 5*!x'z  0%z]G]DWEDNESDAYQA]j
 OL,3,TQ*,-,.!./////,/,//./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.30 GLoose Women       B    X22.12.G
+OL,5,F12.30 GLoose Women       B    X23.12.G
 OL,6,F13.30 GITV Lunchtime News
-OL,7,F13.35 GITV News Calendar
-OL,8,F13.45 GIt's a Wonderful Life
-OL,9,F16.15 GIn for a Penny: Christmas
-OL,10,       GCrackers
-OL,11,F17.00 GTipping Point: Lucky Stars
-OL,12,       GChristmas Special
+OL,7,F13.40 GITV News Calendar
+OL,8,F13.50 GUncle Buck
+OL,9,F15.45 GCelebrity Catchphrase:
+OL,10,       GChristmas Special
+OL,11,F16.45 GITV News Calendar
+OL,12,F17.05 GITV Evening News
+OL,13,F17.20 GRed One
 OL,19,
-OL,20,X18.00G   FEvening programmes followH>
+OL,20,X19.30G   FEvening programmes followH>
 OL,21,A
 OL,22,G
 OL,23,A]
@@ -48,25 +49,20 @@ PN,21303
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F213A1797897902
+OL,0,        ECIMSBORACLE     F213A1797984302
 OL,1,Qws#s{pssk#w#{#7k]]##############k
-OL,2,TQj 5*!x'z  0%z]G]DTUESDAY  QA]j
+OL,2,TQj 5*!x'z  0%z]G]DWEDNESDAYQA]j
 OL,3,TQ*,-,.!./////,/,//./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F18.00 GNew: Fletchers'   B    X22.12.G
-OL,6,       GChristmas Country Workshop
-OL,7,F19.00 GITV News Calendar
-OL,8,F19.15 GITV Evening News
-OL,9,F19.30 GEmmerdale
-OL,10,F20.00 GCoronation Street
-OL,11,F20.30 GNew: Midsomer Murders
-OL,12,F22.30 GITV News at Ten
-OL,13,F22.40 GITV News Calendar
-OL,14,F22.45 GInside M&S at Christmas
-OL,15,F23.45 GSorry, I Didn't Know
+OL,5,F19.30 GEmmerdale         B    X23.12.G
+OL,6,F20.00 GCoronation Street
+OL,7,F20.30 GVera
+OL,8,F22.30 GITV News at Ten
+OL,9,F22.40 GITV News Calendar
+OL,10,F22.50 GThe Fall Guy
 OL,18,
 OL,19,
-OL,20,X00.00G   FMorning programmes followH>
+OL,20,X00.10G   FMorning programmes followH>
 OL,21,A
 OL,22,G
 OL,23,A]

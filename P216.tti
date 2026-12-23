@@ -2,22 +2,22 @@ PN,21601
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F216A1797897903
+OL,0,        ECIMSBORACLE     F216A1797984303
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DWEDNESDAYQA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DTHURSDAY QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,G                   G
-OL,5,F00.50 GMichael McIntyre's    BX23.12.G
-OL,6,       GThe Wheel
-OL,7,F01.50 GWeather for the Week Ahead
-OL,8,F01.55 GBBC News
-OL,9,F06.00 GBreakfast
-OL,10,F09.30 GMorning Live Christmas Best
-OL,11,       GBits
-OL,12,F10.30 GAnimal Park: Christmas Special
-OL,13,F11.15 GHomes Under the Hammer
+OL,5,F00.40 GWeather for the       BX24.12.G
+OL,6,       GWeek Ahead
+OL,7,F00.45 GBBC News
+OL,8,F06.00 GBreakfast
+OL,9,F09.00 GCBeebies Panto: Treasure
+OL,10,       GIsland
+OL,11,F10.00 GBluey's Christmas Bundle
+OL,12,F10.45 GStick Man
+OL,13,F11.15 GThe Boss Baby FFILM
 OL,19,
-OL,20,X12.15G   FAfternoon programmes followH>
+OL,20,X12.45G   FAfternoon programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,G]AHave you talked toDTELEVOXAyet?Dp182
 OL,23,G]DVoice ControlAthis TV?HTry it!!Dp182
@@ -27,7 +27,7 @@ PN,21602
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F216A1797897903
+OL,0,        ECIMSBORACLE     F216A1797984303
 OL,1,B]ADADVERTISEMENT     BBC1 FOLLOWSH>>>>
 OL,2,D]Sx|t  `<<th4xl0|h4l<h<$
 OL,3,D]S/S  j55j5j5j5j5j= H G]A PRESS  D]
@@ -49,19 +49,24 @@ PN,21603
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F216A1797897903
+OL,0,        ECIMSBORACLE     F216A1797984303
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DWEDNESDAYQA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DTHURSDAY QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,                    G
-OL,5,F12.15 GBargain Hunt      B    X23.12.G
-OL,6,F13.00 GBBC News at One including Look
-OL,7,       GNorth (Yorkshire)
-OL,8,F14.00 GThe Repair Shop at Christmas
-OL,9,F14.55 GKung Fu Panda 3 FFILM
-OL,10,F16.20 GPaddington 2 FFILM
+OL,5,F12.45 GShaun the Sheep:  B    X24.12.G
+OL,6,       GThe Flight Before Christmas FF
+OL,7,F13.15 GBBC News at One including Look
+OL,8,       GNorth (Yorkshire)
+OL,9,F13.40 GDespicable Me 4 FFILM
+OL,10,F15.05 GNativity! FFILM
+OL,11,F16.45 GAlan Carr's Celebrity
+OL,12,       GChristmas Picture Slam
+OL,13,F17.30 GBBC News
+OL,14,F17.40 GLook North (Yorkshire)
+OL,15,F17.50 GPaddington in Peru FFILM
 OL,19,
-OL,20,X18.00G   FEvening programmes followH>
+OL,20,X19.30G   FEvening programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DMUNSECURED LOANSAH48hr PAYOUTDIp191
 OL,23,C] APLAY WINNING COMBINATIONSDONAp193
@@ -71,26 +76,26 @@ PN,21604
 SC,0004
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F216A1797897903
+OL,0,        ECIMSBORACLE     F216A1797984303
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DWEDNESDAYQA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DTHURSDAY QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,                    G
-OL,5,F18.00 GBBC News          B    X23.12.G
-OL,6,F18.20 GLook North (Yorkshire)
-OL,7,F18.30 GCelebrity Escape to the
-OL,8,       GCountry
-OL,9,F19.30 GEastEnders
-OL,10,F20.00 GThe Secret Diary of Adrian
-OL,11,       GMole Aged 13 3/4
-OL,12,F20.30 GThe Secret Diary of Adrian
-OL,13,       GMole Aged 13 3/4
-OL,14,F21.00 GBeyond Paradise: Christmas
+OL,5,F19.30 GEastEnders        B    X24.12.G
+OL,6,F20.00 GMasterChef Christmas:
+OL,7,       GCelebrity Chef Showdown
+OL,8,F21.00 GWould I Lie to You? At
+OL,9,       GChristmas
+OL,10,F21.30 GCelebrity Parlour Games
+OL,11,F22.00 GMiranda: The Perfect Christmas
+OL,12,F22.30 GBBC News and Weather
+OL,13,F22.40 GBill's Included
+OL,14,F23.10 GNot Going Out: Christmas
 OL,15,       GSpecial
-OL,16,F22.00 GBBC News and Weather
-OL,17,F22.30 GLook North (Yorkshire)
+OL,16,F23.50 GMidnight Mass from Clifton
+OL,17,       GCathedral
 OL,19,
-OL,20,X00.50G   FMorning programmes followH>
+OL,20,X00.40G   FMorning programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]AMCHERISHED NUMBER PLATES DPAGE 293
 OL,23,C] APLAY WINNING COMBINATIONSDONAp193

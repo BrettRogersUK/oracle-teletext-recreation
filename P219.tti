@@ -2,27 +2,27 @@ PN,21901
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F219A1797897903
+OL,0,        ECIMSBORACLE     F219A1797984303
 OL,1,Qws#s{pssk'3o?#k]]##############k
-OL,2,TQj 5*!x'z ?op1b] G]DWEDNESDAYQA]j
+OL,2,TQj 5*!x'z ?op1b] G]DTHURSDAY QA]j
 OL,3,TQ*,-,.!./////-,//-./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F00.55 GBoxing Day        B    X23.12.G
-OL,6,F02.45 GFrasier
-OL,7,F03.10 GThe Last Leg
-OL,8,F04.05 GDevon and Cornwall at
-OL,9,       GChristmas
-OL,10,F05.05 GA Baby Reindeer's First
-OL,11,       GChristmas
-OL,12,F06.00 GCheers
-OL,13,F06.25 GCheers
-OL,14,F06.55 GCheers
-OL,15,F07.20 GThe King of Queens
-OL,16,F07.45 GThe King of Queens
-OL,17,F08.10 GThe King of Queens
-OL,18,F08.35 GEverybody Loves Raymond
+OL,5,F00.05 G8 Out of 10 Cats  B    X24.12.G
+OL,6,       GDoes Countdown...
+OL,7,F01.00 GHappiest Season
+OL,8,F02.40 GRamsay's 24 Hours to Hell and
+OL,9,       GBack
+OL,10,F03.30 GSandi Toksvig's Tiny
+OL,11,       GChristmas...
+OL,12,F04.25 GThe Great Christmas Bake Off
+OL,13,F05.35 GThe King of Queens
+OL,14,F06.00 GThe King of Queens
+OL,15,F06.25 GThe Dog House at Christmas
+OL,16,F07.20 GTerry Pratchett's The...
+OL,17,F07.45 GThe Bear
+OL,18,F08.20 GThe Snowman
 OL,19,G
-OL,20,X09.05G   FMore programmes followH>
+OL,20,X08.50G   FMore programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DMUNSECURED LOANSAH48hr PAYOUTDIp191
 OL,23,F]A           ON PAGE 193
@@ -32,20 +32,19 @@ PN,21902
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F219A1797897903
+OL,0,        ECIMSBORACLE     F219A1797984303
 OL,1,Qws#s{pssk'3o?#k]]##############k
-OL,2,TQj 5*!x'z ?op1b] G]DWEDNESDAYQA]j
+OL,2,TQj 5*!x'z ?op1b] G]DTHURSDAY QA]j
 OL,3,TQ*,-,.!./////-,//-./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F09.05 GEverybody Loves   B    X23.12.G
-OL,6,       GRaymond
-OL,7,F09.35 GEverybody Loves Raymond
-OL,8,F10.05 GFrasier
-OL,9,F10.35 GFrasier
-OL,10,F11.05 GFrasier
-OL,11,F11.35 GFrasier
+OL,5,F08.50 GFather Christmas  B    X24.12.G
+OL,6,F09.25 GWe're Going On a Bear Hunt
+OL,7,F09.55 GThe Tiger Who Came to Tea
+OL,8,F10.30 GMog's Christmas
+OL,9,F10.55 GThe Snowman and the Snowdog
+OL,10,F11.30 GThe Dog House at Christmas
 OL,19,G
-OL,20,X12.05G   FAfternoon programmes followH>
+OL,20,X12.30G   FAfternoon programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DMUNSECURED LOANSAH48hr PAYOUTDIp191
 OL,23,F]A           ON PAGE 193
@@ -55,23 +54,21 @@ PN,21903
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F219A1797897903
+OL,0,        ECIMSBORACLE     F219A1797984303
 OL,1,Qws#s{pssk'3o?#k]]##############k
-OL,2,TQj 5*!x'z ?op1b] G]DWEDNESDAYQA]j
+OL,2,TQj 5*!x'z ?op1b] G]DTHURSDAY QA]j
 OL,3,TQ*,-,.!./////-,//-./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.05 GChannel 4 News    B    X23.12.G
-OL,6,       GSummary
-OL,7,F12.10 GKensington Palace: A Very...
-OL,8,F13.10 GInside Aunt Bessie's at
-OL,9,       GChristmas
-OL,10,F14.10 GCountdown: Champion of
-OL,11,       GChampions
-OL,12,F15.00 GA Place in the Sun
-OL,13,F16.00 GChateau DIY at Christmas
-OL,14,F17.00 GKirstie's Handmade Christmas
+OL,5,F12.30 GThe Great ChristmaB    X24.12.G
+OL,6,       Gs Bake Off 2024
+OL,7,F13.50 GHow the Grinch Stole Christmas
+OL,8,F15.55 GChannel 4 News
+OL,9,F16.10 GThe Snowman
+OL,10,F16.45 GMog's Christmas
+OL,11,F17.15 GThe Snowman and the Snowdog
+OL,12,F17.45 GHome Alone
 OL,19,G
-OL,20,X18.00G   FEvening programmes followH>
+OL,20,X19.45G   FEvening programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DMUNSECURED LOANSAH48hr PAYOUTDIp191
 OL,23,F]A           ON PAGE 193
@@ -81,22 +78,19 @@ PN,21904
 SC,0004
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F219A1797897903
+OL,0,        ECIMSBORACLE     F219A1797984303
 OL,1,Qws#s{pssk'3o?#k]]##############k
-OL,2,TQj 5*!x'z ?op1b] G]DWEDNESDAYQA]j
+OL,2,TQj 5*!x'z ?op1b] G]DTHURSDAY QA]j
 OL,3,TQ*,-,.!./////-,//-./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F18.00 GA Place in the SunB    X23.12.G
-OL,6,F18.30 GChannel 4 News
-OL,7,F19.00 GThe Dog House at Christmas
-OL,8,F20.00 GNew: Grand Designs: House
-OL,9,       Gof...
-OL,10,F21.00 G24 Hours in Police Custody
-OL,11,F22.00 GNew: First Dates at Christmas
-OL,12,F23.05 GCelebrity Gogglebox
+OL,5,F19.45 GNew: Festive      B    X24.12.G
+OL,6,       GPottery Throw Down...
+OL,7,F21.00 GNew: 8 Out of 10 Cats Does...
+OL,8,F22.00 GNew: The Last Leg of Christmas
+OL,9,F23.00 GShaun of the Dead
 OL,18,G
 OL,19,G
-OL,20,X00.55G   FMorning programmes followH>
+OL,20,X00.05G   FMorning programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DMUNSECURED LOANSAH48hr PAYOUTDIp191
 OL,23,F]A           ON PAGE 193
