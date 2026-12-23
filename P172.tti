@@ -1,14 +1,15 @@
 PN,17201
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798005567
+OL,0,        ECIMSBORACLE     F172A1798027883
 OL,1,Q~+${$h7-ju?jw"!#################G1/7
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GWEDNESDAY 23 DECEMBERB             Qj
 OL,4,Q#######################################
 OL,5,CKFC Men's Big Bash League
-OL,6,F08.15 GAdelaide Strikers
+OL,6,FRes   GAdelaide Strikers
 OL,7,G       v Sydney Thunder
+OL,8,B      win by 4 wickets
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
@@ -16,7 +17,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17202
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798005567
+OL,0,        ECIMSBORACLE     F172A1798027883
 OL,1,Q~+${$h7-ju?jw"!#################G2/7
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTHURSDAY 24 DECEMBER B             Qj
@@ -33,7 +34,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17203
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798005567
+OL,0,        ECIMSBORACLE     F172A1798027883
 OL,1,Q~+${$h7-ju?jw"!#################G3/7
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GFRIDAY 25 DECEMBER   B             Qj
@@ -47,7 +48,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17204
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798005567
+OL,0,        ECIMSBORACLE     F172A1798027883
 OL,1,Q~+${$h7-ju?jw"!#################G4/7
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSATURDAY 26 DECEMBER B             Qj
@@ -71,7 +72,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17205
 SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798005567
+OL,0,        ECIMSBORACLE     F172A1798027883
 OL,1,Q~+${$h7-ju?jw"!#################G5/7
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSUNDAY 27 DECEMBER   B             Qj
@@ -98,7 +99,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17206
 SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798005567
+OL,0,        ECIMSBORACLE     F172A1798027883
 OL,1,Q~+${$h7-ju?jw"!#################G6/7
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GMONDAY 28 DECEMBER   B             Qj
@@ -112,7 +113,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17207
 SC,0007
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798005567
+OL,0,        ECIMSBORACLE     F172A1798027883
 OL,1,Q~+${$h7-ju?jw"!#################G7/7
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTUESDAY 29 DECEMBER  B             Qj

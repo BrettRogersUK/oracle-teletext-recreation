@@ -1,7 +1,7 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798005571
+OL,0,        ECIMSBORACLE     F173A1798027887
 OL,1,Q~+${$h7-ju?jw"!#################G1/6
 OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
 OL,3,Q5G3rd ODI IND          BBloemfontein Qj
@@ -26,7 +26,7 @@ FL,387,388,399,351,8ff,380
 PN,17302
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798005571
+OL,0,        ECIMSBORACLE     F173A1798027887
 OL,1,Q~+${$h7-ju?jw"!#################G2/6
 OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
 OL,3,Q5G3rd ODI SA           BBloemfontein Qj
@@ -55,7 +55,7 @@ FL,387,388,399,351,8ff,380
 PN,17303
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798005571
+OL,0,        ECIMSBORACLE     F173A1798027887
 OL,1,Q~+${$h7-ju?jw"!#################G3/6
 OL,2,Q+.!/*%/"-'*%/*- / CINDIA-SRI LANKA   Qj
 OL,3,Q5G1st T20I SRI         BRajkot       Qj
@@ -83,7 +83,7 @@ OL,26,@oD@MpmoD@Upn
 PN,17304
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798005571
+OL,0,        ECIMSBORACLE     F173A1798027887
 OL,1,Q~+${$h7-ju?jw"!#################G4/6
 OL,2,Q+.!/*%/"-'*%/*- / CINDIA-SRI LANKA   Qj
 OL,3,Q5G1st T20I IND         BRajkot       Qj
@@ -108,57 +108,55 @@ FL,387,388,399,351,8ff,380
 PN,17305
 SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798005571
+OL,0,        ECIMSBORACLE     F173A1798027887
 OL,1,Q~+${$h7-ju?jw"!#################G5/6
-OL,2,Q+.!/*%/"-'*%/*- / CSS-MR             Qj
-OL,3,Q5GMatch 9 MR           BSydney       Qj
+OL,2,Q+.!/*%/"-'*%/*- / CAS-ST             Qj
+OL,3,Q5GMatch 10 ST          BAdelaide     Qj
 OL,4,Q#######################################
-OL,5,CSYDNEY SIXERS 203-8
-OL,6,CMELBOURNE RENEGADES 228-9
-OL,7,BBrown    Fc Philippe b Davies     G   0
-OL,8,BFraser-McFc Abbott b Dwarshuis    G 136
-OL,9,BDixon    Fc Edwards b Dwarshuis   G  42
-OL,10,BBairstow Fc Edwards b Dwarshuis   G   4
-OL,11,BBracewellFc Edwards b Dwarshuis   G  17
-OL,12,BSutherlanFc Jordan b Chohan       G   1
-OL,13,BManenti  Fc Silk b Chohan         G   2
-OL,14,BRogers   Fnot out                 G 11*
-OL,15,BElliott  Fc Shaw b Edwards        G   6
-OL,16,BHennig   Flbw b Edwards           G   0
-OL,17,BStow     Fnot out                 G  0*
-OL,18,CExs 9  TOTAL (9 wkts, 20.0 ov)   G  228
-OL,19,FDavies    G2-0-36-1FDwarshuis G4-0-48-4
-OL,20,FEdwards   G4-0-40-2FChohan    G3-0-32-2
-OL,21,FAbbott    G3-0-35-0FJordan    G4-0-35-0
-OL,22,EMelbourne Renegades win by 25 runs
+OL,5,CADELAIDE STRIKERS 135-6
+OL,6,CSYDNEY THUNDER 133-9
+OL,7,BBancroft Fc Short b Stokes        G   3
+OL,8,BWarner   Fc Rauf b McAndrew       G   0
+OL,9,BGilkes   Flbw b McAndrew          G   0
+OL,10,BMaddinsonFc & b Pope              G  10
+OL,11,BBillings Fc Bangs b Scott         G  11
+OL,12,BGreen    Fc Short b Bangs         G  32
+OL,13,BSams     Fc Stokes b Scott        G  52
+OL,14,BO'Connor Fc Pope b Scott          G   4
+OL,15,BAndrews  Fnot out                 G  5*
+OL,16,BFerguson Fc Chapman b Rauf        G   4
+OL,17,BBoult    Fnot out                 G  4*
+OL,18,CExs 8  TOTAL (9 wkts, 20.0 ov)   G  133
+OL,19,FMcAndrew  G2-0-12-2FStokes     G2-0-8-1
+OL,20,FScott     G3-0-15-3FRauf      G4-0-34-1
+OL,21,FPope      G4-0-23-1FWadia     G2-0-20-0
+OL,22,EAdelaide Strikers win by 4 wkts
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17306
 SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798005571
+OL,0,        ECIMSBORACLE     F173A1798027887
 OL,1,Q~+${$h7-ju?jw"!#################G6/6
-OL,2,Q+.!/*%/"-'*%/*- / CSS-MR             Qj
-OL,3,Q5GMatch 9 SS           BSydney       Qj
+OL,2,Q+.!/*%/"-'*%/*- / CAS-ST             Qj
+OL,3,Q5GMatch 10 AS          BAdelaide     Qj
 OL,4,Q#######################################
-OL,5,CSYDNEY SIXERS 203-8
-OL,6,CMELBOURNE RENEGADES 228-9
-OL,7,BDavies   Fc Bairstow b Elliott    G  56
-OL,8,BSeifert  Fc Sutherland b Elliott  G  12
-OL,9,BPhilippe Fc Dixon b Sutherland    G  40
-OL,10,BShaw     Fc Dixon b Sutherland    G   1
-OL,11,BSilk     Fc Fraser-McGurk b RogersG  21
-OL,12,BEdwards  Fc Fraser-McGurk b SutherG   7
-OL,13,BDavies   Fnot out                 G 26*
-OL,14,BDwarshuisFc Dixon b Stow          G  11
-OL,15,BJordan   Fc & b Elliott           G  22
-OL,16,BAbbott   Fnot out                 G  1*
-OL,18,CExs 6  TOTAL (8 wkts, 20.0 ov)   G  203
-OL,19,FManenti   G1-0-12-0FRogers    G4-0-43-1
-OL,20,FElliott   G3-0-36-3FSutherlandG4-0-32-3
-OL,21,FHennig    G4-0-36-0FStow      G3-0-35-1
-OL,22,EMelbourne Renegades win by 25 runs
+OL,5,CADELAIDE STRIKERS 135-6
+OL,6,CSYDNEY THUNDER 133-9
+OL,7,BShort    Fc Andrews b Boult       G   4
+OL,8,BStokes   Flbw b Andrews           G   6
+OL,9,BHarvey   Fb Boult                 G  14
+OL,10,BScott    Fc Maddinson b Sams      G  45
+OL,11,BChapman  Fc Green b O'Connor      G  44
+OL,12,BSangha   Fnot out                 G  6*
+OL,13,BWadia    Flbw b Sams              G   0
+OL,14,BBangs    Fnot out                 G  4*
+OL,18,CExs 12  TOTAL (6 wkts, 17.4 ov)  G  135
+OL,19,FBoult     G4-1-22-2FFerguson  G3-0-20-0
+OL,20,FSams    G2.4-0-24-2FAndrews   G3-0-26-1
+OL,21,FGreen     G3-0-21-0FO'Connor  G2-0-18-1
+OL,22,EAdelaide Strikers win by 4 wkts
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380

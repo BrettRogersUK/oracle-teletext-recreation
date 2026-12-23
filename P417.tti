@@ -2,12 +2,12 @@ PN,41701
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1798006568
+OL,0,        ECIMSBORACLE     F417A1798028886
 OL,1,Qk7jw=hw}j5jwj5"##################G1/3
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      WED 23 DEC 2026 06:16
+OL,5,BUNDERGROUND:      WED 23 DEC 2026 12:28
 OL,7,  FGood service on all London
 OL,8,  FUnderground, DLR and Elizabeth line
 OL,9,  Fservices.
@@ -29,23 +29,23 @@ PN,41702
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1798006568
+OL,0,        ECIMSBORACLE     F417A1798028886
 OL,1,Qk7jw=hw}j5jwj5"##################G2/3
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     WED 23 DEC 2026 06:16
+OL,5,BLONDON BUSES:     WED 23 DEC 2026 12:28
 OL,7,  FROUTES 21, 35, 133, 343, N21 +2:
 OL,8,  FBOROUGH HIGH STREET, SE1: ROUTES 21
 OL,9,  F35 133 343 N21 N133 and N343 heading
 OL,10,  Fsouthbound, are on diversion due to
 OL,11,  FThames Water works taking place on.
 OL,12,  F
-OL,13,  FROUTES 123, 217, 231, 444: WESTBURY
-OL,14,  FAVENUE, N22: Until 17:00 on Friday 8
-OL,15,  FJanuary, ROUTES 123 217 231 and 444
-OL,16,  Fare on diversion in both directions,
-OL,17,  Fdue to Thames Water works.
+OL,13,  FROUTES 73, 106, 276, 393, 476: STOKE
+OL,14,  FNEWINGTON COMMON N16: Road closed
+OL,15,  F08:00 to 16:00 on Monday 21, Tuesday
+OL,16,  F22 and Wednesday 23 December, for
+OL,17,  Fresurfacing works.
 OL,18,  F
 OL,20,                         Cmore followsH>
 OL,21,A]DTravel Index..160  World Clock..168
@@ -56,17 +56,17 @@ PN,41703
 SC,0003
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1798006568
+OL,0,        ECIMSBORACLE     F417A1798028886
 OL,1,Qk7jw=hw}j5jwj5"##################G3/3
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     WED 23 DEC 2026 06:16
-OL,7,  FROUTES 18, N18, N118: WILLESDEN
-OL,8,  FJUNCTION STATION, If travelling
-OL,9,  Ftowards Willesden Junction Station
-OL,10,  Fand you require step-free interchange
-OL,11,  Ffrom Routes 18 N18 and N118.
+OL,5,BLONDON BUSES:     WED 23 DEC 2026 12:28
+OL,7,  FROUTES 123, 217, 231, 444: WESTBURY
+OL,8,  FAVENUE, N22: Until 17:00 on Friday 8
+OL,9,  FJanuary, ROUTES 123 217 231 and 444
+OL,10,  Fare on diversion in both directions,
+OL,11,  Fdue to Thames Water works.
 OL,12,  F
 OL,13,  F
 OL,14,  F
