@@ -2,8 +2,8 @@ PN,19101
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F191A1798027949
-OL,1,Qk4~{4{$k7hw1"###################G1/2
+OL,0,        ECIMSBORACLE     F191A1798050352
+OL,1,Qk4~{4{$k7hw1"###################G1/3
 OL,2,Q/.!/*%/*%*%(.!  CWORLD DARTS NEWS    Qj
 OL,3,Q5CTO DECEMBER 23                     Qj
 OL,4,Q#######################################
@@ -26,8 +26,8 @@ PN,19102
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F191A1798027949
-OL,1,Qk4~{4{$k7hw1"###################G2/2
+OL,0,        ECIMSBORACLE     F191A1798050352
+OL,1,Qk4~{4{$k7hw1"###################G2/3
 OL,2,Q/.!/*%/*%*%(.!  CWORLD DARTS NEWS    Qj
 OL,3,Q5CTO DECEMBER 23                     Qj
 OL,4,Q#######################################
@@ -43,6 +43,30 @@ OL,16,FFor a second year running, 128 players
 OL,17,Fhave entered this year's competition.
 OL,18,FThat total includes a record-equalling
 OL,19,Ffive players from the women's series.
+OL,22,CSource: BBC Sport
+OL,23,Q]G Sport headlines 130  Racing Ch4 470
+OL,24,ALatest BSchedule  CResults FIndex
+FL,191,192,193,130,8ff,8ff
+PN,19103
+SC,0003
+CT,20,T
+PS,c008
+OL,0,        ECIMSBORACLE     F191A1798050352
+OL,1,Qk4~{4{$k7hw1"###################G3/3
+OL,2,Q/.!/*%/*%*%(.!  CWORLD DARTS NEWS    Qj
+OL,3,Q5CTO DECEMBER 23                     Qj
+OL,4,Q#######################################
+OL,5,CWhy are players complaining of an Ally
+OL,6,CPally draught?
+OL,8,FWilliam O'Connor has become the latest
+OL,9,Fplayer to highlight how a draught is
+OL,10,Faffecting the flight of darts at the
+OL,11,F2027 PDC World Championship.
+OL,13,FThis year's tournament is being played
+OL,14,Finside Alexandra Palace's Great Hall
+OL,15,Ffor the first time, a significantly
+OL,16,Flarger capacity room than its former
+OL,17,Fhome inside the same venue's West Hall.
 OL,22,CSource: BBC Sport
 OL,23,Q]G Sport headlines 130  Racing Ch4 470
 OL,24,ALatest BSchedule  CResults FIndex
