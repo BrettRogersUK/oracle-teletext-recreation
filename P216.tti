@@ -2,22 +2,20 @@ PN,21601
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F216A1797984303
+OL,0,        ECIMSBORACLE     F216A1798157103
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DTHURSDAY QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSATURDAY QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,G                   G
-OL,5,F00.40 GWeather for the       BX24.12.G
+OL,5,F01.30 GWeather for the       BX26.12.G
 OL,6,       GWeek Ahead
-OL,7,F00.45 GBBC News
+OL,7,F01.35 GBBC News
 OL,8,F06.00 GBreakfast
-OL,9,F09.00 GCBeebies Panto: Treasure
-OL,10,       GIsland
-OL,11,F10.00 GBluey's Christmas Bundle
-OL,12,F10.45 GStick Man
-OL,13,F11.15 GThe Boss Baby FFILM
+OL,9,F09.40 GThe Farmer's Llamas
+OL,10,F10.10 GThe Gruffalo's Child
+OL,11,F10.35 GPaddington 2 FFILM
 OL,19,
-OL,20,X12.45G   FAfternoon programmes followH>
+OL,20,X12.15G   FAfternoon programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,G]AHave you talked toDTELEVOXAyet?Dp182
 OL,23,G]DVoice ControlAthis TV?HTry it!!Dp182
@@ -27,7 +25,7 @@ PN,21602
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F216A1797984303
+OL,0,        ECIMSBORACLE     F216A1798157103
 OL,1,B]ADADVERTISEMENT     BBC1 FOLLOWSH>>>>
 OL,2,D]Sx|t  `<<th4xl0|h4l<h<$
 OL,3,D]S/S  j55j5j5j5j5j= H G]A PRESS  D]
@@ -49,24 +47,20 @@ PN,21603
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F216A1797984303
+OL,0,        ECIMSBORACLE     F216A1798157103
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DTHURSDAY QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSATURDAY QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,                    G
-OL,5,F12.45 GShaun the Sheep:  B    X24.12.G
-OL,6,       GThe Flight Before Christmas FF
-OL,7,F13.15 GBBC News at One including Look
-OL,8,       GNorth (Yorkshire)
-OL,9,F13.40 GDespicable Me 4 FFILM
-OL,10,F15.05 GNativity! FFILM
-OL,11,F16.45 GAlan Carr's Celebrity
-OL,12,       GChristmas Picture Slam
-OL,13,F17.30 GBBC News
-OL,14,F17.40 GLook North (Yorkshire)
-OL,15,F17.50 GPaddington in Peru FFILM
+OL,5,F12.15 GMasterChef        B    X26.12.G
+OL,6,       GChristmas: Celebrity Chef Show
+OL,7,F13.15 GBBC News
+OL,8,F13.25 GThe Scarecrows' Wedding
+OL,9,F13.55 GPuss in Boots: The Last Wish
+OL,10,       GFFILM
+OL,11,F15.25 GThe Sound of Music FFILM
 OL,19,
-OL,20,X19.30G   FEvening programmes followH>
+OL,20,X18.15G   FEvening programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DMUNSECURED LOANSAH48hr PAYOUTDIp191
 OL,23,C] APLAY WINNING COMBINATIONSDONAp193
@@ -76,26 +70,23 @@ PN,21604
 SC,0004
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F216A1797984303
+OL,0,        ECIMSBORACLE     F216A1798157103
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DTHURSDAY QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSATURDAY QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,                    G
-OL,5,F19.30 GEastEnders        B    X24.12.G
-OL,6,F20.00 GMasterChef Christmas:
-OL,7,       GCelebrity Chef Showdown
-OL,8,F21.00 GWould I Lie to You? At
-OL,9,       GChristmas
-OL,10,F21.30 GCelebrity Parlour Games
-OL,11,F22.00 GMiranda: The Perfect Christmas
-OL,12,F22.30 GBBC News and Weather
-OL,13,F22.40 GBill's Included
-OL,14,F23.10 GNot Going Out: Christmas
-OL,15,       GSpecial
-OL,16,F23.50 GMidnight Mass from Clifton
-OL,17,       GCathedral
+OL,5,F18.15 GBBC News          B    X26.12.G
+OL,6,F18.25 GLook North (Yorkshire)
+OL,7,F18.30 GThe Repair Shop at Christmas
+OL,8,F19.30 GEastEnders
+OL,9,F20.00 GCall the Midwife: Sisters in
+OL,10,       GArms
+OL,11,F21.00 GLudwig: Christmas Special
+OL,12,F22.00 GGhosts: Christmas Special
+OL,13,F22.30 GBBC News
+OL,14,F22.45 GMatch of the Day
 OL,19,
-OL,20,X00.40G   FMorning programmes followH>
+OL,20,X01.30G   FMorning programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]AMCHERISHED NUMBER PLATES DPAGE 293
 OL,23,C] APLAY WINNING COMBINATIONSDONAp193

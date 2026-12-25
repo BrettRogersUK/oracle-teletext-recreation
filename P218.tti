@@ -2,21 +2,23 @@ PN,21801
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F218A1797984303
+OL,0,        ECIMSBORACLE     F218A1798157103
 OL,1,Qws#s{pssk#w#{#7k]]##############k
-OL,2,TQj 5*!x'z  0%z]G]DTHURSDAY QA]j
+OL,2,TQj 5*!x'z  0%z]G]DSATURDAY QA]j
 OL,3,TQ*,-,.!./////,/,//./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F01.00 GGallagher PREM    B    X24.12.G
-OL,6,       GUnleashed
-OL,7,F01.25 GShop on TV
-OL,8,F03.00 GChristmas Dinner: Less Cost,
-OL,9,       GBest Value? Tonight
-OL,10,F03.25 GUnwind with ITV
-OL,11,F04.20 GMistletoe Murders
-OL,12,F05.10 GMistletoe Murders
-OL,13,F06.00 GGood Morning Britain
-OL,14,F10.00 GThis Morning
+OL,5,F00.05 GRed One           B    X26.12.G
+OL,6,F02.10 GThe Royal Variety Performance
+OL,7,       G2026
+OL,8,F04.25 GThe Polar Express
+OL,9,F06.00 GJames Martin's French
+OL,10,       GAdventure
+OL,11,F06.30 GHarry Potter and the
+OL,12,       GPhilosopher's Stone
+OL,13,F09.25 GITV News
+OL,14,F09.30 GITV Racing: The Opening Show
+OL,15,F10.30 GNew: James Martin's Saturday
+OL,16,       GMorning at Christmas
 OL,19,
 OL,20,X12.30G   FAfternoon programmes followH>
 OL,21,A]D TV Guide   210      TV Plus   250
@@ -28,19 +30,18 @@ PN,21802
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F218A1797984303
+OL,0,        ECIMSBORACLE     F218A1798157103
 OL,1,Qws#s{pssk#w#{#7k]]##############k
-OL,2,TQj 5*!x'z  0%z]G]DTHURSDAY QA]j
+OL,2,TQj 5*!x'z  0%z]G]DSATURDAY QA]j
 OL,3,TQ*,-,.!./////,/,//./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.30 GLoose Women       B    X24.12.G
-OL,6,F13.30 GITV Lunchtime News
-OL,7,F13.35 GAinsley's Festive Flavours
-OL,8,       G2026
-OL,9,F14.35 GSanta Claus: The Movie
-OL,10,F16.40 GThe Polar Express
+OL,5,F12.30 GITV News          B    X26.12.G
+OL,6,F12.45 GITV Racing: Live from Kempton
+OL,7,F15.30 GITV News
+OL,8,F15.35 GHarry Potter and the Chamber
+OL,9,       Gof Secrets
 OL,19,
-OL,20,X18.25G   FEvening programmes followH>
+OL,20,X18.30G   FEvening programmes followH>
 OL,21,A]D TV Guide   210      TV Plus   250
 OL,22,G]AHave you talked toDTELEVOXAyet?Dp182
 OL,23,G]DVoice ControlAthis TV?HTry it!!Dp182
@@ -50,21 +51,23 @@ PN,21803
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F218A1797984303
+OL,0,        ECIMSBORACLE     F218A1798157103
 OL,1,Qws#s{pssk#w#{#7k]]##############k
-OL,2,TQj 5*!x'z  0%z]G]DTHURSDAY QA]j
+OL,2,TQj 5*!x'z  0%z]G]DSATURDAY QA]j
 OL,3,TQ*,-,.!./////,/,//./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F18.25 GNew: The Chase    B    X24.12.G
-OL,6,       GCelebrity Christmas Special
-OL,7,F19.25 GNew: Royal Carols: Together at
-OL,8,       GChristmas 2026
-OL,9,F20.30 GEmmerdale
-OL,10,F21.00 GCoronation Street
-OL,11,F21.35 GLove Actually
+OL,5,F18.30 GNew: The Masked   B    X26.12.G
+OL,6,       GSinger Christmas Special
+OL,7,F20.00 GNew: Ant & Dec's Limitless Win
+OL,8,       GChristmas Special
+OL,9,F21.00 GNew: Who Wants to Be a...
+OL,10,F22.00 GITV News
+OL,11,F22.10 GRomesh Ranganathan's...
+OL,12,F23.05 GEnglish Football League
+OL,13,       GHighlights
 OL,18,
 OL,19,
-OL,20,X01.00G   FMorning programmes followH>
+OL,20,X00.05G   FMorning programmes followH>
 OL,21,A]D TV Guide   210      TV Plus   250
 OL,22,G]AHave you talked toDTELEVOXAyet?Dp182
 OL,23,G]DVoice ControlAthis TV?HTry it!!Dp182

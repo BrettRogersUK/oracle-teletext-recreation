@@ -2,8 +2,8 @@ PN,18701
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1798050309
-OL,1,Q{$j5~c1{$z5##################G1/10
+OL,0,        ECIMSBORACLE     F187A1798177125
+OL,1,Q{$j5~c1{$z5###################G1/5
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -30,27 +30,28 @@ PN,18702
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1798050309
-OL,1,Q{$j5~c1{$z5##################G2/10
+OL,0,        ECIMSBORACLE     F187A1798177125
+OL,1,Q{$j5~c1{$z5###################G2/5
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
-OL,5,CSATURDAY 19 DECEMBER          BResults
+OL,5,CSATURDAY 26 DECEMBER          BFixtures
 OL,6,EUnited Rugby Championship
-OL,7,FZebre          G 17-21 FBenetton
-OL,8,FStormers       G 57-15 FLions
-OL,9,FCardiff Rugby  G 26-15 FDragons
-OL,10,FLeinster       G 39-14 FGlasgow
-OL,11,FSharks         G 14-23 FBulls
-OL,12,FConnacht       G 31-28 FEdinburgh
-OL,13,EArnold Clark Men's Premiership
-OL,14,FCurrie         G 34-24 FWatsonians
-OL,15,FGlasgow Hawks  G 33-23 FEdin Accies
-OL,16,FGlas HutchesonsG  28-5 FHawick
-OL,17,FHeriots        G 50-24 FMelrose
-OL,18,FAyr            G  81-5 FKelso
-OL,19,ECeltic Challenge
-OL,20,FEdinburgh RugbyG 12-50 FGlas Warriors
+OL,7,B15.00FDragons       G v FCardiff Rugby
+OL,8,B17.30FOspreys       G v FScarlets
+OL,9,EWRU Championship - West
+OL,10,B14.00FKenfig Hill   G v FTondu
+OL,11,EWRU Premiership
+OL,12,B14.00FBeddau        G v FPontypridd RFC
+OL,13,B14.30FNeath         G v FBonymaen
+OL,14,EEnglish Champ Rugby
+OL,15,B13.00FAmpthill      G v FBlackheath
+OL,16,B15.00FCoventry      G v FHartpury RFC
+OL,17,B15.00FDoncaster     G v FCaldy
+OL,18,B15.00FRichmond      G v FBedford Blues
+OL,19,B15.00FWorcester     G v FCornish Pirate
+OL,20,EEnglish Gallagher Prem
+OL,21,B15.05FBristol       G v FNewcastle
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
@@ -59,28 +60,27 @@ PN,18703
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1798050309
-OL,1,Q{$j5~c1{$z5##################G3/10
+OL,0,        ECIMSBORACLE     F187A1798177125
+OL,1,Q{$j5~c1{$z5###################G3/5
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
-OL,5,CSATURDAY 19 DECEMBER          BResults
-OL,6,EPremiership Women's Rugby
-OL,7,FExeter Chiefs WG 12-29 FSale Sharks W
-OL,8,ETop 14
-OL,9,FLyon           G 28-15 FToulon
-OL,10,FClermont       G 20-16 FMontpellier
-OL,11,FBayonne        G 68-27 FPerpignan
-OL,12,FLa Rochelle    G 12-25 FCastres
-OL,13,FRacing 92      G 44-34 FRC Vannes
-OL,14,FStade Franc    G 32-28 FToulouse
-OL,15,EWRU Championship - East
-OL,16,FAberdare       G 21-17 FMountain Ash
-OL,17,FBridgend Ath   C  0-0  FLlanharan
-OL,18,FSt Peters      G 29-29 FRumney
-OL,19,FSt. Joseph's   G 13-22 FGlamorgan Wdrs
-OL,20,FTalywain       C  0-0  FPenallta
-OL,21,FTreorchy       C  0-0  FCardiff Met
+OL,5,CSATURDAY 26 DECEMBER          BFixtures
+OL,6,B17.30FSale          G v FGloucester
+OL,7,ESuper Rygbi Cymru Trophy
+OL,8,B14.30FCarmarthen    G v FLlandovery
+OL,9,B14.30FEbbw Vale     G v FPontypool
+OL,10,B14.30FNewport       G v FBridgend
+OL,12,CSUNDAY 27 DECEMBER            BFixtures
+OL,13,EUnited Rugby Championship
+OL,14,B13.30FBenetton      G v FZebre
+OL,15,B15.00FEdinburgh     G v FGlasgow
+OL,16,B17.30FUlster        G v FConnacht
+OL,17,B19.45FMunster       G v FLeinster
+OL,18,ETop 14
+OL,19,B13.00FPau           G v FClermont
+OL,20,B15.00FCastres       G v FBordeaux
+OL,21,B15.00FMontpellier   G v FBayonne
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
@@ -89,28 +89,25 @@ PN,18704
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1798050309
-OL,1,Q{$j5~c1{$z5##################G4/10
+OL,0,        ECIMSBORACLE     F187A1798177125
+OL,1,Q{$j5~c1{$z5###################G4/5
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
-OL,5,CSATURDAY 19 DECEMBER          BResults
-OL,6,EWRU Championship - West
-OL,7,FAberystwyth    G 15-15 FTata Steel
-OL,8,FBurry Port     G 39-24 FBrecon
-OL,9,FDunvant        G 33-27 FTrebanos
-OL,10,FGowerton       G 31-32 FTondu
-OL,11,FKenfig Hill    G 15-26 FAmmanford
-OL,12,FNewcastle E    G 36-14 FAbercrave
-OL,13,EWRU Premiership
-OL,14,FBargoed RFC    G 20-14 FNewbridge
-OL,15,FCross Keys     G  21-7 FBedwas
-OL,16,FLlanelli Wdrs  G 17-27 FLlangennech
-OL,17,FYstrad Rhondda G 24-54 FMerthyr RFC
-OL,18,EArnold Clark Men's National League 1
-OL,19,FMarr           G  47-4 FBoroughmuir
-OL,20,FJed-Forest     G 31-26 FGlasgow Accies
-OL,21,FMusselburgh    G 22-27 FBiggar
+OL,5,CSUNDAY 27 DECEMBER            BFixtures
+OL,6,B15.00FPerpignan     G v FLyon
+OL,7,B15.00FRC Vannes     G v FLa Rochelle
+OL,8,B17.05FRacing 92     G v FStade Franc
+OL,9,B20.05FToulouse      G v FToulon
+OL,10,EEnglish Champ Rugby
+OL,11,B14.00FChinnor       G v FRotherham
+OL,12,B14.00FEaling TrailfiG v FNottingham
+OL,13,EEnglish Gallagher Prem
+OL,14,B15.05FExeter        G v FSaracens
+OL,15,B17.30FBath          G v FLeicester
+OL,16,ESuper Rygbi Cymru Trophy
+OL,17,B14.30FRGC           G v FCardiff RFC
+OL,18,B15.30FSwansea       G v FAberavon
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
@@ -119,175 +116,16 @@ PN,18705
 SC,0005
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1798050309
-OL,1,Q{$j5~c1{$z5##################G5/10
+OL,0,        ECIMSBORACLE     F187A1798177125
+OL,1,Q{$j5~c1{$z5###################G5/5
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
-OL,5,CSATURDAY 19 DECEMBER          BResults
-OL,6,FSelkirk        G 22-26 FGlas High Kelvi
-OL,7,FStirling CountyG  47-7 FGala
-OL,8,EEnglish Champ Rugby
-OL,9,FChinnor        G 14-26 FWorcester
-OL,10,FRichmond       G 19-50 FCoventry
-OL,11,FRotherham      G 22-17 FEaling Trailfin
-OL,12,EEnglish Gallagher Prem
-OL,13,FGloucester     G 24-37 FSaracens
-OL,14,FLeicester      G 24-31 FSale
-OL,15,FNorthampton    G 19-19 FExeter
-OL,16,EEnglish National League 1
-OL,17,FTonbridge JuddiG 31-38 FLondon Scottish
-OL,18,FBury St EdmundsG 43-24 FCambridge
-OL,19,FLeeds Tykes    G 38-12 FSheffield RUFC
-OL,20,FBirmingham MoseG 12-14 FSale FC
-OL,21,FPlymouth AlbionG 33-26 FCamborne
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,A Latest  B Fixtures C  Tables  F Index
-FL,185,187,189,130,8ff,8ff
-PN,18706
-SC,0006
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F187A1798050309
-OL,1,Q{$j5~c1{$z5##################G6/10
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CSATURDAY 19 DECEMBER          BResults
-OL,6,FRams           G 26-22 FDings Crusaders
-OL,7,FRosslyn Park   G 40-33 FBishop's Stortf
-OL,8,EEnglish National League 2 - East
-OL,9,FGuernsey       G  26-0 FJersey RFC
-OL,10,FBarnes         G 44-33 FOld Albanian
-OL,11,FLeicester LionsG  6-64 FOundle
-OL,12,FLondon Welsh   G 35-38 FHenley Hawks
-OL,13,FWestcombe Park G 27-33 FColchester
-OL,14,FCanterbury     G 19-34 FDorking
-OL,15,FHavant         G 19-24 FEsher
-OL,16,EEnglish National League 2 - North
-OL,17,FHull Ionians   G 36-24 FHeath
-OL,18,FOtley          G 12-22 FWharfedale
-OL,19,FSheffield TigerG  50-7 FHuddersfield
-OL,20,FBillingham     G 29-36 FHarrogate RUFC
-OL,21,FPreston GrasshoG 31-26 FFylde
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,A Latest  B Fixtures C  Tables  F Index
-FL,185,187,189,130,8ff,8ff
-PN,18707
-SC,0007
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F187A1798050309
-OL,1,Q{$j5~c1{$z5##################G7/10
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CSATURDAY 19 DECEMBER          BResults
-OL,6,FSedgley Park   G  70-0 FChester
-OL,7,FDarlington MowdG 36-35 FTynedale
-OL,8,EEnglish National League 2 - West
-OL,9,FOld RedcliffianG 29-39 FClifton
-OL,10,FLymm           G 59-27 FBournville RFC
-OL,11,FCinderford     G 31-38 FLuctonians
-OL,12,FHinckley       G 45-26 FLboro Students
-OL,13,FHornets        G 49-31 FExeter Uni
-OL,14,FRedruth        G 71-19 FDevonport Servi
-OL,15,FTaunton Titans G 31-12 FBarnstaple RFC
-OL,16,ESuper Rygbi Cymru Trophy
-OL,17,FAberavon       G 26-29 FSwansea
-OL,18,FBridgend       G 27-33 FNewport
-OL,19,FPontypool      G 21-52 FEbbw Vale
-OL,20,FLlandovery     G 26-16 FCarmarthen
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,A Latest  B Fixtures C  Tables  F Index
-FL,185,187,189,130,8ff,8ff
-PN,18708
-SC,0008
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F187A1798050309
-OL,1,Q{$j5~c1{$z5##################G8/10
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CSATURDAY 19 DECEMBER          BResults
-OL,6,EWRU Division One - East
-OL,7,FAbertillery    G 22-26 FBrynmawr
-OL,8,FNelson         G 32-14 FBlackwood
-OL,9,FNewport HSOB   G 31-34 FMonmouth
-OL,10,FRhymney        C  0-0  FBedlinog
-OL,11,FYnysddu        G 17-33 FAbercarn
-OL,12,EWRU Division One - East Central
-OL,13,FAbercwmboi     G  10-8 FDowlais
-OL,14,FAbercynon      G 27-50 FCaerphilly
-OL,15,FCambrian WelfarG  3-3  FSt Albans
-OL,16,FLlanishen      G 12-17 FWattstown
-OL,17,FPenarth        G  7-48 FCymry Caerdydd
-OL,18,EWRU Division One - North
-OL,19,FBala           G 22-17 FRuthin
-OL,20,FCOBRA          G 16-15 FNewtown
-OL,21,FLlandudno      G  0-62 FNant Conwy
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,A Latest  B Fixtures C  Tables  F Index
-FL,185,187,189,130,8ff,8ff
-PN,18709
-SC,0009
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F187A1798050309
-OL,1,Q{$j5~c1{$z5##################G9/10
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CSATURDAY 19 DECEMBER          BResults
-OL,6,FLlangefni      C  0-0  FBethesda
-OL,7,FPwllheli       G 17-17 FCaernarfon
-OL,8,FWrexham        G  76-5 FMold
-OL,9,EWRU Division One - West
-OL,10,FAberaeron      G 16-18 FLampeter Town
-OL,11,FCarmarthen Ath C  0-0  FCrymych
-OL,12,FFelinfoel      G 21-19 FHendy
-OL,13,FGorseinon      G 40-31 FSwansea Uplands
-OL,14,FSt. Clears     C  0-0  FTenby United
-OL,15,EWRU Division One - West Central
-OL,16,FAberavon Green G 15-16 FAberavon Quins
-OL,17,FHeol y Cyw     C  0-0  FBuilth Wells
-OL,18,FNantyffyllon   G 26-23 FWaunarlwydd
-OL,19,FNeath Athletic G  38-7 FSkewen
-OL,20,FYstradgynlais  G 25-24 FYstalyfera
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,A Latest  B Fixtures C  Tables  F Index
-FL,185,187,189,130,8ff,8ff
-PN,18710
-SC,0010
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F187A1798050309
-OL,1,Q{$j5~c1{$z5#################G10/10
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CFRIDAY 18 DECEMBER            BResults
-OL,6,EUnited Rugby Championship
-OL,7,FMunster        G  10-0 FScarlets
-OL,8,FUlster         G 50-14 FOspreys
-OL,9,EEnglish Champ Rugby
-OL,10,FCornish PiratesG  50-7 FAmpthill
-OL,11,FHartpury RFC   G 24-21 FBlackheath
-OL,12,FNottingham     G 24-45 FDoncaster
-OL,13,EEnglish Gallagher Prem
-OL,14,FNewcastle      G 17-77 FBath
-OL,16,CSATURDAY 26 DECEMBER          BFixtures
-OL,17,EUnited Rugby Championship
-OL,18,B15.00FDragons       G v FCardiff Rugby
-OL,19,B17.30FOspreys       G v FScarlets
-OL,20,EWRU Championship - West
-OL,21,B14.00FKenfig Hill   G v FTondu
+OL,5,CMONDAY 28 DECEMBER            BFixtures
+OL,6,EPremiership Women's Rugby
+OL,7,B14.00FHarlequins W  G v FLboro Lightnin
+OL,8,EEnglish Gallagher Prem
+OL,9,B17.00FHarlequins    G v FNorthampton
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index

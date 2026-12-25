@@ -2,21 +2,23 @@ PN,21101
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F211A1797984302
+OL,0,        ECIMSBORACLE     F211A1798157102
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DWEDNESDAYQA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DFRIDAY   QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F00.50 GMichael McIntyre'sB    X23.12.G
-OL,6,       GThe Wheel
-OL,7,F01.50 GWeather for the Week Ahead
-OL,8,F01.55 GBBC News
-OL,9,F06.00 GBreakfast
-OL,10,F09.30 GMorning Live Christmas Best
-OL,11,       GBits
-OL,12,F10.30 GAnimal Park: Christmas Special
-OL,13,F11.15 GHomes Under the Hammer
-OL,20,X12.15G   FAfternoon programmes followH>
+OL,5,F01.05 GWeather for the   B    X25.12.G
+OL,6,       GWeek Ahead
+OL,7,F01.10 GBBC News
+OL,8,F06.00 GBreakfast
+OL,9,F09.05 GShaun the Sheep: Shirleyverse
+OL,10,F09.20 GThe Gruffalo
+OL,11,F09.50 GTiddler
+OL,12,F10.15 GChristmas Morning Service
+OL,13,       Gfrom...
+OL,14,F11.15 GRobin Robin FFILM
+OL,15,F11.45 GThe Wild Robot FFILM
+OL,20,X13.20G   FAfternoon programmes followH>
 OL,22,
 OL,23,A]
 OL,24,AToday - BBC2  BITV    CCH4 FTmrw - BBC1
@@ -25,18 +27,22 @@ PN,21102
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F211A1797984302
+OL,0,        ECIMSBORACLE     F211A1798157102
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DWEDNESDAYQA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DFRIDAY   QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.15 GBargain Hunt      B    X23.12.G
-OL,6,F13.00 GBBC News at One including Look
-OL,7,       GNorth (Yorkshire)
-OL,8,F14.00 GThe Repair Shop at Christmas
-OL,9,F14.55 GKung Fu Panda 3 FFILM
-OL,10,F16.20 GPaddington 2 FFILM
-OL,20,X18.00G   FEvening programmes followH>
+OL,5,F13.20 GKung Fu Panda 4   B    X25.12.G
+OL,6,       GFFILM
+OL,7,F14.45 GBBC News
+OL,8,F15.00 GThe King's Christmas Broadcast
+OL,9,F15.10 GThe Baddies
+OL,10,F15.35 GLove Naturally
+OL,11,F16.35 GThe Weakest Link: Christmas
+OL,12,       GSpecial
+OL,13,F17.20 GStrictly Come Dancing:
+OL,14,       GChristmas Special
+OL,20,X18.40G   FEvening programmes followH>
 OL,22,
 OL,23,A]
 OL,24,AToday - BBC2  BITV    CCH4 FTmrw - BBC1
@@ -45,25 +51,24 @@ PN,21103
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F211A1797984302
+OL,0,        ECIMSBORACLE     F211A1798157102
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DWEDNESDAYQA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DFRIDAY   QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F18.00 GBBC News          B    X23.12.G
-OL,6,F18.20 GLook North (Yorkshire)
-OL,7,F18.30 GCelebrity Escape to the
-OL,8,       GCountry
-OL,9,F19.30 GEastEnders
-OL,10,F20.00 GThe Secret Diary of Adrian
-OL,11,       GMole Aged 13 3/4
-OL,12,F20.30 GThe Secret Diary of Adrian
-OL,13,       GMole Aged 13 3/4
-OL,14,F21.00 GBeyond Paradise: Christmas
+OL,5,F18.40 GMichael McIntyre'sB    X25.12.G
+OL,6,       GChristmas Wheel
+OL,7,F19.40 GEastEnders
+OL,8,F20.10 GCall the Midwife: Sisters in
+OL,9,       GArms
+OL,10,F21.10 GAmandaland: The Ghost of
+OL,11,       GChristmas Past
+OL,12,F22.10 GEastEnders
+OL,13,F22.50 GBBC News and Weather
+OL,14,F23.05 GMrs Brown's Boys Christmas
 OL,15,       GSpecial
-OL,16,F22.00 GBBC News and Weather
-OL,17,F22.30 GLook North (Yorkshire)
-OL,20,X00.50G   FMorning programmes followH>
+OL,16,F23.35 GThe Notebook FFILM
+OL,20,X01.05G   FMorning programmes followH>
 OL,22,
 OL,23,A]
 OL,24,AToday - BBC2  BITV    CCH4 FTmrw - BBC1
