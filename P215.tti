@@ -2,27 +2,27 @@ PN,21501
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F215A1798157102
+OL,0,        ECIMSBORACLE     F215A1798243503
 OL,1,Qws#s{pssk'3o7s{]]##############k
-OL,2,TQj 5*!x'z ?o=,j] G]DFRIDAY   QA]
+OL,2,TQj 5*!x'z ?o=,j] G]DSATURDAY QA]
 OL,3,TQ*,-,.!./////-,/-,//////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F01.00 GMust Have Ideas   B    X25.12.G
-OL,6,F03.00 GEntertainment News on 5
-OL,7,F03.10 GThe Night Before Christmas
-OL,8,F04.40 GCruising with Susan Calman
-OL,9,F05.25 GEntertainment News on 5
-OL,10,F05.35 GMixmups
-OL,11,F05.50 GMixmups
-OL,12,F06.00 GPeppa Pig
-OL,13,F06.05 GPeppa Pig
-OL,14,F06.10 GBen and Holly's Little Kingdom
-OL,15,F06.20 GThomas & Friends: All Engines
-OL,16,       GGo!
-OL,17,F06.35 GFireman Sam
-OL,18,F06.45 GMilkshake Monkey
+OL,5,F00.55 GEntertainment NewsB    X26.12.G
+OL,6,       Gon 5
+OL,7,F01.00 GMust Have Ideas
+OL,8,F03.00 GA Christmas Spectacular
+OL,9,F04.40 G** Visually Signed** Cruising
+OL,10,       Gwith Susan Calman
+OL,11,F05.25 GEntertainment News on 5
+OL,12,F05.35 GMixmups
+OL,13,F05.50 GMixmups
+OL,14,F06.00 GPeppa Pig
+OL,15,F06.05 GPeppa Pig
+OL,16,F06.10 GPeppa Pig
+OL,17,F06.15 GBen and Holly's Little Kingdom
+OL,18,F06.25 GFireman Sam
 OL,19,G
-OL,20,X06.50G   FMore programmes followH>
+OL,20,X06.40G   FMore programmes followH>
 OL,21,A
 OL,22,C
 OL,23,A]
@@ -32,22 +32,27 @@ PN,21502
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F215A1798157102
+OL,0,        ECIMSBORACLE     F215A1798243503
 OL,1,Qws#s{pssk'3o7s{]]##############k
-OL,2,TQj 5*!x'z ?o=,j] G]DFRIDAY   QA]
+OL,2,TQj 5*!x'z ?o=,j] G]DSATURDAY QA]
 OL,3,TQ*,-,.!./////-,/-,//////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F06.50 GPip and Posy      B    X25.12.G
-OL,6,F06.55 GThe Adventures of Paddington
-OL,7,F07.10 GTim Rex in Space
-OL,8,F07.20 GPeppa Pig Christmas Special
-OL,9,F07.30 GPAW Patrol
-OL,10,F07.55 GEntertainment News on 5
-OL,11,F08.05 GGreatest Family Christmas Hits
-OL,12,F09.05 GBritain's Favourite...
-OL,13,F11.05 GBritain's Favourite 80s Songs
+OL,5,F06.40 GThomas & Friends: B    X26.12.G
+OL,6,       GSodor Sings Sings Together
+OL,7,F07.35 GPip and Posy
+OL,8,F07.45 GPip and Posy
+OL,9,F07.55 GPeppa Pig
+OL,10,F08.05 GPeppa Pig
+OL,11,F08.15 GPeppa Pig
+OL,12,F08.20 GValiente: A Tracker Story
+OL,13,F09.05 GThe Smurfs
+OL,14,F09.15 GNew: SpongeBob SquarePants
+OL,15,F09.30 GEntertainment News on 5
+OL,16,F09.40 GLittle Women
+OL,17,F10.40 GEntertainment News on 5
+OL,18,F10.45 GLittle Women
 OL,19,G
-OL,20,X13.10G   FAfternoon programmes followH>
+OL,20,X12.05G   FAfternoon programmes followH>
 OL,21,A
 OL,22,C
 OL,23,A]
@@ -57,19 +62,24 @@ PN,21503
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F215A1798157102
+OL,0,        ECIMSBORACLE     F215A1798243503
 OL,1,Qws#s{pssk'3o7s{]]##############k
-OL,2,TQj 5*!x'z ?o=,j] G]DFRIDAY   QA]
+OL,2,TQj 5*!x'z ?o=,j] G]DSATURDAY QA]
 OL,3,TQ*,-,.!./////-,/-,//////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F13.10 GBritain's FavouritB    X25.12.G
-OL,6,       Ge...
-OL,7,F15.10 GDirty Dancing
-OL,8,F16.15 GEntertainment News on 5
-OL,9,F16.20 GDirty Dancing
-OL,10,F17.20 GCrocodile Dundee
+OL,5,F12.05 GThe Best Exotic   B    X26.12.G
+OL,6,       GMarigold Hotel
+OL,7,F13.05 GEntertainment News on 5
+OL,8,F13.10 GThe Best Exotic Marigold Hotel
+OL,9,F14.30 GThe Second Best Exotic
+OL,10,       GMarigold Hotel
+OL,11,F15.30 GEntertainment News on 5
+OL,12,F15.35 GThe Second Best Exotic
+OL,13,       GMarigold Hotel
+OL,14,F16.55 GCrocodile Dundee II
+OL,15,F17.55 GEntertainment News on 5
 OL,19,G
-OL,20,X18.20G   FEvening programmes followH>
+OL,20,X18.00G   FEvening programmes followH>
 OL,21,A
 OL,22,C
 OL,23,A]
@@ -79,23 +89,25 @@ PN,21504
 SC,0004
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F215A1798157102
+OL,0,        ECIMSBORACLE     F215A1798243503
 OL,1,Qws#s{pssk'3o7s{]]##############k
-OL,2,TQj 5*!x'z ?o=,j] G]DFRIDAY   QA]
+OL,2,TQj 5*!x'z ?o=,j] G]DSATURDAY QA]
 OL,3,TQ*,-,.!./////-,/-,//////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F18.20 GEntertainment NewsB    X25.12.G
-OL,6,       Gon 5
-OL,7,F18.25 GCrocodile Dundee
-OL,8,F19.10 GBritain's Favourite Christmas
-OL,9,       GNumber One
-OL,10,F20.10 GNew: The Vicar of Dibley's...
-OL,11,F21.10 GNew: The Story of Only Fools
-OL,12,       Gand Horses
-OL,13,F22.30 GGhost
+OL,5,F18.00 GCrocodile Dundee  B    X26.12.G
+OL,6,       GII
+OL,7,F19.00 GNew: World's Strongest Man
+OL,8,       G2026
+OL,9,F20.00 GNew: Reuben Owen: Christmas in
+OL,10,       GThe Dales
+OL,11,F21.00 GNew: Billy Connolly: The
+OL,12,       GUnseen Tapes
+OL,13,F22.30 GAir Force One
+OL,14,F23.25 GEntertainment News on 5
+OL,15,F23.30 GAir Force One
 OL,18,G
 OL,19,G
-OL,20,X01.00G   FMorning programmes followH>
+OL,20,X00.55G   FMorning programmes followH>
 OL,21,A
 OL,22,C
 OL,23,A]

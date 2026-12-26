@@ -2,22 +2,25 @@ PN,21301
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F213A1798157102
+OL,0,        ECIMSBORACLE     F213A1798243502
 OL,1,Qws#s{pssk#w#{#7k]]##############k
-OL,2,TQj 5*!x'z  0%z]G]DFRIDAY   QA]j
+OL,2,TQj 5*!x'z  0%z]G]DSATURDAY QA]j
 OL,3,TQ*,-,.!./////,/,//./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F00.05 GAccidental TouristB    X25.12.G
-OL,6,F01.00 GFred Claus
-OL,7,F02.50 GUnwind with ITV
-OL,8,F03.40 GChitty Chitty Bang Bang
-OL,9,F06.00 GRoyal Carols: Together at
-OL,10,       GChristmas 2026
-OL,11,F07.00 GGood Morning Britain
-OL,12,F09.00 GThis Morning
-OL,13,F11.00 GLoose Women
+OL,5,F00.05 GRed One           B    X26.12.G
+OL,6,F02.10 GThe Royal Variety Performance
+OL,7,       G2026
+OL,8,F04.25 GThe Polar Express
+OL,9,F06.00 GJames Martin's French
+OL,10,       GAdventure
+OL,11,F06.30 GHarry Potter and the
+OL,12,       GPhilosopher's Stone
+OL,13,F09.25 GITV News
+OL,14,F09.30 GITV Racing: The Opening Show
+OL,15,F10.30 GNew: James Martin's Saturday
+OL,16,       GMorning at Christmas
 OL,19,
-OL,20,X12.00G   FAfternoon programmes followH>
+OL,20,X12.30G   FAfternoon programmes followH>
 OL,21,A
 OL,22,G
 OL,23,A]
@@ -27,20 +30,18 @@ PN,21302
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F213A1798157102
+OL,0,        ECIMSBORACLE     F213A1798243502
 OL,1,Qws#s{pssk#w#{#7k]]##############k
-OL,2,TQj 5*!x'z  0%z]G]DFRIDAY   QA]j
+OL,2,TQj 5*!x'z  0%z]G]DSATURDAY QA]j
 OL,3,TQ*,-,.!./////,/,//./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.00 GNew: James        B    X25.12.G
-OL,6,       GMartin's Christmas Day
-OL,7,F14.00 GAinsley's Festive Flavours
-OL,8,       G2026
-OL,9,F15.00 GHM The King
-OL,10,F15.10 GHarry Potter and the
-OL,11,       GPhilosopher's Stone
+OL,5,F12.30 GITV News          B    X26.12.G
+OL,6,F12.45 GITV Racing: Live from Kempton
+OL,7,F15.30 GITV News
+OL,8,F15.35 GHarry Potter and the Chamber
+OL,9,       Gof Secrets
 OL,19,
-OL,20,X18.00G   FEvening programmes followH>
+OL,20,X18.30G   FEvening programmes followH>
 OL,21,A
 OL,22,G
 OL,23,A]
@@ -50,21 +51,20 @@ PN,21303
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F213A1798157102
+OL,0,        ECIMSBORACLE     F213A1798243502
 OL,1,Qws#s{pssk#w#{#7k]]##############k
-OL,2,TQj 5*!x'z  0%z]G]DFRIDAY   QA]j
+OL,2,TQj 5*!x'z  0%z]G]DSATURDAY QA]j
 OL,3,TQ*,-,.!./////,/,//./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F18.00 GITV Evening News  B    X25.12.G
-OL,6,F18.10 GNew: Bullseye Christmas
-OL,7,       GSpecial
-OL,8,F19.10 GEmmerdale
-OL,9,F19.40 GCoronation Street
-OL,10,F20.10 GNew: The 1% Club Christmas
-OL,11,       GSpecial 2026
-OL,12,F21.10 GNew: Romesh Ranganathan's...
-OL,13,F22.10 GIt'll Be Alright on the Night
-OL,14,F23.05 GChristmas with Delta Goodrem
+OL,5,F18.30 GNew: The Masked   B    X26.12.G
+OL,6,       GSinger Christmas Special
+OL,7,F20.00 GNew: Ant & Dec's Limitless Win
+OL,8,       GChristmas Special
+OL,9,F21.00 GNew: Who Wants to Be a...
+OL,10,F22.00 GITV News
+OL,11,F22.10 GRomesh Ranganathan's...
+OL,12,F23.05 GEnglish Football League
+OL,13,       GHighlights
 OL,18,
 OL,19,
 OL,20,X00.05G   FMorning programmes followH>

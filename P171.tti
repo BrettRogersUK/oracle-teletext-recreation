@@ -1,21 +1,51 @@
-PN,17100
-SC,0000
+PN,17101
+SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F171A1798177087
-OL,1,Q~+${$h7-ju?jw"!################G
+OL,0,        ECIMSBORACLE     F171A1798244272
+OL,1,Q~+${$h7-ju?jw"!#################G1/2
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET NEWS      Qj
-OL,3,Q5GTO DECEMBER 25                     Qj
+OL,3,Q5GTO DECEMBER 26                     Qj
 OL,4,Q#######################################
-OL,5,CD'Oliveira and Waite sign new
-OL,6,CWorcestershire deals
-OL,8,FWorcestershire captain Brett
-OL,9,FD'Oliveira and fellow all-rounder
-OL,10,FMatthew Waite have both signed new
-OL,11,Fcontracts with the Pears.
-OL,13,FOne-club man D'Oliveira, whose grandad
-OL,14,FBasil and father Damien also both
-OL,15,Fplayed for Worcestershire, has signed
-OL,16,Funtil 2028.
+OL,5,CTribe out of tour after Christmas Eve
+OL,6,Ceye surgery
+OL,8,FAsa Tribe is out of the Boxing Day
+OL,9,FTest and the rest of England's tour of
+OL,10,FSouth Africa after having an eye
+OL,11,Foperation on Christmas Eve.
+OL,13,FTribe's absence means Jamie Smith will
+OL,14,Freturn to the England XI and bat at
+OL,15,Fnumber three for the first time in his
+OL,16,FTest career, with Jordan Cox
+OL,17,Fcontinuing as wicketkeeper.
+OL,19,FBatter Tribe fell ill with a sinus
+OL,20,Fissue following England's training
+OL,21,Fsession at Centurion Park on Wednesday.
+OL,22,CSource: BBC Sport
+OL,23,A]
+OL,24,ALatest NewsB FixturesCScoresFSport Ind
+FL,171,172,173,130,8ff,8ff
+PN,17102
+SC,0002
+PS,8000
+OL,0,        ECIMSBORACLE     F171A1798244272
+OL,1,Q~+${$h7-ju?jw"!#################G2/2
+OL,2,Q+.!/*%/"-'*%/*- / CCRICKET NEWS      Qj
+OL,3,Q5GTO DECEMBER 26                     Qj
+OL,4,Q#######################################
+OL,5,CBBC Sport's big cricket quiz of the
+OL,6,Cyear
+OL,8,FDo you remember who scored their
+OL,9,Fmaiden Ashes Test century back in
+OL,10,FJanuary, or does your mind only go
+OL,11,Fback as far as Joe Root's sensational
+OL,12,Fknock against South Africa in December?
+OL,14,FTest your knowledge of the cricket
+OL,15,Fworld in 2026, including guessing who
+OL,16,Fthe top men's and women's run-scorers
+OL,17,Fand wicket-takers are, as well as
+OL,18,Feverything else that has happened
+OL,19,Facross the sport in our big quiz of
+OL,20,Fthe year.
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind

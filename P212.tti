@@ -2,52 +2,51 @@ PN,21201
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F212A1798157102
+OL,0,        ECIMSBORACLE     F212A1798243502
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DFRIDAY   QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DSATURDAY QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F00.40 GThe Thing from    B    X25.12.G
-OL,6,       GAnother World FFILM
-OL,7,F02.05 GBill's Included
-OL,8,F02.30 GA Ghost Story for Christmas:
-OL,9,       GThe Bride's Chamber
-OL,10,F03.00 GPaddington in Peru FFILM
-OL,11,F04.40 GThis is BBC Two
-OL,12,F06.00 GFestive House of Games
-OL,13,F06.30 GAnimal Park Christmas Special
-OL,14,F07.15 GAnimal Park Christmas Special
-OL,15,F08.00 GMy Life at Christmas with
-OL,16,       GAnita Rani: Charlene White
-OL,17,F09.00 GCarols from King's
-OL,18,F10.15 GShaun the Sheep: The Flight
+OL,5,F01.15 GStrictly Come     B    X26.12.G
+OL,6,       GDancing Christmas Special
+OL,7,F02.30 GDespicable Me 4 FFILM
+OL,8,F03.55 GThis is BBC Two
+OL,9,F06.15 GPiripenguins
+OL,10,F06.25 GBig Lizard
+OL,11,F06.35 GThe Weasy Family
+OL,12,F06.40 GSuper Happy Magic Forest
+OL,13,F06.55 GGrizzy and the Lemmings: World
+OL,14,       GTour
+OL,15,F07.00 GDuck and Frog
+OL,16,F07.10 GPokemon Horizons
+OL,17,F07.30 GWinx Club - The Magic Is Back
+OL,18,F07.55 GStage Stars
 OL,19,G
-OL,20,X13.00G   FAfternoon programmes followH>
+OL,20,X12.25G   FAfternoon programmes followH>
 OL,21,A
 OL,22,C
 OL,23,A]
 OL,24,AToday - BBC1    BITV    CC4    FC5
 FL,211,213,214,215,8ff,8ff
+OL,26,@xD@Krr
 PN,21202
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F212A1798157102
+OL,0,        ECIMSBORACLE     F212A1798243502
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DFRIDAY   QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DSATURDAY QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F13.00 GWhite Christmas   B    X25.12.G
-OL,6,       GFFILM
-OL,7,F15.00 GThe King's Christmas Broadcast
-OL,8,F15.10 GThe Italian Job FFILM
-OL,9,F16.50 GDad's Army: Turkey Dinner
-OL,10,F17.20 GKeeping Up Appearances,
-OL,11,       GChristmas
-OL,12,F17.50 GFelicity Kendal Remembers...
-OL,13,       GThe Good Life
+OL,5,F12.25 GButch Cassidy and B    X26.12.G
+OL,6,       Gthe Sundance Kid FFILM
+OL,7,F14.10 GDad's Army FFILM
+OL,8,F15.45 GFinal Score
+OL,9,F17.20 GDad's Army: The Love of Three
+OL,10,       GOranges
+OL,11,F17.50 GThe Holiday FFILM
 OL,19,G
-OL,20,X18.05G   FEvening programmes followH>
+OL,20,X20.00G   FEvening programmes followH>
 OL,21,A
 OL,22,C
 OL,23,A]
@@ -57,25 +56,18 @@ PN,21203
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F212A1798157102
+OL,0,        ECIMSBORACLE     F212A1798243502
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DFRIDAY   QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DSATURDAY QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F18.05 GThe Good Life:    B    X25.12.G
-OL,6,       GSilly, but It's Fun
-OL,7,F18.30 GTo the Manor Born: The First
-OL,8,       GNoel
-OL,9,F19.00 GThe Morecambe and Wise
-OL,10,       GChristmas Show 1977
-OL,11,F20.10 GParkinson Takes a Christmas...
-OL,12,F21.10 GThe Music of Morecambe and
-OL,13,       GWise
-OL,14,F22.10 GThe Great Escaper FFILM
-OL,15,F23.40 GQuartet FFILM
+OL,5,F20.00 GLives Well Lived  B    X26.12.G
+OL,6,F21.00 GDolly Parton at the BBC
+OL,7,F22.00 GNine to Five FFILM
+OL,8,F23.45 GThe Invisible Woman FFILM
 OL,18,G
 OL,19,G
-OL,20,X00.40G   FMorning programmes followH>
+OL,20,X01.15G   FMorning programmes followH>
 OL,21,A
 OL,22,C
 OL,23,A]

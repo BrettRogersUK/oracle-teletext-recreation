@@ -2,8 +2,8 @@ PN,15401
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F154A1798177159
-OL,1,Q1~k4~k4k7jw=hw}j5j5#############GG1/3
+OL,0,        ECIMSBORACLE     F154A1798244330
+OL,1,Q1~k4~k4k7jw=hw}j5j5#############GG1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-   C LEAGUE TWO  Qj
 OL,3,Q5CFIXTURES & RESULTS                 Qj
 OL,4,Q#######################################
@@ -20,9 +20,9 @@ OL,14,F15.00G     RotherhamC  v  GRochdale
 OL,15,F15.00G       SalfordC  v  GGrimsby
 OL,16,F15.00G    ShrewsburyC  v  GSwindon
 OL,17,F15.00G      TranmereC  v  GAccrington
-OL,19,CTUESDAY 29 DECEMBER
-OL,20,F19.45G    AccringtonC  v  GRotherham
-OL,21,F19.45G    ColchesterC  v  GCrawley
+OL,19,CFRIDAY 1 JANUARY
+OL,20,F15.00G    AccringtonC  v  GShrewsbury
+OL,21,F15.00G    ColchesterC  v  GRotherham
 OL,22,CSource: BBC Sport
 OL,23,A] G Use 'HOLD' button if required
 OL,24,ANext League B Tables  CNews FSport Ind
@@ -31,47 +31,23 @@ PN,15402
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F154A1798177159
-OL,1,Q1~k4~k4k7jw=hw}j5j5#############GG2/3
-OL,2,Q/ +.!+.!*%*-'*%/*-*-   C LEAGUE TWO  Qj
-OL,3,Q5CFIXTURES & RESULTS                 Qj
-OL,4,Q#######################################
-OL,5,CTUESDAY 29 DECEMBER
-OL,6,F19.45G         CreweC  v  GTranmere
-OL,7,F19.45G    GillinghamC  v  GBarnet
-OL,8,F19.45G       GrimsbyC  v  GOldham
-OL,9,F19.45G       NewportC  v  GShrewsbury
-OL,10,F19.45G   NorthamptonC  v  GCheltenham
-OL,11,F19.45G     Port ValeC  v  GBristol R
-OL,12,F19.45G      RochdaleC  v  GSalford
-OL,13,F19.45G       SwindonC  v  GExeter
-OL,14,F19.45G       WalsallC  v  GChesterfield
-OL,15,F19.45G          YorkC  v  GFleetwood
-OL,17,CFRIDAY 1 JANUARY
-OL,18,F15.00G    AccringtonC  v  GShrewsbury
-OL,19,F15.00G    ColchesterC  v  GRotherham
-OL,20,F15.00G         CreweC  v  GOldham
-OL,21,F15.00G       GrimsbyC  v  GTranmere
-OL,22,CSource: BBC Sport
-OL,23,A] G Use 'HOLD' button if required
-OL,24,ANext League B Tables  CNews FSport Ind
-FL,155,160,140,130,8ff,100
-PN,15403
-SC,0003
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F154A1798177159
-OL,1,Q1~k4~k4k7jw=hw}j5j5#############GG3/3
+OL,0,        ECIMSBORACLE     F154A1798244330
+OL,1,Q1~k4~k4k7jw=hw}j5j5#############GG2/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-   C LEAGUE TWO  Qj
 OL,3,Q5CFIXTURES & RESULTS                 Qj
 OL,4,Q#######################################
 OL,5,CFRIDAY 1 JANUARY
-OL,6,F15.00G       NewportC  v  GBarnet
-OL,7,F15.00G     Port ValeC  v  GFleetwood
-OL,8,F15.00G      RochdaleC  v  GChesterfield
-OL,9,F15.00G       SwindonC  v  GCrawley
-OL,10,F15.00G       WalsallC  v  GCheltenham
-OL,11,F15.00G          YorkC  v  GSalford
+OL,6,F15.00G         CreweC  v  GOldham
+OL,7,F15.00G       GrimsbyC  v  GTranmere
+OL,8,F15.00G       NewportC  v  GBarnet
+OL,9,F15.00G     Port ValeC  v  GFleetwood
+OL,10,F15.00G      RochdaleC  v  GChesterfield
+OL,11,F15.00G       SwindonC  v  GCrawley
+OL,12,F15.00G       WalsallC  v  GCheltenham
+OL,13,F15.00G          YorkC  v  GSalford
+OL,15,CSATURDAY 2 JANUARY
+OL,16,F15.00G    GillinghamC  v  GExeter
+OL,17,F15.00G   NorthamptonC  v  GBristol R
 OL,22,CSource: BBC Sport
 OL,23,A] G Use 'HOLD' button if required
 OL,24,ANext League B Tables  CNews FSport Ind

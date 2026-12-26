@@ -1,13 +1,25 @@
 PN,17201
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798177096
+OL,0,        ECIMSBORACLE     F172A1798244282
 OL,1,Q~+${$h7-ju?jw"!#################G1/7
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
-OL,3,Q5GFRIDAY 25 DECEMBER   B             Qj
+OL,3,Q5GSATURDAY 26 DECEMBER B             Qj
 OL,4,Q#######################################
 OL,5,CMen's International Test Match Series
-OL,6,F23.30 GAustralia v New Zealand
+OL,6,FDay 1 GAustralia v New Zealand
+OL,7,B      Australia are 41 for 2
+OL,8,F08.00 GSouth Africa v England
+OL,9,CWomen's International Twenty20 Match
+OL,10,F16.00 GSouth Africa Women v India Women
+OL,11,CKFC Men's Big Bash League
+OL,12,F07.05 GSydney Sixers v Brisbane Heat
+OL,13,F10.15 GPerth Scorchers v Melbourne Star
+OL,14,CSuper Smash Women
+OL,15,F23.00 GCentral Hinds v Wellington Blaze
+OL,16,F23.30 GAuckland Hearts
+OL,17,G       v Northern Brave Women
+OL,18,F23.30 GSparks v Canterbury Magicians
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
@@ -15,32 +27,8 @@ FL,171,172,173,130,8ff,8ff
 PN,17202
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798177096
+OL,0,        ECIMSBORACLE     F172A1798244282
 OL,1,Q~+${$h7-ju?jw"!#################G2/7
-OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
-OL,3,Q5GSATURDAY 26 DECEMBER B             Qj
-OL,4,Q#######################################
-OL,5,CMen's International Test Match Series
-OL,6,F08.00 GSouth Africa v England
-OL,7,CWomen's International Twenty20 Match
-OL,8,F16.00 GSouth Africa Women v India Women
-OL,9,CKFC Men's Big Bash League
-OL,10,F07.05 GSydney Sixers v Brisbane Heat
-OL,11,F10.15 GPerth Scorchers v Melbourne Star
-OL,12,CSuper Smash Women
-OL,13,F23.00 GCentral Hinds v Wellington Blaze
-OL,14,F23.30 GAuckland Hearts
-OL,15,G       v Northern Brave Women
-OL,16,F23.30 GSparks v Canterbury Magicians
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,ALatest NewsB FixturesCScoresFSport Ind
-FL,171,172,173,130,8ff,8ff
-PN,17203
-SC,0003
-PS,8000
-OL,0,        ECIMSBORACLE     F172A1798177096
-OL,1,Q~+${$h7-ju?jw"!#################G3/7
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSUNDAY 27 DECEMBER   B             Qj
 OL,4,Q#######################################
@@ -63,11 +51,11 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
 FL,171,172,173,130,8ff,8ff
-PN,17204
-SC,0004
+PN,17203
+SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798177096
-OL,1,Q~+${$h7-ju?jw"!#################G4/7
+OL,0,        ECIMSBORACLE     F172A1798244282
+OL,1,Q~+${$h7-ju?jw"!#################G3/7
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GMONDAY 28 DECEMBER   B             Qj
 OL,4,Q#######################################
@@ -77,11 +65,11 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
 FL,171,172,173,130,8ff,8ff
-PN,17205
-SC,0005
+PN,17204
+SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798177096
-OL,1,Q~+${$h7-ju?jw"!#################G5/7
+OL,0,        ECIMSBORACLE     F172A1798244282
+OL,1,Q~+${$h7-ju?jw"!#################G4/7
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTUESDAY 29 DECEMBER  B             Qj
 OL,4,Q#######################################
@@ -98,11 +86,11 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
 FL,171,172,173,130,8ff,8ff
-PN,17206
-SC,0006
+PN,17205
+SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798177096
-OL,1,Q~+${$h7-ju?jw"!#################G6/7
+OL,0,        ECIMSBORACLE     F172A1798244282
+OL,1,Q~+${$h7-ju?jw"!#################G5/7
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GWEDNESDAY 30 DECEMBERB             Qj
 OL,4,Q#######################################
@@ -122,17 +110,39 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
 FL,171,172,173,130,8ff,8ff
-PN,17207
-SC,0007
+PN,17206
+SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798177096
-OL,1,Q~+${$h7-ju?jw"!#################G7/7
+OL,0,        ECIMSBORACLE     F172A1798244282
+OL,1,Q~+${$h7-ju?jw"!#################G6/7
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTHURSDAY 31 DECEMBER B             Qj
 OL,4,Q#######################################
 OL,5,CKFC Men's Big Bash League
 OL,6,F08.15 GAdelaide Strikers
 OL,7,G       v Melbourne Stars
+OL,22,CSource: BBC Sport
+OL,23,A]
+OL,24,ALatest NewsB FixturesCScoresFSport Ind
+FL,171,172,173,130,8ff,8ff
+PN,17207
+SC,0007
+PS,8000
+OL,0,        ECIMSBORACLE     F172A1798244282
+OL,1,Q~+${$h7-ju?jw"!#################G7/7
+OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
+OL,3,Q5GFRIDAY 1 JANUARY     B             Qj
+OL,4,Q#######################################
+OL,5,CKFC Men's Big Bash League
+OL,6,F05.00 GMelbourne Renegades
+OL,7,G       v Sydney Sixers
+OL,8,F08.15 GBrisbane Heat v Hobart Hurricane
+OL,9,CSuper Smash Women
+OL,10,F23.00 GCentral Hinds
+OL,11,G       v Canterbury Magicians
+OL,12,F23.00 GNorthern Brave Women
+OL,13,G       v Auckland Hearts
+OL,14,F23.30 GWellington Blaze v Sparks
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind

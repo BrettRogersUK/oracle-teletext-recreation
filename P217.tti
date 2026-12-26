@@ -2,38 +2,37 @@ PN,21701
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1798157103
+OL,0,        ECIMSBORACLE     F217A1798243503
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DSATURDAY QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DSUNDAY   QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F01.15 GStrictly Come     B    X26.12.G
-OL,6,       GDancing Christmas Special
-OL,7,F02.30 GDespicable Me 4 FFILM
-OL,8,F03.55 GThis is BBC Two
-OL,9,F06.15 GPiripenguins
-OL,10,F06.25 GBig Lizard
-OL,11,F06.35 GThe Weasy Family
-OL,12,F06.40 GSuper Happy Magic Forest
-OL,13,F06.55 GGrizzy and the Lemmings: World
-OL,14,       GTour
-OL,15,F07.00 GDuck and Frog
-OL,16,F07.10 GPokemon Horizons
-OL,17,F07.30 GWinx Club - The Magic Is Back
-OL,18,F07.55 GStage Stars
+OL,5,F01.30 GThe Wild Robot    B    X27.12.G
+OL,6,       GFFILM
+OL,7,F03.05 GThe Secret Diary of Adrian
+OL,8,       GMole Aged 13 3/4
+OL,9,F03.35 GThe Secret Diary of Adrian
+OL,10,       GMole Aged 13 3/4
+OL,11,F04.05 GCall the Midwife: Sisters in
+OL,12,       GArms
+OL,13,F05.00 GThis is BBC Two
+OL,14,F06.00 GGlorious Gardens from Above
+OL,15,F06.45 GCountryfile: Christmas in the
+OL,16,       GMistletoe Heartland
+OL,17,F07.45 GThe Robe FFILM
+OL,18,F09.55 GHigh Society FFILM
 OL,19,G
-OL,20,X12.25G   FAfternoon programmes followH>
+OL,20,X12.10G   FAfternoon programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DCOMPUTING & ENGINEERING VACANCIES -
 OL,23,C]DPERM AND CONTRACTASEE PAGES 284/285
 OL,24,AToday - BBC1    BITV    CC4    FTV Plus
 FL,113,118,130,210,8ff,101
-OL,26,@xD@Krr
 PN,21702
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1798157103
+OL,0,        ECIMSBORACLE     F217A1798243503
 OL,1,B]DADVERTISEMENT    D  BBC2  FOLLOWSH>>>
 OL,2,G] T `p Q`ppppppppppppppppppppppppppppp
 OL,3,G] Tx?#mQ ${ %j!4k!4k n7(" !4k!$k!4k5
@@ -63,20 +62,17 @@ PN,21703
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1798157103
+OL,0,        ECIMSBORACLE     F217A1798243503
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DSATURDAY QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DSUNDAY   QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.25 GButch Cassidy and B    X26.12.G
-OL,6,       Gthe Sundance Kid FFILM
-OL,7,F14.10 GDad's Army FFILM
-OL,8,F15.45 GFinal Score
-OL,9,F17.20 GDad's Army: The Love of Three
-OL,10,       GOranges
-OL,11,F17.50 GThe Holiday FFILM
+OL,5,F12.10 GMary Berry's      B    X27.12.G
+OL,6,       GHighland Christmas
+OL,7,F13.10 GThe Magnificent Seven FFILM
+OL,8,F15.15 GThe Great Escape FFILM
 OL,19,G
-OL,20,X20.00G   FEvening programmes followH>
+OL,20,X18.00G   FEvening programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DCOMPUTING & ENGINEERING VACANCIES -
 OL,23,C]DPERM AND CONTRACTASEE PAGES 284/285
@@ -86,18 +82,25 @@ PN,21704
 SC,0004
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1798157103
+OL,0,        ECIMSBORACLE     F217A1798243503
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DSATURDAY QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DSUNDAY   QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F20.00 GLives Well Lived  B    X26.12.G
-OL,6,F21.00 GDolly Parton at the BBC
-OL,7,F22.00 GNine to Five FFILM
-OL,8,F23.45 GThe Invisible Woman FFILM
+OL,5,F18.00 GVictoria Wood: TheB    X27.12.G
+OL,6,       GSecret List
+OL,7,F19.00 GFestive House of Games
+OL,8,F19.30 GCelebrity Mastermind
+OL,9,F20.00 GOnly Connect Christmas Special
+OL,10,F20.30 GChristmas University Challenge
+OL,11,F21.00 GLives Well Lived
+OL,12,F22.00 GMatch of the Day
+OL,13,F23.00 GQI: Xmas
+OL,14,F23.30 GUncanny: The Christmas
+OL,15,       GCasebook with Lenny Henry
 OL,18,G
 OL,19,G
-OL,20,X01.15G   FMorning programmes followH>
+OL,20,X01.30G   FMorning programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DCOMPUTING & ENGINEERING VACANCIES -
 OL,23,C]DPERM AND CONTRACTASEE PAGES 284/285

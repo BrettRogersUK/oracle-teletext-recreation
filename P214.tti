@@ -2,27 +2,27 @@ PN,21401
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F214A1798157102
+OL,0,        ECIMSBORACLE     F214A1798243502
 OL,1,Qws#s{pssk'3o?#k]]##############k
-OL,2,TQj 5*!x'z ?op1b] G]DFRIDAY   QA]j
+OL,2,TQj 5*!x'z ?op1b] G]DSATURDAY QA]j
 OL,3,TQ*,-,.!./////-,//-./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F00.45 GBill Bailey:      B    X25.12.G
-OL,6,       GThoughtifier
-OL,7,F01.40 GCelebrity Gogglebox
-OL,8,F02.35 GRamsay's 24 Hours to Hell and
-OL,9,       GBack
-OL,10,F03.25 GAlpine Hotel at Christmas
-OL,11,F04.15 GA Very British Hotel at
-OL,12,       GChristmas
-OL,13,F05.10 GHotel Chocolat at Christmas
-OL,14,F06.05 GTerry Pratchett's The...
-OL,15,F06.30 GMog's Christmas
-OL,16,F06.55 GThe Tiger Who Came to Tea
-OL,17,F07.20 GThe Snowman
-OL,18,F07.55 GFather Christmas
+OL,5,F01.40 GBrassed Off       B    X26.12.G
+OL,6,F03.30 GThe Last Leg of Christmas
+OL,7,F04.25 GChannel 4's Alternative...
+OL,8,F04.35 GMog's Bad Thing
+OL,9,F05.00 GFather Christmas
+OL,10,F05.30 GTerry Pratchett's The...
+OL,11,F05.55 GThe Tiger Who Came to Tea
+OL,12,F06.20 GThe Simpsons
+OL,13,F06.45 GThe Simpsons
+OL,14,F07.10 GThe Simpsons
+OL,15,F07.35 GThe Simpsons
+OL,16,F08.00 GThe Simpsons
+OL,17,F08.30 GThe Tiger Who Came to Tea
+OL,18,F09.00 GThe Snowman
 OL,19,G
-OL,20,X08.25G   FMore programmes followH>
+OL,20,X09.35G   FMore programmes followH>
 OL,21,A
 OL,22,C
 OL,23,A]
@@ -32,17 +32,16 @@ PN,21402
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F214A1798157102
+OL,0,        ECIMSBORACLE     F214A1798243502
 OL,1,Qws#s{pssk'3o?#k]]##############k
-OL,2,TQj 5*!x'z ?op1b] G]DFRIDAY   QA]j
+OL,2,TQj 5*!x'z ?op1b] G]DSATURDAY QA]j
 OL,3,TQ*,-,.!./////-,//-./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F08.25 GThe Snowman and   B    X25.12.G
-OL,6,       Gthe Snowdog
-OL,7,F09.00 GThe Simpsons Movie
-OL,8,F10.45 GArthur Christmas
+OL,5,F09.35 GFlow              B    X26.12.G
+OL,6,F11.20 GMog's Bad Thing
+OL,7,F11.55 GHook
 OL,19,G
-OL,20,X12.40G   FAfternoon programmes followH>
+OL,20,X14.40G   FAfternoon programmes followH>
 OL,21,A
 OL,22,C
 OL,23,A]
@@ -52,18 +51,16 @@ PN,21403
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F214A1798157102
+OL,0,        ECIMSBORACLE     F214A1798243502
 OL,1,Qws#s{pssk'3o?#k]]##############k
-OL,2,TQj 5*!x'z ?op1b] G]DFRIDAY   QA]j
+OL,2,TQj 5*!x'z ?op1b] G]DSATURDAY QA]j
 OL,3,TQ*,-,.!./////-,//-./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.40 GThe Lion King     B    X25.12.G
-OL,6,F14.55 GChannel 4's Alternative...
-OL,7,F15.05 GChannel 4 News
-OL,8,F15.10 GMiracle on 34th Street
-OL,9,F17.25 GHome Alone 2: Lost in New York
+OL,5,F14.40 GHome Alone 3      B    X26.12.G
+OL,6,F16.40 GChannel 4 News
+OL,7,F16.55 GMulan
 OL,19,G
-OL,20,X19.40G   FEvening programmes followH>
+OL,20,X19.00G   FEvening programmes followH>
 OL,21,A
 OL,22,C
 OL,23,A]
@@ -73,20 +70,19 @@ PN,21404
 SC,0004
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F214A1798157102
+OL,0,        ECIMSBORACLE     F214A1798243502
 OL,1,Qws#s{pssk'3o?#k]]##############k
-OL,2,TQj 5*!x'z ?op1b] G]DFRIDAY   QA]j
+OL,2,TQj 5*!x'z ?op1b] G]DSATURDAY QA]j
 OL,3,TQ*,-,.!./////-,//-./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F19.40 GNew: Mog's Bad    B    X25.12.G
-OL,6,       GThing
-OL,7,F20.10 GNew: The Great Christmas
-OL,8,       GBake...
-OL,9,F21.25 GNew: Gogglebox 2026
-OL,10,F23.25 GHot Fuzz
+OL,5,F19.00 GThe Greatest      B    X26.12.G
+OL,6,       GShowman
+OL,7,F21.00 GNew: Big Fat Quiz of the Year
+OL,8,       G2026
+OL,9,F23.00 GThe World's End
 OL,18,G
 OL,19,G
-OL,20,X00.45G   FMorning programmes followH>
+OL,20,X01.40G   FMorning programmes followH>
 OL,21,A
 OL,22,C
 OL,23,A]

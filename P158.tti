@@ -1,7 +1,7 @@
 PN,15800
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F158A1798177169
+OL,0,        ECIMSBORACLE     F158A1798244340
 OL,1,Q1~k4~k4k7jw=hw}j5j5#############G1/2Qk
 OL,2,Q/ +.!+.!*%*-'*%/*-*-     CSCOTTISH   Qj
 OL,3,Q5CFIXTURES & RESULTS    CLEAGUE TWO  Qj
@@ -10,6 +10,12 @@ OL,5,CSATURDAY 26 DECEMBER
 OL,6,F15.00G     DumbartonC  v  GClyde
 OL,7,F15.00G  Kelty HeartsC  v  GStirling
 OL,8,F15.00G      SpartansC  v  GEdin City
+OL,10,CSATURDAY 2 JANUARY
+OL,11,F15.00G         AnnanC  v  GSpartans
+OL,12,F15.00G         ClydeC  v  GStranraer
+OL,13,F15.00GEdinburgh CityC  v  GElgin
+OL,14,F15.00G        ForfarC  v  GKelty Hearts
+OL,15,F15.00G      StirlingC  v  GDumbarton
 OL,22,CSource: BBC Sport
 OL,23,A] G Use 'HOLD' button if required
 OL,24,A Rugby Ind B Tables CC News FSport Ind

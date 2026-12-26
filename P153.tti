@@ -2,8 +2,8 @@ PN,15301
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F153A1798177156
-OL,1,Q1~k4~k4k7jw=hw}j5j5###############G1/3
+OL,0,        ECIMSBORACLE     F153A1798244327
+OL,1,Q1~k4~k4k7jw=hw}j5j5###############G1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-   C LEAGUE ONE  Qj
 OL,3,Q5CFIXTURES & RESULTS                 Qj
 OL,4,Q#######################################
@@ -20,9 +20,9 @@ OL,14,F15.00G      Notts CoC  v  GCambridge U
 OL,15,F15.00G      Oxford UC  v  GPlymouth
 OL,16,F15.00G  PeterboroughC  v  GWycombe
 OL,17,F15.00G     StevenageC  v  GReading
-OL,19,CTUESDAY 29 DECEMBER
-OL,20,F19.45G     WimbledonC  v  GLuton
-OL,21,F19.45G      BarnsleyC  v  GBurton
+OL,19,CFRIDAY 1 JANUARY
+OL,20,F15.00G     WimbledonC  v  GPeterborough
+OL,21,F15.00G      BarnsleyC  v  GNotts Co
 OL,22,CSource: BBC Sport
 OL,23,A] G Use 'HOLD' button if required
 OL,24,ANext League B Tables C News FSport Ind
@@ -31,46 +31,23 @@ PN,15302
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F153A1798177156
-OL,1,Q1~k4~k4k7jw=hw}j5j5###############G2/3
-OL,2,Q/ +.!+.!*%*-'*%/*-*-   C LEAGUE ONE  Qj
-OL,3,Q5CFIXTURES & RESULTS                 Qj
-OL,4,Q#######################################
-OL,5,CTUESDAY 29 DECEMBER
-OL,6,F19.45G     BlackpoolC  v  GBradford
-OL,7,F19.45G       BromleyC  v  GOxford U
-OL,8,F19.45G   Cambridge UC  v  GDoncaster
-OL,9,F19.45G      L OrientC  v  GLeicester
-OL,10,F19.45G      PlymouthC  v  GMK Dons
-OL,11,F19.45G     Sheff WedC  v  GMansfield
-OL,12,F19.45G     StockportC  v  GHuddersfield
-OL,13,F19.45G         WiganC  v  GNotts Co
-OL,14,F19.45G       WycombeC  v  GStevenage
-OL,15,F20.00G       ReadingC  v  GPeterborough
-OL,17,CFRIDAY 1 JANUARY
-OL,18,F15.00G     WimbledonC  v  GPeterborough
-OL,19,F15.00G      BarnsleyC  v  GNotts Co
-OL,20,F15.00G     BlackpoolC  v  GDoncaster
-OL,21,F15.00G       BromleyC  v  GStevenage
-OL,22,CSource: BBC Sport
-OL,23,A] G Use 'HOLD' button if required
-OL,24,ANext League B Tables C News FSport Ind
-FL,154,160,140,130,8ff,100
-PN,15303
-SC,0003
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F153A1798177156
-OL,1,Q1~k4~k4k7jw=hw}j5j5###############G3/3
+OL,0,        ECIMSBORACLE     F153A1798244327
+OL,1,Q1~k4~k4k7jw=hw}j5j5###############G2/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-   C LEAGUE ONE  Qj
 OL,3,Q5CFIXTURES & RESULTS                 Qj
 OL,4,Q#######################################
 OL,5,CFRIDAY 1 JANUARY
-OL,6,F15.00G      L OrientC  v  GOxford U
-OL,7,F15.00G       ReadingC  v  GMK Dons
-OL,8,F15.00G     Sheff WedC  v  GHuddersfield
-OL,9,F15.00G         WiganC  v  GBradford
-OL,10,F15.00G       WycombeC  v  GLeicester
+OL,6,F15.00G     BlackpoolC  v  GDoncaster
+OL,7,F15.00G       BromleyC  v  GStevenage
+OL,8,F15.00G      L OrientC  v  GOxford U
+OL,9,F15.00G       ReadingC  v  GMK Dons
+OL,10,F15.00G     Sheff WedC  v  GHuddersfield
+OL,11,F15.00G         WiganC  v  GBradford
+OL,12,F15.00G       WycombeC  v  GLeicester
+OL,14,CSATURDAY 2 JANUARY
+OL,15,F15.00G   Cambridge UC  v  GMansfield
+OL,16,F15.00G      PlymouthC  v  GLuton
+OL,17,F15.00G     StockportC  v  GBurton
 OL,22,CSource: BBC Sport
 OL,23,A] G Use 'HOLD' button if required
 OL,24,ANext League B Tables C News FSport Ind
