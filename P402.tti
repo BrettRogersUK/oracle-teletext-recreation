@@ -1,17 +1,17 @@
 PN,40200
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F402A1798266476
+OL,0,        ECIMSBORACLE     F402A1798286760
 OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,,A1/1
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
 OL,4,Q#######################################
 OL,5,CNATIONAL HW LONDON & SE REPORT SATURDAY
 OL,7,BLondon & South East:
-OL,8,FM23GSurreyCnorthbound Jct 10 lane 1
-OL,9, Cclosure and exit slip road
-OL,11,FM23GSurreyCnorthbound Jct 10 24 hour
-OL,12, Clane 1 closure on exit slip road
+OL,8,FM23GSurreyCnorthbound Jct 10 24 hour
+OL,9, Clane 1 closure on exit slip road
+OL,11,FM23GSurreyCnorthbound Jct 10 lane 1
+OL,12, Cclosure and exit slip road
 OL,14,FM25GSurreyCClockwise Jct 11 exit slip
 OL,15, Croad lane 1 closure
 OL,17,FA2GKentCeastbound hard shoulder closure

@@ -1,8 +1,8 @@
-PN,17300
-SC,0000
+PN,17301
+SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798266394
-OL,1,Q~+${$h7-ju?jw"!################G
+OL,0,        ECIMSBORACLE     F173A1798284867
+OL,1,Q~+${$h7-ju?jw"!#################G1/3
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G3rd Test AUS 1st     BMelbourne    Qj
 OL,4,Q#######################################
@@ -17,6 +17,52 @@ OL,18,CExs 10  TOTAL (3 wkts, 29.0 ov)  G   81
 OL,19,FHenry     G8-1-20-1FJamieson G11-2-37-2
 OL,20,FSmith      G6-2-9-0FRae        G4-3-6-0
 OL,22,EAustralia are 81 for 3
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17302
+SC,0002
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1798284867
+OL,1,Q~+${$h7-ju?jw"!#################G2/3
+OL,2,Q+.!/*%/"-'*%/*- / CSA-ENG            Qj
+OL,3,Q5G2nd Test SA 1st      BCenturion    Qj
+OL,4,Q#######################################
+OL,5,CSOUTH AFRICA 97-4
+OL,6,CENGLAND yet to bat
+OL,7,BMarkram  Fb Robinson              G   0
+OL,8,BAckerman Fc Gay b Archer          G  25
+OL,9,BBedinghamFc Cox b Robinson        G   6
+OL,10,BBavuma   Fnot out                 G 33*
+OL,11,BZorzi    Fc Brook b Atkinson      G  14
+OL,12,BRickeltonFnot out                 G 17*
+OL,18,CExs 2  TOTAL (4 wkts, 37.0 ov)   G   97
+OL,19,FRobinson G12-4-19-2FAtkinson  G9-4-25-1
+OL,20,FArcher    G9-3-31-1FBaker     G6-2-12-0
+OL,21,FBrook      G1-0-8-0
+OL,22,ESouth Africa are 97 for 4
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17303
+SC,0003
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1798284867
+OL,1,Q~+${$h7-ju?jw"!#################G3/3
+OL,2,Q+.!/*%/"-'*%/*- / CPS-MS             Qj
+OL,3,Q5GMatch 13 MS          BPerth        Qj
+OL,4,Q#######################################
+OL,5,CPERTH SCORCHERS yet to bat
+OL,6,CMELBOURNE STARS 121-2
+OL,7,BHarper   Fc Richardson b Morris   G  34
+OL,8,BAllen    Fc Richardson b Beardman G  52
+OL,9,BRogers   Fnot out                 G 17*
+OL,10,BCartwrighFnot out                 G 16*
+OL,18,CExs 2  TOTAL (2 wkts, 14.1 ov)   G  121
+OL,19,FConnolly   G1-0-4-0FRichardsonG2-0-15-0
+OL,20,FMorris  G2.1-0-21-1FBeardman  G3-0-13-1
+OL,21,FHardie    G3-0-41-0FAgar      G3-0-27-0
+OL,22,EMelbourne Stars are 121 for 2 with 5.5
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
