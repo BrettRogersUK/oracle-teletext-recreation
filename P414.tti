@@ -2,7 +2,7 @@ PN,41401
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F414A1798244399
+OL,0,        ECIMSBORACLE     F414A1798266509
 OL,1,T]W^   ~   ||%                    G1/2
 OL,2,T]W^  :! p{?     Q jj51~{4k7jujwjw=
 OL,3,T]W^ b(nb|4   Q+..!/$/*%*%*%/*-*%/
@@ -20,8 +20,8 @@ OL,14,T]S^x% R b}~S     CMax 11c
 OL,15,T]S^5    !ju|t0  CWSW wind
 OL,16,T]S^      zF11S7
 OL,17,T]S^   (|?!
-OL,18,T]S^    ""+o#  G** Little
-OL,19,T]S^      |F11S?     GChange **
+OL,18,T]S^    ""+o#  G** Rain or
+OL,19,T]S^      |F11S?     GShowers **
 OL,20,T]S^    xF11S?;?
 OL,21,T]S^   n'#'         S]DIndex on 400T]]
 OL,22,C]D          WEATHER DATA BY
@@ -32,7 +32,7 @@ PN,41402
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F414A1798244399
+OL,0,        ECIMSBORACLE     F414A1798266509
 OL,1,Qjj51~{4k7jujwjw= #############C2/2Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/FCUK - TWO DAY    Qj
 OL,3,Q5C              R B CWEATHERWATCH    Qj

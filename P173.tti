@@ -1,21 +1,22 @@
 PN,17300
 SC,0000
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798244283
+OL,0,        ECIMSBORACLE     F173A1798266394
 OL,1,Q~+${$h7-ju?jw"!################G
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G3rd Test AUS 1st     BMelbourne    Qj
 OL,4,Q#######################################
-OL,5,CAUSTRALIA 41-2
+OL,5,CAUSTRALIA 81-3
 OL,6,CNEW ZEALAND yet to bat
-OL,7,BHead     Fnot out                 G 31*
+OL,7,BHead     Fc Latham b Jamieson     G  48
 OL,8,BWeatheralFc Rae b Jamieson        G   4
 OL,9,BClayton  Fc Latham b Henry        G   1
-OL,10,BSmith    Fnot out                 G  0*
-OL,18,CExs 5  TOTAL (2 wkts, 9.4 ov)    G   41
-OL,19,FHenry     G5-1-13-1FJamieson  G4-0-23-1
-OL,20,FSmith    G0.4-0-1-0
-OL,22,EAustralia are 41 for 2
+OL,10,BSmith    Fnot out                 G 14*
+OL,11,BGreen    Fnot out                 G  4*
+OL,18,CExs 10  TOTAL (3 wkts, 29.0 ov)  G   81
+OL,19,FHenry     G8-1-20-1FJamieson G11-2-37-2
+OL,20,FSmith      G6-2-9-0FRae        G4-3-6-0
+OL,22,EAustralia are 81 for 3
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380

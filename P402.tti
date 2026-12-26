@@ -1,9 +1,8 @@
-PN,40201
-SC,0001
-CT,10,T
+PN,40200
+SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F402A1798244364
-OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,,A1/2
+OL,0,        ECIMSBORACLE     F402A1798266476
+OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,,A1/1
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
 OL,4,Q#######################################
@@ -17,25 +16,6 @@ OL,14,FM25GSurreyCClockwise Jct 11 exit slip
 OL,15, Croad lane 1 closure
 OL,17,FA2GKentCeastbound hard shoulder closure
 OL,18, C(39/8A to 40/7A)
-OL,20,                        Cmore follows G>
-OL,21, ]D   POWERED BY 'NATIONAL HIGHWAYS'
-OL,22,G]D       TRANSPORT DATA FEEDS
-OL,23,G]D    www.nationalhighways.co.uk
-OL,24,ALocal Roads BTrains  CBus/Tube FFlights
-PN,40202
-SC,0002
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F402A1798244364
-OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,,A2/2
-OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
-OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
-OL,4,Q#######################################
-OL,5,CNATIONAL HW LONDON & SE REPORT SATURDAY
-OL,7,BLondon & South East:
-OL,8,FA414GHertsCboth directions Approaches
-OL,9, Cto Park Street Roundabout - lane 2
-OL,10, Cclosure
 OL,21, ]D   POWERED BY 'NATIONAL HIGHWAYS'
 OL,22,G]D       TRANSPORT DATA FEEDS
 OL,23,G]D    www.nationalhighways.co.uk
