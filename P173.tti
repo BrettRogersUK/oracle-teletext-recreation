@@ -1,32 +1,59 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798329493
-OL,1,Q~+${$h7-ju?jw"!#################G1/5
+OL,0,        ECIMSBORACLE     F173A1798351867
+OL,1,Q~+${$h7-ju?jw"!#################G1/6
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G3rd Test AUS 1st     BMelbourne    Qj
 OL,4,Q#######################################
-OL,5,CAUSTRALIA 142-6
-OL,6,CNEW ZEALAND yet to bat
+OL,5,CAUSTRALIA 228
+OL,6,CNEW ZEALAND 77-2
 OL,7,BHead     Fc Latham b Jamieson     G  48
 OL,8,BWeatheralFc Rae b Jamieson        G   4
 OL,9,BClayton  Fc Latham b Henry        G   1
 OL,10,BSmith    Fc Phillips b Henry      G  27
 OL,11,BGreen    Fc Blundell b Jamieson   G  18
-OL,12,BInglis   Fnot out                 G 11*
+OL,12,BInglis   Fc Nicholls b Ravindra   G  23
 OL,13,BCarey    Fc Blundell b Rae        G  14
-OL,18,CExs 19  TOTAL (6 wkts, 40.2 ov)  G  142
-OL,19,FHenry    G12-1-44-2FJamieson G14-3-47-3
-OL,20,FSmith     G9-2-25-0FRae     G5.2-3-13-1
-OL,22,EAustralia are 142 for 6
+OL,14,BCummins  Fb Ravindra              G  58
+OL,15,BMurphy   Fb Ravindra              G  11
+OL,16,BBoland   Fb Ravindra              G   0
+OL,17,BHazlewoodFnot out                 G  3*
+OL,18,CExs 21  TOTAL (all out, 75.4 ov) G  228
+OL,19,FHenry    G17-1-60-2FJamieson G19-3-66-3
+OL,20,FSmith    G13-2-38-0FRae      G15-6-36-1
+OL,21,FRavindraG9.4-3-14-4FPhillips   G2-1-1-0
+OL,22,ENew Zealand trail Australia by 151 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17302
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798329493
-OL,1,Q~+${$h7-ju?jw"!#################G2/5
+OL,0,        ECIMSBORACLE     F173A1798351867
+OL,1,Q~+${$h7-ju?jw"!#################G2/6
+OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
+OL,3,Q5G3rd Test NZL 1st     BMelbourne    Qj
+OL,4,Q#######################################
+OL,5,CAUSTRALIA 228
+OL,6,CNEW ZEALAND 77-2
+OL,7,BLatham   Fc Carey b Hazlewood     G  29
+OL,8,BConway   Fnot out                 G 35*
+OL,9,BNicholls Fc Carey b Murphy        G   5
+OL,10,BRavindra Fnot out                 G  8*
+OL,18,CExs 0  TOTAL (2 wkts, 34.1 ov)   G   77
+OL,19,FHazlewood G8-1-24-1FBoland    G8-3-16-0
+OL,20,FCummins G9.1-2-21-0FMurphy     G5-2-8-1
+OL,21,FGreen      G4-1-8-0
+OL,22,ENew Zealand trail Australia by 151 runs
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17303
+SC,0003
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1798351867
+OL,1,Q~+${$h7-ju?jw"!#################G3/6
 OL,2,Q+.!/*%/"-'*%/*- / CSA-ENG            Qj
 OL,3,Q5G2nd Test SA 1st      BCenturion    Qj
 OL,4,Q#######################################
@@ -51,11 +78,11 @@ OL,22,EEngland trail South Africa by 239 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17303
-SC,0003
+PN,17304
+SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798329493
-OL,1,Q~+${$h7-ju?jw"!#################G3/5
+OL,0,        ECIMSBORACLE     F173A1798351867
+OL,1,Q~+${$h7-ju?jw"!#################G4/6
 OL,2,Q+.!/*%/"-'*%/*- / CSA-ENG            Qj
 OL,3,Q5G2nd Test ENG 1st     BCenturion    Qj
 OL,4,Q#######################################
@@ -69,11 +96,11 @@ OL,22,EEngland trail South Africa by 239 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17304
-SC,0004
+PN,17305
+SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798329493
-OL,1,Q~+${$h7-ju?jw"!#################G4/5
+OL,0,        ECIMSBORACLE     F173A1798351867
+OL,1,Q~+${$h7-ju?jw"!#################G5/6
 OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
 OL,3,Q5G1st T20I SA          BBenoni       Qj
 OL,4,Q#######################################
@@ -98,11 +125,11 @@ OL,22,EIndia Women win by 5 wkts
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17305
-SC,0005
+PN,17306
+SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798329493
-OL,1,Q~+${$h7-ju?jw"!#################G5/5
+OL,0,        ECIMSBORACLE     F173A1798351867
+OL,1,Q~+${$h7-ju?jw"!#################G6/6
 OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
 OL,3,Q5G1st T20I IND         BBenoni       Qj
 OL,4,Q#######################################

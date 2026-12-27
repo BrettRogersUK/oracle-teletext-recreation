@@ -2,26 +2,25 @@ PN,15101
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F151A1798329542
+OL,0,        ECIMSBORACLE     F151A1798351916
 OL,1,Q1~k4~k4k7jw=hw}j5j5#############GG1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  CPREMIER LEAGUEQj
 OL,3,Q5CFIXTURES & RESULTS                 Qj
 OL,4,Q#######################################
-OL,5,CSATURDAY 26 DECEMBER
-OL,6,FFT   G       A VillaC 2-0 GLeeds
-OL,7,FFT   G       EvertonC 0-2 GSunderland
-OL,8,FFT   G        FulhamC 0-4 GBrighton
-OL,9,FFT   G       IpswichC 0-0 GBrentford
-OL,10,FFT   G         SpursC 1-0 GBournemouth
-OL,11,FFT   G     Hull CityC 1-1 GLiverpool
-OL,12,FFT   G     NewcastleC 1-2 GMan City
-OL,14,CFRIDAY 1 JANUARY
-OL,15,F20.00G         LeedsC  v  GEverton
-OL,17,CSATURDAY 2 JANUARY
-OL,18,F12.30G      BrightonC  v  GMan Utd
-OL,19,F15.00G       ArsenalC  v  GIpswich
-OL,20,F15.00G     BrentfordC  v  GC Palace
-OL,21,F15.00G     LiverpoolC  v  GCoventry
+OL,5,CSUNDAY 27 DECEMBER
+OL,6,F14.00G      CoventryC  v  GChelsea
+OL,7,F16.30G       Man UtdC  v  GN Forest
+OL,8,F19.00G      C PalaceC  v  GArsenal
+OL,10,CFRIDAY 1 JANUARY
+OL,11,F20.00G         LeedsC  v  GEverton
+OL,13,CSATURDAY 2 JANUARY
+OL,14,F12.30G      BrightonC  v  GMan Utd
+OL,15,F15.00G       ArsenalC  v  GIpswich
+OL,16,F15.00G     BrentfordC  v  GC Palace
+OL,17,F15.00G     LiverpoolC  v  GCoventry
+OL,18,F15.00G      N ForestC  v  GFulham
+OL,19,F15.00G    SunderlandC  v  GHull City
+OL,20,F17.30G   BournemouthC  v  GA Villa
 OL,22,CSource: BBC Sport
 OL,23,A] G Use 'HOLD' button if required
 OL,24,ANext League B Tables C News FSport Ind
@@ -30,15 +29,14 @@ PN,15102
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F151A1798329542
+OL,0,        ECIMSBORACLE     F151A1798351916
 OL,1,Q1~k4~k4k7jw=hw}j5j5#############GG2/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  CPREMIER LEAGUEQj
 OL,3,Q5CFIXTURES & RESULTS                 Qj
 OL,4,Q#######################################
-OL,5,CSATURDAY 2 JANUARY
-OL,6,F15.00G      N ForestC  v  GFulham
-OL,7,F15.00G    SunderlandC  v  GHull City
-OL,8,F17.30G   BournemouthC  v  GA Villa
+OL,5,CSUNDAY 3 JANUARY
+OL,6,F14.00G       ChelseaC  v  GNewcastle
+OL,7,F16.30G      Man CityC  v  GSpurs
 OL,22,CSource: BBC Sport
 OL,23,A] G Use 'HOLD' button if required
 OL,24,ANext League B Tables C News FSport Ind

@@ -2,8 +2,8 @@ PN,18701
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1798329517
-OL,1,Q{$j5~c1{$z5###################G1/4
+OL,0,        ECIMSBORACLE     F187A1798351890
+OL,1,Q{$j5~c1{$z5###################G1/9
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -32,8 +32,8 @@ PN,18702
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1798329517
-OL,1,Q{$j5~c1{$z5###################G2/4
+OL,0,        ECIMSBORACLE     F187A1798351890
+OL,1,Q{$j5~c1{$z5###################G2/9
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -61,8 +61,8 @@ PN,18703
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1798329517
-OL,1,Q{$j5~c1{$z5###################G3/4
+OL,0,        ECIMSBORACLE     F187A1798351890
+OL,1,Q{$j5~c1{$z5###################G3/9
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -88,8 +88,8 @@ PN,18704
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1798329517
-OL,1,Q{$j5~c1{$z5###################G4/4
+OL,0,        ECIMSBORACLE     F187A1798351890
+OL,1,Q{$j5~c1{$z5###################G4/9
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -105,6 +105,157 @@ OL,14,B15.00FBlackheath    G v FAmpthill
 OL,15,B15.00FNottingham    G v FEaling Trailfi
 OL,16,EEnglish Gallagher Prem
 OL,17,B19.45FGloucester    G v FBristol
+OL,19,CSATURDAY 2 JANUARY            BFixtures
+OL,20,EUnited Rugby Championship
+OL,21,B15.00FScarlets      G v FDragons
+OL,22,CSource: BBC Sport
+OL,23,A]
+OL,24,A Latest  B Fixtures C  Tables  F Index
+FL,185,187,189,130,8ff,8ff
+PN,18705
+SC,0005
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F187A1798351890
+OL,1,Q{$j5~c1{$z5###################G5/9
+OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
+OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
+OL,4,Q#######################################
+OL,5,CSATURDAY 2 JANUARY            BFixtures
+OL,6,B15.00FSharks        G v FLions
+OL,7,B15.00FZebre         G v FGlasgow
+OL,8,B17.15FConnacht      G v FMunster
+OL,9,B17.30FCardiff Rugby G v FOspreys
+OL,10,B17.30FEdinburgh     G v FBenetton
+OL,11,B19.45FLeinster      G v FUlster
+OL,12,EPremiership Women's Rugby
+OL,13,B15.00FTrailfinders WG v FSaracens Women
+OL,14,ETop 14
+OL,15,B13.30FLa Rochelle   G v FPau
+OL,16,B15.35FClermont      G v FRC Vannes
+OL,17,B15.35FLyon          G v FRacing 92
+OL,18,B15.35FStade Franc   G v FCastres
+OL,19,B15.35FBordeaux      G v FPerpignan
+OL,20,B20.00FBayonne       G v FToulouse
+OL,22,CSource: BBC Sport
+OL,23,A]
+OL,24,A Latest  B Fixtures C  Tables  F Index
+FL,185,187,189,130,8ff,8ff
+PN,18706
+SC,0006
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F187A1798351890
+OL,1,Q{$j5~c1{$z5###################G6/9
+OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
+OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
+OL,4,Q#######################################
+OL,5,CSATURDAY 2 JANUARY            BFixtures
+OL,6,EWRU Championship - East
+OL,7,B14.30FBridgend Ath  G v FCardiff Met
+OL,8,B14.30FMountain Ash  G v FGlamorgan Wdrs
+OL,9,B14.30FSt Peters     G v FLlanharan
+OL,10,B14.30FTalywain      G v FAberdare
+OL,11,B14.30FTreorchy      G v FPenallta
+OL,12,EWRU Championship - West
+OL,13,B14.30FAberystwyth   G v FAbercrave
+OL,14,B14.30FAmmanford     G v FGlynneath
+OL,15,B14.30FBurry Port    G v FTata Steel
+OL,16,B14.30FGowerton      G v FBrecon
+OL,17,B14.30FNewcastle E   G v FTrebanos
+OL,18,EWRU Premiership
+OL,19,B14.30FBeddau        G v FBedwas
+OL,20,B14.30FBonymaen      G v FNarberth
+OL,21,B14.30FCross Keys    G v FLlangennech
+OL,22,CSource: BBC Sport
+OL,23,A]
+OL,24,A Latest  B Fixtures C  Tables  F Index
+FL,185,187,189,130,8ff,8ff
+PN,18707
+SC,0007
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F187A1798351890
+OL,1,Q{$j5~c1{$z5###################G7/9
+OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
+OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
+OL,4,Q#######################################
+OL,5,CSATURDAY 2 JANUARY            BFixtures
+OL,6,B14.30FLlanelli Wdrs G v FNeath
+OL,7,B14.30FPontypridd RFCG v FNewbridge
+OL,8,B14.30FYstrad RhonddaG v FBargoed RFC
+OL,9,EEnglish Champ Rugby
+OL,10,B13.00FCaldy         G v FDoncaster
+OL,11,B15.00FCornish PirateG v FWorcester
+OL,12,B15.00FHartpury RFC  G v FCoventry
+OL,13,B15.00FRotherham     G v FChinnor
+OL,14,EEnglish Gallagher Prem
+OL,15,B15.05FSaracens      G v FBath
+OL,16,B17.30FLeicester     G v FExeter
+OL,17,B17.30FNewcastle     G v FHarlequins
+OL,18,ESuper Rygbi Cymru Trophy
+OL,19,B14.30FBridgend      G v FCardiff RFC
+OL,20,B14.30FCarmarthen    G v FAberavon
+OL,21,B14.30FNewport       G v FPontypool
+OL,22,CSource: BBC Sport
+OL,23,A]
+OL,24,A Latest  B Fixtures C  Tables  F Index
+FL,185,187,189,130,8ff,8ff
+PN,18708
+SC,0008
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F187A1798351890
+OL,1,Q{$j5~c1{$z5###################G8/9
+OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
+OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
+OL,4,Q#######################################
+OL,5,CSATURDAY 2 JANUARY            BFixtures
+OL,6,B14.30FSwansea       G v FLlandovery
+OL,7,B15.00FRGC           G v FEbbw Vale
+OL,8,EWRU Division One - East
+OL,9,B14.30FAbertillery   G v FBlackwood
+OL,10,B14.30FMonmouth      G v FBedlinog
+OL,11,B14.30FNelson        G v FYnysddu
+OL,12,B14.30FNewport HSOB  G v FBrynmawr
+OL,13,B14.30FRhymney       G v FAbercarn
+OL,14,EWRU Division One - East Central
+OL,15,B14.30FAbercwmboi    G v FSt Albans
+OL,16,B14.30FAbercynon     G v FCymry Caerdydd
+OL,17,B14.30FLlanishen     G v FPenarth
+OL,18,EWRU Division One - North
+OL,19,B14.30FBethesda      G v FPwllheli
+OL,20,B14.30FCOBRA         G v FBala
+OL,21,B14.30FCaernarfon    G v FWrexham
+OL,22,CSource: BBC Sport
+OL,23,A]
+OL,24,A Latest  B Fixtures C  Tables  F Index
+FL,185,187,189,130,8ff,8ff
+PN,18709
+SC,0009
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F187A1798351890
+OL,1,Q{$j5~c1{$z5###################G9/9
+OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
+OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
+OL,4,Q#######################################
+OL,5,CSATURDAY 2 JANUARY            BFixtures
+OL,6,B14.30FMold          G v FNewtown
+OL,7,B14.30FNant Conwy    G v FLlangefni
+OL,8,B14.30FRuthin        G v FLlandudno
+OL,9,EWRU Division One - West
+OL,10,B14.30FAberaeron     G v FCrymych
+OL,11,B14.30FCarmarthen AthG v FFelinfoel
+OL,12,B14.30FGorseinon     G v FHendy
+OL,13,B14.30FSt. Clears    G v FLampeter Town
+OL,14,B14.30FTenby United  G v FSwansea Upland
+OL,15,EWRU Division One - West Central
+OL,16,B14.30FAberavon GreenG v FBuilth Wells
+OL,17,B14.30FHeol y Cyw    G v FNantyffyllon
+OL,18,B14.30FNeath AthleticG v FAberavon Quins
+OL,19,B14.30FSkewen        G v FYstalyfera
+OL,20,B14.30FYstradgynlais G v FWaunarlwydd
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index

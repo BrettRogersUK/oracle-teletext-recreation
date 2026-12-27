@@ -1,12 +1,21 @@
 PN,40700
 SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F407A1798329610
+OL,0,        ECIMSBORACLE     F407A1798351980
 OL,1,]DBRITISH AIRWAYS  G]A London Heathrow
 OL,2,         ]ADomestic arrivals G\
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
 OL,5,G]A FLIGHT ARRIVALS FOR SUNDAY 27DEC
-OL,6,BA1497FGlasgow     C0715B
+OL,6,BA1497FGlasgow     C0715B  expected 0646
+OL,7,BA1461FEdinburgh   C0800B  expected 0728
+OL,8,BA1383FManchester  C0800B  expected 0731
+OL,9,BA1411FBelfast     C0805B
+OL,10,BA1499FGlasgow     C0810B  expected 0742
+OL,12,BA1341FNewcastle   C0810B  expected 0744
+OL,13,BA1357FJersey      C0820B  expected 0803
+OL,14,BA1323FAberdeen    C0830B  expected 0803
+OL,15,BA1465FEdinburgh   C0915B  expected 0843
+OL,16,BA1359FManchester  C1010B  expected 0946
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff
