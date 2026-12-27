@@ -2,28 +2,28 @@ PN,18701
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1798284882
+OL,0,        ECIMSBORACLE     F187A1798329517
 OL,1,Q{$j5~c1{$z5###################G1/4
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
-OL,5,CSATURDAY 26 DECEMBER          BFixtures
+OL,5,CSATURDAY 26 DECEMBER          BResults
 OL,6,EUnited Rugby Championship
-OL,7,B15.00FDragons       G v FCardiff Rugby
-OL,8,B17.30FOspreys       G v FScarlets
+OL,7,FDragons        G 22-19 FCardiff Rugby
+OL,8,FOspreys        G 45-20 FScarlets
 OL,9,EWRU Championship - West
-OL,10,B14.00FKenfig Hill   G v FTondu
+OL,10,FKenfig Hill    G  26-8 FTondu
 OL,11,EWRU Premiership
-OL,12,B14.00FBeddau        G v FPontypridd RFC
-OL,13,B14.30FNeath         G v FBonymaen
+OL,12,FBeddau         C  0-0  FPontypridd RFC
+OL,13,FNeath          G  61-0 FBonymaen
 OL,14,EEnglish Champ Rugby
-OL,15,B13.00FAmpthill      G v FBlackheath
-OL,16,B15.00FCoventry      G v FHartpury RFC
-OL,17,B15.00FDoncaster     G v FCaldy
-OL,18,B15.00FRichmond      G v FBedford Blues
-OL,19,B15.00FWorcester     G v FCornish Pirate
+OL,15,FAmpthill       G 47-12 FBlackheath
+OL,16,FCoventry       G 61-19 FHartpury RFC
+OL,17,FDoncaster      G 35-19 FCaldy
+OL,18,FRichmond       G  5-19 FBedford Blues
+OL,19,FWorcester      G 34-28 FCornish Pirates
 OL,20,EEnglish Gallagher Prem
-OL,21,B15.05FBristol       G v FNewcastle
+OL,21,FBristol        G 36-14 FNewcastle
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
@@ -32,17 +32,17 @@ PN,18702
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1798284882
+OL,0,        ECIMSBORACLE     F187A1798329517
 OL,1,Q{$j5~c1{$z5###################G2/4
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
-OL,5,CSATURDAY 26 DECEMBER          BFixtures
-OL,6,B17.30FSale          G v FGloucester
+OL,5,CSATURDAY 26 DECEMBER          BResults
+OL,6,FSale           G 26-29 FGloucester
 OL,7,ESuper Rygbi Cymru Trophy
-OL,8,B14.30FCarmarthen    G v FLlandovery
-OL,9,B14.30FEbbw Vale     G v FPontypool
-OL,10,B14.30FNewport       G v FBridgend
+OL,8,FCarmarthen     G 10-23 FLlandovery
+OL,9,FEbbw Vale      G  49-7 FPontypool
+OL,10,FNewport        G 36-26 FBridgend
 OL,12,CSUNDAY 27 DECEMBER            BFixtures
 OL,13,EUnited Rugby Championship
 OL,14,B13.30FBenetton      G v FZebre
@@ -61,7 +61,7 @@ PN,18703
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1798284882
+OL,0,        ECIMSBORACLE     F187A1798329517
 OL,1,Q{$j5~c1{$z5###################G3/4
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
@@ -88,7 +88,7 @@ PN,18704
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F187A1798284882
+OL,0,        ECIMSBORACLE     F187A1798329517
 OL,1,Q{$j5~c1{$z5###################G4/4
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CFIXTURES & SCORES    W+.!/*%/"-'*%/Qj
