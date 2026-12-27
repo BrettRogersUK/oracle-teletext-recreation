@@ -1,13 +1,13 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798351867
+OL,0,        ECIMSBORACLE     F173A1798374265
 OL,1,Q~+${$h7-ju?jw"!#################G1/6
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G3rd Test AUS 1st     BMelbourne    Qj
 OL,4,Q#######################################
 OL,5,CAUSTRALIA 228
-OL,6,CNEW ZEALAND 77-2
+OL,6,CNEW ZEALAND 109-3
 OL,7,BHead     Fc Latham b Jamieson     G  48
 OL,8,BWeatheralFc Rae b Jamieson        G   4
 OL,9,BClayton  Fc Latham b Henry        G   1
@@ -23,42 +23,43 @@ OL,18,CExs 21  TOTAL (all out, 75.4 ov) G  228
 OL,19,FHenry    G17-1-60-2FJamieson G19-3-66-3
 OL,20,FSmith    G13-2-38-0FRae      G15-6-36-1
 OL,21,FRavindraG9.4-3-14-4FPhillips   G2-1-1-0
-OL,22,ENew Zealand trail Australia by 151 runs
+OL,22,ENew Zealand trail Australia by 119 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17302
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798351867
+OL,0,        ECIMSBORACLE     F173A1798374265
 OL,1,Q~+${$h7-ju?jw"!#################G2/6
 OL,2,Q+.!/*%/"-'*%/*- / CAUS-NZL           Qj
 OL,3,Q5G3rd Test NZL 1st     BMelbourne    Qj
 OL,4,Q#######################################
 OL,5,CAUSTRALIA 228
-OL,6,CNEW ZEALAND 77-2
+OL,6,CNEW ZEALAND 109-3
 OL,7,BLatham   Fc Carey b Hazlewood     G  29
-OL,8,BConway   Fnot out                 G 35*
+OL,8,BConway   Fc Carey b Boland        G  47
 OL,9,BNicholls Fc Carey b Murphy        G   5
-OL,10,BRavindra Fnot out                 G  8*
-OL,18,CExs 0  TOTAL (2 wkts, 34.1 ov)   G   77
-OL,19,FHazlewood G8-1-24-1FBoland    G8-3-16-0
-OL,20,FCummins G9.1-2-21-0FMurphy     G5-2-8-1
-OL,21,FGreen      G4-1-8-0
-OL,22,ENew Zealand trail Australia by 151 runs
+OL,10,BRavindra Fnot out                 G 23*
+OL,11,BRae      Fnot out                 G  5*
+OL,18,CExs 0  TOTAL (3 wkts, 45.0 ov)   G  109
+OL,19,FHazlewood G9-1-29-1FBoland   G13-5-33-1
+OL,20,FCummins  G10-2-24-0FMurphy    G7-2-10-1
+OL,21,FGreen     G6-1-13-0
+OL,22,ENew Zealand trail Australia by 119 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17303
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798351867
+OL,0,        ECIMSBORACLE     F173A1798374265
 OL,1,Q~+${$h7-ju?jw"!#################G3/6
 OL,2,Q+.!/*%/"-'*%/*- / CSA-ENG            Qj
 OL,3,Q5G2nd Test SA 1st      BCenturion    Qj
 OL,4,Q#######################################
 OL,5,CSOUTH AFRICA 247
-OL,6,CENGLAND 8-0
+OL,6,CENGLAND 218-7
 OL,7,BMarkram  Fb Robinson              G   0
 OL,8,BAckerman Fc Gay b Archer          G  25
 OL,9,BBedinghamFc Cox b Robinson        G   6
@@ -74,32 +75,41 @@ OL,18,CExs 8  TOTAL (all out, 75.4 ov)  G  247
 OL,19,FRobinson G18-6-32-2FAtkinson G15-4-54-2
 OL,20,FArcher   G17-3-74-2FBaker    G15-2-48-1
 OL,21,FBrook      G1-0-8-0FLawrenceG9.4-1-24-3
-OL,22,EEngland trail South Africa by 239 runs
+OL,22,EEngland trail South Africa by 29 runs w
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17304
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798351867
+OL,0,        ECIMSBORACLE     F173A1798374265
 OL,1,Q~+${$h7-ju?jw"!#################G4/6
 OL,2,Q+.!/*%/"-'*%/*- / CSA-ENG            Qj
 OL,3,Q5G2nd Test ENG 1st     BCenturion    Qj
 OL,4,Q#######################################
 OL,5,CSOUTH AFRICA 247
-OL,6,CENGLAND 8-0
-OL,7,BGay      Fnot out                 G  2*
-OL,8,BDuckett  Fnot out                 G  6*
-OL,18,CExs 0  TOTAL (0 wkts, 4.0 ov)    G    8
-OL,19,FRabada     G2-0-6-0FPaterson   G2-0-2-0
-OL,22,EEngland trail South Africa by 239 runs
+OL,6,CENGLAND 218-7
+OL,7,BGay      Fc Markram b Paterson    G  18
+OL,8,BDuckett  Fc Rickelton b Rabada    G  10
+OL,9,BSmith    Fc Markram b Rabada      G   9
+OL,10,BRoot     Fc Rickelton b Rabada    G  46
+OL,11,BBrook    Fc Rickelton b Nortje    G  18
+OL,12,BLawrence Fc Rickelton b Nortje    G  14
+OL,13,BCox      Fc Bedingham b Jansen    G  26
+OL,14,BAtkinson Fnot out                 G 38*
+OL,15,BRobinson Fnot out                 G 24*
+OL,18,CExs 15  TOTAL (7 wkts, 50.0 ov)  G  218
+OL,19,FRabada   G15-1-67-3FPaterson G14-1-49-1
+OL,20,FJansen   G10-1-34-1FMulder    G3-1-12-0
+OL,21,FNortje    G8-0-52-2
+OL,22,EEngland trail South Africa by 29 runs w
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17305
 SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798351867
+OL,0,        ECIMSBORACLE     F173A1798374265
 OL,1,Q~+${$h7-ju?jw"!#################G5/6
 OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
 OL,3,Q5G1st T20I SA          BBenoni       Qj
@@ -128,7 +138,7 @@ FL,387,388,399,351,8ff,380
 PN,17306
 SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798351867
+OL,0,        ECIMSBORACLE     F173A1798374265
 OL,1,Q~+${$h7-ju?jw"!#################G6/6
 OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
 OL,3,Q5G1st T20I IND         BBenoni       Qj
