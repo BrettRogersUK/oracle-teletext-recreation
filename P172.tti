@@ -1,15 +1,15 @@
 PN,17201
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798392977
+OL,0,        ECIMSBORACLE     F172A1798415503
 OL,1,Q~+${$h7-ju?jw"!#################G1/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSUNDAY 27 DECEMBER   B             Qj
 OL,4,Q#######################################
 OL,5,CMen's International Test Match Series
 OL,6,FDay 3 GAustralia v New Zealand
-OL,7,B      New Zealand trail Australia by
-OL,8,B      119 runs with 7 wickets remaining
+OL,7,B      New Zealand trail Australia by 97
+OL,8,B      runs with 6 wickets remaining
 OL,9,FDay 2 GSouth Africa v England
 OL,10,B      South Africa lead England by 63
 OL,11,B      runs with 8 wickets remaining
@@ -29,7 +29,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17202
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798392977
+OL,0,        ECIMSBORACLE     F172A1798415503
 OL,1,Q~+${$h7-ju?jw"!#################G2/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSUNDAY 27 DECEMBER   B             Qj
@@ -57,7 +57,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17203
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798392977
+OL,0,        ECIMSBORACLE     F172A1798415503
 OL,1,Q~+${$h7-ju?jw"!#################G3/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GMONDAY 28 DECEMBER   B             Qj
@@ -71,7 +71,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17204
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798392977
+OL,0,        ECIMSBORACLE     F172A1798415503
 OL,1,Q~+${$h7-ju?jw"!#################G4/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTUESDAY 29 DECEMBER  B             Qj
@@ -92,7 +92,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17205
 SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798392977
+OL,0,        ECIMSBORACLE     F172A1798415503
 OL,1,Q~+${$h7-ju?jw"!#################G5/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GWEDNESDAY 30 DECEMBERB             Qj
@@ -116,7 +116,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17206
 SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798392977
+OL,0,        ECIMSBORACLE     F172A1798415503
 OL,1,Q~+${$h7-ju?jw"!#################G6/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTHURSDAY 31 DECEMBER B             Qj
@@ -131,7 +131,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17207
 SC,0007
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798392977
+OL,0,        ECIMSBORACLE     F172A1798415503
 OL,1,Q~+${$h7-ju?jw"!#################G7/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GFRIDAY 1 JANUARY     B             Qj
@@ -153,7 +153,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17208
 SC,0008
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798392977
+OL,0,        ECIMSBORACLE     F172A1798415503
 OL,1,Q~+${$h7-ju?jw"!#################G8/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSATURDAY 2 JANUARY   B             Qj

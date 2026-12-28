@@ -2,26 +2,24 @@ PN,21701
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1798329903
+OL,0,        ECIMSBORACLE     F217A1798416303
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DMONDAY   QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DTUESDAY  QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F00.30 GThe Elephant Man  B    X28.12.G
+OL,5,F02.25 GKung Fu Panda 4   B    X29.12.G
 OL,6,       GFFILM
-OL,7,F02.30 GNosferatu FFILM
-OL,8,F04.35 GThis is BBC Two
-OL,9,F06.20 GMy Life at Christmas: Anita...
-OL,10,F07.20 GFestive House of Games
-OL,11,F07.50 GClive Myrie's Caribbean
-OL,12,       GAdventure
-OL,13,F08.20 GOnly Connect
-OL,14,F08.50 GMatch of the Day
-OL,15,F09.50 GAn Inspector Calls FFILM
-OL,16,F11.05 GGreat Expectations (1946)
-OL,17,       GFFILM
+OL,7,F03.50 GCountryfile
+OL,8,F04.45 GThis is BBC Two
+OL,9,F06.10 GMy Life at Christmas: Anita...
+OL,10,F07.10 GFestive House of Games
+OL,11,F07.40 GThe Baddies
+OL,12,F08.05 GThe Secret Diary of Adrian
+OL,13,       GMole Aged 13 3/4
+OL,14,F08.35 GDouble Indemnity FFILM
+OL,15,F10.20 GAll about Eve FFILM
 OL,19,G
-OL,20,X13.00G   FAfternoon programmes followH>
+OL,20,X12.30G   FAfternoon programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DCOMPUTING & ENGINEERING VACANCIES -
 OL,23,C]DPERM AND CONTRACTASEE PAGES 284/285
@@ -31,7 +29,7 @@ PN,21702
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1798329903
+OL,0,        ECIMSBORACLE     F217A1798416303
 OL,1,B]DADVERTISEMENT    D  BBC2  FOLLOWSH>>>
 OL,2,G] T `p Q`ppppppppppppppppppppppppppppp
 OL,3,G] Tx?#mQ ${ %j!4k!4k n7(" !4k!$k!4k5
@@ -61,18 +59,18 @@ PN,21703
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1798329903
+OL,0,        ECIMSBORACLE     F217A1798416303
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DMONDAY   QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DTUESDAY  QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F13.00 GFestive House of  B    X28.12.G
-OL,6,       GGames
-OL,7,F13.30 GPlanet Earth II: A World of
-OL,8,       GWonder
-OL,9,F14.30 GLawrence of Arabia FFILM
+OL,5,F12.30 GBest of Seven     B    X29.12.G
+OL,6,       GWorlds, One Planet
+OL,7,F13.30 GFestive House of Games
+OL,8,F14.00 GBen-Hur FFILM
+OL,9,F17.25 GWhisky Galore! FFILM
 OL,19,G
-OL,20,X18.00G   FEvening programmes followH>
+OL,20,X19.00G   FEvening programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DCOMPUTING & ENGINEERING VACANCIES -
 OL,23,C]DPERM AND CONTRACTASEE PAGES 284/285
@@ -82,23 +80,23 @@ PN,21704
 SC,0004
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1798329903
+OL,0,        ECIMSBORACLE     F217A1798416303
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DMONDAY   QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DTUESDAY  QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F18.00 GMortimer &        B    X28.12.G
-OL,6,       GWhitehouse: Gone Christmas Fis
-OL,7,F19.00 GFestive House of Games
-OL,8,F19.30 GCelebrity Mastermind
-OL,9,F20.00 GOnly Connect Royal Special
-OL,10,F20.30 GChristmas University Challenge
-OL,11,F21.00 GElvis FFILM
-OL,12,F23.25 G50 American Music Icons at the
-OL,13,       GBBC
+OL,5,F19.00 GFestive House of  B    X29.12.G
+OL,6,       GGames
+OL,7,F19.30 GCelebrity Mastermind
+OL,8,F20.00 GOnly Connect Specials: Fashion
+OL,9,F20.30 GChristmas University Challenge
+OL,10,F21.00 GThe Double Life of Charles
+OL,11,       GDickens
+OL,12,F22.00 GOne Flew Over the Cuckoo's
+OL,13,       GNest FFILM
 OL,18,G
 OL,19,G
-OL,20,X00.30G   FMorning programmes followH>
+OL,20,X02.25G   FMorning programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DCOMPUTING & ENGINEERING VACANCIES -
 OL,23,C]DPERM AND CONTRACTASEE PAGES 284/285

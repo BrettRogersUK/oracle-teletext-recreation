@@ -2,12 +2,12 @@ PN,21801
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F218A1798329903
+OL,0,        ECIMSBORACLE     F218A1798416303
 OL,1,Qws#s{pssk#w#{#7k]]##############k
-OL,2,TQj 5*!x'z  0%z]G]DMONDAY   QA]j
+OL,2,TQj 5*!x'z  0%z]G]DTUESDAY  QA]j
 OL,3,TQ*,-,.!./////,/,//./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F00.00 GShop on TV        B    X28.12.G
+OL,5,F01.50 GShop on TV        B    X29.12.G
 OL,6,F03.00 GAccidental Tourist
 OL,7,F03.50 GUnwind with ITV
 OL,8,F05.05 GAinsley's Festive Flavours
@@ -25,24 +25,23 @@ PN,21802
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F218A1798329903
+OL,0,        ECIMSBORACLE     F218A1798416303
 OL,1,Qws#s{pssk#w#{#7k]]##############k
-OL,2,TQj 5*!x'z  0%z]G]DMONDAY   QA]j
+OL,2,TQj 5*!x'z  0%z]G]DTUESDAY  QA]j
 OL,3,TQ*,-,.!./////,/,//./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.30 GJames Martin's    B    X28.12.G
-OL,6,       GFrench Adventure
-OL,7,F13.00 GITV Lunchtime News
-OL,8,F13.05 GITV News Calendar
-OL,9,F13.15 GITV Racing Live: Chepstow
-OL,10,F15.50 GITV Evening News
-OL,11,F16.00 GITV News Calendar
-OL,12,F16.15 GThe Chase Celebrity Christmas
-OL,13,       GSpecial
-OL,14,F17.15 GHarry Potter and the Goblet of
-OL,15,       GFire
+OL,5,F12.30 GITV Lunchtime NewsB    X29.12.G
+OL,6,F12.35 GITV News Calendar
+OL,7,F12.40 GDickinson's Real Deal
+OL,8,F13.35 GLingo
+OL,9,F14.35 GTipping Point: Lucky Stars
+OL,10,F15.35 GThe Chase
+OL,11,F16.35 GITV Evening News
+OL,12,F16.50 GITV News Calendar
+OL,13,F17.05 GHarry Potter and the Order of
+OL,14,       Gthe Phoenix
 OL,19,
-OL,20,X20.00G   FEvening programmes followH>
+OL,20,X19.30G   FEvening programmes followH>
 OL,21,A]D TV Guide   210      TV Plus   250
 OL,22,G]AHave you talked toDTELEVOXAyet?Dp182
 OL,23,G]DVoice ControlAthis TV?HTry it!!Dp182
@@ -52,20 +51,19 @@ PN,21803
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F218A1798329903
+OL,0,        ECIMSBORACLE     F218A1798416303
 OL,1,Qws#s{pssk#w#{#7k]]##############k
-OL,2,TQj 5*!x'z  0%z]G]DMONDAY   QA]j
+OL,2,TQj 5*!x'z  0%z]G]DTUESDAY  QA]j
 OL,3,TQ*,-,.!./////,/,//./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F20.00 GEmmerdale         B    X28.12.G
-OL,6,F20.30 GCoronation Street
-OL,7,F21.00 GNew: The Chase: The Bloopers
-OL,8,F22.05 GParkinson: Sir Patrick Stewart
-OL,9,F23.10 GITV News at Ten
-OL,10,F23.25 GLove Actually
+OL,5,F19.30 GEmmerdale         B    X29.12.G
+OL,6,F20.00 GCoronation Street
+OL,7,F20.30 GNew: Midsomer Murders
+OL,8,F22.30 GITV News at Ten
+OL,9,F22.45 G70 Up
 OL,18,
 OL,19,
-OL,20,X00.00G   FMorning programmes followH>
+OL,20,X01.50G   FMorning programmes followH>
 OL,21,A]D TV Guide   210      TV Plus   250
 OL,22,G]AHave you talked toDTELEVOXAyet?Dp182
 OL,23,G]DVoice ControlAthis TV?HTry it!!Dp182
