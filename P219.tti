@@ -2,26 +2,27 @@ PN,21901
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F219A1798416303
+OL,0,        ECIMSBORACLE     F219A1798502703
 OL,1,Qws#s{pssk'3o?#k]]##############k
-OL,2,TQj 5*!x'z ?op1b] G]DTUESDAY  QA]j
+OL,2,TQj 5*!x'z ?op1b] G]DWEDNESDAYQA]j
 OL,3,TQ*,-,.!./////-,//-./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F01.40 G24 Hours in A&E   B    X29.12.G
-OL,6,F02.35 GOn the Come Up
-OL,7,F04.30 GA Place in the Sun
-OL,8,F04.55 GHollyoaks Omnibus
-OL,9,F06.05 GCheers
-OL,10,F06.30 GCheers
-OL,11,F06.55 GEverybody Loves Raymond
-OL,12,F07.20 GEverybody Loves Raymond
-OL,13,F07.45 GFrasier
-OL,14,F08.10 GFrasier
-OL,15,F08.40 GJunior Bake Off
-OL,16,F10.10 GA Place in the Sun
-OL,17,F11.10 GNext Goal Wins
+OL,5,F01.50 GFestive Pottery   B    X30.12.G
+OL,6,       GThrow Down 2026
+OL,7,F02.55 GThe Dog House
+OL,8,F03.50 GKirstie and Phil's Love It
+OL,9,       Gor...
+OL,10,F04.45 GLocation, Location, Location
+OL,11,F05.40 GA Place in the Sun
+OL,12,F06.10 GCheers
+OL,13,F06.35 GCheers
+OL,14,F07.00 GCheers
+OL,15,F07.25 GFrasier
+OL,16,F07.50 GFrasier
+OL,17,F08.20 GJunior Bake Off
+OL,18,F09.50 GAnnie
 OL,19,G
-OL,20,X13.15G   FAfternoon programmes followH>
+OL,20,X12.25G   FAfternoon programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DMUNSECURED LOANSAH48hr PAYOUTDIp191
 OL,23,F]A           ON PAGE 193
@@ -31,19 +32,20 @@ PN,21902
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F219A1798416303
+OL,0,        ECIMSBORACLE     F219A1798502703
 OL,1,Qws#s{pssk'3o?#k]]##############k
-OL,2,TQj 5*!x'z ?op1b] G]DTUESDAY  QA]j
+OL,2,TQj 5*!x'z ?op1b] G]DWEDNESDAYQA]j
 OL,3,TQ*,-,.!./////-,//-./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F13.15 GChannel 4 News    B    X29.12.G
+OL,5,F12.25 GChannel 4 News    B    X30.12.G
 OL,6,       GSummary
-OL,7,F13.20 GCountdown: Champion of
+OL,7,F12.30 GCountdown: Champion of
 OL,8,       GChampions
-OL,9,F14.05 GThe Poseidon Adventure
-OL,10,F16.25 GMen in Black: International
+OL,9,F13.15 GSpartacus
+OL,10,F17.00 GChannel 4 News
+OL,11,F17.30 GThe Martian
 OL,19,G
-OL,20,X18.30G   FEvening programmes followH>
+OL,20,X20.00G   FEvening programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DMUNSECURED LOANSAH48hr PAYOUTDIp191
 OL,23,F]A           ON PAGE 193
@@ -53,19 +55,17 @@ PN,21903
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F219A1798416303
+OL,0,        ECIMSBORACLE     F219A1798502703
 OL,1,Qws#s{pssk'3o?#k]]##############k
-OL,2,TQj 5*!x'z ?op1b] G]DTUESDAY  QA]j
+OL,2,TQj 5*!x'z ?op1b] G]DWEDNESDAYQA]j
 OL,3,TQ*,-,.!./////-,//-./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F18.30 GChannel 4 News    B    X29.12.G
-OL,6,F19.00 GNordic Train at Christmas
-OL,7,F20.00 GNew: Prue and Sandi's South...
-OL,8,F21.00 GA Man Called Otto
-OL,9,F23.25 GThe Holdovers
+OL,5,F20.00 GA Haunting in     B    X30.12.G
+OL,6,       GVenice
+OL,7,F22.05 GThe Green Mile
 OL,18,G
 OL,19,G
-OL,20,X01.40G   FMorning programmes followH>
+OL,20,X01.50G   FMorning programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DMUNSECURED LOANSAH48hr PAYOUTDIp191
 OL,23,F]A           ON PAGE 193

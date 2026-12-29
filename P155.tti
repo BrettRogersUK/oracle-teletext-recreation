@@ -2,21 +2,21 @@ PN,15501
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F155A1798460372
+OL,0,        ECIMSBORACLE     F155A1798501545
 OL,1,Q1~k4~k4k7jw=hw}j5j5#############GG1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  C   NATIONAL   Qj
 OL,3,Q5CFIXTURES & RESULTS   C   LEAGUE    Qj
 OL,4,Q#######################################
 OL,5,CMONDAY 28 DECEMBER
-OL,6,F15.00G    AltrinchamC  v  GBarrow
-OL,7,F15.00G      CarlisleC  v  GHartlepool
-OL,8,F15.00G         FyldeC  v  GGateshead
-OL,9,F15.00G       HalifaxC  v  GScunthorpe
-OL,10,F15.00G    HornchurchC  v  GBoreham Wood
-OL,11,F15.00G        SuttonC  v  GSouthend
-OL,12,F15.00G      TamworthC  v  GKidderminste
-OL,13,F15.00G        WokingC  v  GYeovil
-OL,14,F15.00G      WorthingC  v  GAldershot
+OL,6,FFT   G    AltrinchamC 1-1 GBarrow
+OL,7,FFT   G      CarlisleC 1-2 GHartlepool
+OL,8,FFT   G         FyldeC 2-1 GGateshead
+OL,9,FFT   G       HalifaxC 1-2 GScunthorpe
+OL,10,FFT   G    HornchurchC 0-3 GBoreham Wood
+OL,11,FFT   G        SuttonC 0-3 GSouthend
+OL,12,FFT   G      TamworthC 2-6 GKidderminste
+OL,13,FFT   G        WokingC 2-1 GYeovil
+OL,14,FFT   G      WorthingC 3-1 GAldershot
 OL,16,CSATURDAY 2 JANUARY
 OL,17,F13.00G    WealdstoneC  v  GAldershot
 OL,18,F15.00G    AltrinchamC  v  GYeovil
@@ -31,7 +31,7 @@ PN,15502
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F155A1798460372
+OL,0,        ECIMSBORACLE     F155A1798501545
 OL,1,Q1~k4~k4k7jw=hw}j5j5#############GG2/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  C   NATIONAL   Qj
 OL,3,Q5CFIXTURES & RESULTS   C   LEAGUE    Qj

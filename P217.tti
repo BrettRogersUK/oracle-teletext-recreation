@@ -2,24 +2,27 @@ PN,21701
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1798416303
+OL,0,        ECIMSBORACLE     F217A1798502703
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DTUESDAY  QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DWEDNESDAYQA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F02.25 GKung Fu Panda 4   B    X29.12.G
-OL,6,       GFFILM
-OL,7,F03.50 GCountryfile
-OL,8,F04.45 GThis is BBC Two
-OL,9,F06.10 GMy Life at Christmas: Anita...
-OL,10,F07.10 GFestive House of Games
-OL,11,F07.40 GThe Baddies
-OL,12,F08.05 GThe Secret Diary of Adrian
-OL,13,       GMole Aged 13 3/4
-OL,14,F08.35 GDouble Indemnity FFILM
-OL,15,F10.20 GAll about Eve FFILM
+OL,5,F00.10 GThe Graduate FFILMB    X30.12.G
+OL,6,F01.55 GCall the Midwife: Sisters in
+OL,7,       GArms
+OL,8,F02.55 GAmandaland - The Ghost of
+OL,9,       GChristmas Past
+OL,10,F03.55 GLudwig Christmas Special
+OL,11,F04.55 GThis is BBC Two
+OL,12,F06.30 GMy Life at Christmas: Anita...
+OL,13,F07.30 GFestive House of Games
+OL,14,F08.00 GThe Secret Diary of Adrian
+OL,15,       GMole Aged 13 3/4
+OL,16,F08.30 GThe Secret Diary of Adrian
+OL,17,       GMole Aged 13 3/4
+OL,18,F09.00 GCitizen Kane FFILM
 OL,19,G
-OL,20,X12.30G   FAfternoon programmes followH>
+OL,20,X12.40G   FAfternoon programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DCOMPUTING & ENGINEERING VACANCIES -
 OL,23,C]DPERM AND CONTRACTASEE PAGES 284/285
@@ -29,7 +32,7 @@ PN,21702
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1798416303
+OL,0,        ECIMSBORACLE     F217A1798502703
 OL,1,B]DADVERTISEMENT    D  BBC2  FOLLOWSH>>>
 OL,2,G] T `p Q`ppppppppppppppppppppppppppppp
 OL,3,G] Tx?#mQ ${ %j!4k!4k n7(" !4k!$k!4k5
@@ -59,16 +62,19 @@ PN,21703
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1798416303
+OL,0,        ECIMSBORACLE     F217A1798502703
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DTUESDAY  QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DWEDNESDAYQA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.30 GBest of Seven     B    X29.12.G
-OL,6,       GWorlds, One Planet
-OL,7,F13.30 GFestive House of Games
-OL,8,F14.00 GBen-Hur FFILM
-OL,9,F17.25 GWhisky Galore! FFILM
+OL,5,F12.40 GFrozen Planet II: B    X30.12.G
+OL,6,       GWorlds of Wonder
+OL,7,F13.40 GFestive House of Games
+OL,8,F14.10 GAgatha Christie: Talking
+OL,9,       GPictures
+OL,10,F14.40 GMurder on the Orient Express
+OL,11,       GFFILM
+OL,12,F16.45 GDeath on the Nile FFILM
 OL,19,G
 OL,20,X19.00G   FEvening programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
@@ -80,23 +86,23 @@ PN,21704
 SC,0004
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1798416303
+OL,0,        ECIMSBORACLE     F217A1798502703
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DTUESDAY  QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DWEDNESDAYQA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F19.00 GFestive House of  B    X29.12.G
+OL,5,F19.00 GFestive House of  B    X30.12.G
 OL,6,       GGames
 OL,7,F19.30 GCelebrity Mastermind
-OL,8,F20.00 GOnly Connect Specials: Fashion
+OL,8,F20.00 GOnly Connect Specials
 OL,9,F20.30 GChristmas University Challenge
 OL,10,F21.00 GThe Double Life of Charles
 OL,11,       GDickens
-OL,12,F22.00 GOne Flew Over the Cuckoo's
-OL,13,       GNest FFILM
+OL,12,F22.00 GMaria FFILM
+OL,13,F23.55 GRespect FFILM
 OL,18,G
 OL,19,G
-OL,20,X02.25G   FMorning programmes followH>
+OL,20,X00.10G   FMorning programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DCOMPUTING & ENGINEERING VACANCIES -
 OL,23,C]DPERM AND CONTRACTASEE PAGES 284/285

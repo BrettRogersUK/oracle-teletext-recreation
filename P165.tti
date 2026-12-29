@@ -1,24 +1,24 @@
 PN,16501
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F165A1798460357
+OL,0,        ECIMSBORACLE     F165A1798501531
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  CNATIONAL      Qj
 OL,3,Q5GTO DECEMBER 28       CLEAGUE       Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
-OL,7,G 1FBoreham Wood B23 17  5  1 60 28G 56
-OL,8,G 2FSouthend UnitB24 13  6  5 53 38G 45
-OL,9,G 3FCarlisle UnitB23 13  5  5 49 30G 44
-OL,10,G 4FYeovil Town  B23 12  6  5 50 30G 42
-OL,11,G 5FHarrogate TowB23 12  4  7 47 34G 40
-OL,12,G 6FWorthing     B24 11  6  7 45 38G 39
-OL,13,G 7FFylde        B22 12  3  7 41 35G 39
-OL,14,G 8FAltrincham   B24 12  3  9 35 34G 39
-OL,15,G 9FHalifax Town B23 11  5  7 43 27G 38
-OL,16,G10FBarrow       B21 11  5  5 36 23G 38
-OL,17,G11FWoking       B23 10  3 10 39 40G 33
-OL,18,G12FEastleigh    B24  9  4 11 32 38G 31
+OL,7,G 1FBoreham Wood B24 18  5  1 63 28G 59
+OL,8,G 2FSouthend UnitB25 14  6  5 56 38G 48
+OL,9,G 3FCarlisle UnitB24 13  5  6 50 32G 44
+OL,10,G 4FYeovil Town  B24 12  6  6 51 32G 42
+OL,11,G 5FWorthing     B25 12  6  7 48 39G 42
+OL,12,G 6FFylde        B23 13  3  7 43 36G 42
+OL,13,G 7FHarrogate TowB23 12  4  7 47 34G 40
+OL,14,G 8FAltrincham   B25 12  4  9 36 35G 40
+OL,15,G 9FBarrow       B22 11  6  5 37 24G 39
+OL,16,G10FHalifax Town B24 11  5  8 44 29G 38
+OL,17,G11FWoking       B24 11  3 10 41 41G 36
+OL,18,G12FHartlepool UnB25 10  3 12 34 35G 33
 OL,21,                           C       >>>>>
 OL,22,W]A  Use 'HOLD' button if required
 OL,23,A] GSport headlines 130  Football 140
@@ -27,24 +27,24 @@ FL,213,219,250,269,8ff,100
 PN,16502
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F165A1798460357
+OL,0,        ECIMSBORACLE     F165A1798501531
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G2/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  CNATIONAL      Qj
 OL,3,Q5GTO DECEMBER 28       CLEAGUE       Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
-OL,7,G13FForest Green B21  8  6  7 39 34G 30
-OL,8,G14FHartlepool UnB24  9  3 12 32 34G 30
-OL,9,G15FAldershot TowB24  9  3 12 30 35G 30
-OL,10,G16FKidderminsterB23  7  8  8 26 30G 29
-OL,11,G17FSutton UnitedB23  8  5 10 24 33G 29
-OL,12,G18FHornchurch   B24  9  2 13 26 39G 29
+OL,7,G13FKidderminsterB24  8  8  8 32 32G 32
+OL,8,G14FEastleigh    B24  9  4 11 32 38G 31
+OL,9,G15FForest Green B21  8  6  7 39 34G 30
+OL,10,G16FAldershot TowB25  9  3 13 31 38G 30
+OL,11,G17FSutton UnitedB24  8  5 11 24 36G 29
+OL,12,G18FHornchurch   B25  9  2 14 26 42G 29
 OL,13,G19FWealdstone   B24  7  7 10 35 42G 28
 OL,14,G20FSolihull MoorB24  9  1 14 33 50G 28
-OL,15,G21FTamworth     B23  6  4 13 33 49G 22
-OL,16,G22FBoston UnitedB24  5  3 16 25 46G 18
-OL,17,G23FScunthorpe UnB22  4  3 15 30 45G 15
-OL,18,G24FGateshead    B23  3  2 18 19 50G 11
+OL,15,G21FTamworth     B24  6  4 14 35 55G 22
+OL,16,G22FScunthorpe UnB23  5  3 15 32 46G 18
+OL,17,G23FBoston UnitedB24  5  3 16 25 46G 18
+OL,18,G24FGateshead    B24  3  2 19 20 52G 11
 OL,21,                           C       >>>>>
 OL,22,W]A  Use 'HOLD' button if required
 OL,23,A] GSport headlines 130  Football 140

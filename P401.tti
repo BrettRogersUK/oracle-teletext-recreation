@@ -2,12 +2,12 @@ PN,40101
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F401A1798460402
+OL,0,        ECIMSBORACLE     F401A1798503379
 OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,,A1/4
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
 OL,4,Q#######################################
-OL,5,CNATIONAL HW NATIONAL REPORT MONDAY
+OL,5,CNATIONAL HW NATIONAL REPORT TUESDAY
 OL,7,BThe North:
 OL,8,FM6GCumbriaCSouthbound Jct 39 to 38 lane
 OL,9, C1 closure with 50mph speed limit
@@ -24,12 +24,12 @@ PN,40102
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F401A1798460402
+OL,0,        ECIMSBORACLE     F401A1798503379
 OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,,A2/4
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
 OL,4,Q#######################################
-OL,5,CNATIONAL HW NATIONAL REPORT MONDAY
+OL,5,CNATIONAL HW NATIONAL REPORT TUESDAY
 OL,7,BMidlands:
 OL,8,FM6 TOLLGWarwickshireCM42 Hard shoulder
 OL,9, Cclosure northbound
@@ -48,12 +48,12 @@ PN,40103
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F401A1798460402
+OL,0,        ECIMSBORACLE     F401A1798503379
 OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,,A3/4
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
 OL,4,Q#######################################
-OL,5,CNATIONAL HW NATIONAL REPORT MONDAY
+OL,5,CNATIONAL HW NATIONAL REPORT TUESDAY
 OL,7,BMidlands:
 OL,8,FA38GNorthantsCsouthbound Hilliard's
 OL,9, CCross entry slip road closure
@@ -68,12 +68,12 @@ PN,40104
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F401A1798460402
+OL,0,        ECIMSBORACLE     F401A1798503379
 OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,,A4/4
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
 OL,4,Q#######################################
-OL,5,CNATIONAL HW NATIONAL REPORT MONDAY
+OL,5,CNATIONAL HW NATIONAL REPORT TUESDAY
 OL,7,BWales & The West:
 OL,8,FA303GDevonCboth directions Broadway to
 OL,9, CSouthfields layby closures for
