@@ -2,8 +2,8 @@ PN,18501
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F185A1798501494
-OL,1,Q{$j5~c1{$z5###################G1/8
+OL,0,        ECIMSBORACLE     F185A1798523859
+OL,1,Q{$j5~c1{$z5###################G1/3
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -27,8 +27,8 @@ PN,18502
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F185A1798501494
-OL,1,Q{$j5~c1{$z5###################G2/8
+OL,0,        ECIMSBORACLE     F185A1798523859
+OL,1,Q{$j5~c1{$z5###################G2/3
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -53,8 +53,8 @@ PN,18503
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F185A1798501494
-OL,1,Q{$j5~c1{$z5###################G3/8
+OL,0,        ECIMSBORACLE     F185A1798523859
+OL,1,Q{$j5~c1{$z5###################G3/3
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -71,136 +71,6 @@ OL,17,FThe win was just a second for Exeter
 OL,18,Fthis season in the Prem as they drew
 OL,19,Flevel with seventh-placed Sale in the
 OL,20,Ftable.
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,A Latest  B Fixtures C  Tables  F Index
-FL,185,187,189,130,8ff,8ff
-PN,18504
-SC,0004
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F185A1798501494
-OL,1,Q{$j5~c1{$z5###################G4/8
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CMunster defeat Leinster in gruelling
-OL,6,Caffair
-OL,8,FA huge performance from Munster
-OL,9,Fensured they got the better of rivals
-OL,10,FLeinster in an intense and sometimes
-OL,11,Fbad-tempered United Rugby Championship
-OL,12,Fmatch at Thomond Park.
-OL,14,FIn tricky conditions, Clayton
-OL,15,FMcMillan's side made the most of their
-OL,16,Fopportunities and defended stoutly to
-OL,17,Fwin 24-7 and make up for defeat by
-OL,18,Ftheir Irish rivals earlier in the
-OL,19,Fcampaign.
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,A Latest  B Fixtures C  Tables  F Index
-FL,185,187,189,130,8ff,8ff
-PN,18505
-SC,0005
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F185A1798501494
-OL,1,Q{$j5~c1{$z5###################G5/8
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CTigers ransack Bath to storm back to
-OL,6,Ctop of Prem
-OL,8,FLeicester blew Bath away with four
-OL,9,Ftries before the break to return to
-OL,10,Fthe top of the Prem table on the back
-OL,11,Fof a superb victory at The Rec.
-OL,13,FThe Tigers outplayed slow-starting
-OL,14,FBath in every area before the break on
-OL,15,Ftheir way to a hugely impressive win
-OL,16,Fthat underlined their status as title
-OL,17,Fcontenders this season.
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,A Latest  B Fixtures C  Tables  F Index
-FL,185,187,189,130,8ff,8ff
-PN,18506
-SC,0006
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F185A1798501494
-OL,1,Q{$j5~c1{$z5###################G6/8
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CUlster beat Connacht in festive derby
-OL,6,Cto extend run
-OL,8,FResurgent Ulster continued their
-OL,9,Fwinning run as they came from behind
-OL,10,Fto secure a bonus-point win over
-OL,11,FConnacht in an entertaining United
-OL,12,FRugby Championship derby at Affidea
-OL,13,FStadium.
-OL,15,FOn a wet and windy festive evening in
-OL,16,FBelfast, Connacht started well and
-OL,17,Fstruck early through outside centre
-OL,18,FByron Ralston, who marked his first
-OL,19,Fstart in 14 months with a well-taken
-OL,20,Ftry.
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,A Latest  B Fixtures C  Tables  F Index
-FL,185,187,189,130,8ff,8ff
-PN,18507
-SC,0007
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F185A1798501494
-OL,1,Q{$j5~c1{$z5###################G7/8
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CExeter seal dramatic win over Saracens
-OL,6,Cin Prem
-OL,8,FHenry Slade marked his 200th Prem
-OL,9,Fappearance by kicking the winning
-OL,10,Fpoints for Exeter in a dramatic 20-19
-OL,11,Fwin over Saracens.
-OL,13,FLucio Cinti's try gave Sarries a 7-3
-OL,14,Flead at the break, but Charlie Poynton
-OL,15,Fput Exeter ahead soon after the
-OL,16,Frestart before replacement Immanuel
-OL,17,FFeyi-Waboso - who returned after being
-OL,18,Fhurt playing for England against
-OL,19,FAustralia in early November - went
-OL,20,Fover with 19 minutes to go.
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,A Latest  B Fixtures C  Tables  F Index
-FL,185,187,189,130,8ff,8ff
-PN,18508
-SC,0008
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F185A1798501494
-OL,1,Q{$j5~c1{$z5###################G8/8
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CGlasgow edge tight 1872 Cup tussle to
-OL,6,Cgo top of URC
-OL,8,FGlasgow Warriors edged out Edinburgh
-OL,9,Fby a single late score at Murrayfield
-OL,10,Fas they leapfrogged their Scottish
-OL,11,Frivals in the United Rugby
-OL,12,FChampionship standings and secured a
-OL,13,Fbonus point win.
-OL,15,FThe scores were level going into the
-OL,16,Ffinal few minutes but Jamie Dobie was
-OL,17,Fable to dive over in the corner after
-OL,18,Fa basketball-style pass from scrum-
-OL,19,Fhalf George Horne.
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
