@@ -1,8 +1,56 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798609811
+OL,0,        ECIMSBORACLE     F173A1798654691
 OL,1,Q~+${$h7-ju?jw"!#################G1/8
+OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
+OL,3,Q5G3rd T20I IND         BPotchefstroomQj
+OL,4,Q#######################################
+OL,5,CSOUTH AFRICA WOMEN 73-1
+OL,6,CINDIA WOMEN 134-7
+OL,7,BMandhana Flbw b Tryon             G  37
+OL,8,BVerma    Fc Sekhukhune b Kapp     G  11
+OL,9,BRodriguesFst Khan b Sekhukhune    G   6
+OL,10,BKaur     Fc Khan b Sekhukhune     G   1
+OL,11,BKaur     Fb Wyngaard              G  23
+OL,12,BSharma   Fb Sekhukhune            G  29
+OL,13,BGhosh    Fc Wolvaardt b SekhukhuneG  12
+OL,14,BRawat    Fnot out                 G  7*
+OL,15,BCharani  Fnot out                 G  0*
+OL,18,CExs 8  TOTAL (7 wkts, 20.0 ov)   G  134
+OL,19,FKapp      G4-0-25-1FWyngaard  G4-0-33-1
+OL,20,FDercksen  G2-0-14-0FTryon     G3-0-20-1
+OL,21,FNaidu     G3-0-20-0FSekhukhuneG4-0-20-4
+OL,22,ESouth Africa Women need 62 runs to win
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17302
+SC,0002
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1798654691
+OL,1,Q~+${$h7-ju?jw"!#################G2/8
+OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
+OL,3,Q5G3rd T20I SA          BPotchefstroomQj
+OL,4,Q#######################################
+OL,5,CSOUTH AFRICA WOMEN 73-1
+OL,6,CINDIA WOMEN 134-7
+OL,7,BLuus     Fnot out                 G 32*
+OL,8,BBrits    Fc Rawat b Thakur        G   6
+OL,9,BWolvaardtFnot out                 G 34*
+OL,18,CExs 1  TOTAL (1 wkts, 9.1 ov)    G   73
+OL,19,FThakur    G3-0-21-1FKaur      G2-0-16-0
+OL,20,FCharani   G1-0-12-0FSharma    G2-0-12-0
+OL,21,FRawat     G1-0-10-0FSharma   G0.1-0-1-0
+OL,22,ESouth Africa Women need 62 runs to win
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17303
+SC,0003
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1798654691
+OL,1,Q~+${$h7-ju?jw"!#################G3/8
 OL,2,Q+.!/*%/"-'*%/*- / CSA-ENG            Qj
 OL,3,Q5G2nd Test SA 1st      BCenturion    Qj
 OL,4,Q#######################################
@@ -27,11 +75,11 @@ OL,22,ESouth Africa win by 191 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17302
-SC,0002
+PN,17304
+SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798609811
-OL,1,Q~+${$h7-ju?jw"!#################G2/8
+OL,0,        ECIMSBORACLE     F173A1798654691
+OL,1,Q~+${$h7-ju?jw"!#################G4/8
 OL,2,Q+.!/*%/"-'*%/*- / CSA-ENG            Qj
 OL,3,Q5G2nd Test ENG 1st     BCenturion    Qj
 OL,4,Q#######################################
@@ -56,11 +104,11 @@ OL,22,ESouth Africa win by 191 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17303
-SC,0003
+PN,17305
+SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798609811
-OL,1,Q~+${$h7-ju?jw"!#################G3/8
+OL,0,        ECIMSBORACLE     F173A1798654691
+OL,1,Q~+${$h7-ju?jw"!#################G5/8
 OL,2,Q+.!/*%/"-'*%/*- / CSA-ENG            Qj
 OL,3,Q5G2nd Test SA 2nd      BCenturion    Qj
 OL,4,Q#######################################
@@ -85,11 +133,11 @@ OL,22,ESouth Africa win by 191 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17304
-SC,0004
+PN,17306
+SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798609811
-OL,1,Q~+${$h7-ju?jw"!#################G4/8
+OL,0,        ECIMSBORACLE     F173A1798654691
+OL,1,Q~+${$h7-ju?jw"!#################G6/8
 OL,2,Q+.!/*%/"-'*%/*- / CSA-ENG            Qj
 OL,3,Q5G2nd Test ENG 2nd     BCenturion    Qj
 OL,4,Q#######################################
@@ -114,11 +162,11 @@ OL,22,ESouth Africa win by 191 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17305
-SC,0005
+PN,17307
+SC,0007
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798609811
-OL,1,Q~+${$h7-ju?jw"!#################G5/8
+OL,0,        ECIMSBORACLE     F173A1798654691
+OL,1,Q~+${$h7-ju?jw"!#################G7/8
 OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
 OL,3,Q5G2nd T20I SA          BPotchefstroomQj
 OL,4,Q#######################################
@@ -140,11 +188,11 @@ OL,22,ESouth Africa Women win by 29 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17306
-SC,0006
+PN,17308
+SC,0008
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798609811
-OL,1,Q~+${$h7-ju?jw"!#################G6/8
+OL,0,        ECIMSBORACLE     F173A1798654691
+OL,1,Q~+${$h7-ju?jw"!#################G8/8
 OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
 OL,3,Q5G2nd T20I IND         BPotchefstroomQj
 OL,4,Q#######################################
@@ -166,57 +214,6 @@ OL,19,FKapp      G4-0-32-2FWyngaard  G4-0-25-0
 OL,20,FKhaka     G4-0-34-0FNaidu     G4-0-34-1
 OL,21,FTryon     G4-0-16-5
 OL,22,ESouth Africa Women win by 29 runs
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17307
-SC,0007
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1798609811
-OL,1,Q~+${$h7-ju?jw"!#################G7/8
-OL,2,Q+.!/*%/"-'*%/*- / CCAN-AUK           Qj
-OL,3,Q5GRound 2 AUK          BChristchurch Qj
-OL,4,Q#######################################
-OL,5,CCANTERBURY KINGS 182-4
-OL,6,CAUCKLAND ACES 188-7
-OL,7,BPhillips Frun out (Harper)        G  20
-OL,8,BKeene    Fb McKenzie              G  23
-OL,9,BSolia    Fc Harper b Kapur        G  45
-OL,10,BStackpoleFc Boyle b Harper        G  34
-OL,11,BHarrison Fc Hay b McKenzie        G  31
-OL,12,BNeesham  Fc McKenzie b Sheat      G   5
-OL,13,BMcKenzie Fb Sheat                 G   0
-OL,14,BFletcher Fnot out                 G 18*
-OL,15,BAshok    Fnot out                 G  8*
-OL,18,CExs 4  TOTAL (7 wkts, 20.0 ov)   G  188
-OL,19,FSheat     G4-0-33-2FHarper    G4-0-32-1
-OL,20,FMcKenzie  G4-0-43-2FRowe      G1-0-12-0
-OL,21,FMcConchie G4-0-41-0FKapur     G3-0-25-1
-OL,22,ECanterbury Kings need 7 runs to win fro
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17308
-SC,0008
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1798609811
-OL,1,Q~+${$h7-ju?jw"!#################G8/8
-OL,2,Q+.!/*%/"-'*%/*- / CCAN-AUK           Qj
-OL,3,Q5GRound 2 CAN          BChristchurch Qj
-OL,4,Q#######################################
-OL,5,CCANTERBURY KINGS 182-4
-OL,6,CAUCKLAND ACES 188-7
-OL,7,BBowes    Fc Neesham b Olliver     G   7
-OL,8,BHay      Fc Phillips b Olliver    G  40
-OL,9,BBoyle    Fc Solia b Harrison      G  51
-OL,10,BMariu    Fb Lister                G  40
-OL,11,BCarter   Fnot out                 G 24*
-OL,12,BMcConchieFnot out                 G 13*
-OL,18,CExs 7  TOTAL (4 wkts, 18.1 ov)   G  182
-OL,19,FKeene     G4-0-46-0FLister    G3-0-29-1
-OL,20,FOlliver G3.1-0-17-2FNeesham   G2-0-35-0
-OL,21,FAshok     G4-0-45-0FHarrison  G2-0-10-1
-OL,22,ECanterbury Kings need 7 runs to win fro
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
