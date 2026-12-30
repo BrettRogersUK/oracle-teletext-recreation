@@ -1,25 +1,26 @@
 PN,10400
 SC,0000
 PS,8000
-OL,0,        ECIMSBORACLE     F104A1798568798
+OL,0,        ECIMSBORACLE     F104A1798587523
 OL,1,V7w3s7s35E
-OL,2,V55555555CThree dead after storms in US
+OL,2,V55555555CFour dead after storms in US
 OL,3,Vu5u5u5u5Cnortheast as West Coast...
 OL,4,G
-OL,5,GAt least three people have died after
-OL,6,Ga powerful nor'easter intensified into
-OL,7,Ga bomb cyclone, pummelling the US East
+OL,5,GAt least four people have died after a
+OL,6,Gpowerful nor'easter intensified into a
+OL,7,Gbomb cyclone, pummelling the US East
 OL,8,GCoast with wind, rain and snow.
-OL,10,GIn Virginia, two people were killed by
-OL,11,Ga falling tree. A third died near New
-OL,12,GYork City after a tree fell on his
-OL,13,Gvehicle, causing it to crash. More
-OL,14,Gthan 600,000 customers are without
-OL,15,Gpower in the region, and millions
-OL,16,Gremain under adverse weather warnings.
-OL,18,GThe storm is weakening as it moves
-OL,19,Gthrough New England, with rain and
-OL,20,Gsnow expected to ease.
+OL,10,GIn Virginia and West Virginia, three
+OL,11,Gpeople including a highway worker were
+OL,12,Gstruck and killed by falling trees. A
+OL,13,Gfourth died near New York City after a
+OL,14,Gtree fell on his vehicle, causing it
+OL,15,Gto crash. More than 600,000 customers
+OL,16,Gare without power in the region, and
+OL,17,Gmillions remain under adverse weather
+OL,18,Gwarnings.
+OL,19,C
+OL,20,C
 OL,21,FSource: BBC News
 OL,22,C]MDE/DISNEY - KIDS GO FREE A p370/379
 OL,23,F]D   News headlines 101  Sport 130

@@ -2,27 +2,27 @@ PN,21901
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F219A1798502703
+OL,0,        ECIMSBORACLE     F219A1798589103
 OL,1,Qws#s{pssk'3o?#k]]##############k
-OL,2,TQj 5*!x'z ?op1b] G]DWEDNESDAYQA]j
+OL,2,TQj 5*!x'z ?op1b] G]DTHURSDAY QA]j
 OL,3,TQ*,-,.!./////-,//-./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F01.50 GFestive Pottery   B    X30.12.G
-OL,6,       GThrow Down 2026
-OL,7,F02.55 GThe Dog House
-OL,8,F03.50 GKirstie and Phil's Love It
-OL,9,       Gor...
-OL,10,F04.45 GLocation, Location, Location
-OL,11,F05.40 GA Place in the Sun
-OL,12,F06.10 GCheers
-OL,13,F06.35 GCheers
-OL,14,F07.00 GCheers
-OL,15,F07.25 GFrasier
-OL,16,F07.50 GFrasier
-OL,17,F08.20 GJunior Bake Off
-OL,18,F09.50 GAnnie
+OL,5,F01.35 GRamsay's Kitchen  B    X31.12.G
+OL,6,       GNightmares USA
+OL,7,F02.25 GSocial Workers on the
+OL,8,       GFrontline
+OL,9,F03.25 GBreastfeeding Beyond 2
+OL,10,       GYears...
+OL,11,F04.20 GGeorge Clarke's Homes in the
+OL,12,       GWild
+OL,13,F05.15 GKirstie and Phil's Love It
+OL,14,       Gor...
+OL,15,F06.10 GCheers
+OL,16,F06.35 GCheers
+OL,17,F07.05 GEverybody Loves Raymond
+OL,18,F07.30 GEverybody Loves Raymond
 OL,19,G
-OL,20,X12.25G   FAfternoon programmes followH>
+OL,20,X07.55G   FMore programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DMUNSECURED LOANSAH48hr PAYOUTDIp191
 OL,23,F]A           ON PAGE 193
@@ -32,20 +32,22 @@ PN,21902
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F219A1798502703
+OL,0,        ECIMSBORACLE     F219A1798589103
 OL,1,Qws#s{pssk'3o?#k]]##############k
-OL,2,TQj 5*!x'z ?op1b] G]DWEDNESDAYQA]j
+OL,2,TQj 5*!x'z ?op1b] G]DTHURSDAY QA]j
 OL,3,TQ*,-,.!./////-,//-./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.25 GChannel 4 News    B    X30.12.G
-OL,6,       GSummary
-OL,7,F12.30 GCountdown: Champion of
-OL,8,       GChampions
-OL,9,F13.15 GSpartacus
-OL,10,F17.00 GChannel 4 News
-OL,11,F17.30 GThe Martian
+OL,5,F07.55 GFrasier           B    X31.12.G
+OL,6,F08.25 GFrasier
+OL,7,F09.00 GFour in a Bed
+OL,8,F09.30 GFour in a Bed
+OL,9,F10.05 GFour in a Bed
+OL,10,F10.35 GFour in a Bed
+OL,11,F11.05 GFour in a Bed
+OL,12,F11.40 GChannel 4 News Summary
+OL,13,F11.45 GCleopatra
 OL,19,G
-OL,20,X20.00G   FEvening programmes followH>
+OL,20,X16.30G   FAfternoon programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DMUNSECURED LOANSAH48hr PAYOUTDIp191
 OL,23,F]A           ON PAGE 193
@@ -55,17 +57,36 @@ PN,21903
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F219A1798502703
+OL,0,        ECIMSBORACLE     F219A1798589103
 OL,1,Qws#s{pssk'3o?#k]]##############k
-OL,2,TQj 5*!x'z ?op1b] G]DWEDNESDAYQA]j
+OL,2,TQj 5*!x'z ?op1b] G]DTHURSDAY QA]j
 OL,3,TQ*,-,.!./////-,//-./////,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F20.00 GA Haunting in     B    X30.12.G
-OL,6,       GVenice
-OL,7,F22.05 GThe Green Mile
+OL,5,F16.30 GChannel 4 News    B    X31.12.G
+OL,6,F16.45 GSleepless in Seattle
+OL,19,G
+OL,20,X18.45G   FEvening programmes followH>
+OL,21,A]D TV Guide  210       TV Plus  250
+OL,22,C]DMUNSECURED LOANSAH48hr PAYOUTDIp191
+OL,23,F]A           ON PAGE 193
+OL,24,AToday - BBC1    BBBC2   CITV   FTV Plus
+FL,114,118,130,210,8ff,101
+PN,21904
+SC,0004
+CT,20,T
+PS,c008
+OL,0,        ECIMSBORACLE     F219A1798589103
+OL,1,Qws#s{pssk'3o?#k]]##############k
+OL,2,TQj 5*!x'z ?op1b] G]DTHURSDAY QA]j
+OL,3,TQ*,-,.!./////-,//-./////,,,,,,,,,,,,,//
+OL,4,G
+OL,5,F18.45 GThe Theory of     B    X31.12.G
+OL,6,       GEverything
+OL,7,F21.00 GNew: The Last Leg of the Year
+OL,8,F23.00 GGogglebox 2026
 OL,18,G
 OL,19,G
-OL,20,X01.50G   FMorning programmes followH>
+OL,20,X01.35G   FMorning programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DMUNSECURED LOANSAH48hr PAYOUTDIp191
 OL,23,F]A           ON PAGE 193

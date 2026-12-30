@@ -2,12 +2,12 @@ PN,41701
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1798568759
+OL,0,        ECIMSBORACLE     F417A1798590191
 OL,1,Qk7jw=hw}j5jwj5"##################G1/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      TUE 29 DEC 2026 18:25
+OL,5,BUNDERGROUND:      WED 30 DEC 2026 00:23
 OL,7,  FCENTRAL LINE: Minor delays due to
 OL,8,  Ftrain cancellations.
 OL,9,  F
@@ -29,12 +29,12 @@ PN,41702
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1798568759
+OL,0,        ECIMSBORACLE     F417A1798590191
 OL,1,Qk7jw=hw}j5jwj5"##################G2/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      TUE 29 DEC 2026 18:25
+OL,5,BUNDERGROUND:      WED 30 DEC 2026 00:23
 OL,7,  FELIZABETH LINE: From Sunday 27
 OL,8,  FDecember until Sunday 3 January, no
 OL,9,  Fservice between Stratford and
@@ -56,23 +56,23 @@ PN,41703
 SC,0003
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1798568759
+OL,0,        ECIMSBORACLE     F417A1798590191
 OL,1,Qk7jw=hw}j5jwj5"##################G3/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      TUE 29 DEC 2026 18:25
-OL,7,  FJUBILEE LINE: Minor delays due to an
-OL,8,  Fearlier faulty train at West Ham.
-OL,9,  F
-OL,10,  FPICCADILLY LINE: Boxing Day, 26
-OL,11,  FDecember to Sunday 3 January, no
-OL,12,  Fservice between Rayners Lane and
-OL,13,  FUxbridge due to our amended Christmas
-OL,14,  Ftimetable. Please use METROPOLITAN
-OL,15,  FLINE services instead.
-OL,16,  F
-OL,17,  F
+OL,5,BUNDERGROUND:      WED 30 DEC 2026 00:23
+OL,7,  FPICCADILLY LINE: Boxing Day, 26
+OL,8,  FDecember to Sunday 3 January, no
+OL,9,  Fservice between Rayners Lane and
+OL,10,  FUxbridge due to our amended Christmas
+OL,11,  Ftimetable. Please use METROPOLITAN
+OL,12,  FLINE services instead.
+OL,13,  F
+OL,14,  FSUFFRAGETTE: Sunday 27, Monday 28 and
+OL,15,  FTuesday 29 December, no service
+OL,16,  Fbetween Woodgrange Park and Barking
+OL,17,  FRiverside.
 OL,18,  F
 OL,20,                         Cmore followsH>
 OL,21,A]DTravel Index..160  World Clock..168
@@ -83,18 +83,18 @@ PN,41704
 SC,0004
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1798568759
+OL,0,        ECIMSBORACLE     F417A1798590191
 OL,1,Qk7jw=hw}j5jwj5"##################G4/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      TUE 29 DEC 2026 18:25
-OL,7,  FSUFFRAGETTE: Sunday 27, Monday 28 and
-OL,8,  FTuesday 29 December, no service
-OL,9,  Fbetween Woodgrange Park and Barking
-OL,10,  FRiverside.
+OL,5,BUNDERGROUND:      WED 30 DEC 2026 00:23
+OL,7,  FNormal services on all other lines.
+OL,8,  F
+OL,9,  F
+OL,10,  F
 OL,11,  F
-OL,12,  FNormal services on all other lines.
+OL,12,  F
 OL,13,  F
 OL,14,  F
 OL,15,  F
@@ -110,24 +110,24 @@ PN,41705
 SC,0005
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1798568759
+OL,0,        ECIMSBORACLE     F417A1798590191
 OL,1,Qk7jw=hw}j5jwj5"##################G5/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     TUE 29 DEC 2026 18:25
-OL,7,  FROUTES 182, 186, 223, 483, H14 +3:
-OL,8,  FPETERBOROUGH ROAD, Harrow: 30 on
-OL,9,  FTuesday 29 December and 16:00 on
-OL,10,  FWednesday 30 December due to Affinity
-OL,11,  FWater works.
-OL,12,  F
-OL,13,  FROUTES 123, 217, 231, 444: WESTBURY
-OL,14,  FAVENUE, N22: Until 17:00 on Friday 8
-OL,15,  FJanuary, ROUTES 123 217 231 and 444
-OL,16,  Fare on diversion in both directions,
-OL,17,  Fdue to Thames Water works.
-OL,18,  F
+OL,5,BLONDON BUSES:     WED 30 DEC 2026 00:23
+OL,7,  FROUTES 3, 59, 133, 159, 415 +3:
+OL,8,  FBRIXTON ROAD, SW9: ROUTES 3 59 133
+OL,9,  F159 415 N3 N109 N133 towards
+OL,10,  FKennington are on diversion via
+OL,11,  FStockwell Road, Clapham Road and
+OL,12,  FKennington Park.
+OL,13,  F
+OL,14,  FROUTES 182, 186, 223, 483, H14 +3:
+OL,15,  FPETERBOROUGH ROAD, Harrow: 30 on
+OL,16,  FTuesday 29 December and 16:00 on
+OL,17,  FWednesday 30 December due to Affinity
+OL,18,  FWater works.
 OL,20,                         Cmore followsH>
 OL,21,A]DTravel Index..160  World Clock..168
 OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
@@ -137,18 +137,18 @@ PN,41706
 SC,0006
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1798568759
+OL,0,        ECIMSBORACLE     F417A1798590191
 OL,1,Qk7jw=hw}j5jwj5"##################G6/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     TUE 29 DEC 2026 18:25
-OL,7,  FROUTES 21, 136, 321, 436: LEWISHAM
-OL,8,  FWAY, SE4 ROUTES 21 136 321 436
-OL,9,  Ftowards New Cross Gate are on
-OL,10,  Fdiversion via Jerrard Street,
-OL,11,  FThurston Road, Brookmill Road,
-OL,12,  FDeptford.
+OL,5,BLONDON BUSES:     WED 30 DEC 2026 00:23
+OL,7,  FROUTES 123, 217, 231, 444: WESTBURY
+OL,8,  FAVENUE, N22: Until 17:00 on Friday 8
+OL,9,  FJanuary, ROUTES 123 217 231 and 444
+OL,10,  Fare on diversion in both directions,
+OL,11,  Fdue to Thames Water works.
+OL,12,  F
 OL,13,  F
 OL,14,  F
 OL,15,  F
