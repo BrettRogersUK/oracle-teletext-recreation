@@ -2,22 +2,22 @@ PN,41701
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1798590191
-OL,1,Qk7jw=hw}j5jwj5"##################G1/6
+OL,0,        ECIMSBORACLE     F417A1798611735
+OL,1,Qk7jw=hw}j5jwj5"##################G1/4
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      WED 30 DEC 2026 00:23
-OL,7,  FCENTRAL LINE: Minor delays due to
-OL,8,  Ftrain cancellations.
-OL,9,  F
-OL,10,  FDISTRICT LINE: Boxing Day, 26
-OL,11,  FDecember to Tuesday 29 December, no
-OL,12,  Fwestbound service from Upney to East
-OL,13,  FHam, and no eastbound service from
-OL,14,  FEast Ham to Barking.
-OL,15,  F
-OL,16,  F
+OL,5,BUNDERGROUND:      WED 30 DEC 2026 06:22
+OL,7,  FDISTRICT LINE: Boxing Day, 26
+OL,8,  FDecember to New Years Day, 1 January,
+OL,9,  Fno service between Earls Court and
+OL,10,  FKensington (Olympia) due to our
+OL,11,  Famended Christmas timetable.
+OL,12,  F
+OL,13,  FELIZABETH LINE: From Sunday 27
+OL,14,  FDecember until Sunday 3 January, no
+OL,15,  Fservice between Stratford and
+OL,16,  FRomford.
 OL,17,  F
 OL,18,  F
 OL,20,                         Cmore followsH>
@@ -29,23 +29,23 @@ PN,41702
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1798590191
-OL,1,Qk7jw=hw}j5jwj5"##################G2/6
+OL,0,        ECIMSBORACLE     F417A1798611735
+OL,1,Qk7jw=hw}j5jwj5"##################G2/4
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      WED 30 DEC 2026 00:23
-OL,7,  FELIZABETH LINE: From Sunday 27
-OL,8,  FDecember until Sunday 3 January, no
-OL,9,  Fservice between Stratford and
-OL,10,  FRomford.
-OL,11,  F
-OL,12,  FHAMMERSMITH & CITY LINE: Boxing Day,
-OL,13,  F26 December to Tuesday 29 December,
-OL,14,  Fno service between Moorgate and
-OL,15,  FBarking. There will also be no
-OL,16,  FDISTRICT LINE service between East
-OL,17,  FHam and Barking / Upney.
+OL,5,BUNDERGROUND:      WED 30 DEC 2026 06:22
+OL,7,  FPICCADILLY LINE: Boxing Day, 26
+OL,8,  FDecember to Sunday 3 January, no
+OL,9,  Fservice between Rayners Lane and
+OL,10,  FUxbridge due to our amended Christmas
+OL,11,  Ftimetable. Please use METROPOLITAN
+OL,12,  FLINE services instead.
+OL,13,  F
+OL,14,  FNormal services on all other lines.
+OL,15,  F
+OL,16,  F
+OL,17,  F
 OL,18,  F
 OL,20,                         Cmore followsH>
 OL,21,A]DTravel Index..160  World Clock..168
@@ -56,66 +56,12 @@ PN,41703
 SC,0003
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1798590191
-OL,1,Qk7jw=hw}j5jwj5"##################G3/6
+OL,0,        ECIMSBORACLE     F417A1798611735
+OL,1,Qk7jw=hw}j5jwj5"##################G3/4
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      WED 30 DEC 2026 00:23
-OL,7,  FPICCADILLY LINE: Boxing Day, 26
-OL,8,  FDecember to Sunday 3 January, no
-OL,9,  Fservice between Rayners Lane and
-OL,10,  FUxbridge due to our amended Christmas
-OL,11,  Ftimetable. Please use METROPOLITAN
-OL,12,  FLINE services instead.
-OL,13,  F
-OL,14,  FSUFFRAGETTE: Sunday 27, Monday 28 and
-OL,15,  FTuesday 29 December, no service
-OL,16,  Fbetween Woodgrange Park and Barking
-OL,17,  FRiverside.
-OL,18,  F
-OL,20,                         Cmore followsH>
-OL,21,A]DTravel Index..160  World Clock..168
-OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
-OL,24,ATrains  BRoads   CFlights  FWorld Clock
-FL,167,164,176,168,8ff,160
-PN,41704
-SC,0004
-CT,20,T
-PS,C008
-OL,0,        ECIMSBORACLE     F417A1798590191
-OL,1,Qk7jw=hw}j5jwj5"##################G4/6
-OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
-OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
-OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      WED 30 DEC 2026 00:23
-OL,7,  FNormal services on all other lines.
-OL,8,  F
-OL,9,  F
-OL,10,  F
-OL,11,  F
-OL,12,  F
-OL,13,  F
-OL,14,  F
-OL,15,  F
-OL,16,  F
-OL,17,  F
-OL,18,  F
-OL,20,                         Cmore followsH>
-OL,21,A]DTravel Index..160  World Clock..168
-OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
-OL,24,ATrains  BRoads   CFlights  FWorld Clock
-FL,167,164,176,168,8ff,160
-PN,41705
-SC,0005
-CT,20,T
-PS,C008
-OL,0,        ECIMSBORACLE     F417A1798590191
-OL,1,Qk7jw=hw}j5jwj5"##################G5/6
-OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
-OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
-OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     WED 30 DEC 2026 00:23
+OL,5,BLONDON BUSES:     WED 30 DEC 2026 06:22
 OL,7,  FROUTES 3, 59, 133, 159, 415 +3:
 OL,8,  FBRIXTON ROAD, SW9: ROUTES 3 59 133
 OL,9,  F159 415 N3 N109 N133 towards
@@ -133,21 +79,21 @@ OL,21,A]DTravel Index..160  World Clock..168
 OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
 OL,24,ATrains  BRoads   CFlights  FWorld Clock
 FL,167,164,176,168,8ff,160
-PN,41706
-SC,0006
+PN,41704
+SC,0004
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1798590191
-OL,1,Qk7jw=hw}j5jwj5"##################G6/6
+OL,0,        ECIMSBORACLE     F417A1798611735
+OL,1,Qk7jw=hw}j5jwj5"##################G4/4
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     WED 30 DEC 2026 00:23
-OL,7,  FROUTES 123, 217, 231, 444: WESTBURY
-OL,8,  FAVENUE, N22: Until 17:00 on Friday 8
-OL,9,  FJanuary, ROUTES 123 217 231 and 444
-OL,10,  Fare on diversion in both directions,
-OL,11,  Fdue to Thames Water works.
+OL,5,BLONDON BUSES:     WED 30 DEC 2026 06:22
+OL,7,  FROUTES 13, 113, 139, 189: GLOUCESTER
+OL,8,  FPLACE, W1: ROUTES 13 113 139 189,
+OL,9,  Fheading northbound, are on diversion
+OL,10,  Fvia York Street and Gloucester Place
+OL,11,  Fdue to a road traffic.
 OL,12,  F
 OL,13,  F
 OL,14,  F

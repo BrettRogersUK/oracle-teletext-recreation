@@ -2,8 +2,8 @@ PN,18601
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F186A1798587397
-OL,1,Q{$j5~c1{$z5###################G1/3
+OL,0,        ECIMSBORACLE     F186A1798609833
+OL,1,Q{$j5~c1{$z5###################G1/2
 OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
 OL,3,Q5CRUGBY LEAGUE NEWS  W/$/$/*%+.!+.!/$Qj
 OL,4,Q#######################################
@@ -29,8 +29,8 @@ PN,18602
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F186A1798587397
-OL,1,Q{$j5~c1{$z5###################G2/3
+OL,0,        ECIMSBORACLE     F186A1798609833
+OL,1,Q{$j5~c1{$z5###################G2/2
 OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
 OL,3,Q5CRUGBY LEAGUE NEWS  W/$/$/*%+.!+.!/$Qj
 OL,4,Q#######################################
@@ -45,30 +45,6 @@ OL,14,FDid you keep up with the Rugby League
 OL,15,FWorld Cup?
 OL,17,FTest your knowledge of a bumper year
 OL,18,Ffor the sport with our quiz.
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,A Latest  B Fixtures C  Tables  F Index
-FL,186,188,189,130,8ff,8ff
-PN,18603
-SC,0003
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F186A1798587397
-OL,1,Q{$j5~c1{$z5###################G3/3
-OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
-OL,3,Q5CRUGBY LEAGUE NEWS  W/$/$/*%+.!+.!/$Qj
-OL,4,Q#######################################
-OL,5,CLomax joins St Helens coaching staff
-OL,8,FFormer St Helens half-back Jonny Lomax
-OL,9,Fhas joined the club's first-team
-OL,10,Fcoaching staff.
-OL,12,FThe 36-year-old announced his
-OL,13,Fretirement from playing in August
-OL,14,Fafter injuries restricted him to just
-OL,15,F13 appearances in his final season.
-OL,17,FLomax made his Saints debut in March
-OL,18,F2009, aged 18, and made 391
-OL,19,Fappearances in total.
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
