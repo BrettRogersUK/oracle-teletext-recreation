@@ -2,19 +2,19 @@ PN,41301
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F413A1798695934
+OL,0,        ECIMSBORACLE     F413A1798718333
 OL,1,Qjj51~{4k7jujwjw= ############C1/10Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/ G   GSOUTH EAST  Qj
 OL,3,Q5C                 B BLondon &       Qj
 OL,4,Q5C31 Dec/1 Jan    B   Home Counties  Qj
 OL,5,Qupppppppppppppppppppppppppppppppppppppz
 OL,7,CTONIGHT:FDamp and cloudy with patchy
-OL,8,Fdrizzle with a light to moderate WSW
+OL,8,Fdrizzle with a light to moderate W
 OL,9,Fwind. Minimum temperature around 4c.
 OL,10,F
 OL,12,CFRIDAY:FCloudy with spells of rain at
 OL,13,Ftimes through the day with a light to
-OL,14,Fmoderate NW wind. Maximum temperature
+OL,14,Fmoderate NNW wind. Maximum temperature
 OL,15,F5c.
 OL,16,F
 OL,17,F
@@ -28,7 +28,7 @@ PN,41302
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F413A1798695934
+OL,0,        ECIMSBORACLE     F413A1798718333
 OL,1,Qjj51~{4k7jujwjw= ############C2/10Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/ G   GSOUTH WEST  Qj
 OL,3,Q5C                 B BSouth &        Qj
@@ -38,10 +38,10 @@ OL,7,CTONIGHT:FDamp and cloudy with patchy
 OL,8,Fdrizzle with a moderate to fresh W
 OL,9,Fwind. Minimum temperature around 4c.
 OL,10,F
-OL,12,CFRIDAY:FCloudy with spells of rain at
-OL,13,Ftimes through the day with a moderate
-OL,14,Fto fresh WNW wind. Maximum temperature
-OL,15,F7c.
+OL,12,CFRIDAY:FWintry with snow showers at
+OL,13,Ftimes through the day with a light to
+OL,14,Fmoderate NW wind. Maximum temperature
+OL,15,F5c.
 OL,16,F
 OL,17,F
 OL,19,F              BEast Anglia & Essex >>G>
@@ -54,7 +54,7 @@ PN,41303
 SC,0003
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F413A1798695934
+OL,0,        ECIMSBORACLE     F413A1798718333
 OL,1,Qjj51~{4k7jujwjw= ############C3/10Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/ G   GEAST        Qj
 OL,3,Q5C                 B BEast Anglia    Qj
@@ -62,11 +62,11 @@ OL,4,Q5C31 Dec/1 Jan    B   & Essex        Qj
 OL,5,Qupppppppppppppppppppppppppppppppppppppz
 OL,7,CTONIGHT:FDamp and cloudy with patchy
 OL,8,Fdrizzle with a light to moderate WSW
-OL,9,Fwind. Minimum temperature around 3c.
+OL,9,Fwind. Minimum temperature around 2c.
 OL,10,F
-OL,12,CFRIDAY:FCloudy with spells of rain at
-OL,13,Ftimes through the day with a light to
-OL,14,Fmoderate NW wind. Maximum temperature
+OL,12,CFRIDAY:FDamp and cloudy with patchy
+OL,13,Fdrizzle through the day with a light to
+OL,14,Fmoderate WNW wind. Maximum temperature
 OL,15,F5c.
 OL,16,F
 OL,17,F
@@ -80,7 +80,7 @@ PN,41304
 SC,0004
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F413A1798695934
+OL,0,        ECIMSBORACLE     F413A1798718333
 OL,1,Qjj51~{4k7jujwjw= ############C4/10Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/ G   GCENTRAL     Qj
 OL,3,Q5C                 B BWest Midlands  Qj
@@ -90,9 +90,9 @@ OL,7,CTONIGHT:FDamp and cloudy with patchy
 OL,8,Fdrizzle with a light to moderate W
 OL,9,Fwind. Minimum temperature around 2c.
 OL,10,F
-OL,12,CFRIDAY:FWintry with snow showers at
-OL,13,Ftimes through the day with a light to
-OL,14,Fmoderate NW wind. Maximum temperature
+OL,12,CFRIDAY:FDamp and cloudy with patchy
+OL,13,Fdrizzle through the day with a light to
+OL,14,Fmoderate WNW wind. Maximum temperature
 OL,15,F3c.
 OL,16,F
 OL,17,F
@@ -106,19 +106,19 @@ PN,41305
 SC,0005
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F413A1798695934
+OL,0,        ECIMSBORACLE     F413A1798718333
 OL,1,Qjj51~{4k7jujwjw= ############C5/10Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/ G   GCENTRAL     Qj
 OL,3,Q5C                 B BEast Midlands  Qj
 OL,4,Q5C31 Dec/1 Jan    B                  Qj
 OL,5,Qupppppppppppppppppppppppppppppppppppppz
 OL,7,CTONIGHT:FCloudy with spells of rain at
-OL,8,Ftimes with a moderate to fresh W wind.
+OL,8,Ftimes with a light to moderate W wind.
 OL,9,FMinimum temperature around 3c.
 OL,10,F
 OL,12,CFRIDAY:FDamp and cloudy with patchy
 OL,13,Fdrizzle through the day with a light to
-OL,14,Fmoderate NW wind. Maximum temperature
+OL,14,Fmoderate WNW wind. Maximum temperature
 OL,15,F3c.
 OL,16,F
 OL,17,F
@@ -132,7 +132,7 @@ PN,41306
 SC,0006
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F413A1798695934
+OL,0,        ECIMSBORACLE     F413A1798718333
 OL,1,Qjj51~{4k7jujwjw= ############C6/10Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/ G   GWALES       Qj
 OL,3,Q5C                 B BWales          Qj
@@ -140,12 +140,12 @@ OL,4,Q5C31 Dec/1 Jan    B                  Qj
 OL,5,Qupppppppppppppppppppppppppppppppppppppz
 OL,7,CTONIGHT:FDamp and cloudy with patchy
 OL,8,Fdrizzle with a moderate to fresh W
-OL,9,Fwind. Minimum temperature around 4c.
+OL,9,Fwind. Minimum temperature around 3c.
 OL,10,F
-OL,12,CFRIDAY:FCloudy with spells of rain at
+OL,12,CFRIDAY:FWintry with snow showers at
 OL,13,Ftimes through the day with a light to
-OL,14,Fmoderate WNW wind. Maximum temperature
-OL,15,F6c.
+OL,14,Fmoderate NW wind. Maximum temperature
+OL,15,F5c.
 OL,16,F
 OL,17,F
 OL,19,F      BNorth West & Gtr Manchester >>G>
@@ -158,20 +158,20 @@ PN,41307
 SC,0007
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F413A1798695934
+OL,0,        ECIMSBORACLE     F413A1798718333
 OL,1,Qjj51~{4k7jujwjw= ############C7/10Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/ G   GNORTH WEST  Qj
 OL,3,Q5C                 B BNorth West &   Qj
 OL,4,Q5C31 Dec/1 Jan    B   Gtr Manchester Qj
 OL,5,Qupppppppppppppppppppppppppppppppppppppz
-OL,7,CTONIGHT:FCloudy with spells of rain at
-OL,8,Ftimes with a light to moderate W wind.
-OL,9,FMinimum temperature around 3c.
+OL,7,CTONIGHT:FDamp and cloudy with patchy
+OL,8,Fdrizzle with a light to moderate W
+OL,9,Fwind. Minimum temperature around 3c.
 OL,10,F
-OL,12,CFRIDAY:FCloudy with spells of rain at
-OL,13,Ftimes through the day with a light to
-OL,14,Fmoderate WNW wind. Maximum temperature
-OL,15,F4c.
+OL,12,CFRIDAY:FRather cloudy and dry through
+OL,13,Fthe day with a light to moderate WNW
+OL,14,Fwind. Maximum temperature 4c.
+OL,15,F
 OL,16,F
 OL,17,F
 OL,19,F           BYorkshire & North East >>G>
@@ -184,19 +184,19 @@ PN,41308
 SC,0008
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F413A1798695934
+OL,0,        ECIMSBORACLE     F413A1798718333
 OL,1,Qjj51~{4k7jujwjw= ############C8/10Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/ G   GNORTH       Qj
 OL,3,Q5C                 B BYorkshire &    Qj
 OL,4,Q5C31 Dec/1 Jan    B   North East     Qj
 OL,5,Qupppppppppppppppppppppppppppppppppppppz
 OL,7,CTONIGHT:FCloudy with spells of rain at
-OL,8,Ftimes with a moderate to fresh W wind.
+OL,8,Ftimes with a light to moderate W wind.
 OL,9,FMinimum temperature around 2c.
 OL,10,F
 OL,12,CFRIDAY:FDamp and cloudy with patchy
 OL,13,Fdrizzle through the day with a light to
-OL,14,Fmoderate WNW wind. Maximum temperature
+OL,14,Fmoderate W wind. Maximum temperature
 OL,15,F4c.
 OL,16,F
 OL,17,F
@@ -210,7 +210,7 @@ PN,41309
 SC,0009
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F413A1798695934
+OL,0,        ECIMSBORACLE     F413A1798718333
 OL,1,Qjj51~{4k7jujwjw= ############C9/10Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/ G   GSCOTLAND    Qj
 OL,3,Q5C                 B BScotland       Qj
@@ -236,7 +236,7 @@ PN,41310
 SC,0010
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F413A1798695934
+OL,0,        ECIMSBORACLE     F413A1798718333
 OL,1,Qjj51~{4k7jujwjw= ###########C10/10Qk
 OL,2,Q+..!/$/*%*%*%/*-*%/ G   GN IRELAND   Qj
 OL,3,Q5C                 B BNorthern       Qj
@@ -246,8 +246,8 @@ OL,7,CTONIGHT:FCloudy with spells of rain at
 OL,8,Ftimes with a light to moderate W wind.
 OL,9,FMinimum temperature around 2c.
 OL,10,F
-OL,12,CFRIDAY:FDamp and cloudy with patchy
-OL,13,Fdrizzle through the day with a light to
+OL,12,CFRIDAY:FCloudy with spells of rain at
+OL,13,Ftimes through the day with a light to
 OL,14,Fmoderate WNW wind. Maximum temperature
 OL,15,F4c.
 OL,16,F

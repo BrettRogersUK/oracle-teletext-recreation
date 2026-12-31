@@ -1,24 +1,20 @@
 PN,10500
 SC,0000
 PS,8000
-OL,0,        ECIMSBORACLE     F105A1798697780
+OL,0,        ECIMSBORACLE     F105A1798720200
 OL,1,V7w3s7s35E
-OL,2,V55555555CTour bus crashes in Turkey,
-OL,3,Vu5u5u5u5Ckilling 23 and injuring 25
+OL,2,V55555555CYellow weather warning for
+OL,3,Vu5u5u5u5Cicy surfaces across NI on NYE
 OL,4,G
-OL,5,GA tour bus crash on a highway in
-OL,6,Geastern Turkey has killed at least 23
-OL,7,Gpeople and injured another 25, the
-OL,8,GTurkish government has said.
-OL,10,GThe bus overturned in the Tortum
-OL,11,Gdistrict of mountainous Erzurum,
-OL,12,Gaccording to the country's interior
-OL,13,Gminister, Mustafa Ciftci.
-OL,14,C
-OL,15,GFootage showed rescuers treating
-OL,16,Gpeople on the snow-covered ground next
-OL,17,Gto the overturned bus in the night,
-OL,18,Gand loading victims into ambulances.
+OL,5,GThe Met Office has issued a yellow
+OL,6,Glevel warning for icy surfaces across
+OL,7,GNorthern Ireland.
+OL,9,GThe warning comes into force at 18:00
+OL,10,GGMT on New Year's Eve and is valid
+OL,11,Guntil 11:00 on New Year's Day.
+OL,13,GWintry showers will be an added hazard
+OL,14,Gfalling as a mix of rain, sleet, hail
+OL,15,Gand snow.
 OL,19,C
 OL,20,C
 OL,21,FSource: BBC News
