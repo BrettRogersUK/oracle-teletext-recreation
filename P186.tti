@@ -2,8 +2,33 @@ PN,18601
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F186A1798654719
-OL,1,Q{$j5~c1{$z5###################G1/2
+OL,0,        ECIMSBORACLE     F186A1798673447
+OL,1,Q{$j5~c1{$z5###################G1/3
+OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
+OL,3,Q5CRUGBY LEAGUE NEWS  W/$/$/*%+.!+.!/$Qj
+OL,4,Q#######################################
+OL,5,CWarrington head coach Burgess signs
+OL,6,Cbrother Tom
+OL,8,FWarrington Wolves have signed prop Tom
+OL,9,FBurgess on a one-year deal that will
+OL,10,Fsee him be coached by his older
+OL,11,Fbrother Sam.
+OL,13,FThe 34-year-old spent the past two
+OL,14,Fseasons with Huddersfield and was
+OL,15,Freleased on 24 December.
+OL,17,FHe is now reunited with Sam, 38, who
+OL,18,Fhe previously played alongside for
+OL,19,FSouth Sydney Rabbitohs and England.
+OL,22,CSource: BBC Sport
+OL,23,A]
+OL,24,A Latest  B Fixtures C  Tables  F Index
+FL,186,188,189,130,8ff,8ff
+PN,18602
+SC,0002
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F186A1798673447
+OL,1,Q{$j5~c1{$z5###################G2/3
 OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
 OL,3,Q5CRUGBY LEAGUE NEWS  W/$/$/*%+.!+.!/$Qj
 OL,4,Q#######################################
@@ -25,12 +50,12 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
 FL,186,188,189,130,8ff,8ff
-PN,18602
-SC,0002
+PN,18603
+SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F186A1798654719
-OL,1,Q{$j5~c1{$z5###################G2/2
+OL,0,        ECIMSBORACLE     F186A1798673447
+OL,1,Q{$j5~c1{$z5###################G3/3
 OL,2,Q/*%+.!+.!/.!,.!      W 1~{4~c1j51Qj
 OL,3,Q5CRUGBY LEAGUE NEWS  W/$/$/*%+.!+.!/$Qj
 OL,4,Q#######################################

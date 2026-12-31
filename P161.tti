@@ -1,22 +1,22 @@
 PN,16101
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F161A1798654738
+OL,0,        ECIMSBORACLE     F161A1798673465
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  CPREMIER LEAGUEQj
 OL,3,Q5G  TO DECEMBER 30                   Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
-OL,7,G 1FArsenal      B17 11  5  1 29 15G 38
+OL,7,G 1FArsenal      B18 12  5  1 31 16G 41
 OL,8,G 2FMan City     B18 10  5  3 34 22G 35
 OL,9,G 3FBrighton     B18 10  4  4 37 12G 34
-OL,10,G 4FLeeds United B18  8  6  4 27 14G 30
-OL,11,G 5FLiverpool    B17  8  6  3 24 17G 30
-OL,12,G 6FAston Villa  B17  7  7  3 31 23G 28
-OL,13,G 7FBrentford    B17  6  8  3 29 17G 26
-OL,14,G 8FChelsea      B17  8  2  7 33 30G 26
-OL,15,G 9FNewcastle    B17  7  4  6 26 23G 25
-OL,16,G10FHull City    B18  6  7  5 23 22G 25
+OL,10,G 4FLiverpool    B18  9  6  3 29 19G 33
+OL,11,G 5FLeeds United B18  8  6  4 27 14G 30
+OL,12,G 6FBrentford    B18  7  8  3 32 18G 29
+OL,13,G 7FChelsea      B18  9  2  7 37 30G 29
+OL,14,G 8FAston Villa  B18  7  7  4 33 28G 28
+OL,15,G 9FNewcastle    B18  7  5  6 28 25G 26
+OL,16,G10FBournemouth  B18  7  5  6 24 23G 26
 OL,21,                           C       >>>>>
 OL,22,W]A  Use 'HOLD' button if required
 OL,23,A] GSport headlines 130  Football 140
@@ -25,22 +25,22 @@ FL,213,219,250,269,8ff,100
 PN,16102
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F161A1798654738
+OL,0,        ECIMSBORACLE     F161A1798673465
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G2/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  CPREMIER LEAGUEQj
 OL,3,Q5G  TO DECEMBER 30                   Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
-OL,7,G11FTottenham    B18  6  6  6 19 18G 24
-OL,8,G12FBournemouth  B17  6  5  6 22 23G 23
-OL,9,G13FEverton      B18  4  7  7 18 25G 19
-OL,10,G14FNottm Forest B17  4  6  7 17 23G 18
-OL,11,G15FSunderland   B17  4  5  8 16 25G 17
-OL,12,G16FCoventry     B17  5  1 11 18 37G 16
-OL,13,G17FMan United   B17  3  5  9 23 35G 14
-OL,14,G18FFulham       B17  2  7  8 15 27G 13
-OL,15,G19FC Palace     B17  3  4 10 23 39G 13
-OL,16,G20FIpswich      B17  3  4 10 18 35G 13
+OL,7,G11FHull City    B18  6  7  5 23 22G 25
+OL,8,G12FTottenham    B18  6  6  6 19 18G 24
+OL,9,G13FNottm Forest B18  4  7  7 19 25G 19
+OL,10,G14FEverton      B18  4  7  7 18 25G 19
+OL,11,G15FMan United   B18  4  5  9 25 35G 17
+OL,12,G16FSunderland   B18  4  5  9 16 27G 17
+OL,13,G17FCoventry     B18  5  1 12 19 40G 16
+OL,14,G18FFulham       B18  2  7  9 16 29G 13
+OL,15,G19FC Palace     B18  3  4 11 23 41G 13
+OL,16,G20FIpswich      B18  3  4 11 18 39G 13
 OL,21,                           C       >>>>>
 OL,22,W]A  Use 'HOLD' button if required
 OL,23,A] GSport headlines 130  Football 140

@@ -1,12 +1,12 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798654691
+OL,0,        ECIMSBORACLE     F173A1798673417
 OL,1,Q~+${$h7-ju?jw"!#################G1/8
 OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
 OL,3,Q5G3rd T20I IND         BPotchefstroomQj
 OL,4,Q#######################################
-OL,5,CSOUTH AFRICA WOMEN 73-1
+OL,5,CSOUTH AFRICA WOMEN 136-3
 OL,6,CINDIA WOMEN 134-7
 OL,7,BMandhana Flbw b Tryon             G  37
 OL,8,BVerma    Fc Sekhukhune b Kapp     G  11
@@ -21,35 +21,37 @@ OL,18,CExs 8  TOTAL (7 wkts, 20.0 ov)   G  134
 OL,19,FKapp      G4-0-25-1FWyngaard  G4-0-33-1
 OL,20,FDercksen  G2-0-14-0FTryon     G3-0-20-1
 OL,21,FNaidu     G3-0-20-0FSekhukhuneG4-0-20-4
-OL,22,ESouth Africa Women need 62 runs to win
+OL,22,ESouth Africa Women win by 7 wkts
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17302
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798654691
+OL,0,        ECIMSBORACLE     F173A1798673417
 OL,1,Q~+${$h7-ju?jw"!#################G2/8
 OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
 OL,3,Q5G3rd T20I SA          BPotchefstroomQj
 OL,4,Q#######################################
-OL,5,CSOUTH AFRICA WOMEN 73-1
+OL,5,CSOUTH AFRICA WOMEN 136-3
 OL,6,CINDIA WOMEN 134-7
-OL,7,BLuus     Fnot out                 G 32*
+OL,7,BLuus     Fnot out                 G 66*
 OL,8,BBrits    Fc Rawat b Thakur        G   6
-OL,9,BWolvaardtFnot out                 G 34*
-OL,18,CExs 1  TOTAL (1 wkts, 9.1 ov)    G   73
-OL,19,FThakur    G3-0-21-1FKaur      G2-0-16-0
-OL,20,FCharani   G1-0-12-0FSharma    G2-0-12-0
-OL,21,FRawat     G1-0-10-0FSharma   G0.1-0-1-0
-OL,22,ESouth Africa Women need 62 runs to win
+OL,9,BWolvaardtFc & b Sharma            G  54
+OL,10,BKapp     Fc Kaur b Sharma         G   0
+OL,11,BBosch    Fnot out                 G  8*
+OL,18,CExs 2  TOTAL (3 wkts, 17.2 ov)   G  136
+OL,19,FThakur    G4-0-27-1FKaur      G2-0-16-0
+OL,20,FCharani   G2-0-18-0FSharma    G4-0-28-2
+OL,21,FRawat     G2-0-18-0FSharma  G1.2-0-12-0
+OL,22,ESouth Africa Women win by 7 wkts
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17303
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798654691
+OL,0,        ECIMSBORACLE     F173A1798673417
 OL,1,Q~+${$h7-ju?jw"!#################G3/8
 OL,2,Q+.!/*%/"-'*%/*- / CSA-ENG            Qj
 OL,3,Q5G2nd Test SA 1st      BCenturion    Qj
@@ -78,7 +80,7 @@ FL,387,388,399,351,8ff,380
 PN,17304
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798654691
+OL,0,        ECIMSBORACLE     F173A1798673417
 OL,1,Q~+${$h7-ju?jw"!#################G4/8
 OL,2,Q+.!/*%/"-'*%/*- / CSA-ENG            Qj
 OL,3,Q5G2nd Test ENG 1st     BCenturion    Qj
@@ -107,7 +109,7 @@ FL,387,388,399,351,8ff,380
 PN,17305
 SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798654691
+OL,0,        ECIMSBORACLE     F173A1798673417
 OL,1,Q~+${$h7-ju?jw"!#################G5/8
 OL,2,Q+.!/*%/"-'*%/*- / CSA-ENG            Qj
 OL,3,Q5G2nd Test SA 2nd      BCenturion    Qj
@@ -136,7 +138,7 @@ FL,387,388,399,351,8ff,380
 PN,17306
 SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798654691
+OL,0,        ECIMSBORACLE     F173A1798673417
 OL,1,Q~+${$h7-ju?jw"!#################G6/8
 OL,2,Q+.!/*%/"-'*%/*- / CSA-ENG            Qj
 OL,3,Q5G2nd Test ENG 2nd     BCenturion    Qj
@@ -165,7 +167,7 @@ FL,387,388,399,351,8ff,380
 PN,17307
 SC,0007
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798654691
+OL,0,        ECIMSBORACLE     F173A1798673417
 OL,1,Q~+${$h7-ju?jw"!#################G7/8
 OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
 OL,3,Q5G2nd T20I SA          BPotchefstroomQj
@@ -191,7 +193,7 @@ FL,387,388,399,351,8ff,380
 PN,17308
 SC,0008
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798654691
+OL,0,        ECIMSBORACLE     F173A1798673417
 OL,1,Q~+${$h7-ju?jw"!#################G8/8
 OL,2,Q+.!/*%/"-'*%/*- / CSA-IND            Qj
 OL,3,Q5G2nd T20I IND         BPotchefstroomQj

@@ -2,12 +2,12 @@ PN,41701
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1798654807
+OL,0,        ECIMSBORACLE     F417A1798676243
 OL,1,Qk7jw=hw}j5jwj5"##################G1/4
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      WED 30 DEC 2026 18:20
+OL,5,BUNDERGROUND:      THU 31 DEC 2026 00:17
 OL,7,  FELIZABETH LINE: From Sunday 27
 OL,8,  FDecember until Sunday 3 January, no
 OL,9,  Fservice between Stratford and
@@ -29,12 +29,12 @@ PN,41702
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1798654807
+OL,0,        ECIMSBORACLE     F417A1798676243
 OL,1,Qk7jw=hw}j5jwj5"##################G2/4
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      WED 30 DEC 2026 18:20
+OL,5,BUNDERGROUND:      THU 31 DEC 2026 00:17
 OL,7,  FNormal services on all other lines.
 OL,8,  F
 OL,9,  F
@@ -56,17 +56,17 @@ PN,41703
 SC,0003
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1798654807
+OL,0,        ECIMSBORACLE     F417A1798676243
 OL,1,Qk7jw=hw}j5jwj5"##################G3/4
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     WED 30 DEC 2026 18:20
-OL,7,  FROUTES 13, 113, 139, 189: GLOUCESTER
-OL,8,  FPLACE, W1: ROUTES 13 113 139 189,
-OL,9,  Fheading northbound, are on diversion
-OL,10,  Fvia York Street and Gloucester Place
-OL,11,  Fdue to a road traffic.
+OL,5,BLONDON BUSES:     THU 31 DEC 2026 00:17
+OL,7,  FROUTES 3, 59, 133, 159, 415 +3:
+OL,8,  FBRIXTON ROAD SW9: Closed northbound
+OL,9,  Fdue to emergency SGN gas works. Buses
+OL,10,  Ftowards Kennington are diverted via
+OL,11,  FStockwell Road and Clapham Road.
 OL,12,  F
 OL,13,  FROUTES 123, 217, 231, 444: WESTBURY
 OL,14,  FAVENUE, N22: Until 17:00 on Friday 8
@@ -83,21 +83,21 @@ PN,41704
 SC,0004
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1798654807
+OL,0,        ECIMSBORACLE     F417A1798676243
 OL,1,Qk7jw=hw}j5jwj5"##################G4/4
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     WED 30 DEC 2026 18:20
+OL,5,BLONDON BUSES:     THU 31 DEC 2026 00:17
 OL,7,  FROUTES 10, 22, 137: SLOANE STREET
 OL,8,  FSW1: Road closed due to a building
 OL,9,  Fsafety issue.
 OL,10,  F
-OL,11,  FROUTES 18, N18, N118: WILLESDEN
-OL,12,  FJUNCTION STATION, If travelling
-OL,13,  Ftowards Willesden Junction Station
-OL,14,  Fand you require step-free interchange
-OL,15,  Ffrom Routes 18 N18 and N118.
+OL,11,  FROUTES 13, 139, 328: FINCHLEY ROAD,
+OL,12,  FNW2: 00 to 05:00 from Monday 28
+OL,13,  FDecember to Thursday 31 December, due
+OL,14,  Fto signals works.
+OL,15,  F
 OL,16,  F
 OL,17,  F
 OL,18,  FPlus minor local diversions elsewhere

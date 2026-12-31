@@ -1,28 +1,27 @@
 PN,17201
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798654687
+OL,0,        ECIMSBORACLE     F172A1798673413
 OL,1,Q~+${$h7-ju?jw"!#################G1/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GWEDNESDAY 30 DECEMBERB             Qj
 OL,4,Q#######################################
 OL,5,CWomen's International Twenty20 Match
-OL,6,FLive  GSouth Africa Women v India Women
-OL,7,B      South Africa Women need 63 runs
-OL,8,B      to win from 11.0 overs with 9
-OL,9,CCSA 1st Class Series
-OL,10,FRes   GBoland v Western Province Cobras
-OL,11,B      Match Drawn
-OL,12,FRes   GKnights v Titans
-OL,13,B      win by 156 runs
-OL,14,FRes   GNorth West Dragons v Dolphins
-OL,15,B      win by 9 runs
-OL,16,CKFC Men's Big Bash League
-OL,17,FRes   GPerth Scorchers v Sydney Thunder
-OL,18,B      win by 83 runs
-OL,19,CNew Zealand Men's Super Smash
-OL,20,FRes   GCanterbury Kings v Auckland Aces
-OL,21,B      win by 6 wickets
+OL,6,FRes   GSouth Africa Women v India Women
+OL,7,B      win by 7 wickets
+OL,8,CCSA 1st Class Series
+OL,9,FRes   GBoland v Western Province Cobras
+OL,10,B      Match Drawn
+OL,11,FRes   GKnights v Titans
+OL,12,B      win by 156 runs
+OL,13,FRes   GNorth West Dragons v Dolphins
+OL,14,B      win by 9 runs
+OL,15,CKFC Men's Big Bash League
+OL,16,FRes   GPerth Scorchers v Sydney Thunder
+OL,17,B      win by 83 runs
+OL,18,CNew Zealand Men's Super Smash
+OL,19,FRes   GCanterbury Kings v Auckland Aces
+OL,20,B      win by 6 wickets
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,ALatest NewsB FixturesCScoresFSport Ind
@@ -30,7 +29,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17202
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798654687
+OL,0,        ECIMSBORACLE     F172A1798673413
 OL,1,Q~+${$h7-ju?jw"!#################G2/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GWEDNESDAY 30 DECEMBERB             Qj
@@ -52,7 +51,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17203
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798654687
+OL,0,        ECIMSBORACLE     F172A1798673413
 OL,1,Q~+${$h7-ju?jw"!#################G3/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTHURSDAY 31 DECEMBER B             Qj
@@ -67,7 +66,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17204
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798654687
+OL,0,        ECIMSBORACLE     F172A1798673413
 OL,1,Q~+${$h7-ju?jw"!#################G4/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GFRIDAY 1 JANUARY     B             Qj
@@ -89,7 +88,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17205
 SC,0005
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798654687
+OL,0,        ECIMSBORACLE     F172A1798673413
 OL,1,Q~+${$h7-ju?jw"!#################G5/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSATURDAY 2 JANUARY   B             Qj
@@ -108,7 +107,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17206
 SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798654687
+OL,0,        ECIMSBORACLE     F172A1798673413
 OL,1,Q~+${$h7-ju?jw"!#################G6/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GSUNDAY 3 JANUARY     B             Qj
@@ -131,7 +130,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17207
 SC,0007
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798654687
+OL,0,        ECIMSBORACLE     F172A1798673413
 OL,1,Q~+${$h7-ju?jw"!#################G7/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GMONDAY 4 JANUARY     B             Qj
@@ -154,7 +153,7 @@ FL,171,172,173,130,8ff,8ff
 PN,17208
 SC,0008
 PS,8000
-OL,0,        ECIMSBORACLE     F172A1798654687
+OL,0,        ECIMSBORACLE     F172A1798673413
 OL,1,Q~+${$h7-ju?jw"!#################G8/8
 OL,2,Q+.!/*%/"-'*%/*- / CCRICKET FIXTURES  Qj
 OL,3,Q5GTUESDAY 5 JANUARY    B             Qj
