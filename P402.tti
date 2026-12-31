@@ -2,7 +2,7 @@ PN,40201
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F402A1798675336
+OL,0,        ECIMSBORACLE     F402A1798697713
 OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,,A1/2
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
@@ -26,7 +26,7 @@ PN,40202
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F402A1798675336
+OL,0,        ECIMSBORACLE     F402A1798697713
 OL,1,Q<(|$|l0xl0|h4|$| ,,,,,,,,,,,,,,,,,,A2/2
 OL,2,Q5  k4k5oz%10   S{$~k4~{4k4~s  Qj
 OL,3,Q5B                  S/*%+.!/*%/.!,'  Qj
@@ -35,13 +35,6 @@ OL,5,CNATIONAL HW LONDON & SE REPORT THURSDAY
 OL,7,BLondon & South East:
 OL,8,FA2GKentCeastbound hard shoulder closure
 OL,9, C(39/8A to 40/7A)
-OL,11,FA12GEssexCnorthbound Jct 23 to Jct 25
-OL,12, Ccarriageway closure
-OL,14,FA12GEssexCnorthbound approach to Jct 23
-OL,15, Clane 2 closure
-OL,17,FA414GHertsCboth directions Approaches
-OL,18, Cto Park Street Roundabout - lane 2
-OL,19, Cclosure
 OL,21, ]D   POWERED BY 'NATIONAL HIGHWAYS'
 OL,22,G]D       TRANSPORT DATA FEEDS
 OL,23,G]D    www.nationalhighways.co.uk
