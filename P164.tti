@@ -1,24 +1,24 @@
 PN,16401
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F164A1798803947
+OL,0,        ECIMSBORACLE     F164A1798826310
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-   CLEAGUE TWO   Qj
 OL,3,Q5G  TO JANUARY 1                     Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
-OL,7,G 1FBarnet       B21 11  7  3 39 25G 40
-OL,8,G 2FSalford City B22 11  6  5 32 23G 39
-OL,9,G 3FChesterfield B22 11  4  7 39 27G 37
-OL,10,G 4FWalsall      B21  9  9  3 33 20G 36
-OL,11,G 5FGrimsby Town B22  9  8  5 37 26G 35
-OL,12,G 6FTranmere     B22  9  8  5 33 24G 35
-OL,13,G 7FPort Vale    B22 10  5  7 31 27G 35
-OL,14,G 8FGillingham   B22  9  7  6 33 31G 34
-OL,15,G 9FFleetwood    B22  8  8  6 28 24G 32
-OL,16,G10FCrewe AlexandB22  7 11  4 31 31G 32
-OL,17,G11FYork City    B22  8  7  7 38 35G 31
-OL,18,G12FExeter City  B22  8  7  7 19 17G 31
+OL,7,G 1FSalford City B23 12  6  5 34 24G 42
+OL,8,G 2FChesterfield B23 12  4  7 41 27G 40
+OL,9,G 3FBarnet       B22 11  7  4 39 27G 40
+OL,10,G 4FWalsall      B22 10  9  3 36 22G 39
+OL,11,G 5FGrimsby Town B23 10  8  5 40 28G 38
+OL,12,G 6FTranmere     B23  9  8  6 35 27G 35
+OL,13,G 7FFleetwood    B23  9  8  6 29 24G 35
+OL,14,G 8FPort Vale    B23 10  5  8 31 28G 35
+OL,15,G 9FGillingham   B22  9  7  6 33 31G 34
+OL,16,G10FNewport      B23  7 11  5 34 26G 32
+OL,17,G11FCrewe AlexandB23  7 11  5 32 33G 32
+OL,18,G12FAcc Stanley  B23  7 10  6 36 32G 31
 OL,21,                           C       >>>>>
 OL,22,W]A  Use 'HOLD' button if required
 OL,23,A] GSport headlines 130  Football 140
@@ -27,18 +27,18 @@ FL,213,219,250,269,8ff,100
 PN,16402
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F164A1798803947
+OL,0,        ECIMSBORACLE     F164A1798826310
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G2/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-   CLEAGUE TWO   Qj
 OL,3,Q5G  TO JANUARY 1                     Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
-OL,7,G13FNewport      B22  6 11  5 32 26G 29
-OL,8,G14FAcc Stanley  B22  6 10  6 35 32G 28
-OL,9,G15FCheltenham   B22  8  4 10 32 37G 28
-OL,10,G16FRochdale     B22  8  4 10 29 37G 28
-OL,11,G17FShrewsbury   B22  7  4 11 26 39G 25
-OL,12,G18FOldham       B22  6  6 10 26 31G 24
+OL,7,G13FYork City    B23  8  7  8 39 37G 31
+OL,8,G14FExeter City  B22  8  7  7 19 17G 31
+OL,9,G15FCheltenham   B23  8  4 11 34 40G 28
+OL,10,G16FRochdale     B23  8  4 11 29 39G 28
+OL,11,G17FOldham       B23  7  6 10 28 32G 27
+OL,12,G18FShrewsbury   B23  7  4 12 26 40G 25
 OL,13,G19FColchester   B22  6  6 10 23 29G 24
 OL,14,G20FNorthampton  B22  5  8  9 17 24G 23
 OL,15,G21FSwindon Town B22  6  5 11 18 30G 23

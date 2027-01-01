@@ -1,8 +1,8 @@
 PN,11501
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F115A1798805944
-OL,1,V7w3s7s35V]                        A1/2
+OL,0,        ECIMSBORACLE     F115A1798826430
+OL,1,V7w3s7s35V]                        A1/3
 OL,2,V55555555V]Ujj5~k4{$ k4jj5j7}jw
 OL,3,Vu5u5u5u5V]U+..!+.!/*%/$/.!+..!/*-'*-
 OL,4,G
@@ -10,15 +10,15 @@ OL,5,ECAfricaGSouth Africa has one of the
 OL,6,Gworld's crime rates - now security
 OL,7,Gfirms are taking to the skies to try
 OL,8,Gand curb it.
-OL,10,FCAsiaGThe death toll is expected to go
-OL,11,Gup as rescue operations continue at the
-OL,12,Gremote village in Indian-administered
-OL,13,GKashmir.
+OL,10,FCAsiaGLocal people were left to search
+OL,11,Gfor survivors on their own as mobile
+OL,12,Gnetworks were down and roads blocked.
+OL,13,G
 OL,14,G
-OL,16,ECUS & CanadaGPresident Trump says he
-OL,17,Gexpects Castro family "would be
-OL,18,Gleaving" Cuba and "all options" remain
-OL,19,Gon the table.                    C>>>>>
+OL,16,ECEuropeGAs Crans-Montana remembers the
+OL,17,G41 people killed, those left with
+OL,18,Glife-changing injuries are still
+OL,19,Grebuilding their lives.          C>>>>>
 OL,20,C]MD    SOURCE: BBC NewsCCC
 OL,22,C] M
 OL,24,ANews In Brief BNewsfile CSportFTV Guide
@@ -26,24 +26,49 @@ FL,240,231,250,310,8ff,230
 PN,11502
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F115A1798805944
-OL,1,V7w3s7s35V]                        A2/2
+OL,0,        ECIMSBORACLE     F115A1798826430
+OL,1,V7w3s7s35V]                        A2/3
 OL,2,V55555555V]Ujj5~k4{$ k4jj5j7}jw
 OL,3,Vu5u5u5u5V]U+..!+.!/*%/$/.!+..!/*-'*-
 OL,4,G
-OL,5,ECUS & CanadaGSome Washingtonians have
-OL,6,Gopposed overhauling the golf course and
-OL,7,Ghad sued to stop the meeting.
-OL,8,G
-OL,10,FCUS & CanadaGMore than 35,000
-OL,11,Gcustomers statewide were without
-OL,12,Gelectricity and dozens of flights were
-OL,13,Gdelayed Thursday morning.
+OL,5,ECMiddle EastGThere have been near
+OL,6,Gdaily attacks since Israeli Prime
+OL,7,GMinister Gadi Eisenkot took office
+OL,8,Gvowing to end Hamas rule.
+OL,10,FCUS & CanadaGPresident Trump says he
+OL,11,Gexpects the Castro family "would be
+OL,12,Gleaving" Cuba and "all options" remain
+OL,13,Gon the table.
 OL,14,G
-OL,16,EC
-OL,17,
-OL,18,
-OL,19,G                                 C
+OL,16,ECAsiaGThe death toll is expected to go
+OL,17,Gup as rescue operations continue at the
+OL,18,Gremote village in Indian-administered
+OL,19,GKashmir.                         C>>>>>
+OL,20,C]MD    SOURCE: BBC NewsCCC
+OL,22,C] M
+OL,24,ANews In Brief BNewsfile CSportFTV Guide
+FL,240,231,250,310,8ff,230
+PN,11503
+SC,0003
+PS,8000
+OL,0,        ECIMSBORACLE     F115A1798826430
+OL,1,V7w3s7s35V]                        A3/3
+OL,2,V55555555V]Ujj5~k4{$ k4jj5j7}jw
+OL,3,Vu5u5u5u5V]U+..!+.!/*%/$/.!+..!/*-'*-
+OL,4,G
+OL,5,ECUS & CanadaGHis bandmates paid
+OL,6,Gtribute, saying "there are no words to
+OL,7,Gexpress the depth of our loss."
+OL,8,G
+OL,10,FCUS & CanadaGMany Washingtonians had
+OL,11,Gopposed the projects in the nation's
+OL,12,Gcapital and sued to halt construction.
+OL,13,G
+OL,14,G
+OL,16,ECUS & CanadaGMore than 35,000
+OL,17,Gcustomers statewide were without
+OL,18,Gelectricity and dozens of flights were
+OL,19,Gdelayed Thursday morning.        C
 OL,20,C]MD    SOURCE: BBC NewsCCC
 OL,22,C] M
 OL,24,ANews In Brief BNewsfile CSportFTV Guide

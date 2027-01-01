@@ -1,24 +1,24 @@
 PN,16301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F163A1798803946
+OL,0,        ECIMSBORACLE     F163A1798826310
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-   CLEAGUE ONE   Qj
 OL,3,Q5G  TO JANUARY 1                     Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
-OL,7,G 1FStockport    B22 13  4  5 41 19G 43
-OL,8,G 2FHuddersfield B21 12  7  2 39 20G 43
-OL,9,G 3FOxford UnitedB22 11  7  4 36 24G 40
+OL,7,G 1FHuddersfield B22 12  8  2 40 21G 44
+OL,8,G 2FStockport    B22 13  4  5 41 19G 43
+OL,9,G 3FOxford UnitedB23 11  7  5 36 25G 40
 OL,10,G 4FLuton Town   B21 11  5  5 43 29G 38
-OL,11,G 5FBradford     B21 10  7  4 24 16G 37
-OL,12,G 6FReading      B22 10  4  8 42 27G 34
-OL,13,G 7FMK Dons      B22  8 10  4 40 30G 34
-OL,14,G 8FLeicester    B21  9  6  6 33 27G 33
-OL,15,G 9FCambridge    B21  9  6  6 29 31G 33
-OL,16,G10FSheff Wed    B22  8  8  6 36 25G 32
-OL,17,G11FNotts County B20  7  8  5 23 18G 29
-OL,18,G12FPlymouth     B22  8  5  9 29 32G 29
+OL,11,G 5FBradford     B22 10  8  4 25 17G 38
+OL,12,G 6FMK Dons      B23  9 10  4 41 30G 37
+OL,13,G 7FLeicester    B22 10  6  6 35 27G 36
+OL,14,G 8FReading      B23 10  4  9 42 28G 34
+OL,15,G 9FSheff Wed    B23  8  9  6 37 26G 33
+OL,16,G10FCambridge    B21  9  6  6 29 31G 33
+OL,17,G11FNotts County B21  8  8  5 25 19G 32
+OL,18,G12FLeyton OrientB22  9  4  9 31 24G 31
 OL,21,                           C       >>>>>
 OL,22,W]A  Use 'HOLD' button if required
 OL,23,A] GSport headlines 130  Football 140
@@ -27,24 +27,24 @@ FL,213,219,250,269,8ff,100
 PN,16302
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F163A1798803946
+OL,0,        ECIMSBORACLE     F163A1798826310
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G2/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-   CLEAGUE ONE   Qj
 OL,3,Q5G  TO JANUARY 1                     Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
-OL,7,G13FLeyton OrientB21  8  4  9 30 24G 28
-OL,8,G14FWycombe      B21  6  9  6 35 35G 27
-OL,9,G15FDoncaster R  B21  7  5  9 25 30G 26
-OL,10,G16FBurton AlbionB22  6  7  9 30 40G 25
-OL,11,G17FWigan        B22  6  6 10 22 31G 24
-OL,12,G18FStevenage    B20  5  7  8 19 23G 22
-OL,13,G19FMansfield    B21  5  7  9 25 34G 22
-OL,14,G20FPeterborough B22  5  7 10 22 35G 22
-OL,15,G21FWimbledon    B21  5  5 11 17 36G 20
-OL,16,G22FBarnsley     B22  4  6 12 27 40G 18
-OL,17,G23FBromley      B21  4  6 11 20 47G 18
-OL,18,G24FBlackpool    B21  3  6 12 21 35G 15
+OL,7,G13FPlymouth     B22  8  5  9 29 32G 29
+OL,8,G14FWycombe      B22  6  9  7 35 37G 27
+OL,9,G15FDoncaster R  B22  7  6  9 27 32G 27
+OL,10,G16FStevenage    B21  6  7  8 21 24G 25
+OL,11,G17FWigan        B23  6  7 10 23 32G 25
+OL,12,G18FBurton AlbionB22  6  7  9 30 40G 25
+OL,13,G19FPeterborough B23  6  7 10 25 35G 25
+OL,14,G20FMansfield    B21  5  7  9 25 34G 22
+OL,15,G21FWimbledon    B22  5  5 12 17 39G 20
+OL,16,G22FBarnsley     B23  4  6 13 28 42G 18
+OL,17,G23FBromley      B22  4  6 12 21 49G 18
+OL,18,G24FBlackpool    B22  3  7 12 23 37G 16
 OL,21,                           C       >>>>>
 OL,22,W]A  Use 'HOLD' button if required
 OL,23,A] GSport headlines 130  Football 140
