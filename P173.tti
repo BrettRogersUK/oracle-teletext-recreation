@@ -1,8 +1,30 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798763011
-OL,1,Q~+${$h7-ju?jw"!#################G1/2
+OL,0,        ECIMSBORACLE     F173A1798781587
+OL,1,Q~+${$h7-ju?jw"!#################G1/3
+OL,2,Q+.!/*%/"-'*%/*- / CMR-SS             Qj
+OL,3,Q5GMatch 19 SS          BMelbourne    Qj
+OL,4,Q#######################################
+OL,5,CMELBOURNE RENEGADES yet to bat
+OL,6,CSYDNEY SIXERS 47-2
+OL,7,BDavies   Fc Brown b Mustafizur    G  11
+OL,8,BSeifert  Fc Dixon b Hennig        G   7
+OL,9,BPhilippe Fnot out                 G 17*
+OL,10,BShaw     Fnot out                 G 10*
+OL,18,CExs 2  TOTAL (2 wkts, 7.3 ov)    G   47
+OL,19,FManenti  G1.3-0-7-0FRogers    G2-0-15-0
+OL,20,FRahman     G1-0-3-1FHennig    G2-0-12-1
+OL,21,FSutherland G1-0-9-0
+OL,22,ESydney Sixers are 47 for 2 with 12.3 ov
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17302
+SC,0002
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1798781587
+OL,1,Q~+${$h7-ju?jw"!#################G2/3
 OL,2,Q+.!/*%/"-'*%/*- / CAS-MS             Qj
 OL,3,Q5GMatch 18 AS          BAdelaide     Qj
 OL,4,Q#######################################
@@ -22,11 +44,11 @@ OL,22,EAdelaide Strikers win by 64 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17302
-SC,0002
+PN,17303
+SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798763011
-OL,1,Q~+${$h7-ju?jw"!#################G2/2
+OL,0,        ECIMSBORACLE     F173A1798781587
+OL,1,Q~+${$h7-ju?jw"!#################G3/3
 OL,2,Q+.!/*%/"-'*%/*- / CAS-MS             Qj
 OL,3,Q5GMatch 18 MS          BAdelaide     Qj
 OL,4,Q#######################################

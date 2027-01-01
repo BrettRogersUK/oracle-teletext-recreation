@@ -2,7 +2,7 @@ PN,41101
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F411A1798763128
+OL,0,        ECIMSBORACLE     F411A1798781705
 OL,1,]DBRITISH AIRWAYS  G]A Regional Airports
 OL,2,         ]ABelfast arrivals  G\1/4
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
@@ -10,19 +10,28 @@ OL,4,D``````````````````````````````````````
 OL,5,G]A FLIGHT ARRIVALS FOR FRIDAY 01JAN
 OL,6,BA8979FCardiff     C1025B
 OL,7,BA1394FHeathrow    C1055B
+OL,8,BA1398FHeathrow    C1245B
+OL,9,BA8903FManchester  C1255B
+OL,10,BA8999FBirmingham  C1310B
+OL,12,BA8997FLeeds       C1315B
+OL,13,BA8875FEdinburgh   C1315B
+OL,14,BA8752FLondon City C1400B
+OL,15,BA1400FHeathrow    C1405B
+OL,16,BA8975FSouthampton C1410B
+OL,17,BA8861FEast Mids   C1500B
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff
 PN,41102
 SC,0002
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F411A1798763128
+OL,0,        ECIMSBORACLE     F411A1798781705
 OL,1,]DBRITISH AIRWAYS  G]A Regional Airports
 OL,2,         ]AManchester arrivalsG\2/4
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
 OL,4,D``````````````````````````````````````
 OL,5,G]A FLIGHT ARRIVALS FOR FRIDAY 01JAN
-OL,6,BA5811FDoha        C0600B  expected 0601
+OL,6,BA5811FDoha        C0600B  expected 0613
 OL,7,BA2072FDublin      C0735B
 OL,8,BA6003FHelsinki    C0910B
 OL,9,BA1360FHeathrow    C0915B
@@ -30,15 +39,21 @@ OL,10,BA6164FDublin      C0915B
 OL,12,BA1364FHeathrow    C1105B
 OL,13,BA8902FBelfast     C1110B
 OL,14,BA8868FDublin      C1130B
-OL,15,BA5807FDoha        C1220B
+OL,15,BA5807FDoha        C1220B  expected 1217
 OL,16,BA8104FBarcelona   C1255B
+OL,17,BA2078FDublin      C1335B
+OL,19,BA1368FHeathrow    C1415B
+OL,20,BA8904FBelfast     C1530B
+OL,21,BA8438FCasablanca  C1605B
+OL,22,BA6007FHelsinki    C1715B
+OL,23,BA5813FDoha        C1930B
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff
 PN,41103
 SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F411A1798763128
+OL,0,        ECIMSBORACLE     F411A1798781705
 OL,1,]DBRITISH AIRWAYS  G]A Regional Airports
 OL,2,         ]AEdinburgh arrivalsG\3/4
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
@@ -47,18 +62,23 @@ OL,5,G]A FLIGHT ARRIVALS FOR FRIDAY 01JAN
 OL,6,BA5801FDoha        C0600B  expected 0614
 OL,7,BA8944FDublin      C0755B
 OL,8,BA1440FHeathrow    C0900B  expected 0857
-OL,9,BA1563FPhiladelphiaC0905B
+OL,9,BA1563FPhiladelphiaC0905B  expected 0825
 OL,10,BA6020FHelsinki    C0910B
 OL,12,BA8102FBarcelona   C0930B
 OL,13,BA1442FHeathrow    C1025B  expected 1015
 OL,14,BA8946FDublin      C1140B
+OL,15,BA8874FBelfast     C1150B
+OL,16,BA8996FDublin      C1240B
+OL,17,BA1446FHeathrow    C1245B
+OL,19,BA8716FLondon City C1525B
+OL,20,BA8950FDublin      C1545B
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff
 PN,41104
 SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F411A1798763128
+OL,0,        ECIMSBORACLE     F411A1798781705
 OL,1,]DBRITISH AIRWAYS  G]A Regional Airports
 OL,2,         ]AGlasgow arrivals  G\4/4
 OL,3,FLIGHT FFROM     C  TIMEB   REMARKS
@@ -66,9 +86,13 @@ OL,4,D``````````````````````````````````````
 OL,5,G]A FLIGHT ARRIVALS FOR FRIDAY 01JAN
 OL,6,BA8920FDublin      C0755B
 OL,7,BA1474FHeathrow    C0830B
-OL,8,BA1476FHeathrow    C0950B
+OL,8,BA1476FHeathrow    C0950B  expected 0944
 OL,9,BA1478FHeathrow    C1050B
 OL,10,BA8922FDublin      C1135B
 OL,12,BA1480FGatwick     C1150B  expected 1152
+OL,13,BA8924FDublin      C1245B
+OL,14,BA8722FLondon City C1400B  expected 1350
+OL,15,BA1482FHeathrow    C1455B
+OL,16,BA8926FDublin      C1535B
 OL,24,AEuropean BGatwick CWorld Clock FTV Guide
 FL,408,410,298,210,8ff,8ff
