@@ -1,30 +1,111 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798781587
-OL,1,Q~+${$h7-ju?jw"!#################G1/3
+OL,0,        ECIMSBORACLE     F173A1798803900
+OL,1,Q~+${$h7-ju?jw"!#################G1/6
 OL,2,Q+.!/*%/"-'*%/*- / CMR-SS             Qj
 OL,3,Q5GMatch 19 SS          BMelbourne    Qj
 OL,4,Q#######################################
-OL,5,CMELBOURNE RENEGADES yet to bat
-OL,6,CSYDNEY SIXERS 47-2
+OL,5,CMELBOURNE RENEGADES 163-9
+OL,6,CSYDNEY SIXERS 164-5
 OL,7,BDavies   Fc Brown b Mustafizur    G  11
 OL,8,BSeifert  Fc Dixon b Hennig        G   7
-OL,9,BPhilippe Fnot out                 G 17*
-OL,10,BShaw     Fnot out                 G 10*
-OL,18,CExs 2  TOTAL (2 wkts, 7.3 ov)    G   47
-OL,19,FManenti  G1.3-0-7-0FRogers    G2-0-15-0
-OL,20,FRahman     G1-0-3-1FHennig    G2-0-12-1
-OL,21,FSutherland G1-0-9-0
-OL,22,ESydney Sixers are 47 for 2 with 12.3 ov
+OL,9,BPhilippe Fc Fraser-McGurk b BracewG  22
+OL,10,BShaw     Flbw b Bracewell         G  28
+OL,11,BEdwards  Fc Hennig b Sutherland   G  40
+OL,12,BSilk     Fnot out                 G  6*
+OL,13,BDavies   Fnot out                 G 15*
+OL,14,BDwarshuisFnot out                 G 23*
+OL,18,CExs 12  TOTAL (5 wkts, 20.0 ov)  G  164
+OL,19,FManenti   G2-0-14-0FRogers    G4-0-34-0
+OL,20,FRahman    G4-0-36-1FHennig    G4-0-29-1
+OL,21,FSutherlandG4-0-28-1FBracewell G2-0-20-2
+OL,22,ESydney Sixers win by 1 run
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
 PN,17302
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798781587
-OL,1,Q~+${$h7-ju?jw"!#################G2/3
+OL,0,        ECIMSBORACLE     F173A1798803900
+OL,1,Q~+${$h7-ju?jw"!#################G2/6
+OL,2,Q+.!/*%/"-'*%/*- / CMR-SS             Qj
+OL,3,Q5GMatch 19 MR          BMelbourne    Qj
+OL,4,Q#######################################
+OL,5,CMELBOURNE RENEGADES 163-9
+OL,6,CSYDNEY SIXERS 164-5
+OL,7,BBrown    Fc Jordan b Abbott       G  41
+OL,8,BFraser-McFc Scott b Kerr          G  33
+OL,9,BDixon    Fc Shaw b Jordan         G  25
+OL,10,BBairstow Fc Dwarshuis b Edwards   G   7
+OL,11,BBracewellFc Kerr b Davies         G   6
+OL,12,BSutherlanFrun out (Abbott)        G  21
+OL,13,BManenti  Flbw b Jordan            G  15
+OL,14,BManenti  Fb Edwards               G   3
+OL,15,BRogers   Fb Jordan                G   3
+OL,16,BHennig   Fnot out                 G  0*
+OL,18,CExs 9  TOTAL (9 wkts, 20.0 ov)   G  163
+OL,19,FDavies    G4-0-30-1FDwarshuis G2-0-16-0
+OL,20,FAbbott    G3-0-28-1FEdwards   G4-0-44-2
+OL,21,FKerr      G3-0-16-1FJordan    G4-0-26-3
+OL,22,ESydney Sixers win by 1 run
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17303
+SC,0003
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1798803900
+OL,1,Q~+${$h7-ju?jw"!#################G3/6
+OL,2,Q+.!/*%/"-'*%/*- / CBH-HH             Qj
+OL,3,Q5GMatch 20 HH          BBrisbane     Qj
+OL,4,Q#######################################
+OL,5,CBRISBANE HEAT 159-2
+OL,6,CHOBART HURRICANES 155-7
+OL,7,BHope     Fc McSweeney b Vidler    G   2
+OL,8,BPrestwidgFc Curran b Bartlett     G  21
+OL,9,BWebster  Fc Johnson b Vidler      G  21
+OL,10,BMcDermottFc Robinson b Curran     G  17
+OL,11,BChaudharyFc Johnson b Curran      G  39
+OL,12,BDavid    Fc Labuschagne b Vidler  G  16
+OL,13,BHobson   Fc Vidler b Bartlett     G  14
+OL,14,BEllis    Fnot out                 G 10*
+OL,15,BHossain  Fnot out                 G  4*
+OL,18,CExs 11  TOTAL (7 wkts, 20.0 ov)  G  155
+OL,19,FBartlett  G4-0-33-2FJohnson   G4-0-37-0
+OL,20,FVidler    G4-0-45-3FCurran    G4-0-19-2
+OL,21,FLabuschagnG3-0-15-0FMcSweeney  G1-0-6-0
+OL,22,EBrisbane Heat win by 8 wkts
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17304
+SC,0004
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1798803900
+OL,1,Q~+${$h7-ju?jw"!#################G4/6
+OL,2,Q+.!/*%/"-'*%/*- / CBH-HH             Qj
+OL,3,Q5GMatch 20 BH          BBrisbane     Qj
+OL,4,Q#######################################
+OL,5,CBRISBANE HEAT 159-2
+OL,6,CHOBART HURRICANES 155-7
+OL,7,BWeibgen  Fnot out                 G 76*
+OL,8,BKhawaja  Fc Hope b Webster        G  26
+OL,9,BRobinson Fc Webster b Rishad      G  44
+OL,10,BJacobs   Fnot out                 G  8*
+OL,18,CExs 5  TOTAL (2 wkts, 17.4 ov)   G  159
+OL,19,FPrestwidge G1-0-5-0FStanlake  G3-0-26-0
+OL,20,FEllis   G3.4-0-44-0FZampa     G4-0-25-0
+OL,21,FHossain   G3-0-29-1FWebster   G3-0-29-1
+OL,22,EBrisbane Heat win by 8 wkts
+OL,23,G]A  Use 'HOLD' button if required
+OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
+FL,387,388,399,351,8ff,380
+PN,17305
+SC,0005
+PS,8000
+OL,0,        ECIMSBORACLE     F173A1798803900
+OL,1,Q~+${$h7-ju?jw"!#################G5/6
 OL,2,Q+.!/*%/"-'*%/*- / CAS-MS             Qj
 OL,3,Q5GMatch 18 AS          BAdelaide     Qj
 OL,4,Q#######################################
@@ -44,11 +125,11 @@ OL,22,EAdelaide Strikers win by 64 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380
-PN,17303
-SC,0003
+PN,17306
+SC,0006
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798781587
-OL,1,Q~+${$h7-ju?jw"!#################G3/3
+OL,0,        ECIMSBORACLE     F173A1798803900
+OL,1,Q~+${$h7-ju?jw"!#################G6/6
 OL,2,Q+.!/*%/"-'*%/*- / CAS-MS             Qj
 OL,3,Q5GMatch 18 MS          BAdelaide     Qj
 OL,4,Q#######################################
