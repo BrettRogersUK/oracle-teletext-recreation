@@ -1,8 +1,8 @@
 PN,11501
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F115A1798826430
-OL,1,V7w3s7s35V]                        A1/3
+OL,0,        ECIMSBORACLE     F115A1798846924
+OL,1,V7w3s7s35V]                        A1/5
 OL,2,V55555555V]Ujj5~k4{$ k4jj5j7}jw
 OL,3,Vu5u5u5u5V]U+..!+.!/*%/$/.!+..!/*-'*-
 OL,4,G
@@ -26,8 +26,8 @@ FL,240,231,250,310,8ff,230
 PN,11502
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F115A1798826430
-OL,1,V7w3s7s35V]                        A2/3
+OL,0,        ECIMSBORACLE     F115A1798846924
+OL,1,V7w3s7s35V]                        A2/5
 OL,2,V55555555V]Ujj5~k4{$ k4jj5j7}jw
 OL,3,Vu5u5u5u5V]U+..!+.!/*%/$/.!+..!/*-'*-
 OL,4,G
@@ -40,10 +40,10 @@ OL,11,Gexpects the Castro family "would be
 OL,12,Gleaving" Cuba and "all options" remain
 OL,13,Gon the table.
 OL,14,G
-OL,16,ECAsiaGThe death toll is expected to go
-OL,17,Gup as rescue operations continue at the
-OL,18,Gremote village in Indian-administered
-OL,19,GKashmir.                         C>>>>>
+OL,16,ECLatin AmericaGThe head of the
+OL,17,Gmilitary complex said it housed up to
+OL,18,G30 aerial and 50 naval drones, none of
+OL,19,Gwhich were intended for...       C>>>>>
 OL,20,C]MD    SOURCE: BBC NewsCCC
 OL,22,C] M
 OL,24,ANews In Brief BNewsfile CSportFTV Guide
@@ -51,8 +51,58 @@ FL,240,231,250,310,8ff,230
 PN,11503
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F115A1798826430
-OL,1,V7w3s7s35V]                        A3/3
+OL,0,        ECIMSBORACLE     F115A1798846924
+OL,1,V7w3s7s35V]                        A3/5
+OL,2,V55555555V]Ujj5~k4{$ k4jj5j7}jw
+OL,3,Vu5u5u5u5V]U+..!+.!/*%/$/.!+..!/*-'*-
+OL,4,G
+OL,5,ECAsiaGThe death toll is expected to go
+OL,6,Gup as rescue operations continue at the
+OL,7,Gremote village in Indian-administered
+OL,8,GKashmir.
+OL,10,FCMiddle EastGThe move came before
+OL,11,Greports in Iran of explosions in cities
+OL,12,Gacross the country on Friday night.
+OL,13,G
+OL,14,G
+OL,16,ECUS & CanadaGThe blast, which appears
+OL,17,Gto be accidental according to
+OL,18,Gauthorities, happened in the East
+OL,19,GVillage neighbourhood at midday. C>>>>>
+OL,20,C]MD    SOURCE: BBC NewsCCC
+OL,22,C] M
+OL,24,ANews In Brief BNewsfile CSportFTV Guide
+FL,240,231,250,310,8ff,230
+PN,11504
+SC,0004
+PS,8000
+OL,0,        ECIMSBORACLE     F115A1798846924
+OL,1,V7w3s7s35V]                        A4/5
+OL,2,V55555555V]Ujj5~k4{$ k4jj5j7}jw
+OL,3,Vu5u5u5u5V]U+..!+.!/*%/$/.!+..!/*-'*-
+OL,4,G
+OL,5,ECAsiaGTourists stranded by heavy
+OL,6,Gsnowfall in Indian-administered Kashmir
+OL,7,Gsay they found kindness and support
+OL,8,Gfrom locals.
+OL,10,FCUS & CanadaGFlooding, evacuations and
+OL,11,Ga tornado threat forced the first-ever
+OL,12,Gpostponement of the New Year's Day game
+OL,13,Gin its more than 100-year history.
+OL,14,G
+OL,16,ECUS & CanadaGMany Washingtonians had
+OL,17,Gopposed the projects in the nation's
+OL,18,Gcapital and sued to halt construction.
+OL,19,G                                 C>>>>>
+OL,20,C]MD    SOURCE: BBC NewsCCC
+OL,22,C] M
+OL,24,ANews In Brief BNewsfile CSportFTV Guide
+FL,240,231,250,310,8ff,230
+PN,11505
+SC,0005
+PS,8000
+OL,0,        ECIMSBORACLE     F115A1798846924
+OL,1,V7w3s7s35V]                        A5/5
 OL,2,V55555555V]Ujj5~k4{$ k4jj5j7}jw
 OL,3,Vu5u5u5u5V]U+..!+.!/*%/$/.!+..!/*-'*-
 OL,4,G
@@ -60,15 +110,15 @@ OL,5,ECUS & CanadaGHis bandmates paid
 OL,6,Gtribute, saying "there are no words to
 OL,7,Gexpress the depth of our loss."
 OL,8,G
-OL,10,FCUS & CanadaGMany Washingtonians had
-OL,11,Gopposed the projects in the nation's
-OL,12,Gcapital and sued to halt construction.
-OL,13,G
+OL,10,FCUS & CanadaGMore than 35,000
+OL,11,Gcustomers statewide were without
+OL,12,Gelectricity and dozens of flights were
+OL,13,Gdelayed Thursday morning.
 OL,14,G
-OL,16,ECUS & CanadaGMore than 35,000
-OL,17,Gcustomers statewide were without
-OL,18,Gelectricity and dozens of flights were
-OL,19,Gdelayed Thursday morning.        C
+OL,16,EC
+OL,17,
+OL,18,
+OL,19,G                                 C
 OL,20,C]MD    SOURCE: BBC NewsCCC
 OL,22,C] M
 OL,24,ANews In Brief BNewsfile CSportFTV Guide

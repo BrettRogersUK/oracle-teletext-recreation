@@ -2,24 +2,24 @@ PN,41701
 SC,0001
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1798828179
+OL,0,        ECIMSBORACLE     F417A1798849639
 OL,1,Qk7jw=hw}j5jwj5"##################G1/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      FRI 01 JAN 2027 18:29
-OL,7,  FBAKERLOO LINE: Minor delays due to
-OL,8,  Ftrain cancellations.
-OL,9,  F
-OL,10,  FELIZABETH LINE: Thursday 31 December,
-OL,11,  FNew Years Day 1 January and Saturday
-OL,12,  F2 January, no service between West
-OL,13,  FDrayton and Reading. Use GWR services
-OL,14,  Fbetween Slough and Reading.
-OL,15,  F
-OL,16,  F
-OL,17,  F
-OL,18,  F
+OL,5,BUNDERGROUND:      SAT 02 JAN 2027 00:27
+OL,7,  FBAKERLOO LINE: Severe delays due to
+OL,8,  Ftrain cancellations. London Buses,
+OL,9,  FLioness line, London Northwestern
+OL,10,  FRailway and Thameslink are accepting
+OL,11,  Fvalid tickets via any reasonable
+OL,12,  Froute.
+OL,13,  F
+OL,14,  FELIZABETH LINE: Thursday 31 December,
+OL,15,  FNew Years Day 1 January and Saturday
+OL,16,  F2 January, no service between West
+OL,17,  FDrayton and Reading. Use GWR services
+OL,18,  Fbetween Slough and Reading.
 OL,20,                         Cmore followsH>
 OL,21,A]DTravel Index..160  World Clock..168
 OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
@@ -29,24 +29,24 @@ PN,41702
 SC,0002
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1798828179
+OL,0,        ECIMSBORACLE     F417A1798849639
 OL,1,Qk7jw=hw}j5jwj5"##################G2/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      FRI 01 JAN 2027 18:29
+OL,5,BUNDERGROUND:      SAT 02 JAN 2027 00:27
 OL,7,  FMETROPOLITAN LINE: Minor delays
-OL,8,  Fbetween Moor Park and Watford due to
-OL,9,  Fan earlier faulty train. GOOD SERVICE
-OL,10,  Fon the rest of the line.
-OL,11,  F
-OL,12,  FMILDMAY: Severe delays between
-OL,13,  FWillesden Junction and Clapham
-OL,14,  FJunction due to train cancellations.
-OL,15,  FGOOD SERVICE on the rest of the line.
-OL,16,  F
-OL,17,  F
-OL,18,  F
+OL,8,  Fbetween Amersham and Moor Park. The
+OL,9,  Fnext Southbound train from Amersham
+OL,10,  Fwill be at 00.19. GOOD SERVICE on the
+OL,11,  Frest of the line.
+OL,12,  F
+OL,13,  FMILDMAY: No service between Stratford
+OL,14,  Fand Willesden Junction due to train
+OL,15,  Fcancellations. GOOD SERVICE on the
+OL,16,  Frest of the line. London Underground
+OL,17,  Fare accepting tickets via any
+OL,18,  Freasonable route.
 OL,20,                         Cmore followsH>
 OL,21,A]DTravel Index..160  World Clock..168
 OL,22,G]MDMOVING? MOTORING?  CLASSIFIEDS 490
@@ -56,12 +56,12 @@ PN,41703
 SC,0003
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1798828179
+OL,0,        ECIMSBORACLE     F417A1798849639
 OL,1,Qk7jw=hw}j5jwj5"##################G3/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      FRI 01 JAN 2027 18:29
+OL,5,BUNDERGROUND:      SAT 02 JAN 2027 00:27
 OL,7,  FPICCADILLY LINE: Boxing Day, 26
 OL,8,  FDecember to Sunday 3 January, no
 OL,9,  Fservice between Rayners Lane and
@@ -83,12 +83,12 @@ PN,41704
 SC,0004
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1798828179
+OL,0,        ECIMSBORACLE     F417A1798849639
 OL,1,Qk7jw=hw}j5jwj5"##################G4/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BUNDERGROUND:      FRI 01 JAN 2027 18:29
+OL,5,BUNDERGROUND:      SAT 02 JAN 2027 00:27
 OL,7,  FWATERLOO & CITY LINE: Thursday 31
 OL,8,  FDecember to Sunday 3 January, no
 OL,9,  Fservice on the line. service operates
@@ -110,23 +110,23 @@ PN,41705
 SC,0005
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1798828179
+OL,0,        ECIMSBORACLE     F417A1798849639
 OL,1,Qk7jw=hw}j5jwj5"##################G5/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     FRI 01 JAN 2027 18:29
-OL,7,  FROUTES 45, 59, 109, 133, 137 +5:
-OL,8,  FD98481 - CHRISTCHURCH ROAD, SW2 -
-OL,9,  FROUTES 137, 417 are on diversion
-OL,10,  Fsouthbound only owing to traffic
-OL,11,  Flights failure.
+OL,5,BLONDON BUSES:     SAT 02 JAN 2027 00:27
+OL,7,  FROUTES 135, 277, D7, N277, N550:
+OL,8,  FUPPER BANK STREET, E14: 00 Monday 16
+OL,9,  FNovember 2026 to 00:00 Friday 23
+OL,10,  FApril 2027, due to construction works
+OL,11,  Fwithin the Canary Wharf estate.
 OL,12,  F
-OL,13,  FROUTES 45, 59, 109, 133, 159 +3:
-OL,14,  FD98481 - CHRISTCHURCH ROAD, SW2 -
-OL,15,  FROUTE 201 is on diversion towards
-OL,16,  FHerne Hill only owing to traffic
-OL,17,  Flights failure.
+OL,13,  FROUTES 123, 217, 231, 444: WESTBURY
+OL,14,  FAVENUE, N22: Until 17:00 on Friday 8
+OL,15,  FJanuary, ROUTES 123 217 231 and 444
+OL,16,  Fare on diversion in both directions,
+OL,17,  Fdue to Thames Water works.
 OL,18,  F
 OL,20,                         Cmore followsH>
 OL,21,A]DTravel Index..160  World Clock..168
@@ -137,21 +137,21 @@ PN,41706
 SC,0006
 CT,20,T
 PS,C008
-OL,0,        ECIMSBORACLE     F417A1798828179
+OL,0,        ECIMSBORACLE     F417A1798849639
 OL,1,Qk7jw=hw}j5jwj5"##################G6/6
 OL,2,Q*%*%/*%/"-'*-*-Sjw=j5hw1x0k7j5jw=jwQj
 OL,3,Q5              S*-'"-'(.!" *%"-'*-'*-Qj
 OL,4,Q########### LONDON REGIONAL TRANSPORT #
-OL,5,BLONDON BUSES:     FRI 01 JAN 2027 18:29
-OL,7,  FROUTES 45, 59, 109, 133, 159 +2:
-OL,8,  FD98481 - CHRISTCHURCH ROAD, SW2 -
-OL,9,  FROUTE 59 is on diversion towards
-OL,10,  FClapham Park only owing to traffic
-OL,11,  Flights failure.
-OL,12,  F
-OL,13,  F
-OL,14,  F
-OL,15,  F
+OL,5,BLONDON BUSES:     SAT 02 JAN 2027 00:27
+OL,7,  FROUTES 21, 43, 141: KING WILLIAM
+OL,8,  FSTREET, City of London: 00 on 1
+OL,9,  FFebruary 2027 due to major roadworks.
+OL,10,  F
+OL,11,  FROUTES 162, 233, 314: ELTHAM HIGH
+OL,12,  FSTREET, E9: ROUTES 162 233 314 are on
+OL,13,  Fdiversion in both directions via
+OL,14,  FWestmount Road, Rochester Way and
+OL,15,  FWell Hall Road are on.
 OL,16,  F
 OL,17,  F
 OL,18,  FPlus minor local diversions elsewhere

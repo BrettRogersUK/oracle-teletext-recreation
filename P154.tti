@@ -1,50 +1,14 @@
-PN,15401
-SC,0001
-CT,10,T
+PN,15400
+SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F154A1798826322
-OL,1,Q1~k4~k4k7jw=hw}j5j5#############GG1/2
+OL,0,        ECIMSBORACLE     F154A1798848690
+OL,1,Q1~k4~k4k7jw=hw}j5j5#############G1/2Qk
 OL,2,Q/ +.!+.!*%*-'*%/*-*-   C LEAGUE TWO  Qj
 OL,3,Q5CFIXTURES & RESULTS                 Qj
 OL,4,Q#######################################
-OL,5,CFRIDAY 1 JANUARY
-OL,6,FFT   G    AccringtonC 1-0 GShrewsbury
-OL,7,FP-P  G    ColchesterC  v  GRotherham
-OL,8,FFT   G         CreweC 1-2 GOldham
-OL,9,FFT   G       GrimsbyC 3-2 GTranmere
-OL,10,FFT   G       NewportC 2-0 GBarnet
-OL,11,FFT   G     Port ValeC 0-1 GFleetwood
-OL,12,FFT   G      RochdaleC 0-2 GChesterfield
-OL,13,FP-P  G       SwindonC  v  GCrawley
-OL,14,FFT   G       WalsallC 3-2 GCheltenham
-OL,15,FFT   G          YorkC 1-2 GSalford
-OL,17,CTUESDAY 29 DECEMBER
-OL,18,FFT   G    AccringtonC 3-3 GRotherham
-OL,19,FFT   G    ColchesterC 3-0 GCrawley
-OL,20,FFT   G         CreweC 1-0 GTranmere
-OL,21,FFT   G    GillinghamC 3-1 GBarnet
-OL,22,CSource: BBC Sport
-OL,23,A] G Use 'HOLD' button if required
-OL,24,ANext League B Tables  CNews FSport Ind
-FL,155,160,140,130,8ff,100
-PN,15402
-SC,0002
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F154A1798826322
-OL,1,Q1~k4~k4k7jw=hw}j5j5#############GG2/2
-OL,2,Q/ +.!+.!*%*-'*%/*-*-   C LEAGUE TWO  Qj
-OL,3,Q5CFIXTURES & RESULTS                 Qj
-OL,4,Q#######################################
-OL,5,CTUESDAY 29 DECEMBER
-OL,6,FFT   G       GrimsbyC 2-1 GOldham
-OL,7,FFT   G       NewportC 0-0 GShrewsbury
-OL,8,FFT   G   NorthamptonC 1-0 GCheltenham
-OL,9,FFT   G     Port ValeC 1-0 GBristol R
-OL,10,FFT   G      RochdaleC 0-0 GSalford
-OL,11,FFT   G       SwindonC 0-1 GExeter
-OL,12,FFT   G       WalsallC 2-1 GChesterfield
-OL,13,FFT   G          YorkC 2-2 GFleetwood
+OL,5,CSATURDAY 2 JANUARY
+OL,6,F15.00G    GillinghamC  v  GExeter
+OL,7,F15.00G   NorthamptonC  v  GBristol R
 OL,22,CSource: BBC Sport
 OL,23,A] G Use 'HOLD' button if required
 OL,24,ANext League B Tables  CNews FSport Ind

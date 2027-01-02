@@ -2,26 +2,20 @@ PN,21101
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F211A1798761902
+OL,0,        ECIMSBORACLE     F211A1798848302
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DFRIDAY   QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSATURDAY QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F00.00 GNew Year's Eve    B    X01.01.G
-OL,6,       GFireworks 2026
-OL,7,F00.10 GThe Big NYE Party with Steps &
-OL,8,       GBlue
-OL,9,F00.45 G40 Glastonbury Gems
-OL,10,F03.25 GWeather for the Week Ahead
-OL,11,F03.30 GBBC News
-OL,12,F06.00 GBreakfast
-OL,13,F09.00 GThe Snail and the Whale
-OL,14,F09.25 GThe Highway Rat
-OL,15,F09.50 GPeter Rabbit 2: The Runaway
-OL,16,       GFFILM
-OL,17,F11.15 GThe Boy, the Mole, the Fox and
-OL,18,       Gthe Horse
-OL,20,X12.15G   FAfternoon programmes followH>
+OL,5,F00.25 GYou're Cordially  B    X02.01.G
+OL,6,       GInvited FFILM
+OL,7,F02.10 GWeather for the Week Ahead
+OL,8,F02.15 GBBC News
+OL,9,F06.00 GBreakfast
+OL,10,F10.00 GSaturday Kitchen Live
+OL,11,F11.30 GMasterChef Festive: The
+OL,12,       GCritics' Rematch
+OL,20,X12.30G   FAfternoon programmes followH>
 OL,22,
 OL,23,A]
 OL,24,AToday - BBC2  BITV    CCH4 FTmrw - BBC1
@@ -30,21 +24,21 @@ PN,21102
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F211A1798761902
+OL,0,        ECIMSBORACLE     F211A1798848302
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DFRIDAY   QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSATURDAY QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.15 GThe Archbishop of B    X01.01.G
-OL,6,       GCanterbury's New Year Message
-OL,7,F12.20 GBBC News at One including Look
-OL,8,       GNorth (Yorkshire)
-OL,9,F12.45 GOliver! FFILM
-OL,10,F15.10 GDavid Attenborough's 100 Years
-OL,11,       Gon Planet Earth
-OL,12,F16.40 GWallace & Gromit: Vengeance
-OL,13,       GMost Fowl FFILM
-OL,20,X18.00G   FEvening programmes followH>
+OL,5,F12.30 GThe Football      B    X02.01.G
+OL,6,       GInterview
+OL,7,F12.45 GBBC News
+OL,8,F12.55 GBargain Hunt
+OL,9,F13.55 GBumblebee FFILM
+OL,10,F15.45 GFinal Score
+OL,11,F17.10 GBBC News
+OL,12,F17.20 GLook North (Yorkshire)
+OL,13,F17.30 GThe Hit List
+OL,20,X18.15G   FEvening programmes followH>
 OL,22,
 OL,23,A]
 OL,24,AToday - BBC2  BITV    CCH4 FTmrw - BBC1
@@ -53,24 +47,21 @@ PN,21103
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F211A1798761902
+OL,0,        ECIMSBORACLE     F211A1798848302
 OL,1,Qws#s{pssk#3o#3o'3o'k]]##############k
-OL,2,TQj u*!x'z 4k 4k ?o5j]G]DFRIDAY   QA]j
+OL,2,TQj u*!x'z 4k 4k ?o5j]G]DSATURDAY QA]j
 OL,3,TQ*,-,.!.///,,/,,/-,/,,//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F18.00 GBBC News          B    X01.01.G
-OL,6,F18.20 GLook North (Yorkshire)
-OL,7,F18.30 GGladiators: Celebrity Special
-OL,8,F19.30 GEastEnders
-OL,9,F20.00 GThe Traitors
-OL,10,F21.05 GThe Traitors: Uncloaked
-OL,11,F21.30 GDoctor Foster
-OL,12,F22.30 GBBC News and Weather
-OL,13,F22.50 GMrs Brown's Boys: New Year
-OL,14,       GSpecial
-OL,15,F23.25 GU2: Live on the BBC at Tate
-OL,16,       GModern
-OL,20,X00.00G   FMorning programmes followH>
+OL,5,F18.15 GBiggest Night of  B    X02.01.G
+OL,6,       GMusicals by the National Lotte
+OL,7,F19.15 GThe Weakest Link: The Traitors
+OL,8,F20.00 GThe Traitors
+OL,9,F21.10 GThe Traitors: Uncloaked
+OL,10,F21.40 GRambling
+OL,11,F22.10 GBBC News
+OL,12,F22.25 GMatch of the Day
+OL,13,F23.55 GWeather for the Week Ahead
+OL,20,X00.25G   FMorning programmes followH>
 OL,22,
 OL,23,A]
 OL,24,AToday - BBC2  BITV    CCH4 FTmrw - BBC1

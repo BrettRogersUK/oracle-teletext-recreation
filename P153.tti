@@ -1,49 +1,15 @@
-PN,15301
-SC,0001
-CT,10,T
+PN,15300
+SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F153A1798826319
-OL,1,Q1~k4~k4k7jw=hw}j5j5###############G1/2
+OL,0,        ECIMSBORACLE     F153A1798848687
+OL,1,Q1~k4~k4k7jw=hw}j5j5##############G1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-   C LEAGUE ONE  Qj
 OL,3,Q5CFIXTURES & RESULTS                 Qj
 OL,4,Q#######################################
-OL,5,CFRIDAY 1 JANUARY
-OL,6,FFT   G     WimbledonC 0-3 GPeterborough
-OL,7,FFT   G      BarnsleyC 1-2 GNotts Co
-OL,8,FFT   G     BlackpoolC 2-2 GDoncaster
-OL,9,FFT   G       BromleyC 1-2 GStevenage
-OL,10,FFT   G      L OrientC 1-0 GOxford U
-OL,11,FFT   G       ReadingC 0-1 GMK Dons
-OL,12,FFT   G     Sheff WedC 1-1 GHuddersfield
-OL,13,FFT   G         WiganC 1-1 GBradford
-OL,14,FFT   G       WycombeC 0-2 GLeicester
-OL,16,CTUESDAY 29 DECEMBER
-OL,17,FFT   G     WimbledonC 1-3 GLuton
-OL,18,FFT   G      BarnsleyC 4-1 GBurton
-OL,19,FFT   G     BlackpoolC 0-3 GBradford
-OL,20,FFT   G       BromleyC 2-1 GOxford U
-OL,21,FFT   G   Cambridge UC 1-0 GDoncaster
-OL,22,CSource: BBC Sport
-OL,23,A] G Use 'HOLD' button if required
-OL,24,ANext League B Tables C News FSport Ind
-FL,154,160,140,130,8ff,100
-PN,15302
-SC,0002
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F153A1798826319
-OL,1,Q1~k4~k4k7jw=hw}j5j5###############G2/2
-OL,2,Q/ +.!+.!*%*-'*%/*-*-   C LEAGUE ONE  Qj
-OL,3,Q5CFIXTURES & RESULTS                 Qj
-OL,4,Q#######################################
-OL,5,CTUESDAY 29 DECEMBER
-OL,6,FFT   G      L OrientC 1-1 GLeicester
-OL,7,FFT   G      PlymouthC 1-2 GMK Dons
-OL,8,FFT   G     Sheff WedC 5-0 GMansfield
-OL,9,FFT   G     StockportC 1-1 GHuddersfield
-OL,10,FFT   G         WiganC 1-1 GNotts Co
-OL,11,FFT   G       WycombeC 4-0 GStevenage
-OL,12,FFT   G       ReadingC 1-2 GPeterborough
+OL,5,CSATURDAY 2 JANUARY
+OL,6,F15.00G   Cambridge UC  v  GMansfield
+OL,7,F15.00G      PlymouthC  v  GLuton
+OL,8,F15.00G     StockportC  v  GBurton
 OL,22,CSource: BBC Sport
 OL,23,A] G Use 'HOLD' button if required
 OL,24,ANext League B Tables C News FSport Ind

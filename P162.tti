@@ -1,10 +1,10 @@
 PN,16201
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F162A1798826309
+OL,0,        ECIMSBORACLE     F162A1798848677
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G1/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  CCHAMPIONSHIP  Qj
-OL,3,Q5G  TO JANUARY 1                     Qj
+OL,3,Q5G  TO JANUARY 2                     Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
 OL,7,G 1FMiddlesbroughB25 15  6  4 51 28G 51
@@ -15,9 +15,9 @@ OL,11,G 5FBirmingham   B25 12  6  7 44 31G 42
 OL,12,G 6FWest Ham     B25 11  8  6 50 30G 41
 OL,13,G 7FSwansea City B25 11  7  7 42 33G 40
 OL,14,G 8FNorwich City B25 11  6  8 49 34G 39
-OL,15,G 9FSheff Utd    B25 10  9  6 38 28G 39
-OL,16,G10FSouthampton  B25 12  6  7 43 33G 38
-OL,17,G11FQPR          B25  9 10  6 35 29G 37
+OL,15,G 9FSouthampton  B25 12  6  7 43 33G 38
+OL,16,G10FQPR          B25  9 10  6 35 29G 37
+OL,17,G11FSheff Utd    B25  9  9  7 38 32G 36
 OL,18,G12FBolton       B25 11  3 11 40 45G 36
 OL,21,                           C       >>>>>
 OL,22,W]A  Use 'HOLD' button if required
@@ -27,10 +27,10 @@ FL,213,219,250,269,8ff,100
 PN,16202
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F162A1798826309
+OL,0,        ECIMSBORACLE     F162A1798848677
 OL,1,Q1~k4~k4k7jw=hw}j5j5###############G2/2
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  CCHAMPIONSHIP  Qj
-OL,3,Q5G  TO JANUARY 1                     Qj
+OL,3,Q5G  TO JANUARY 2                     Qj
 OL,4,Q#######################################
 OL,5,             G     P  W  D  L  F  A  Pts
 OL,7,G13FWrexham      B25  9  8  8 29 28G 35
@@ -39,10 +39,10 @@ OL,9,G15FBlackburn    B25  9  6 10 33 37G 33
 OL,10,G16FCardiff City B25  8  7 10 45 47G 31
 OL,11,G17FPortsmouth   B25  8  6 11 30 34G 30
 OL,12,G18FCharlton     B25  7  7 11 25 36G 28
-OL,13,G19FWatford      B25  5  7 13 26 43G 22
-OL,14,G20FDerby County B25  4 10 11 24 41G 22
-OL,15,G21FLincoln      B25  5  7 13 22 41G 22
-OL,16,G22FBurnley      B25  3 11 11 32 47G 20
+OL,13,G19FBurnley      B25  4 11 10 36 47G 23
+OL,14,G20FWatford      B25  5  7 13 26 43G 22
+OL,15,G21FDerby County B25  4 10 11 24 41G 22
+OL,16,G22FLincoln      B25  5  7 13 22 41G 22
 OL,17,G23FBristol City B25  5  5 15 22 47G 20
 OL,18,G24FPreston NE   B25  4  7 14 30 46G 19
 OL,21,                           C       >>>>>

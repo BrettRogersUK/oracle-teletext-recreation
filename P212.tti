@@ -2,21 +2,25 @@ PN,21201
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F212A1798761902
+OL,0,        ECIMSBORACLE     F212A1798848302
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DFRIDAY   QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DSATURDAY QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F01.30 G40 Hits of 1976 atB    X01.01.G
-OL,6,       Gthe BBC
-OL,7,F03.50 GThis is BBC Two
-OL,8,F06.45 GFestive House of Games
-OL,9,F07.15 GFestive House of Games
-OL,10,F07.45 GMortimer & Whitehouse: Gone
-OL,11,       GChristmas Fishing
-OL,12,F08.45 GCelebrating Disney at the...
-OL,13,F10.15 GNew Year's Day Concert: Live
-OL,14,       Gfrom Vienna 2027
+OL,5,F00.40 GThe Double Life ofB    X02.01.G
+OL,6,       GCharles Dickens
+OL,7,F01.40 GWould I Lie to You? Christmas
+OL,8,       GSpecial
+OL,9,F02.10 GThe Great Food Guys Christmas
+OL,10,       GSpecial
+OL,11,F02.40 GThe Great Food Guys Hogmanay
+OL,12,       GSpecial
+OL,13,F03.10 GCall the Midwife: Sisters in
+OL,14,       GArms
+OL,15,F04.10 GThis is BBC Two
+OL,16,F06.25 GPiripenguins
+OL,17,F06.35 GBig Lizard
+OL,18,F06.45 GZog
 OL,19,G
 OL,20,X12.45G   FAfternoon programmes followH>
 OL,21,A
@@ -28,21 +32,17 @@ PN,21202
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F212A1798761902
+OL,0,        ECIMSBORACLE     F212A1798848302
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DFRIDAY   QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DSATURDAY QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.45 GCoast             B    X01.01.G
-OL,6,F13.10 GThe Archbishop of Canterbury's
-OL,7,       GNew Year Message
-OL,8,F13.15 GFestive House of Games
-OL,9,F13.45 GTalking Pictures: All-Time
-OL,10,       GClassics
-OL,11,F14.45 GVertigo FFILM
-OL,12,F16.50 GNorth by Northwest FFILM
+OL,5,F12.45 GLife in Polar BearB    X02.01.G
+OL,6,       GTown with Gordon Buchanan
+OL,7,F13.45 GFunny Face FFILM
+OL,8,F15.25 GMy Fair Lady FFILM
 OL,19,G
-OL,20,X19.00G   FEvening programmes followH>
+OL,20,X18.10G   FEvening programmes followH>
 OL,21,A
 OL,22,C
 OL,23,A]
@@ -52,22 +52,19 @@ PN,21203
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F212A1798761902
+OL,0,        ECIMSBORACLE     F212A1798848302
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DFRIDAY   QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DSATURDAY QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F19.00 GFestive House of  B    X01.01.G
-OL,6,       GGames
-OL,7,F19.30 GCelebrity Mastermind
-OL,8,F20.00 GOnly Connect Specials: Mystery
-OL,9,F20.35 GChristmas University Challenge
-OL,10,F21.05 GThe Ministry of Ungentlemanly
-OL,11,       GWarfare FFILM
-OL,12,F22.55 G28 Days Later FFILM
+OL,5,F18.10 GCelebrity AntiquesB    X02.01.G
+OL,6,       GRoad Trip
+OL,7,F19.10 GDarkest Hour FFILM
+OL,8,F21.10 G40 Duos at the BBC
+OL,9,F23.20 G40 Duets at the BBC
 OL,18,G
 OL,19,G
-OL,20,X01.30G   FMorning programmes followH>
+OL,20,X00.40G   FMorning programmes followH>
 OL,21,A
 OL,22,C
 OL,23,A]

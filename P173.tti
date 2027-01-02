@@ -1,8 +1,8 @@
 PN,17301
 SC,0001
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798826262
-OL,1,Q~+${$h7-ju?jw"!#################G1/6
+OL,0,        ECIMSBORACLE     F173A1798848634
+OL,1,Q~+${$h7-ju?jw"!#################G1/4
 OL,2,Q+.!/*%/"-'*%/*- / CMR-SS             Qj
 OL,3,Q5GMatch 19 SS          BMelbourne    Qj
 OL,4,Q#######################################
@@ -27,8 +27,8 @@ FL,387,388,399,351,8ff,380
 PN,17302
 SC,0002
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798826262
-OL,1,Q~+${$h7-ju?jw"!#################G2/6
+OL,0,        ECIMSBORACLE     F173A1798848634
+OL,1,Q~+${$h7-ju?jw"!#################G2/4
 OL,2,Q+.!/*%/"-'*%/*- / CMR-SS             Qj
 OL,3,Q5GMatch 19 MR          BMelbourne    Qj
 OL,4,Q#######################################
@@ -55,8 +55,8 @@ FL,387,388,399,351,8ff,380
 PN,17303
 SC,0003
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798826262
-OL,1,Q~+${$h7-ju?jw"!#################G3/6
+OL,0,        ECIMSBORACLE     F173A1798848634
+OL,1,Q~+${$h7-ju?jw"!#################G3/4
 OL,2,Q+.!/*%/"-'*%/*- / CBH-HH             Qj
 OL,3,Q5GMatch 20 HH          BBrisbane     Qj
 OL,4,Q#######################################
@@ -82,8 +82,8 @@ FL,387,388,399,351,8ff,380
 PN,17304
 SC,0004
 PS,8000
-OL,0,        ECIMSBORACLE     F173A1798826262
-OL,1,Q~+${$h7-ju?jw"!#################G4/6
+OL,0,        ECIMSBORACLE     F173A1798848634
+OL,1,Q~+${$h7-ju?jw"!#################G4/4
 OL,2,Q+.!/*%/"-'*%/*- / CBH-HH             Qj
 OL,3,Q5GMatch 20 BH          BBrisbane     Qj
 OL,4,Q#######################################
@@ -98,59 +98,6 @@ OL,19,FPrestwidge G1-0-5-0FStanlake  G3-0-26-0
 OL,20,FEllis   G3.4-0-44-0FZampa     G4-0-25-0
 OL,21,FHossain   G3-0-29-1FWebster   G3-0-29-1
 OL,22,EBrisbane Heat win by 8 wkts
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17305
-SC,0005
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1798826262
-OL,1,Q~+${$h7-ju?jw"!#################G5/6
-OL,2,Q+.!/*%/"-'*%/*- / CAS-MS             Qj
-OL,3,Q5GMatch 18 AS          BAdelaide     Qj
-OL,4,Q#######################################
-OL,5,CADELAIDE STRIKERS 167-5
-OL,6,CMELBOURNE STARS 103
-OL,7,BShort    Fb Siddle                G  18
-OL,8,BStokes   Fc Overton b Siddle      G  59
-OL,9,BHarvey   Fc & b Spoors            G   1
-OL,10,BScott    Fc Wright b Overton      G  49
-OL,11,BChapman  Fc Overton b Overton     G  23
-OL,12,BWadia    Fnot out                 G  9*
-OL,18,CExs 8  TOTAL (5 wkts, 20.0 ov)   G  167
-OL,19,FMaxwell   G2-0-22-0FOverton   G4-0-31-1
-OL,20,FHatcher   G3-0-30-0FOverton   G4-0-30-1
-OL,21,FSiddle    G4-0-31-2FSpoors    G3-0-19-1
-OL,22,EAdelaide Strikers win by 64 runs
-OL,23,G]A  Use 'HOLD' button if required
-OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
-FL,387,388,399,351,8ff,380
-PN,17306
-SC,0006
-PS,8000
-OL,0,        ECIMSBORACLE     F173A1798826262
-OL,1,Q~+${$h7-ju?jw"!#################G6/6
-OL,2,Q+.!/*%/"-'*%/*- / CAS-MS             Qj
-OL,3,Q5GMatch 18 MS          BAdelaide     Qj
-OL,4,Q#######################################
-OL,5,CADELAIDE STRIKERS 167-5
-OL,6,CMELBOURNE STARS 103
-OL,7,BMaxwell  Fc Harvey b Scott        G   1
-OL,8,BAllen    Flbw b Stokes            G  13
-OL,9,BRogers   Fc Chapman b Short       G  19
-OL,10,BWright   Flbw b Pope              G   7
-OL,11,BCartwrighFb Rauf                  G  23
-OL,12,BMacdonaldFc Nielsen b Rauf        G  20
-OL,13,BSpoors   Fb Stokes                G  15
-OL,14,BOverton  Flbw b Rauf              G   1
-OL,15,BOverton  Fb Stokes                G   0
-OL,16,BHatcher  Fnot out                 G  1*
-OL,17,BSiddle   Fb Rauf                  G   0
-OL,18,CExs 3  TOTAL (all out, 17.4 ov)  G  103
-OL,19,FMcAndrew  G3-0-18-0FScott      G1-0-5-1
-OL,20,FRauf    G3.4-0-17-4FStokes    G4-0-28-3
-OL,21,FPope      G3-0-14-1FShort      G1-0-3-1
-OL,22,EAdelaide Strikers win by 64 runs
 OL,23,G]A  Use 'HOLD' button if required
 OL,24,ANext Rjport BIn Brief  CDiary FTV Guide
 FL,387,388,399,351,8ff,380

@@ -1,9 +1,8 @@
-PN,15501
-SC,0001
-CT,10,T
+PN,15500
+SC,0000
 PS,c008
-OL,0,        ECIMSBORACLE     F155A1798826325
-OL,1,Q1~k4~k4k7jw=hw}j5j5#############GG1/2
+OL,0,        ECIMSBORACLE     F155A1798848692
+OL,1,Q1~k4~k4k7jw=hw}j5j5#############G1/2Qk
 OL,2,Q/ +.!+.!*%*-'*%/*-*-  C   NATIONAL   Qj
 OL,3,Q5CFIXTURES & RESULTS   C   LEAGUE    Qj
 OL,4,Q#######################################
@@ -20,28 +19,6 @@ OL,14,F15.00G        SuttonC  v  GHarrogate
 OL,15,F15.00G      TamworthC  v  GGateshead
 OL,16,F15.00G        WokingC  v  GScunthorpe
 OL,17,F15.00G      WorthingC  v  GKidderminste
-OL,19,CTUESDAY 5 JANUARY
-OL,20,F19.45G       HalifaxC  v  GCarlisle
-OL,21,F19.45G    ScunthorpeC  v  GForest Green
-OL,22,CSource: BBC Sport
-OL,23,A] G Use 'HOLD' button if required
-OL,24,ANext League B Tables C News FSport Ind
-FL,156,160,140,130,8ff,100
-PN,15502
-SC,0002
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F155A1798826325
-OL,1,Q1~k4~k4k7jw=hw}j5j5#############GG2/2
-OL,2,Q/ +.!+.!*%*-'*%/*-*-  C   NATIONAL   Qj
-OL,3,Q5CFIXTURES & RESULTS   C   LEAGUE    Qj
-OL,4,Q#######################################
-OL,5,CFRIDAY 8 JANUARY
-OL,6,F19.45G     AldershotC  v  GSutton
-OL,8,CTUESDAY 29 DECEMBER
-OL,9,FFT   G  Forest GreenC 6-0 GSolihull
-OL,10,FFT   G        BostonC 0-3 GHarrogate
-OL,11,FFT   G    WealdstoneC 1-1 GEastleigh
 OL,22,CSource: BBC Sport
 OL,23,A] G Use 'HOLD' button if required
 OL,24,ANext League B Tables C News FSport Ind

@@ -2,27 +2,25 @@ PN,21701
 SC,0001
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1798761903
+OL,0,        ECIMSBORACLE     F217A1798848303
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DSATURDAY QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DSUNDAY   QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F00.40 GThe Double Life ofB    X02.01.G
-OL,6,       GCharles Dickens
-OL,7,F01.40 GWould I Lie to You? Christmas
-OL,8,       GSpecial
-OL,9,F02.10 GThe Great Food Guys Christmas
-OL,10,       GSpecial
-OL,11,F02.40 GThe Great Food Guys Hogmanay
-OL,12,       GSpecial
-OL,13,F03.10 GCall the Midwife: Sisters in
-OL,14,       GArms
-OL,15,F04.10 GThis is BBC Two
-OL,16,F06.25 GPiripenguins
-OL,17,F06.35 GBig Lizard
-OL,18,F06.45 GZog
+OL,5,F01.45 GDoctor Foster     B    X03.01.G
+OL,6,F02.45 GMichael McIntyre's The Wheel
+OL,7,F03.45 GGladiators: Celebrity Special
+OL,8,F04.45 GThis is BBC Two
+OL,9,F06.25 GCountryfile
+OL,10,F07.25 GBBC News
+OL,11,F09.00 GBarra's Wild Days Out
+OL,12,F09.30 GSaturday Kitchen Best Bites
+OL,13,F11.00 GMarcus Wareing's Tales from a
+OL,14,       GKitchen Garden
+OL,15,F11.30 GMarcus Wareing's Tales from a
+OL,16,       GKitchen Garden
 OL,19,G
-OL,20,X12.45G   FAfternoon programmes followH>
+OL,20,X12.00G   FAfternoon programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DCOMPUTING & ENGINEERING VACANCIES -
 OL,23,C]DPERM AND CONTRACTASEE PAGES 284/285
@@ -32,7 +30,7 @@ PN,21702
 SC,0002
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1798761903
+OL,0,        ECIMSBORACLE     F217A1798848303
 OL,1,B]DADVERTISEMENT    D  BBC2  FOLLOWSH>>>
 OL,2,G] T `p Q`ppppppppppppppppppppppppppppp
 OL,3,G] Tx?#mQ ${ %j!4k!4k n7(" !4k!$k!4k5
@@ -62,17 +60,19 @@ PN,21703
 SC,0003
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1798761903
+OL,0,        ECIMSBORACLE     F217A1798848303
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DSATURDAY QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DSUNDAY   QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F12.45 GLife in Polar BearB    X02.01.G
-OL,6,       GTown with Gordon Buchanan
-OL,7,F13.45 GFunny Face FFILM
-OL,8,F15.25 GMy Fair Lady FFILM
+OL,5,F12.00 GThe Desert Rats   B    X03.01.G
+OL,6,       GFFILM
+OL,7,F13.25 GSnow Babies
+OL,8,F14.25 GThis Farming Life
+OL,9,F15.25 GWhere Eagles Dare FFILM
+OL,10,F17.55 GThe Heroes of Telemark FFILM
 OL,19,G
-OL,20,X18.10G   FEvening programmes followH>
+OL,20,X20.00G   FEvening programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DCOMPUTING & ENGINEERING VACANCIES -
 OL,23,C]DPERM AND CONTRACTASEE PAGES 284/285
@@ -82,19 +82,18 @@ PN,21704
 SC,0004
 CT,20,T
 PS,c008
-OL,0,        ECIMSBORACLE     F217A1798761903
+OL,0,        ECIMSBORACLE     F217A1798848303
 OL,1,Qws#s{pssk#3o#3o'3o'3o]]##############k
-OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DSATURDAY QA]j
+OL,2,TQj 5*!x'z 4k 4k ?o#qz]G]DSUNDAY   QA]j
 OL,3,TQ*,-,.!.//,,/,,/-,/,,.//,,,,,,,,,,,,,//
 OL,4,G
-OL,5,F18.10 GCelebrity AntiquesB    X02.01.G
-OL,6,       GRoad Trip
-OL,7,F19.10 GDarkest Hour FFILM
-OL,8,F21.10 G40 Duos at the BBC
-OL,9,F23.20 G40 Duets at the BBC
+OL,5,F20.00 GInside the FactoryB    X03.01.G
+OL,6,F21.00 GRob and Rylan's Greek Odyssey
+OL,7,F22.00 GThe Good, the Bad and the Ugly
+OL,8,       GFFILM
 OL,18,G
 OL,19,G
-OL,20,X00.40G   FMorning programmes followH>
+OL,20,X01.45G   FMorning programmes followH>
 OL,21,A]D TV Guide  210       TV Plus  250
 OL,22,C]DCOMPUTING & ENGINEERING VACANCIES -
 OL,23,C]DPERM AND CONTRACTASEE PAGES 284/285

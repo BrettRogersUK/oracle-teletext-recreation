@@ -2,8 +2,29 @@ PN,18501
 SC,0001
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F185A1798826274
-OL,1,Q{$j5~c1{$z5###################G1/8
+OL,0,        ECIMSBORACLE     F185A1798848642
+OL,1,Q{$j5~c1{$z5###################G1/6
+OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
+OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
+OL,4,Q#######################################
+OL,5,CKnight shines as Gloucester beat
+OL,6,CBristol in snow
+OL,8,FTeenage wing Will Knight starred by
+OL,9,Fscoring four tries to continue his
+OL,10,Fscintillating form as Gloucester
+OL,11,Fleapfrogged local rivals Bristol up to
+OL,12,Fsecond in the Prem with a convincing
+OL,13,F34-5 win.
+OL,22,CSource: BBC Sport
+OL,23,A]
+OL,24,A Latest  B Fixtures C  Tables  F Index
+FL,185,187,189,130,8ff,8ff
+PN,18502
+SC,0002
+CT,10,T
+PS,c008
+OL,0,        ECIMSBORACLE     F185A1798848642
+OL,1,Q{$j5~c1{$z5###################G2/6
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -22,12 +43,12 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
 FL,185,187,189,130,8ff,8ff
-PN,18502
-SC,0002
+PN,18503
+SC,0003
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F185A1798826274
-OL,1,Q{$j5~c1{$z5###################G2/8
+OL,0,        ECIMSBORACLE     F185A1798848642
+OL,1,Q{$j5~c1{$z5###################G3/6
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -46,12 +67,12 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
 FL,185,187,189,130,8ff,8ff
-PN,18503
-SC,0003
+PN,18504
+SC,0004
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F185A1798826274
-OL,1,Q{$j5~c1{$z5###################G3/8
+OL,0,        ECIMSBORACLE     F185A1798848642
+OL,1,Q{$j5~c1{$z5###################G4/6
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -73,12 +94,12 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
 FL,185,187,189,130,8ff,8ff
-PN,18504
-SC,0004
+PN,18505
+SC,0005
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F185A1798826274
-OL,1,Q{$j5~c1{$z5###################G4/8
+OL,0,        ECIMSBORACLE     F185A1798848642
+OL,1,Q{$j5~c1{$z5###################G5/6
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -96,12 +117,12 @@ OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
 FL,185,187,189,130,8ff,8ff
-PN,18505
-SC,0005
+PN,18506
+SC,0006
 CT,10,T
 PS,c008
-OL,0,        ECIMSBORACLE     F185A1798826274
-OL,1,Q{$j5~c1{$z5###################G5/8
+OL,0,        ECIMSBORACLE     F185A1798848642
+OL,1,Q{$j5~c1{$z5###################G6/6
 OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
 OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
 OL,4,Q#######################################
@@ -117,81 +138,6 @@ OL,15,Fby beating the Blue and Blacks for the
 OL,16,Ffirst time since 2015, ending a run of
 OL,17,F22 straight defeats to their nearest
 OL,18,Frivals.
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,A Latest  B Fixtures C  Tables  F Index
-FL,185,187,189,130,8ff,8ff
-PN,18506
-SC,0006
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F185A1798826274
-OL,1,Q{$j5~c1{$z5###################G6/8
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CAugustus returns to face Leinster - URC
-OL,6,Cteam news
-OL,8,FUlster back row Juarno Augustus will
-OL,9,Fmake his first appearance since
-OL,10,FOctober after being named to start
-OL,11,Fagainst Leinster in the United Rugby
-OL,12,FChampionship on Saturday.
-OL,14,FAugustus has been sidelined by an
-OL,15,Fankle injury and is one of six changes
-OL,16,Fmade by Richie Murphy for the inter-
-OL,17,Fprovincial derby at the Laya Arena
-OL,18,F(19:45 GMT).
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,A Latest  B Fixtures C  Tables  F Index
-FL,185,187,189,130,8ff,8ff
-PN,18507
-SC,0007
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F185A1798826274
-OL,1,Q{$j5~c1{$z5###################G7/8
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CHow the Welsh clubs line up in derbies
-OL,6,Cto start 2027
-OL,8,FThe odds of a team from Wales making
-OL,9,Fthe United Rugby Championship (URC)
-OL,10,Fplay-offs are lengthening, but there
-OL,11,Fis guaranteed to be some Welsh cheer
-OL,12,Fat the start of 2027.
-OL,14,FAfter Dragons edged out Cardiff and
-OL,15,FOspreys thumped Scarlets on 26
-OL,16,FDecember, a pair of east versus west
-OL,17,Ffixtures will be played on 2 January.
-OL,22,CSource: BBC Sport
-OL,23,A]
-OL,24,A Latest  B Fixtures C  Tables  F Index
-FL,185,187,189,130,8ff,8ff
-PN,18508
-SC,0008
-CT,10,T
-PS,c008
-OL,0,        ECIMSBORACLE     F185A1798826274
-OL,1,Q{$j5~c1{$z5###################G8/8
-OL,2,Q/*%+.!+.!/.!,.!C       Wj5~k4h7}h7}Qj
-OL,3,Q5CRUGBY UNION NEWS     W+.!/*%/"-'*%/Qj
-OL,4,Q#######################################
-OL,5,CWRU optimistic but expects more
-OL,6,Cfinancial losses
-OL,8,FWelsh Rugby Union (WRU) chairman
-OL,9,FLyndon Faulkner has promised to
-OL,10,F"energise" the governing body in 2027
-OL,11,Fdespite warning of further financial
-OL,12,Flosses.
-OL,14,FThe WRU posted an #18m loss for the
-OL,15,Ffinancial year to June 2026 and has
-OL,16,Fproposed cutting one of its four
-OL,17,Fprofessional regional teams to ease
-OL,18,Ffinancial pressures and raise
-OL,19,Fstandards.
 OL,22,CSource: BBC Sport
 OL,23,A]
 OL,24,A Latest  B Fixtures C  Tables  F Index
